@@ -483,7 +483,7 @@ function clearStateSearch(){const input=document.getElementById('stateSearchInpu
 function setStateView(view){const grid=document.getElementById('stateCardsGrid');grid.classList.toggle('list-view',view==='list');document.getElementById('stateGridBtn').classList.toggle('active',view==='grid');document.getElementById('stateListBtn').classList.toggle('active',view==='list');}
 function showStateExams(){document.querySelectorAll('main>section').forEach(x=>x.hidden=true);document.getElementById('stateExamsView').hidden=false;document.getElementById('navlinks').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});if(location.hash!=='#state-exams')history.pushState({page:'states'},'','#state-exams');filterStateCards();}
 function showHomePage(){document.querySelectorAll('main>section').forEach(x=>x.hidden=false);document.getElementById('stateExamsView').hidden=true;window.scrollTo({top:0,behavior:'smooth'});history.pushState({page:'home'},'','#home');}
-function openStateExam(state){alert(state+' exams section will be added next.');}
+function openStateExam(state){if(state==='Bihar'){openBiharDashboard();return;}alert(state+' exams section will be added next.');}
 window.addEventListener('popstate',()=>{if(location.hash==='#state-exams')showStateExams();else showHomePage();});
 if(location.hash==='#state-exams')showStateExams();
 </script>
