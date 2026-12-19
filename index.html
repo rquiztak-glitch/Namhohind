@@ -121,6 +121,54 @@ footer{background:linear-gradient(110deg,#102b59,#183e78);color:#fff}.footerlink
 <style>
 .auth-section-title{display:flex;align-items:center;gap:12px;margin:22px 0 14px;padding:13px 15px;border:1px solid #e4eaf4;border-radius:14px;background:linear-gradient(120deg,#f3f7ff,#fff7ef)}.auth-section-title b{display:block;color:#16345f;font-size:15px}.auth-section-title small,.field-hint{display:block;color:#71809a;font-size:11px;margin-top:3px}.auth-section-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#fff;box-shadow:0 2px 8px #142b5012;font-size:18px}.profile-grid{gap:15px}.profile-grid .auth-field input,.profile-grid .auth-field select,.profile-grid .auth-field textarea{border-radius:11px;border:1px solid #dbe4f0;background:#fbfcff;padding:12px 13px;min-height:43px}.profile-grid .auth-field input:focus,.profile-grid .auth-field select:focus{outline:2px solid #ff8a321f;border-color:#ff861b}.profile-wide{grid-column:1/-1}@media(max-width:600px){.profile-grid{grid-template-columns:1fr 1fr;gap:12px}.profile-grid .profile-wide{grid-column:1/-1}.auth-section-title{margin-top:16px}}
 </style>
+<style>
+
+/* Actual supplied brand and illustration assets */
+.logo-mark{background:transparent!important;box-shadow:none!important;transform:none!important;border-radius:0!important;overflow:visible!important}
+.logo-mark .brand-emblem{content:url('01_brand_logo.png');object-fit:contain;width:100%;height:100%;padding:0;filter:none}
+.hero-panel{background:#102b59 url('04_desktop_hero_banner.png') center/cover no-repeat!important}
+.hero-panel:before,.hero-panel:after{display:none!important}
+.hero-copy{max-width:58%;text-shadow:0 1px 3px #102b5940}
+.hero-copy .pill{background:#102b5970}
+.hero h1 span{color:#ffb13b!important}
+.hero-visual{display:none!important}
+.quickcats{grid-template-columns:repeat(7,minmax(0,1fr))}
+.cat{min-height:105px;gap:6px;background:linear-gradient(145deg,#fff,#f0f4ff)}
+.cat-icon{display:block;width:48px;height:48px;font-size:0;background-position:center;background-size:contain;background-repeat:no-repeat}
+.cat:nth-child(1) .cat-icon{background-image:url('06_category_ssc.png')}
+.cat:nth-child(2) .cat-icon{background-image:url('07_category_railway.png')}
+.cat:nth-child(3) .cat-icon{background-image:url('08_category_banking.png')}
+.cat:nth-child(4) .cat-icon{background-image:url('09_category_upsc_state_pcs.png')}
+.cat:nth-child(5) .cat-icon{background-image:url('10_category_defence_police.png')}
+.cat:nth-child(6) .cat-icon{background-image:url('11_category_teaching.png')}
+.cat:nth-child(7) .cat-icon{background-image:url('12_category_state_exams.png')}
+.course-art{height:150px;background-position:center;background-size:cover;background-repeat:no-repeat}
+.course-art.purple{background-image:linear-gradient(90deg,#24105c55,#24105c08),url('14_course_ssc_cgl.png')}
+.course-art.red{background-image:linear-gradient(90deg,#76132644,#76132608),url('15_course_railway.png')}
+.course-art.bank{background-image:linear-gradient(90deg,#103c7044,#103c7008),url('16_course_banking.png')}
+.course-art.green{background-image:linear-gradient(90deg,#075b4544,#075b4508),url('17_course_bpsc.png')}
+.course-art:after,.course-emoji{display:none!important}
+.feature:nth-child(1) .ficon{background:url('18_feature_live_classes.png') center/contain no-repeat;font-size:0}
+.feature:nth-child(2) .ficon{background:url('20_feature_mock_tests.png') center/contain no-repeat;font-size:0}
+.feature:nth-child(3) .ficon{background:url('23_feature_current_affairs.png') center/contain no-repeat;font-size:0}
+.progress-card{background:#fff url('24_learning_progress_widget.png') right center/auto 100% no-repeat}
+.premium{background:#102b59 url('13_premium_subscription_banner.png') center/cover no-repeat}
+@media(max-width:700px){
+ .logo-mark{width:42px;height:42px}
+ .hero-panel{background:#102b59 url('05_mobile_hero_banner.png') center/cover no-repeat!important;min-height:310px;padding:24px 20px 18px}
+ .hero-copy{max-width:100%;text-shadow:0 1px 3px #102b5980}
+ .hero h1{font-size:clamp(30px,8vw,39px);max-width:75%}
+ .hero-copy p{max-width:78%;font-size:12px}
+ .hero-actions{gap:8px}.hero-actions .btn{font-size:11px;padding:10px 12px}
+ .quickcats{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .cat{min-height:90px}.cat-icon{width:40px;height:40px}
+ .course-art{height:118px}
+ .progress-card{background-image:none}
+ .premium{background-position:center;background-size:cover}
+}
+@media(max-width:390px){.hero-panel{min-height:285px}.hero h1{max-width:82%}.hero-copy p{max-width:88%}}
+
+</style>
 </head>
 <body>
 <header><div class="container nav">
