@@ -224,6 +224,19 @@ footer{background:linear-gradient(110deg,#102b59,#183e78);color:#fff}.footerlink
 }
 
 </style>
+<style>
+
+.mobile-hero-assets{display:none}
+@media(max-width:700px){
+ .hero-panel{display:block!important;aspect-ratio:auto!important;height:auto!important;min-height:0!important;padding:0!important;overflow:visible!important;background:none!important;border-radius:0!important;box-shadow:none!important}
+ .mobile-hero-assets{display:flex!important;flex-direction:column!important;gap:12px!important;width:100%!important}
+ .mobile-hero-assets img{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;object-fit:contain!important;object-position:center!important;border-radius:16px!important}
+ .hero-copy,.hero-visual{display:none!important}
+ .quickcats{margin-top:12px!important}
+}
+@media(min-width:701px){.mobile-hero-assets{display:none!important}}
+
+</style>
 </head>
 <body>
 <header><div class="container nav">
@@ -231,7 +244,7 @@ footer{background:linear-gradient(110deg,#102b59,#183e78);color:#fff}.footerlink
 <nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#exams">Exams⌄</a><a href="#courses">Courses</a><a href="#tests">Mock Tests</a><a href="#study">Study Material</a><a href="#current">Current Affairs</a></nav>
 <div class="nav-actions"><button class="iconbtn searchbtn" aria-label="Search" onclick="document.getElementById('searchBox').focus()">⌕</button><button id="accountNavBtn" class="btn outline" onclick="handleAccountButton()">Login</button><a class="btn orange" href="#premium">♛ Join Premium</a><button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button></div>
 </div></header>
-<main id="home"><section class="hero"><div class="container"><div class="hero-panel"><div class="hero-copy"><span class="pill">🎯 YOUR SUCCESS STARTS HERE</span><h1>Prepare for<br><span>All India Government</span><br>Exams</h1><p>Learn smarter with expert video classes, practice MCQs, take mock tests and stay updated with current affairs — all in one place.</p><div class="hero-actions"><a class="btn whitebtn" href="#exams">▶ Explore Exams</a><a class="btn orange" href="#premium">♛ Join Premium</a></div></div><div class="hero-visual"><div class="floating">⭐ Learn • Practice • Succeed</div><div class="student-card main"><div class="student-emoji">🎓</div><div><strong>Your dream. Your dedication.</strong><br><small>One step closer to success.</small></div></div><div class="student-card side"><div class="student-emoji">📖</div><strong>Study smart!</strong><br><small>Every day counts.</small></div></div></div>
+<main id="home"><section class="hero"><div class="container"><div class="hero-panel"><div class="mobile-hero-assets"><img src="01_parliament_government_exams_banner.png" alt="Namhohind government exams banner"><img src="02_female_student_government_exams_banner.png" alt="Namhohind student preparation banner"></div><div class="hero-copy"><span class="pill">🎯 YOUR SUCCESS STARTS HERE</span><h1>Prepare for<br><span>All India Government</span><br>Exams</h1><p>Learn smarter with expert video classes, practice MCQs, take mock tests and stay updated with current affairs — all in one place.</p><div class="hero-actions"><a class="btn whitebtn" href="#exams">▶ Explore Exams</a><a class="btn orange" href="#premium">♛ Join Premium</a></div></div><div class="hero-visual"><div class="floating">⭐ Learn • Practice • Succeed</div><div class="student-card main"><div class="student-emoji">🎓</div><div><strong>Your dream. Your dedication.</strong><br><small>One step closer to success.</small></div></div><div class="student-card side"><div class="student-emoji">📖</div><strong>Study smart!</strong><br><small>Every day counts.</small></div></div></div>
 <div class="quickcats" id="exams"><a class="cat" href="#courses"><span class="cat-icon">👥</span>SSC</a><a class="cat" href="#courses"><span class="cat-icon">🚆</span>Railway</a><a class="cat" href="#courses"><span class="cat-icon">🏦</span>Banking</a><a class="cat" href="#courses"><span class="cat-icon">🏛️</span>UPSC &amp;<br>State PCS</a><a class="cat" href="#courses"><span class="cat-icon">🛡️</span>Defence &amp;<br>Police</a><a class="cat" href="#courses"><span class="cat-icon">👨‍🏫</span>Teaching<br>(CTET/TET)</a><a class="cat" href="#courses"><span class="cat-icon">🇮🇳</span>State<br>Exams</a></div></div></section>
 <section class="section container" id="courses"><div class="section-title"><div><h2>🟠 Popular Courses</h2><p>Choose your goal and start preparing today.</p></div><a class="viewall" href="#courses">View All Courses →</a></div><div class="course-grid">
 <article class="course"><div class="course-art purple"><b>SSC CGL</b><span>Complete Course</span><div class="course-emoji">📘</div></div><div class="course-info"><p>▶ Video Classes · MCQs · Tests</p><div class="course-meta"><span>⭐ 4.8 · All levels</span><span>Explore →</span></div></div></article>
