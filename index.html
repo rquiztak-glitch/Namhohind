@@ -169,6 +169,30 @@ footer{background:linear-gradient(110deg,#102b59,#183e78);color:#fff}.footerlink
 @media(max-width:390px){.hero-panel{min-height:285px}.hero h1{max-width:82%}.hero-copy p{max-width:88%}}
 
 </style>
+<style>
+
+/* Fix asset/text collisions: supplied banners already contain their own typography */
+.hero-panel{display:block!important;position:relative;min-height:0!important;height:auto!important;aspect-ratio: 2.55 / 1;padding:0!important;background-position:center!important;background-size:100% 100%!important;border-radius:22px!important;overflow:hidden}
+.hero-copy,.hero-visual{display:none!important}
+.quickcats{margin-top:-18px!important}
+.course-art{height:auto!important;aspect-ratio:2.15/1!important;padding:0!important;background-size:100% 100%!important;background-position:center!important}
+.course-art b,.course-art span,.course-emoji{display:none!important}
+.course-art:after{display:none!important}
+.progress-card{background-image:none!important}
+.premium{background:linear-gradient(110deg,#102b59,#174b87 72%,#f47716)!important}
+.logo-mark{width:45px!important;height:45px!important;flex:0 0 45px!important}
+.logo-mark .brand-emblem{content:url('02_app_icon_dark.png')!important;object-fit:contain!important}
+@media(max-width:700px){
+ .hero-panel{aspect-ratio: 1.18 / 1!important;min-height:0!important;background-image:url('05_mobile_hero_banner.png')!important;background-size:100% 100%!important;background-position:center!important}
+ .quickcats{margin-top:-12px!important}
+ .course-art{aspect-ratio:1.9/1!important;height:auto!important}
+ .logo-mark{width:40px!important;height:40px!important;flex-basis:40px!important}
+}
+@media(min-width:701px){
+ .hero-panel{background-image:url('04_desktop_hero_banner.png')!important}
+}
+
+</style>
 </head>
 <body>
 <header><div class="container nav">
