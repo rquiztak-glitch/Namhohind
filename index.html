@@ -193,6 +193,37 @@ footer{background:linear-gradient(110deg,#102b59,#183e78);color:#fff}.footerlink
 }
 
 </style>
+<style>
+
+/* Mobile hero: show the complete supplied mobile artwork without cropping or duplicate HTML text */
+@media(max-width:700px){
+ .hero{padding:14px 0 0!important}
+ .hero .container{width:calc(100% - 24px)!important}
+ .hero-panel{
+   display:block!important; width:100%!important; min-height:0!important;
+   height:auto!important; aspect-ratio: 1 / 1.12!important;
+   padding:0!important; border-radius:20px!important; overflow:hidden!important;
+   background-image:url('05_mobile_hero_banner.png')!important;
+   background-position:center!important; background-size:100% 100%!important;
+   background-repeat:no-repeat!important;
+ }
+ .hero-copy,.hero-visual{display:none!important}
+ .quickcats{margin-top:-4px!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:9px!important;padding:12px!important}
+ .cat{min-width:0!important;min-height:104px!important;padding:9px 4px!important;font-size:12px!important}
+ .cat-icon{width:46px!important;height:46px!important}
+ .section.container{width:calc(100% - 24px)!important}
+ .course-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+ .course{min-width:0!important}
+ .course-art{aspect-ratio:1.65/1!important;height:auto!important;background-size:100% 100%!important}
+ .progress-card{background-image:none!important}
+ .premium{background-image:linear-gradient(110deg,#102b59,#174b87)!important}
+}
+@media(max-width:390px){
+ .hero-panel{aspect-ratio:1 / 1.18!important}
+ .cat{min-height:96px!important}
+}
+
+</style>
 </head>
 <body>
 <header><div class="container nav">
