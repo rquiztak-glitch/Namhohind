@@ -171,7 +171,6 @@ public class MainActivity extends FragmentActivity {
     }
 
     private void showDeviceSecurityScreen(String userName, boolean setup) {
-        final int[] selectedMethod = {-1}; // 0 = biometric, 1 = device screen lock
         final int navy = 0xFF102B59;
         final int muted = 0xFF536078;
         final int blue = 0xFF168BCE;
@@ -179,151 +178,146 @@ public class MainActivity extends FragmentActivity {
         LinearLayout page = new LinearLayout(this);
         page.setOrientation(LinearLayout.VERTICAL);
         page.setGravity(android.view.Gravity.CENTER_HORIZONTAL);
-        page.setPadding(dp(22), dp(26), dp(22), dp(24));
+        page.setPadding(dp(24), dp(28), dp(24), dp(24));
         page.setBackground(new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
             new int[]{0xFFE5F8FF, 0xFFFFFFFF}));
 
         ImageView logo = new ImageView(this);
         logo.setImageResource(R.mipmap.namhohind_launcher);
         logo.setScaleType(ImageView.ScaleType.FIT_CENTER);
-        LinearLayout.LayoutParams logoParams = new LinearLayout.LayoutParams(dp(92), dp(92));
-        logoParams.bottomMargin = dp(2);
-        page.addView(logo, logoParams);
+        page.addView(logo, new LinearLayout.LayoutParams(dp(104), dp(104)));
 
         TextView brand = new TextView(this);
         brand.setText("Namhohind");
-        brand.setTextSize(27);
+        brand.setTextSize(29);
         brand.setTypeface(Typeface.create("sans-serif", Typeface.BOLD));
         brand.setTextColor(navy);
         brand.setGravity(android.view.Gravity.CENTER);
         page.addView(brand, new LinearLayout.LayoutParams(-1, -2));
 
         TextView heading = new TextView(this);
-        heading.setText("Device Security");
-        heading.setTextSize(25);
+        heading.setText(setup ? "Enable biometric?" : "Secure login");
+        heading.setTextSize(24);
         heading.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
         heading.setTextColor(0xFF34405B);
         heading.setGravity(android.view.Gravity.CENTER);
         LinearLayout.LayoutParams hp = new LinearLayout.LayoutParams(-1, -2);
-        hp.topMargin = dp(24);
+        hp.topMargin = dp(58);
         page.addView(heading, hp);
 
         TextView welcome = new TextView(this);
         welcome.setText("Welcome " + ((userName == null || userName.trim().isEmpty()) ? "User" : userName.trim()) + "!");
-        welcome.setTextSize(18);
+        welcome.setTextSize(20);
         welcome.setTextColor(muted);
         welcome.setGravity(android.view.Gravity.CENTER);
         LinearLayout.LayoutParams wp = new LinearLayout.LayoutParams(-1, -2);
-        wp.topMargin = dp(10);
+        wp.topMargin = dp(30);
         page.addView(welcome, wp);
 
-        TextView biometricOption = new TextView(this);
-        biometricOption.setText("  ◉     Fingerprint / Face");
-        biometricOption.setTextSize(16);
-        biometricOption.setTextColor(navy);
-        biometricOption.setGravity(android.view.Gravity.CENTER_VERTICAL);
-        biometricOption.setPadding(dp(18), dp(15), dp(14), dp(15));
+        TextView icons = new TextView(this);
+        icons.setText("  ☺                         ◎");
+        icons.setTextSize(48);
+        icons.setTextColor(0xFF111111);
+        icons.setGravity(android.view.Gravity.CENTER);
+        LinearLayout.LayoutParams ip = new LinearLayout.LayoutParams(-1, dp(100));
+        ip.topMargin = dp(48);
+        page.addView(icons, ip);
 
-        TextView screenLockOption = new TextView(this);
-        screenLockOption.setText("  ▦     Phone Screen Lock");
-        screenLockOption.setTextSize(16);
-        screenLockOption.setTextColor(navy);
-        screenLockOption.setGravity(android.view.Gravity.CENTER_VERTICAL);
-        screenLockOption.setPadding(dp(18), dp(15), dp(14), dp(15));
+        TextView labels = new TextView(this);
+        labels.setText("Face unlock                         Fingerprint");
+        labels.setTextSize(14);
+        labels.setTextColor(navy);
+        labels.setGravity(android.view.Gravity.CENTER);
+        page.addView(labels, new LinearLayout.LayoutParams(-1, -2));
 
-        GradientDrawable unselected = new GradientDrawable();
-        unselected.setColor(0xFFFFFFFF);
-        unselected.setCornerRadius(dp(16));
-        unselected.setStroke(dp(1), 0xFFB9D8E8);
-        GradientDrawable selected = new GradientDrawable();
-        selected.setColor(0xFFE8F5FF);
-        selected.setCornerRadius(dp(16));
-        selected.setStroke(dp(2), blue);
-        LinearLayout.LayoutParams optionParams = new LinearLayout.LayoutParams(-1, dp(62));
-        optionParams.bottomMargin = dp(12);
-        page.addView(biometricOption, optionParams);
-        LinearLayout.LayoutParams lockParams = new LinearLayout.LayoutParams(-1, dp(82));
-        page.addView(screenLockOption, lockParams);
-        biometricOption.setBackground(unselected);
-        screenLockOption.setBackground(unselected);
+        LinearLayout toggleRow = new LinearLayout(this);
+        toggleRow.setGravity(android.view.Gravity.CENTER_VERTICAL);
+        toggleRow.setOrientation(LinearLayout.HORIZONTAL);
+        TextView toggleLabel = new TextView(this);
+        toggleLabel.setText("Enable biometric");
+        toggleLabel.setTextSize(18);
+        toggleLabel.setTextColor(navy);
+        toggleRow.addView(toggleLabel, new LinearLayout.LayoutParams(0, -2, 1));
+        android.widget.Switch biometricSwitch = new android.widget.Switch(this);
+        biometricSwitch.setShowText(false);
+        toggleRow.addView(biometricSwitch);
+        LinearLayout.LayoutParams trp = new LinearLayout.LayoutParams(-1, dp(64));
+        trp.topMargin = dp(34);
+        page.addView(toggleRow, trp);
 
-        Button continueButton = new Button(this);
-        continueButton.setText(setup ? "Continue" : "Unlock Namhohind");
-        continueButton.setAllCaps(false);
-        continueButton.setTextSize(16);
-        continueButton.setEnabled(false);
-        LinearLayout.LayoutParams bp = new LinearLayout.LayoutParams(-1, dp(54));
-        bp.topMargin = dp(22);
-        page.addView(continueButton, bp);
+        TextView note = new TextView(this);
+        note.setText("Use your phone's fingerprint, face or screen lock.");
+        note.setTextSize(14);
+        note.setTextColor(muted);
+        note.setGravity(android.view.Gravity.CENTER);
+        LinearLayout.LayoutParams np = new LinearLayout.LayoutParams(-1, -2);
+        np.topMargin = dp(18);
+        page.addView(note, np);
 
-        TextView status = new TextView(this);
-        status.setText("");
-        status.setTextSize(13);
-        status.setTextColor(0xFF6C7890);
-        status.setGravity(android.view.Gravity.CENTER);
-        status.setPadding(dp(4), dp(10), dp(4), 0);
-        page.addView(status, new LinearLayout.LayoutParams(-1, -2));
+        TextView differentUser = new TextView(this);
+        differentUser.setText("Different User?");
+        differentUser.setTextSize(18);
+        differentUser.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
+        differentUser.setTextColor(navy);
+        differentUser.setGravity(android.view.Gravity.CENTER);
+        LinearLayout.LayoutParams dup = new LinearLayout.LayoutParams(-1, dp(58));
+        dup.topMargin = dp(64);
+        page.addView(differentUser, dup);
+
         setContentView(page);
-
-        android.view.View.OnClickListener chooseBiometric = v -> {
-            selectedMethod[0] = 0;
-            biometricOption.setBackground(selected);
-            screenLockOption.setBackground(unselected);
-            continueButton.setEnabled(true);
-            status.setText("Selected: your phone's supported fingerprint or face biometric. Your phone controls which biometric is presented.");
-        };
-        android.view.View.OnClickListener chooseScreenLock = v -> {
-            selectedMethod[0] = 1;
-            screenLockOption.setBackground(selected);
-            biometricOption.setBackground(unselected);
-            continueButton.setEnabled(true);
-            status.setText("Selected: your phone's existing screen-lock PIN, pattern or password.");
-        };
-        biometricOption.setOnClickListener(chooseBiometric);
-        screenLockOption.setOnClickListener(chooseScreenLock);
-
-        continueButton.setOnClickListener(v -> {
-            if (selectedMethod[0] < 0) {
-                status.setText("Please choose a security method to continue.");
-                return;
-            }
-            int authenticators = selectedMethod[0] == 0
-                ? BiometricManager.Authenticators.BIOMETRIC_STRONG
-                : BiometricManager.Authenticators.DEVICE_CREDENTIAL;
+        biometricSwitch.setOnCheckedChangeListener((button, checked) -> {
+            if (!checked) return;
             BiometricManager manager = BiometricManager.from(this);
-            int availability = manager.canAuthenticate(authenticators);
-            if (availability != BiometricManager.BIOMETRIC_SUCCESS) {
-                status.setText(selectedMethod[0] == 0
-                    ? "A supported biometric is not available or enrolled on this phone. Please choose Phone Screen Lock."
-                    : "A phone screen lock is not set up or available. Set a PIN, pattern or password in Android Settings, then try again.");
+            int authenticators = BiometricManager.Authenticators.BIOMETRIC_STRONG
+                | BiometricManager.Authenticators.DEVICE_CREDENTIAL;
+            if (manager.canAuthenticate(authenticators) != BiometricManager.BIOMETRIC_SUCCESS) {
+                biometricSwitch.setOnCheckedChangeListener(null);
+                biometricSwitch.setChecked(false);
+                biometricSwitch.setOnCheckedChangeListener((b, value) -> {
+                    if (value) startDeviceAuthentication(userName, setup, biometricSwitch);
+                });
+                note.setText("Set up a phone screen lock or supported biometric in Android Settings.");
                 return;
             }
-
-            continueButton.setEnabled(false);
-            Executor executor = ContextCompat.getMainExecutor(this);
-            BiometricPrompt prompt = new BiometricPrompt(this, executor,
-                new BiometricPrompt.AuthenticationCallback() {
-                    @Override public void onAuthenticationSucceeded(BiometricPrompt.AuthenticationResult result) {
-                        super.onAuthenticationSucceeded(result);
-                        getPreferences(MODE_PRIVATE).edit()
-                            .putBoolean("app_lock_enabled", true)
-                            .putBoolean("app_lock_setup_pending", false)
-                            .putString("app_user_name", userName == null ? "User" : userName)
-                            .apply();
-                        openApp();
-                    }
-                    @Override public void onAuthenticationError(int errorCode, CharSequence errString) {
-                        super.onAuthenticationError(errorCode, errString);
-                        status.setText("Verification not completed: " + errString + ". Choose a method and try again.");
-                        continueButton.setEnabled(true);
-                    }
-                });
-            BiometricPrompt.PromptInfo.Builder builder = new BiometricPrompt.PromptInfo.Builder()
-                .setTitle(setup ? "Enable Namhohind security" : "Unlock Namhohind")
-                .setSubtitle(selectedMethod[0] == 0 ? "Verify with your phone biometric" : "Verify with your phone screen lock")
-                .setAllowedAuthenticators(authenticators);
-            prompt.authenticate(builder.build());
+            startDeviceAuthentication(userName, setup, biometricSwitch);
         });
+        differentUser.setOnClickListener(v -> {
+            note.setText("To switch accounts, sign out from your Namhohind account first.");
+        });
+    }
+
+    private void startDeviceAuthentication(String userName, boolean setup, android.widget.Switch biometricSwitch) {
+        biometricSwitch.setEnabled(false);
+        int authenticators = BiometricManager.Authenticators.BIOMETRIC_STRONG
+            | BiometricManager.Authenticators.DEVICE_CREDENTIAL;
+        Executor executor = ContextCompat.getMainExecutor(this);
+        BiometricPrompt prompt = new BiometricPrompt(this, executor,
+            new BiometricPrompt.AuthenticationCallback() {
+                @Override public void onAuthenticationSucceeded(BiometricPrompt.AuthenticationResult result) {
+                    super.onAuthenticationSucceeded(result);
+                    getPreferences(MODE_PRIVATE).edit()
+                        .putBoolean("app_lock_enabled", true)
+                        .putBoolean("app_lock_setup_pending", false)
+                        .putString("app_user_name", userName == null ? "User" : userName)
+                        .apply();
+                    openApp();
+                }
+                @Override public void onAuthenticationError(int errorCode, CharSequence errString) {
+                    super.onAuthenticationError(errorCode, errString);
+                    biometricSwitch.setEnabled(true);
+                    biometricSwitch.setOnCheckedChangeListener(null);
+                    biometricSwitch.setChecked(false);
+                    biometricSwitch.setOnCheckedChangeListener((button, checked) -> {
+                        if (checked) startDeviceAuthentication(userName, setup, biometricSwitch);
+                    });
+                }
+            });
+        BiometricPrompt.PromptInfo info = new BiometricPrompt.PromptInfo.Builder()
+            .setTitle(setup ? "Enable Namhohind security" : "Unlock Namhohind")
+            .setSubtitle("Verify with your phone's biometric or screen lock")
+            .setAllowedAuthenticators(authenticators)
+            .build();
+        prompt.authenticate(info);
     }
 
     private void openApp() {
