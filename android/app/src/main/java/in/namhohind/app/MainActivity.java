@@ -138,7 +138,7 @@ public class MainActivity extends FragmentActivity {
                 @Override public void onAuthenticationError(int errorCode, CharSequence errString) {
                     super.onAuthenticationError(errorCode, errString);
                     if (errorCode != BiometricPrompt.ERROR_NEGATIVE_BUTTON) {
-                        message.setText("Namhohind is locked. Please reopen the app and unlock with your fingerprint or phone PIN / pattern.\\n\\n" + errString);
+                        message.setText("Namhohind is locked. Please reopen the app and unlock with your fingerprint or phone PIN / pattern.\n\n" + errString);
                     }
                 }
             });
