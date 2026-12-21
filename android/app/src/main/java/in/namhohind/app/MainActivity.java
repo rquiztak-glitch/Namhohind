@@ -266,6 +266,17 @@ public class MainActivity extends FragmentActivity {
         np.topMargin = dp(18);
         page.addView(note, np);
 
+        TextView phoneLock = new TextView(this);
+        phoneLock.setText("Use phone PIN / Pattern / Password");
+        phoneLock.setTextSize(16);
+        phoneLock.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
+        phoneLock.setTextColor(navy);
+        phoneLock.setGravity(android.view.Gravity.CENTER);
+        LinearLayout.LayoutParams phoneParams = new LinearLayout.LayoutParams(-1, dp(54));
+        phoneParams.topMargin = dp(8);
+        page.addView(phoneLock, phoneParams);
+        phoneLock.setOnClickListener(v -> authenticatePhoneCredential(userName));
+
         TextView differentUser = new TextView(this);
         differentUser.setText("Different User?");
         differentUser.setTextSize(18);
@@ -305,6 +316,22 @@ public class MainActivity extends FragmentActivity {
                 openApp();
             }
         });
+    }
+
+    private void authenticatePhoneCredential(String userName) {
+        int auth = BiometricManager.Authenticators.DEVICE_CREDENTIAL;
+        if (BiometricManager.from(this).canAuthenticate(auth) != BiometricManager.BIOMETRIC_SUCCESS) return;
+        BiometricPrompt prompt = new BiometricPrompt(this, ContextCompat.getMainExecutor(this), new BiometricPrompt.AuthenticationCallback() {
+            @Override public void onAuthenticationSucceeded(BiometricPrompt.AuthenticationResult result) {
+                super.onAuthenticationSucceeded(result);
+                getPreferences(MODE_PRIVATE).edit().putBoolean("app_lock_enabled", true)
+                    .putBoolean("app_lock_setup_pending", false).putInt("app_auth_mode", 2)
+                    .putString("app_user_name", userName == null ? "User" : userName).apply();
+                openApp();
+            }
+        });
+        prompt.authenticate(new BiometricPrompt.PromptInfo.Builder().setTitle("Secure Namhohind")
+            .setSubtitle("Use phone PIN, pattern or password").setAllowedAuthenticators(auth).build());
     }
 
     private void startDeviceAuthentication(String userName, boolean setup, android.widget.Switch biometricSwitch) {
