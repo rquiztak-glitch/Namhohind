@@ -151,43 +151,109 @@ public class MainActivity extends FragmentActivity {
 
     private class AppLockBridge {
         @JavascriptInterface
-        public void enableAfterProfileSetup() {
-            runOnUiThread(() -> {
-                getPreferences(MODE_PRIVATE).edit().putBoolean("app_lock_enabled", true).apply();
-                showAppUnlock();
-            });
+        public void showDeviceSecuritySetup(String userName) {
+            runOnUiThread(() -> showDeviceSecurityScreen(userName, true));
         }
     }
 
     private void showAppUnlock() {
-        TextView message = new TextView(this);
-        message.setText("Namhohind\n\nUnlock with fingerprint or your phone screen lock");
-        message.setTextSize(18);
-        message.setTextColor(0xFF102B59);
-        message.setGravity(android.view.Gravity.CENTER);
-        message.setPadding(32, 32, 32, 32);
-        setContentView(message);
+        String userName = getPreferences(MODE_PRIVATE).getString("app_user_name", "User");
+        showDeviceSecurityScreen(userName, false);
+    }
 
-        Executor executor = ContextCompat.getMainExecutor(this);
-        BiometricPrompt prompt = new BiometricPrompt(this, executor,
-            new BiometricPrompt.AuthenticationCallback() {
-                @Override public void onAuthenticationSucceeded(BiometricPrompt.AuthenticationResult result) {
-                    super.onAuthenticationSucceeded(result);
-                    openApp();
-                }
-                @Override public void onAuthenticationError(int errorCode, CharSequence errString) {
-                    super.onAuthenticationError(errorCode, errString);
-                    if (errorCode != BiometricPrompt.ERROR_NEGATIVE_BUTTON) {
-                        message.setText("Namhohind is locked. Please reopen the app and unlock with your fingerprint or phone PIN / pattern.\n\n" + errString);
+    private void showDeviceSecurityScreen(String userName, boolean setup) {
+        LinearLayout page = new LinearLayout(this);
+        page.setOrientation(LinearLayout.VERTICAL);
+        page.setGravity(android.view.Gravity.CENTER_HORIZONTAL);
+        page.setPadding(dp(26), dp(42), dp(26), dp(30));
+        page.setBackground(new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
+            new int[]{0xFFE5F8FF, 0xFFFFFFFF}));
+
+        TextView brand = new TextView(this);
+        brand.setText("Namhohind");
+        brand.setTextSize(32);
+        brand.setTypeface(Typeface.create("sans-serif", Typeface.BOLD));
+        brand.setTextColor(0xFF102B59);
+        brand.setGravity(android.view.Gravity.CENTER);
+        page.addView(brand, new LinearLayout.LayoutParams(-1, -2));
+
+        TextView heading = new TextView(this);
+        heading.setText(setup ? "Set up device security" : "Secure login");
+        heading.setTextSize(25);
+        heading.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
+        heading.setTextColor(0xFF34405B);
+        heading.setGravity(android.view.Gravity.CENTER);
+        LinearLayout.LayoutParams hp = new LinearLayout.LayoutParams(-1, -2);
+        hp.topMargin = dp(82);
+        page.addView(heading, hp);
+
+        TextView welcome = new TextView(this);
+        welcome.setText("Welcome " + ((userName == null || userName.trim().isEmpty()) ? "User" : userName.trim()) + "!");
+        welcome.setTextSize(20);
+        welcome.setTextColor(0xFF4C5870);
+        welcome.setGravity(android.view.Gravity.CENTER);
+        LinearLayout.LayoutParams wp = new LinearLayout.LayoutParams(-1, -2);
+        wp.topMargin = dp(28);
+        page.addView(welcome, wp);
+
+        TextView explanation = new TextView(this);
+        explanation.setText("Continue using your phone's existing security. Choose fingerprint, face unlock, or your phone screen lock (PIN / pattern) in the Android security prompt. No Namhohind PIN is required.");
+        explanation.setTextSize(16);
+        explanation.setTextColor(0xFF536078);
+        explanation.setGravity(android.view.Gravity.CENTER);
+        explanation.setPadding(0, dp(34), 0, dp(34));
+        page.addView(explanation, new LinearLayout.LayoutParams(-1, -2));
+
+        TextView icons = new TextView(this);
+        icons.setText("  ◉  Fingerprint       ☺  Face       ▦  Screen lock");
+        icons.setTextSize(18);
+        icons.setTextColor(0xFF102B59);
+        icons.setGravity(android.view.Gravity.CENTER);
+        page.addView(icons, new LinearLayout.LayoutParams(-1, dp(64)));
+
+        Button continueButton = new Button(this);
+        continueButton.setText(setup ? "Continue with device security" : "Unlock Namhohind");
+        continueButton.setAllCaps(false);
+        continueButton.setTextSize(16);
+        LinearLayout.LayoutParams bp = new LinearLayout.LayoutParams(-1, dp(54));
+        bp.topMargin = dp(42);
+        page.addView(continueButton, bp);
+
+        TextView status = new TextView(this);
+        status.setText("Your phone will securely verify your identity. Namhohind never stores your fingerprint, face data, PIN or pattern.");
+        status.setTextSize(13);
+        status.setTextColor(0xFF6C7890);
+        status.setGravity(android.view.Gravity.CENTER);
+        status.setPadding(0, dp(24), 0, 0);
+        page.addView(status, new LinearLayout.LayoutParams(-1, -2));
+        setContentView(page);
+
+        continueButton.setOnClickListener(v -> {
+            continueButton.setEnabled(false);
+            Executor executor = ContextCompat.getMainExecutor(this);
+            BiometricPrompt prompt = new BiometricPrompt(this, executor,
+                new BiometricPrompt.AuthenticationCallback() {
+                    @Override public void onAuthenticationSucceeded(BiometricPrompt.AuthenticationResult result) {
+                        super.onAuthenticationSucceeded(result);
+                        getPreferences(MODE_PRIVATE).edit()
+                            .putBoolean("app_lock_enabled", true)
+                            .putString("app_user_name", userName == null ? "User" : userName)
+                            .apply();
+                        openApp();
                     }
-                }
-            });
-        BiometricPrompt.PromptInfo info = new BiometricPrompt.PromptInfo.Builder()
-            .setTitle("Unlock Namhohind")
-            .setSubtitle("Use fingerprint or your phone screen lock")
-            .setAllowedAuthenticators(BiometricManager.Authenticators.BIOMETRIC_STRONG | BiometricManager.Authenticators.DEVICE_CREDENTIAL)
-            .build();
-        prompt.authenticate(info);
+                    @Override public void onAuthenticationError(int errorCode, CharSequence errString) {
+                        super.onAuthenticationError(errorCode, errString);
+                        status.setText("Verification not completed: " + errString + ". Please try again.");
+                        continueButton.setEnabled(true);
+                    }
+                });
+            BiometricPrompt.PromptInfo info = new BiometricPrompt.PromptInfo.Builder()
+                .setTitle(setup ? "Enable Namhohind security" : "Unlock Namhohind")
+                .setSubtitle("Use your fingerprint, face, or phone screen lock")
+                .setAllowedAuthenticators(BiometricManager.Authenticators.BIOMETRIC_STRONG | BiometricManager.Authenticators.DEVICE_CREDENTIAL)
+                .build();
+            prompt.authenticate(info);
+        });
     }
 
     private void openApp() {
