@@ -140,7 +140,8 @@ public class MainActivity extends FragmentActivity {
         brand.startAnimation(breathe);
 
         new Handler(Looper.getMainLooper()).postDelayed(() -> {
-            if (getPreferences(MODE_PRIVATE).getBoolean("app_lock_enabled", false)) showAppUnlock();
+            if (getPreferences(MODE_PRIVATE).getBoolean("app_lock_enabled", false)
+                    || getPreferences(MODE_PRIVATE).getBoolean("app_lock_setup_pending", false)) showAppUnlock();
             else openApp();
         }, 3200);
     }
@@ -154,6 +155,10 @@ public class MainActivity extends FragmentActivity {
         public void showDeviceSecuritySetup(String userName) {
             runOnUiThread(() -> {
                 if (!getPreferences(MODE_PRIVATE).getBoolean("app_lock_enabled", false)) {
+                    getPreferences(MODE_PRIVATE).edit()
+                        .putBoolean("app_lock_setup_pending", true)
+                        .putString("app_user_name", userName == null ? "User" : userName)
+                        .apply();
                     showDeviceSecurityScreen(userName, true);
                 }
             });
@@ -241,6 +246,7 @@ public class MainActivity extends FragmentActivity {
                         super.onAuthenticationSucceeded(result);
                         getPreferences(MODE_PRIVATE).edit()
                             .putBoolean("app_lock_enabled", true)
+                            .putBoolean("app_lock_setup_pending", false)
                             .putString("app_user_name", userName == null ? "User" : userName)
                             .apply();
                         openApp();
