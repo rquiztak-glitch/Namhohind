@@ -71,7 +71,10 @@ public class MainActivity extends Activity {
         webView.setLayoutParams(new ViewGroup.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         webView.setOnApplyWindowInsetsListener((view, insets) -> {
-            view.setPadding(0, insets.getSystemWindowInsetTop(), 0, insets.getSystemWindowInsetBottom());
+            // Keep page content below Android's floating ongoing-call chip / status area.
+            int extraTopSpace = (int) (48 * getResources().getDisplayMetrics().density);
+            view.setPadding(0, insets.getSystemWindowInsetTop() + extraTopSpace,
+                    0, insets.getSystemWindowInsetBottom());
             return insets;
         });
         webView.setFitsSystemWindows(true);
