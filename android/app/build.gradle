@@ -1,4 +1,4 @@
-plugins { id 'com.android.application' }
+plugins { id 'com.android.application' }\n\ndependencies {\n    implementation 'androidx.biometric:biometric:1.1.0'\n}
 
 android {
     namespace 'in.namhohind.app'
