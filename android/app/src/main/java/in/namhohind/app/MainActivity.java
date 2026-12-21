@@ -26,6 +26,9 @@ public class MainActivity extends Activity {
         settings.setDomStorageEnabled(true);
         settings.setDatabaseEnabled(true);
         settings.setLoadsImagesAutomatically(true);
+        // Always request the latest website instead of showing a stale WebView cache.
+        settings.setCacheMode(WebSettings.LOAD_NO_CACHE);
+        webView.clearCache(true);
         settings.setAllowFileAccess(false);
         settings.setSupportZoom(false);
         webView.setWebViewClient(new WebViewClient() {
@@ -36,8 +39,8 @@ public class MainActivity extends Activity {
         });
         webView.setWebChromeClient(new WebChromeClient());
         setContentView(webView);
-        if (state == null) webView.loadUrl(HOME);
-        else webView.restoreState(state);
+        // Start from the live site on every app launch so website deployments appear immediately.
+        webView.loadUrl(HOME + "?app_refresh=" + System.currentTimeMillis());
     }
 
     @Override protected void onSaveInstanceState(Bundle out) {
