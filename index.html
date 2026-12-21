@@ -703,8 +703,8 @@ function updateLearningProgressVisibility(signedIn){const section=document.getEl
 function updateAccountButton(){const inAndroidApp=/NamhohindAndroid/i.test(navigator.userAgent);const b=document.getElementById('accountMenuLabel');if(b)b.textContent=currentUser?'My Account':(inAndroidApp?'Continue with Google':'Login / Create Account');const top=document.getElementById('accountNavBtn');if(top){top.textContent=currentUser?'My Account':(inAndroidApp?'Continue with Google':'Login');top.classList.toggle('orange',!!currentUser);top.classList.toggle('outline',!currentUser)}const welcome=document.getElementById('homeWelcome');if(welcome){const name=(currentProfile&&currentProfile.full_name)||(currentUser&&currentUser.user_metadata&&(currentUser.user_metadata.full_name||currentUser.user_metadata.name))||'';welcome.textContent=currentUser&&name?'👋 Welcome '+name+'!':'🎯 YOUR SUCCESS STARTS HERE'}}
 function closeModal(){document.getElementById('modal').style.display='none'}
 async function authRequest(path,body){const res=await fetch(SB_URL+'/auth/v1/'+path,{method:'POST',headers:{'Content-Type':'application/json','apikey':SB_KEY},body:JSON.stringify(body)});const data=await res.json();if(!res.ok)throw new Error(data.msg||data.message||data.error_description||'Authentication failed');return data}
-function signInWithGoogle(){const inAndroidApp=/NamhohindAndroid/i.test(navigator.userAgent);const redirect=inAndroidApp?'namhohind://auth/callback':'https://rquiztak-glitch.github.io/Namhohind/';const url=SB_URL+'/auth/v1/authorize?provider=google&prompt=select_account&redirect_to='+encodeURIComponent(redirect);location.href=url}
-async function handleNativeGoogleCallback(callbackUrl){try{const parsed=new URL(callbackUrl);if(parsed.protocol!=='namhohind:'||parsed.hostname!=='auth'||parsed.pathname!=='/callback')throw new Error('Invalid sign-in callback.');const params=new URLSearchParams((parsed.hash||'').replace(/^#/,'')||parsed.search.replace(/^\?/,'') );const access=params.get('access_token'),refresh=params.get('refresh_token'),error=params.get('error_description')||params.get('error');if(error)throw new Error(error);if(!access||!refresh)throw new Error('Google sign-in did not return a session. Please try again.');authStorage.setItem('nh_access',access);authStorage.setItem('nh_refresh',refresh);currentUser=readJwt(access);if(!currentUser)throw new Error('Google session could not be verified.');updateAccountButton();document.getElementById('modal').style.display='flex';await loadAccount();}catch(e){showMessage('authMessage',e.message||'Google sign-in failed.','error');document.getElementById('modal').style.display='flex';}}
+function signInWithGoogle(mode){const inAndroidApp=/NamhohindAndroid/i.test(navigator.userAgent);if(inAndroidApp&&mode){authStorage.setItem('nh_auth_mode',mode)}const redirect=inAndroidApp?'namhohind://auth/callback':'https://rquiztak-glitch.github.io/Namhohind/';const url=SB_URL+'/auth/v1/authorize?provider=google&prompt=select_account&redirect_to='+encodeURIComponent(redirect);location.href=url}
+async function handleNativeGoogleCallback(callbackUrl){try{const parsed=new URL(callbackUrl);if(parsed.protocol!=='namhohind:'||parsed.hostname!=='auth'||parsed.pathname!=='/callback')throw new Error('Invalid sign-in callback.');const params=new URLSearchParams((parsed.hash||'').replace(/^#/,'')||parsed.search.replace(/^\?/,'') );const access=params.get('access_token'),refresh=params.get('refresh_token'),error=params.get('error_description')||params.get('error');if(error)throw new Error(error);if(!access||!refresh)throw new Error('Google sign-in did not return a session. Please try again.');authStorage.setItem('nh_access',access);authStorage.setItem('nh_refresh',refresh);currentUser=readJwt(access);if(!currentUser)throw new Error('Google session could not be verified.');updateAccountButton();const nativeGate=document.getElementById('androidAuthGate');if(nativeGate)nativeGate.remove();document.body.classList.remove('android-auth-gate');document.getElementById('modal').style.display='flex';await loadAccount();}catch(e){showMessage('authMessage',e.message||'Google sign-in failed.','error');document.getElementById('modal').style.display='flex';}}
 async function api(path,options={}){const token=authStorage.getItem('nh_access');const headers={'apikey':SB_KEY,'Authorization':'Bearer '+token,'Content-Type':'application/json',...(options.headers||{})};let res=await fetch(SB_URL+'/rest/v1/'+path,{...options,headers});if(res.status===401&&authStorage.getItem('nh_refresh')){const refreshed=await authRequest('token?grant_type=refresh_token',{refresh_token:authStorage.getItem('nh_refresh')});authStorage.setItem('nh_access',refreshed.access_token);authStorage.setItem('nh_refresh',refreshed.refresh_token);headers.Authorization='Bearer '+refreshed.access_token;res=await fetch(SB_URL+'/rest/v1/'+path,{...options,headers})}const text=await res.text();if(!res.ok)throw new Error(text||'Request failed');return text?JSON.parse(text):null}
 function dateInputValue(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function setDobLimit(){const el=document.getElementById('dateOfBirth');if(!el)return;const today=new Date();today.setHours(0,0,0,0);const latestAllowedDob=new Date(today.getFullYear()-12,today.getMonth(),today.getDate());el.min='1900-01-01';el.max=dateInputValue(latestAllowedDob)}
@@ -892,4 +892,34 @@ window.addEventListener('hashchange',()=>restoreNamhohindRoute());
 restoreNamhohindRoute();
 </script>
 
+<script>
+(function(){
+  if(!/NamhohindAndroid/i.test(navigator.userAgent))return;
+  const token=localStorage.getItem('nh_access');
+  if(token)return;
+  document.body.classList.add('android-auth-gate');
+  const style=document.createElement('style');
+  style.textContent=`
+    body.android-auth-gate{margin:0!important;background:linear-gradient(160deg,#e8f9ff 0%,#f7fbff 58%,#eaf3ff 100%)!important;min-height:100vh}
+    body.android-auth-gate>*:not(#androidAuthGate){display:none!important}
+    #androidAuthGate{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box;padding:28px 24px 42px;text-align:center;font-family:Arial,sans-serif;color:#102b59}
+    #androidAuthGate .nh-brand-logo{width:112px;height:112px;object-fit:contain;border-radius:26px;background:#fff;box-shadow:0 12px 30px #173b7520;padding:8px;box-sizing:border-box}
+    #androidAuthGate h1{font-size:34px;letter-spacing:-1px;margin:22px 0 8px;font-weight:700}
+    #androidAuthGate .nh-tagline{font-size:12px;letter-spacing:1.5px;color:#71809f;font-weight:700;margin:0 0 46px}
+    #androidAuthGate .nh-card{width:100%;max-width:420px;box-sizing:border-box;background:#ffffffd9;border:1px solid #d8eaf4;border-radius:24px;padding:26px 20px;box-shadow:0 12px 35px #1b528018}
+    #androidAuthGate .nh-card h2{font-size:21px;margin:0 0 8px;color:#142d59}
+    #androidAuthGate .nh-card p{font-size:14px;line-height:1.5;color:#667797;margin:0 0 22px}
+    #androidAuthGate .nh-auth-btn{width:100%;min-height:54px;border:0;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:12px;font-size:16px;font-weight:700;margin-top:12px;padding:12px 16px;box-sizing:border-box}
+    #androidAuthGate .nh-login{background:#1769e8;color:#fff}
+    #androidAuthGate .nh-register{background:#fff;color:#174782;border:1px solid #cbdcf2}
+    #androidAuthGate .nh-google{width:22px;height:22px;background:#fff;border-radius:50%;padding:3px;box-sizing:border-box}
+    #androidAuthGate .nh-footer{font-size:12px;color:#7b89a1;margin-top:22px}
+  `;
+  document.head.appendChild(style);
+  const gate=document.createElement('section');
+  gate.id='androidAuthGate';
+  gate.innerHTML='<img class="nh-brand-logo" src="01_brand_logo.png" alt="Namhohind logo"><h1>Namhohind</h1><p class="nh-tagline">LEARN • PRACTICE • SUCCEED</p><div class="nh-card"><h2>Welcome to Namhohind</h2><p>Continue securely with your Google account.</p><button class="nh-auth-btn nh-login" type="button" onclick="signInWithGoogle(\'login\')"><span class="nh-google">G</span>Login with Google</button><button class="nh-auth-btn nh-register" type="button" onclick="signInWithGoogle(\'register\')"><span class="nh-google">G</span>Register with Google</button></div><p class="nh-footer">Secure access to your learning journey</p>';
+  document.body.appendChild(gate);
+})();
+</script>
 </body></html>
