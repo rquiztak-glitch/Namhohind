@@ -14,6 +14,7 @@ import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.webkit.JavascriptInterface;
 import android.widget.TextView;
 import android.widget.Button;
 import android.widget.LinearLayout;
@@ -138,11 +139,24 @@ public class MainActivity extends FragmentActivity {
         breathe.setRepeatCount(2);
         brand.startAnimation(breathe);
 
-        new Handler(Looper.getMainLooper()).postDelayed(this::openApp, 3200);
+        new Handler(Looper.getMainLooper()).postDelayed(() -> {
+            if (getPreferences(MODE_PRIVATE).getBoolean("app_lock_enabled", false)) showAppUnlock();
+            else openApp();
+        }, 3200);
     }
 
     private int dp(float value) {
         return (int)(value * getResources().getDisplayMetrics().density + 0.5f);
+    }
+
+    private class AppLockBridge {
+        @JavascriptInterface
+        public void enableAfterProfileSetup() {
+            runOnUiThread(() -> {
+                getPreferences(MODE_PRIVATE).edit().putBoolean("app_lock_enabled", true).apply();
+                showAppUnlock();
+            });
+        }
     }
 
     private void showAppUnlock() {
@@ -188,6 +202,7 @@ public class MainActivity extends FragmentActivity {
         });
         webView.setFitsSystemWindows(true);
 
+        webView.addJavascriptInterface(new AppLockBridge(), "NamhohindDeviceLock");
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
