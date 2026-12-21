@@ -38,7 +38,7 @@ public class MainActivity extends Activity {
     }
 
     private void deliverPendingCallback() {
-        if (webView == null || pendingAuthCallback == null) return;
+        if (webView == null || pendingAuthCallback == null || webView.getProgress() < 100) return;
         final String callback = pendingAuthCallback;
         pendingAuthCallback = null;
         String jsValue = org.json.JSONObject.quote(callback);
