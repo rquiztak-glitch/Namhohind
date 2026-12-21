@@ -1,4 +1,5 @@
 name: Deploy Namhohind to GitHub Pages
+# Fresh deployment runs avoid duplicate artifacts left by retrying a failed Pages job.
 on:
   push:
     branches: ["main"]
