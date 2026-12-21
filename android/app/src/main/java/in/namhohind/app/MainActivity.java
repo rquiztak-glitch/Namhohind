@@ -17,6 +17,11 @@ import android.webkit.WebViewClient;
 import android.widget.TextView;
 import android.widget.Button;
 import android.widget.LinearLayout;
+import android.widget.ImageView;
+import android.view.animation.Animation;
+import android.view.animation.AnimationSet;
+import android.view.animation.AlphaAnimation;
+import android.view.animation.ScaleAnimation;
 import android.content.SharedPreferences;
 import android.graphics.Color;
 import android.graphics.Typeface;
@@ -90,18 +95,24 @@ public class MainActivity extends FragmentActivity {
         splash.setGravity(android.view.Gravity.CENTER);
         splash.setBackgroundColor(Color.WHITE);
 
-        TextView logo = new TextView(this);
-        logo.setText("Namhohind");
-        logo.setTextSize(42);
-        logo.setTypeface(Typeface.create("sans-serif", Typeface.NORMAL));
-        logo.setTextColor(0xFF102B59);
-        logo.setGravity(android.view.Gravity.CENTER);
-        splash.addView(logo, new LinearLayout.LayoutParams(
-            ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        ImageView logo = new ImageView(this);
+        logo.setImageResource(R.mipmap.namhohind_launcher);
+        logo.setScaleType(ImageView.ScaleType.FIT_CENTER);
+        LinearLayout.LayoutParams logoParams = new LinearLayout.LayoutParams(dp(142), dp(142));
+        logoParams.bottomMargin = dp(18);
+        splash.addView(logo, logoParams);
+
+        TextView brand = new TextView(this);
+        brand.setText("Namhohind");
+        brand.setTextSize(38);
+        brand.setTypeface(Typeface.create("sans-serif", Typeface.NORMAL));
+        brand.setTextColor(0xFF102B59);
+        brand.setGravity(android.view.Gravity.CENTER);
+        splash.addView(brand, new LinearLayout.LayoutParams(-1, -2));
 
         TextView tagline = new TextView(this);
         tagline.setText("LEARN  •  PRACTICE  •  SUCCEED");
-        tagline.setTextSize(11);
+        tagline.setTextSize(12);
         tagline.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
         tagline.setTextColor(0xFF6C7C99);
         tagline.setGravity(android.view.Gravity.CENTER);
@@ -110,7 +121,24 @@ public class MainActivity extends FragmentActivity {
         splash.addView(tagline, tp);
 
         setContentView(splash);
-        new Handler(Looper.getMainLooper()).postDelayed(this::openApp, 900);
+
+        AnimationSet entrance = new AnimationSet(true);
+        AlphaAnimation fade = new AlphaAnimation(0.25f, 1.0f);
+        fade.setDuration(950);
+        ScaleAnimation scale = new ScaleAnimation(0.82f, 1.0f, 0.82f, 1.0f,
+            Animation.RELATIVE_TO_SELF, 0.5f, Animation.RELATIVE_TO_SELF, 0.5f);
+        scale.setDuration(950);
+        entrance.addAnimation(fade);
+        entrance.addAnimation(scale);
+        logo.startAnimation(entrance);
+
+        AlphaAnimation breathe = new AlphaAnimation(0.82f, 1.0f);
+        breathe.setDuration(850);
+        breathe.setRepeatMode(Animation.REVERSE);
+        breathe.setRepeatCount(2);
+        brand.startAnimation(breathe);
+
+        new Handler(Looper.getMainLooper()).postDelayed(this::openApp, 3200);
     }
 
     private int dp(float value) {
