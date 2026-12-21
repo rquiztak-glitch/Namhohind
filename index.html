@@ -336,7 +336,7 @@ header{background:rgba(255,255,255,.96)!important;border-bottom:1px solid #dce6f
 }
 @media(max-width:1250px){
   .logo{min-width:0!important;flex:1 1 auto!important}
-  .navlinks{display:none!important;position:absolute!important;top:100%!important;left:14px!important;right:14px!important;margin:0!important;z-index:30!important;flex-direction:column!important;align-items:stretch!important}
+  .navlinks{display:none!important;position:absolute!important;top:calc(100% + 8px)!important;left:auto!important;right:14px!important;width:min(300px,calc(100vw - 28px))!important;margin:0!important;z-index:50!important;flex-direction:column!important;align-items:stretch!important;max-height:75vh!important;overflow-y:auto!important;background:rgba(255,255,255,.98)!important;border:1px solid #dce6f5!important;border-radius:16px!important;padding:10px!important;box-shadow:0 15px 28px rgba(15,42,80,.14)!important}
   .navlinks.open{display:flex!important}
   .nav-toggle{display:inline-flex!important;align-items:center!important;justify-content:center!important}
   .nav-actions>a.orange{display:none!important}
