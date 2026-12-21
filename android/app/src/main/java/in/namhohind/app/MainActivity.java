@@ -187,53 +187,45 @@ public class MainActivity extends FragmentActivity {
         logo.setImageResource(R.mipmap.namhohind_launcher);
         logo.setScaleType(ImageView.ScaleType.FIT_CENTER);
         LinearLayout.LayoutParams logoParams = new LinearLayout.LayoutParams(dp(92), dp(92));
-        logoParams.bottomMargin = dp(8);
+        logoParams.bottomMargin = dp(2);
         page.addView(logo, logoParams);
 
         TextView brand = new TextView(this);
         brand.setText("Namhohind");
-        brand.setTextSize(29);
+        brand.setTextSize(27);
         brand.setTypeface(Typeface.create("sans-serif", Typeface.BOLD));
         brand.setTextColor(navy);
         brand.setGravity(android.view.Gravity.CENTER);
         page.addView(brand, new LinearLayout.LayoutParams(-1, -2));
 
         TextView heading = new TextView(this);
-        heading.setText(setup ? "Set up device security" : "Secure login");
+        heading.setText("Device Security");
         heading.setTextSize(25);
         heading.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
         heading.setTextColor(0xFF34405B);
         heading.setGravity(android.view.Gravity.CENTER);
         LinearLayout.LayoutParams hp = new LinearLayout.LayoutParams(-1, -2);
-        hp.topMargin = dp(42);
+        hp.topMargin = dp(24);
         page.addView(heading, hp);
 
         TextView welcome = new TextView(this);
         welcome.setText("Welcome " + ((userName == null || userName.trim().isEmpty()) ? "User" : userName.trim()) + "!");
-        welcome.setTextSize(20);
+        welcome.setTextSize(18);
         welcome.setTextColor(muted);
         welcome.setGravity(android.view.Gravity.CENTER);
         LinearLayout.LayoutParams wp = new LinearLayout.LayoutParams(-1, -2);
-        wp.topMargin = dp(18);
+        wp.topMargin = dp(10);
         page.addView(welcome, wp);
 
-        TextView explanation = new TextView(this);
-        explanation.setText("Choose how you want to verify with your phone's existing security. No Namhohind PIN is needed.");
-        explanation.setTextSize(15);
-        explanation.setTextColor(muted);
-        explanation.setGravity(android.view.Gravity.CENTER);
-        explanation.setPadding(dp(8), dp(22), dp(8), dp(18));
-        page.addView(explanation, new LinearLayout.LayoutParams(-1, -2));
-
         TextView biometricOption = new TextView(this);
-        biometricOption.setText("  ◉     Fingerprint / Face\n         Use the biometric supported by your phone");
+        biometricOption.setText("  ◉     Fingerprint / Face");
         biometricOption.setTextSize(16);
         biometricOption.setTextColor(navy);
         biometricOption.setGravity(android.view.Gravity.CENTER_VERTICAL);
         biometricOption.setPadding(dp(18), dp(15), dp(14), dp(15));
 
         TextView screenLockOption = new TextView(this);
-        screenLockOption.setText("  ▦     Phone Screen Lock\n         Use your existing PIN, pattern or password");
+        screenLockOption.setText("  ▦     Phone Screen Lock");
         screenLockOption.setTextSize(16);
         screenLockOption.setTextColor(navy);
         screenLockOption.setGravity(android.view.Gravity.CENTER_VERTICAL);
@@ -247,7 +239,7 @@ public class MainActivity extends FragmentActivity {
         selected.setColor(0xFFE8F5FF);
         selected.setCornerRadius(dp(16));
         selected.setStroke(dp(2), blue);
-        LinearLayout.LayoutParams optionParams = new LinearLayout.LayoutParams(-1, dp(82));
+        LinearLayout.LayoutParams optionParams = new LinearLayout.LayoutParams(-1, dp(62));
         optionParams.bottomMargin = dp(12);
         page.addView(biometricOption, optionParams);
         LinearLayout.LayoutParams lockParams = new LinearLayout.LayoutParams(-1, dp(82));
@@ -261,15 +253,15 @@ public class MainActivity extends FragmentActivity {
         continueButton.setTextSize(16);
         continueButton.setEnabled(false);
         LinearLayout.LayoutParams bp = new LinearLayout.LayoutParams(-1, dp(54));
-        bp.topMargin = dp(26);
+        bp.topMargin = dp(22);
         page.addView(continueButton, bp);
 
         TextView status = new TextView(this);
-        status.setText("Your phone verifies your identity securely. Namhohind does not receive or store your biometric or screen-lock credentials.");
+        status.setText("");
         status.setTextSize(13);
         status.setTextColor(0xFF6C7890);
         status.setGravity(android.view.Gravity.CENTER);
-        status.setPadding(dp(4), dp(20), dp(4), 0);
+        status.setPadding(dp(4), dp(10), dp(4), 0);
         page.addView(status, new LinearLayout.LayoutParams(-1, -2));
         setContentView(page);
 
