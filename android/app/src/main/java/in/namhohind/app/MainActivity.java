@@ -15,6 +15,7 @@ import android.webkit.WebViewClient;
 public class MainActivity extends Activity {
     private WebView webView;
     private String pendingAuthCallback;
+    private int callbackAttempts;
     private static final String HOME = "https://rquiztak-glitch.github.io/Namhohind/";
     private static final String AUTH_SCHEME = "namhohind";
 
@@ -33,18 +34,25 @@ public class MainActivity extends Activity {
         if (AUTH_SCHEME.equals(uri.getScheme()) && "auth".equals(uri.getHost())
                 && "/callback".equals(uri.getPath())) {
             pendingAuthCallback = uri.toString();
+            callbackAttempts = 0;
             deliverPendingCallback();
         }
     }
 
     private void deliverPendingCallback() {
-        if (webView == null || pendingAuthCallback == null || webView.getProgress() < 100) return;
+        if (webView == null || pendingAuthCallback == null) return;
         final String callback = pendingAuthCallback;
-        pendingAuthCallback = null;
         String jsValue = org.json.JSONObject.quote(callback);
         webView.evaluateJavascript(
-            "if(typeof handleNativeGoogleCallback==='function'){handleNativeGoogleCallback(" + jsValue + ");}",
-            null
+            "(function(){if(typeof handleNativeGoogleCallback==='function'){handleNativeGoogleCallback("
+                + jsValue + ");return true;}return false;})()",
+            value -> {
+                if ("true".equals(value) && callback.equals(pendingAuthCallback)) {
+                    pendingAuthCallback = null;
+                } else if (pendingAuthCallback != null && callbackAttempts++ < 40) {
+                    webView.postDelayed(this::deliverPendingCallback, 250);
+                }
+            }
         );
     }
 
@@ -84,6 +92,7 @@ public class MainActivity extends Activity {
                 Uri uri = request.getUrl();
                 if (AUTH_SCHEME.equals(uri.getScheme())) {
                     pendingAuthCallback = uri.toString();
+                    callbackAttempts = 0;
                     deliverPendingCallback();
                     return true;
                 }
@@ -93,7 +102,7 @@ public class MainActivity extends Activity {
                     try {
                         startActivity(new Intent(Intent.ACTION_VIEW, uri));
                     } catch (Exception ignored) {
-                        // Leave a visible browser error rather than silently losing the OAuth attempt.
+                        // Keep the OAuth attempt visible if no browser can open it.
                     }
                     return true;
                 }
@@ -114,6 +123,11 @@ public class MainActivity extends Activity {
         super.onNewIntent(intent);
         setIntent(intent);
         acceptCallback(intent);
+    }
+
+    @Override protected void onResume() {
+        super.onResume();
+        deliverPendingCallback();
     }
 
     @Override protected void onSaveInstanceState(Bundle out) {
