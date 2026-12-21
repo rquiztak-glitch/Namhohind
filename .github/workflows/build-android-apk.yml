@@ -1,6 +1,10 @@
 name: Build Namhohind Android APK
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'android/**'
+      - '.github/workflows/build-android-apk.yml'
 permissions:
   contents: read
   actions: read
@@ -14,7 +18,9 @@ jobs:
           distribution: temurin
           java-version: '17'
       - uses: gradle/actions/setup-gradle@v4
-      - name: Build release-ready debug APK
+        with:
+          gradle-version: '8.9'
+      - name: Build Namhohind APK
         run: gradle -p android assembleDebug
       - name: Rename APK
         run: cp android/app/build/outputs/apk/debug/app-debug.apk android/app/build/outputs/apk/debug/Namhohind.apk
