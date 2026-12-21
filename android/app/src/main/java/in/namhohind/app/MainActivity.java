@@ -17,7 +17,7 @@ import android.webkit.WebViewClient;
 import android.widget.TextView;
 import java.util.concurrent.Executor;
 
-public class MainActivity extends FragmentActivity {
+// Native app lock uses fingerprint or the device PIN / pattern.\npublic class MainActivity extends FragmentActivity {
     private WebView webView;
     private String pendingAuthCallback;
     private int callbackAttempts;
