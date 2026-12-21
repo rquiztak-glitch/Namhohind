@@ -1,6 +1,8 @@
 package in.namhohind.app;
 
-import android.app.Activity;
+import androidx.fragment.app.FragmentActivity;
+import androidx.biometric.BiometricPrompt;
+import androidx.core.content.ContextCompat;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
@@ -11,8 +13,10 @@ import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.TextView;
+import java.util.concurrent.Executor;
 
-public class MainActivity extends Activity {
+public class MainActivity extends FragmentActivity {
     private WebView webView;
     private String pendingAuthCallback;
     private int callbackAttempts;
@@ -66,12 +70,45 @@ public class MainActivity extends Activity {
         window.setStatusBarColor(0xFF102B59);
         window.setNavigationBarColor(0xFF102B59);
         window.getDecorView().setSystemUiVisibility(0);
+        showAppUnlock();
+    }
 
+    private void showAppUnlock() {
+        TextView message = new TextView(this);
+        message.setText("Namhohind\\n\\nUnlock with fingerprint or your phone screen lock");
+        message.setTextSize(18);
+        message.setTextColor(0xFF102B59);
+        message.setGravity(android.view.Gravity.CENTER);
+        message.setPadding(32, 32, 32, 32);
+        setContentView(message);
+
+        Executor executor = ContextCompat.getMainExecutor(this);
+        BiometricPrompt prompt = new BiometricPrompt(this, executor,
+            new BiometricPrompt.AuthenticationCallback() {
+                @Override public void onAuthenticationSucceeded(BiometricPrompt.AuthenticationResult result) {
+                    super.onAuthenticationSucceeded(result);
+                    openApp();
+                }
+                @Override public void onAuthenticationError(int errorCode, CharSequence errString) {
+                    super.onAuthenticationError(errorCode, errString);
+                    if (errorCode != BiometricPrompt.ERROR_NEGATIVE_BUTTON) {
+                        message.setText("Namhohind is locked. Please reopen the app and unlock with your fingerprint or phone PIN / pattern.\\n\\n" + errString);
+                    }
+                }
+            });
+        BiometricPrompt.PromptInfo info = new BiometricPrompt.PromptInfo.Builder()
+            .setTitle("Unlock Namhohind")
+            .setSubtitle("Use fingerprint or your phone screen lock")
+            .setAllowedAuthenticators(BiometricPrompt.AUTHENTICATORS_ALLOWED)
+            .build();
+        prompt.authenticate(info);
+    }
+
+    private void openApp() {
         webView = new WebView(this);
         webView.setLayoutParams(new ViewGroup.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         webView.setOnApplyWindowInsetsListener((view, insets) -> {
-            // Keep page content below Android's floating ongoing-call chip / status area.
             int extraTopSpace = (int) (48 * getResources().getDisplayMetrics().density);
             view.setPadding(0, insets.getSystemWindowInsetTop() + extraTopSpace,
                     0, insets.getSystemWindowInsetBottom());
