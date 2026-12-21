@@ -15,6 +15,9 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.TextView;
+import android.widget.Button;
+import android.widget.LinearLayout;
+import android.content.SharedPreferences;
 import java.util.concurrent.Executor;
 
 // Native app lock uses fingerprint or the device PIN / pattern.
@@ -72,12 +75,53 @@ public class MainActivity extends FragmentActivity {
         window.setStatusBarColor(0xFF102B59);
         window.setNavigationBarColor(0xFF102B59);
         window.getDecorView().setSystemUiVisibility(0);
-        showAppUnlock();
+        if (getPreferences(MODE_PRIVATE).getBoolean("app_lock_enabled", false)) {
+            showAppUnlock();
+        } else {
+            showLockConsent();
+        }
+    }
+
+    private void showLockConsent() {
+        LinearLayout layout = new LinearLayout(this);
+        layout.setOrientation(LinearLayout.VERTICAL);
+        layout.setGravity(android.view.Gravity.CENTER);
+        layout.setPadding(40, 40, 40, 40);
+
+        TextView title = new TextView(this);
+        title.setText("Namhohind App Lock");
+        title.setTextSize(24);
+        title.setTextColor(0xFF102B59);
+        title.setGravity(android.view.Gravity.CENTER);
+
+        TextView message = new TextView(this);
+        message.setText("Kya aap Namhohind ko fingerprint ya phone ke PIN / pattern se lock karna chahte hain?\n\nAapki permission ke bina app lock enable nahi hoga.");
+        message.setTextSize(17);
+        message.setTextColor(0xFF263238);
+        message.setGravity(android.view.Gravity.CENTER);
+        message.setPadding(0, 24, 0, 24);
+
+        Button enable = new Button(this);
+        enable.setText("Haan, App Lock Enable Karo");
+        enable.setOnClickListener(v -> {
+            getPreferences(MODE_PRIVATE).edit().putBoolean("app_lock_enabled", true).apply();
+            showAppUnlock();
+        });
+
+        Button later = new Button(this);
+        later.setText("Abhi Nahi, App Khol Do");
+        later.setOnClickListener(v -> openApp());
+
+        layout.addView(title);
+        layout.addView(message);
+        layout.addView(enable);
+        layout.addView(later);
+        setContentView(layout);
     }
 
     private void showAppUnlock() {
         TextView message = new TextView(this);
-        message.setText("Namhohind\\n\\nUnlock with fingerprint or your phone screen lock");
+        message.setText("Namhohind\n\nUnlock with fingerprint or your phone screen lock");
         message.setTextSize(18);
         message.setTextColor(0xFF102B59);
         message.setGravity(android.view.Gravity.CENTER);
