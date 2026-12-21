@@ -587,8 +587,7 @@ function openBiharExam(id,skipHistory=false){const e=BIHAR_EXAMS.find(x=>x.id===
 function openBiharResource(name,skipHistory=false){const content='<div class="bihar-resource-panel"><button class="btn outline" onclick="openBiharDashboard()">← Back to Bihar Exams</button><span class="bihar-kicker">BIHAR PREPARATION</span><h1>'+name+'</h1><p>This section is ready for '+name.toLowerCase()+'. Learning content and practice sets will appear here when they are added to Namhohind.</p><p>For now, choose your target exam from the list. Preparation resources will be provided within Namhohind.</p></div>';document.getElementById('biharDetailContent').innerHTML=content;document.getElementById('biharDashboard').hidden=true;document.querySelectorAll('main>section').forEach(s=>{if(s.id!=='biharDetailPage')s.hidden=true;});document.getElementById('biharDetailPage').hidden=false;window.scrollTo({top:0,behavior:'smooth'});if(!skipHistory)history.pushState({page:'bihar-resource',name},'','#bihar-resource-'+encodeURIComponent(name.toLowerCase().replaceAll(' ','-')));}
 const previousOpenStateExam=window.openStateExam;
 window.openStateExam=function(state){renderStateGovernmentDashboard(state);};
-window.addEventListener('popstate',()=>{const h=location.hash;if(h==='#bihar-exams')openBiharDashboard();else if(h==='#learn-bihar-police-constable')openLearningExam();else if(h.startsWith('#state-category-')){const m=h.replace('#state-category-','').match(/^(.*)-(civil-services|staff-selection|police|teaching|technical|judicial|health|court-jobs)$/);if(m){const state=m[1].replace(/-/g,' ').replace(/\b\w/g,x=>x.toUpperCase());const category=m[2].replace(/-/g,' ').replace(/\b\w/g,x=>x.toUpperCase());activeGovernmentState=state;setBiharCategory(category,true)}else showStateExams()}else if(h.startsWith('#state-exam-')){renderStateGovernmentDashboard(activeGovernmentState)}else if(h.startsWith('#bihar-category-'))setBiharCategory(decodeURIComponent(h.replace('#bihar-category-','')).replace(/\b\w/g,x=>x.toUpperCase()),true);else if(h.startsWith('#bihar-exam-'))openBiharExam(h.replace('#bihar-exam-',''),true);else if(h.startsWith('#bihar-resource-')){const slug=decodeURIComponent(h.replace('#bihar-resource-',''));openBiharResource(slug.replaceAll('-',' ').replace(/\b\w/g,x=>x.toUpperCase()),true);}else if(h==='#state-exams')showStateExams();else showHomePage();});
-if(location.hash==='#bihar-exams')openBiharDashboard();
+window.addEventListener('popstate',()=>restoreNamhohindRoute());
 </script>
 <script>
 let activeStateRegion='All States';
@@ -641,4 +640,37 @@ async function laAddAssessment(){const title=document.getElementById('laAssessme
 function laSlug(x){return x.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 async function laAdminInsert(table,data){try{if(!data.name&&!data.title&&!data.question_text)throw new Error('Please enter content.');await api(table,{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify(data)});document.getElementById('laAdminMessage').textContent='Saved as draft.';await laLoad();laAdminView();laLoadDrafts();}catch(e){document.getElementById('laAdminMessage').textContent=e.message;}}
 </script>
+
+<script>
+function restoreNamhohindRoute(){
+ const hash=decodeURIComponent(location.hash||'');
+ if(!hash||hash==='#home'){document.querySelectorAll('main>section').forEach(x=>x.hidden=false);['stateExamsView','biharDashboard','biharCategoryView','biharDetailPage','learningApp'].forEach(id=>{const el=document.getElementById(id);if(el)el.hidden=true;});return;}
+ if(hash==='#state-exams'){showStateExams();return;}
+ if(hash==='#bihar-exams'){openBiharDashboard(true);return;}
+ if(hash.startsWith('#state-dashboard-')){
+  const slug=hash.slice('#state-dashboard-'.length);
+  const state=Object.keys(STATE_EXAM_CATALOG).find(x=>x.toLowerCase().replace(/[^a-z]+/g,'-').replace(/-$/,'')===slug);
+  if(state){renderStateGovernmentDashboard(state,true);return;}
+ }
+ if(hash.startsWith('#state-category-')){
+  const value=hash.slice('#state-category-'.length);
+  const cats=['civil-services','staff-selection','police','teaching','technical','judicial','health','court-jobs'];
+  const cat=cats.find(x=>value.endsWith('-'+x));
+  if(cat){const stateSlug=value.slice(0,-cat.length-1);const state=Object.keys(STATE_EXAM_CATALOG).find(x=>x.toLowerCase().replace(/[^a-z]+/g,'-').replace(/-$/,'')===stateSlug);if(state){activeGovernmentState=state;setBiharCategory(cat.replace(/-/g,' ').replace(/\b\w/g,x=>x.toUpperCase()),true);return;}}
+ }
+ if(hash.startsWith('#state-exam-')){
+  const id=hash.slice('#state-exam-'.length);
+  const state=Object.keys(STATE_EXAM_CATALOG).find(x=>id.startsWith('state-'+x.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-'));
+  if(state){activeGovernmentState=state;openBiharExam(id,true);return;}
+ }
+ if(hash.startsWith('#bihar-category-')){activeGovernmentState='Bihar';setBiharCategory(hash.slice('#bihar-category-'.length).replace(/-/g,' ').replace(/\b\w/g,x=>x.toUpperCase()),true);return;}
+ if(hash.startsWith('#bihar-exam-')){activeGovernmentState='Bihar';openBiharExam(hash.slice('#bihar-exam-'.length),true);return;}
+ if(hash.startsWith('#bihar-resource-')){openBiharResource(hash.slice('#bihar-resource-'.length).replace(/-/g,' ').replace(/\b\w/g,x=>x.toUpperCase()),true);return;}
+ if(hash==='#learn-bihar-police-constable'){openLearningExam();return;}
+ if(hash==='#home'){restoreNamhohindRoute();return;}
+ showHomePage();
+}
+restoreNamhohindRoute();
+</script>
+
 </body></html>
