@@ -2,6 +2,7 @@ package in.namhohind.app;
 
 import androidx.fragment.app.FragmentActivity;
 import androidx.biometric.BiometricPrompt;
+import androidx.biometric.BiometricManager;
 import androidx.core.content.ContextCompat;
 import android.content.Intent;
 import android.net.Uri;
@@ -99,7 +100,7 @@ public class MainActivity extends FragmentActivity {
         BiometricPrompt.PromptInfo info = new BiometricPrompt.PromptInfo.Builder()
             .setTitle("Unlock Namhohind")
             .setSubtitle("Use fingerprint or your phone screen lock")
-            .setAllowedAuthenticators(BiometricPrompt.AUTHENTICATORS_ALLOWED)
+            .setAllowedAuthenticators(BiometricManager.Authenticators.BIOMETRIC_STRONG | BiometricManager.Authenticators.DEVICE_CREDENTIAL)
             .build();
         prompt.authenticate(info);
     }
