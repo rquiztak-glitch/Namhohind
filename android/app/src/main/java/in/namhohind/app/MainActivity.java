@@ -18,6 +18,9 @@ import android.widget.TextView;
 import android.widget.Button;
 import android.widget.LinearLayout;
 import android.content.SharedPreferences;
+import android.graphics.Color;
+import android.graphics.Typeface;
+import android.graphics.drawable.GradientDrawable;
 import java.util.concurrent.Executor;
 
 // Native app lock uses fingerprint or the device PIN / pattern.
@@ -82,41 +85,47 @@ public class MainActivity extends FragmentActivity {
         }
     }
 
+    private int dp(float value) { return (int)(value * getResources().getDisplayMetrics().density + 0.5f); }
+    private GradientDrawable rounded(int color, int radius, int stroke) {
+        GradientDrawable d = new GradientDrawable(); d.setColor(color); d.setCornerRadius(dp(radius));
+        if (stroke != 0) d.setStroke(dp(1), stroke); return d;
+    }
     private void showLockConsent() {
-        LinearLayout layout = new LinearLayout(this);
-        layout.setOrientation(LinearLayout.VERTICAL);
-        layout.setGravity(android.view.Gravity.CENTER);
-        layout.setPadding(40, 40, 40, 40);
-
-        TextView title = new TextView(this);
-        title.setText("Namhohind App Lock");
-        title.setTextSize(24);
-        title.setTextColor(0xFF102B59);
-        title.setGravity(android.view.Gravity.CENTER);
-
+        LinearLayout root = new LinearLayout(this);
+        root.setOrientation(LinearLayout.VERTICAL); root.setGravity(android.view.Gravity.CENTER);
+        root.setPadding(dp(24), dp(30), dp(24), dp(30));
+        root.setBackground(new GradientDrawable(GradientDrawable.Orientation.TL_BR,
+            new int[]{0xFFEAF2FF, 0xFFFFFFFF, 0xFFFFF3E8}));
+        LinearLayout card = new LinearLayout(this);
+        card.setOrientation(LinearLayout.VERTICAL); card.setGravity(android.view.Gravity.CENTER_HORIZONTAL);
+        card.setPadding(dp(24), dp(30), dp(24), dp(26));
+        card.setBackground(rounded(Color.WHITE, 26, 0xFFE2EAF7)); card.setElevation(dp(8));
+        TextView mark = new TextView(this); mark.setText("N"); mark.setTextSize(34);
+        mark.setTypeface(Typeface.DEFAULT, Typeface.BOLD); mark.setTextColor(Color.WHITE);
+        mark.setGravity(android.view.Gravity.CENTER); mark.setBackground(rounded(0xFF174782, 18, 0));
+        LinearLayout.LayoutParams mp = new LinearLayout.LayoutParams(dp(66), dp(66)); mp.bottomMargin = dp(18);
+        card.addView(mark, mp);
+        TextView title = new TextView(this); title.setText("Secure your Namhohind app");
+        title.setTextSize(23); title.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
+        title.setTextColor(0xFF102B59); title.setGravity(android.view.Gravity.CENTER); card.addView(title);
         TextView message = new TextView(this);
-        message.setText("Kya aap Namhohind ko fingerprint ya phone ke PIN / pattern se lock karna chahte hain?\n\nAapki permission ke bina app lock enable nahi hoga.");
-        message.setTextSize(17);
-        message.setTextColor(0xFF263238);
-        message.setGravity(android.view.Gravity.CENTER);
-        message.setPadding(0, 24, 0, 24);
-
-        Button enable = new Button(this);
-        enable.setText("Haan, App Lock Enable Karo");
-        enable.setOnClickListener(v -> {
-            getPreferences(MODE_PRIVATE).edit().putBoolean("app_lock_enabled", true).apply();
-            showAppUnlock();
-        });
-
-        Button later = new Button(this);
-        later.setText("Abhi Nahi, App Khol Do");
+        message.setText("Would you like to protect the app with your fingerprint or your phone's PIN / pattern?\n\nYou can choose “Not now” and use Namhohind without app lock.");
+        message.setTextSize(16); message.setTextColor(0xFF526078); message.setGravity(android.view.Gravity.CENTER);
+        message.setLineSpacing(dp(3), 1.0f);
+        LinearLayout.LayoutParams msgp = new LinearLayout.LayoutParams(-1, -2);
+        msgp.topMargin = dp(16); msgp.bottomMargin = dp(24); card.addView(message, msgp);
+        Button enable = new Button(this); enable.setText("Enable fingerprint / screen lock");
+        enable.setAllCaps(false); enable.setTextSize(15); enable.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
+        enable.setTextColor(Color.WHITE); enable.setBackground(rounded(0xFF1769D2, 16, 0));
+        enable.setOnClickListener(v -> { getPreferences(MODE_PRIVATE).edit().putBoolean("app_lock_enabled", true).apply(); showAppUnlock(); });
+        card.addView(enable, new LinearLayout.LayoutParams(-1, dp(54)));
+        Button later = new Button(this); later.setText("Not now — open Namhohind");
+        later.setAllCaps(false); later.setTextSize(14); later.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
+        later.setTextColor(0xFF174782); later.setBackground(rounded(0xFFF1F5FC, 16, 0xFFDCE6F5));
         later.setOnClickListener(v -> openApp());
-
-        layout.addView(title);
-        layout.addView(message);
-        layout.addView(enable);
-        layout.addView(later);
-        setContentView(layout);
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, dp(52)); lp.topMargin = dp(10);
+        card.addView(later, lp);
+        root.addView(card, new LinearLayout.LayoutParams(-1, -2)); setContentView(root);
     }
 
     private void showAppUnlock() {
