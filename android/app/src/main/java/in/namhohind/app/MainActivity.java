@@ -152,7 +152,11 @@ public class MainActivity extends FragmentActivity {
     private class AppLockBridge {
         @JavascriptInterface
         public void showDeviceSecuritySetup(String userName) {
-            runOnUiThread(() -> showDeviceSecurityScreen(userName, true));
+            runOnUiThread(() -> {
+                if (!getPreferences(MODE_PRIVATE).getBoolean("app_lock_enabled", false)) {
+                    showDeviceSecurityScreen(userName, true);
+                }
+            });
         }
     }
 
