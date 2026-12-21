@@ -167,7 +167,19 @@ public class MainActivity extends FragmentActivity {
 
     private void showAppUnlock() {
         String userName = getPreferences(MODE_PRIVATE).getString("app_user_name", "User");
-        showDeviceSecurityScreen(userName, false);
+        int mode = getPreferences(MODE_PRIVATE).getInt("app_auth_mode", 0);
+        if (mode == 1 || mode == 2) {
+            int auth = mode == 1 ? BiometricManager.Authenticators.BIOMETRIC_WEAK : BiometricManager.Authenticators.DEVICE_CREDENTIAL;
+            if (BiometricManager.from(this).canAuthenticate(auth) == BiometricManager.BIOMETRIC_SUCCESS) {
+                BiometricPrompt prompt = new BiometricPrompt(this, ContextCompat.getMainExecutor(this), new BiometricPrompt.AuthenticationCallback() {
+                    @Override public void onAuthenticationSucceeded(BiometricPrompt.AuthenticationResult result) { super.onAuthenticationSucceeded(result); openApp(); }
+                    @Override public void onAuthenticationError(int code, CharSequence message) { super.onAuthenticationError(code, message); showDeviceSecurityScreen(userName, false); }
+                });
+                prompt.authenticate(new BiometricPrompt.PromptInfo.Builder().setTitle("Unlock Namhohind").setSubtitle(mode == 1 ? "Fingerprint or face" : "Phone PIN, pattern or password").setAllowedAuthenticators(auth).build());
+                return;
+            }
+        }
+        showDeviceSecurityScreen(userName, true);
     }
 
     private void showDeviceSecurityScreen(String userName, boolean setup) {
@@ -281,8 +293,17 @@ public class MainActivity extends FragmentActivity {
             }
             startDeviceAuthentication(userName, setup, biometricSwitch);
         });
+        differentUser.setText("Different User?  ·  Logout");
         differentUser.setOnClickListener(v -> {
-            note.setText("To switch accounts, sign out from your Namhohind account first.");
+            if (webView != null) {
+                webView.evaluateJavascript("(async function(){if(typeof signOut==='function'){await signOut();}})()", value -> {
+                    getPreferences(MODE_PRIVATE).edit().clear().apply();
+                    openApp();
+                });
+            } else {
+                getPreferences(MODE_PRIVATE).edit().clear().apply();
+                openApp();
+            }
         });
     }
 
