@@ -20,10 +20,12 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - name: Build debug APK
         run: gradle -p android assembleDebug
+      - name: Rename APK
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk android/app/build/outputs/apk/debug/Namhohind.apk
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Namhohind-Android-APK
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: android/app/build/outputs/apk/debug/Namhohind.apk
           if-no-files-found: error
           retention-days: 30
