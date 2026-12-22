@@ -150,6 +150,37 @@ public class MainActivity extends FragmentActivity {
         return (int)(value * getResources().getDisplayMetrics().density + 0.5f);
     }
 
+    private class ExternalLinkBridge {
+        @JavascriptInterface
+        public void openExternal(String rawUrl) {
+            runOnUiThread(() -> {
+                try {
+                    Uri uri = Uri.parse(rawUrl);
+                    String scheme = uri.getScheme() == null ? "" : uri.getScheme().toLowerCase();
+                    String host = uri.getHost() == null ? "" : uri.getHost().toLowerCase();
+                    Intent intent;
+                    if ("mailto".equals(scheme)) {
+                        intent = new Intent(Intent.ACTION_SENDTO, uri);
+                    } else if ("https".equals(scheme) && (host.equals("wa.me")
+                            || host.equals("api.whatsapp.com") || host.equals("www.whatsapp.com")
+                            || host.equals("whatsapp.com"))) {
+                        intent = new Intent(Intent.ACTION_VIEW, uri);
+                    } else if ("whatsapp".equals(scheme) || "tel".equals(scheme)
+                            || "sms".equals(scheme) || "smsto".equals(scheme)) {
+                        intent = new Intent(Intent.ACTION_VIEW, uri);
+                    } else {
+                        return;
+                    }
+                    startActivity(intent);
+                } catch (Exception e) {
+                    new android.app.AlertDialog.Builder(MainActivity.this)
+                        .setMessage("WhatsApp or Email app is not available on this device.")
+                        .setPositiveButton("OK", null).show();
+                }
+            });
+        }
+    }
+
     private class AppLockBridge {
         @JavascriptInterface
         public void showDeviceSecuritySetup(String userName) {
@@ -381,6 +412,7 @@ public class MainActivity extends FragmentActivity {
         webView.setFitsSystemWindows(true);
 
         webView.addJavascriptInterface(new AppLockBridge(), "NamhohindDeviceLock");
+        webView.addJavascriptInterface(new ExternalLinkBridge(), "NamhohindExternal");
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
@@ -461,6 +493,7 @@ public class MainActivity extends FragmentActivity {
             }
 
             @Override public void onPageFinished(WebView view, String url) {
+                view.evaluateJavascript("(function(){if(window.__nhExternalLinksBound)return;window.__nhExternalLinksBound=true;document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.href||'';if(/^mailto:/i.test(h)||/^whatsapp:/i.test(h)||/^tel:/i.test(h)||/^sms:/i.test(h)||/^smsto:/i.test(h)||/^https?:\\/\\/(wa\\.me|api\\.whatsapp\\.com|www\\.whatsapp\\.com|whatsapp\\.com)(\\/|$)/i.test(h)){e.preventDefault();e.stopPropagation();if(window.NamhohindExternal)window.NamhohindExternal.openExternal(h);}},true);})()", null);
                 deliverPendingCallback();
             }
         });
