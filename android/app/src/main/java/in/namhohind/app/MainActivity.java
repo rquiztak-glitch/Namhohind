@@ -150,9 +150,13 @@ public class MainActivity extends FragmentActivity {
         brand.startAnimation(breathe);
 
         new Handler(Looper.getMainLooper()).postDelayed(() -> {
-            if (getPreferences(MODE_PRIVATE).getBoolean("app_lock_enabled", false)
-                    || getPreferences(MODE_PRIVATE).getBoolean("app_lock_setup_pending", false)) showAppUnlock();
-            else openApp();
+            // Security setup is temporarily disabled; never block app entry on biometric/device-lock setup.
+            getPreferences(MODE_PRIVATE).edit()
+                .putBoolean("app_lock_enabled", false)
+                .putBoolean("app_lock_setup_pending", false)
+                .remove("app_auth_mode")
+                .apply();
+            openApp();
         }, 3200);
     }
 
@@ -194,15 +198,12 @@ public class MainActivity extends FragmentActivity {
     private class AppLockBridge {
         @JavascriptInterface
         public void showDeviceSecuritySetup(String userName) {
-            runOnUiThread(() -> {
-                if (!getPreferences(MODE_PRIVATE).getBoolean("app_lock_enabled", false)) {
-                    getPreferences(MODE_PRIVATE).edit()
-                        .putBoolean("app_lock_setup_pending", true)
-                        .putString("app_user_name", userName == null ? "User" : userName)
-                        .apply();
-                    showDeviceSecurityScreen(userName, true);
-                }
-            });
+            // Temporarily disabled: Google sign-in should continue directly into the app.
+            getPreferences(MODE_PRIVATE).edit()
+                .putBoolean("app_lock_enabled", false)
+                .putBoolean("app_lock_setup_pending", false)
+                .remove("app_auth_mode")
+                .apply();
         }
     }
 
