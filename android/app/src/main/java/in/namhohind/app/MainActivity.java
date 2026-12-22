@@ -441,7 +441,10 @@ public class MainActivity extends FragmentActivity {
                 String host = uri.getHost();
                 if (host != null && host.equals("qrgbwqujgbkknhhvohvs.supabase.co")
                         && uri.getPath() != null && uri.getPath().startsWith("/auth/v1/authorize")) {
-                    return openExternal(uri);
+                    try {
+                        startActivity(new Intent(Intent.ACTION_VIEW, uri));
+                    } catch (Exception ignored) { }
+                    return true;
                 }
                 return openExternal(uri);
             }
