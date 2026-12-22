@@ -112,7 +112,7 @@ public class MainActivity extends FragmentActivity {
         splash.addView(brand, new LinearLayout.LayoutParams(-1, -2));
 
         TextView tagline = new TextView(this);
-        tagline.setText("BY BHARVANYA ENTERPRISE");
+        tagline.setText("A BHARVANYA ENTERPRISE INITIATIVE");
         tagline.setTextSize(12);
         tagline.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
         tagline.setTextColor(0xFF6C7C99);
