@@ -1002,6 +1002,9 @@ restoreNamhohindRoute();
 <script>
 (function(){
   if(!/NamhohindAndroid/i.test(navigator.userAgent))return;
+  const premiumStyle=document.createElement('style');
+  premiumStyle.textContent='#premium,a[href="#premium"]{display:none!important}';
+  document.head.appendChild(premiumStyle);
   const token=localStorage.getItem('nh_access');
   if(token)return;
   document.body.classList.add('android-auth-gate');
