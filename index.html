@@ -817,22 +817,34 @@ const patch={full_name,phone,father_name:document.getElementById('profileFather'
 await api('profiles?id=eq.'+encodeURIComponent(currentUser.sub),{method:'PATCH',headers:{'Prefer':'return=minimal'},body:JSON.stringify(patch)});
 Object.assign(currentProfile,patch);document.getElementById('welcomeName').textContent='Hello, '+full_name;showMessage('accountMessage','Profile saved successfully.','ok')
 }catch(e){showMessage('accountMessage',e.message,'error')}}
-async function deleteMyAccount(){
- const android=/NamhohindAndroid/i.test(navigator.userAgent);
- if(!confirm('Permanently delete your Namhohind account and all associated profile data? This cannot be undone.'))return;
- const button=document.querySelector('button[onclick="deleteMyAccount()"]');
- const originalText=button?button.textContent:'Delete My Account';
- if(button){button.disabled=true;button.textContent='Deleting account…';}
+function deleteMyAccount(){
+ const existing=document.getElementById('nhDeleteConfirm');
+ if(existing){existing.remove();return;}
+ const overlay=document.createElement('div');overlay.id='nhDeleteConfirm';
+ overlay.style.cssText='position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(8,20,43,.62)';
+ const panel=document.createElement('div');panel.style.cssText='width:min(100%,420px);background:#fff;border-radius:18px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.25);font-family:inherit;color:#14294e';
+ const title=document.createElement('h3');title.textContent='Delete your account?';title.style.cssText='margin:0 0 12px;font-size:21px';
+ const msg=document.createElement('p');msg.textContent='This permanently deletes your Namhohind login, profile and learning progress. This action cannot be undone.';msg.style.cssText='line-height:1.5;color:#53627c;margin:0 0 20px';
+ const error=document.createElement('p');error.id='nhDeleteError';error.style.cssText='display:none;color:#b42318;font-size:13px;margin:0 0 14px;overflow-wrap:anywhere';
+ const actions=document.createElement('div');actions.style.cssText='display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap';
+ const cancel=document.createElement('button');cancel.type='button';cancel.className='btn outline';cancel.textContent='Cancel';cancel.onclick=()=>overlay.remove();
+ const confirmBtn=document.createElement('button');confirmBtn.type='button';confirmBtn.className='btn';confirmBtn.textContent='Yes, delete account';confirmBtn.style.cssText='background:#b42318;color:#fff';confirmBtn.onclick=()=>performAccountDeletion(confirmBtn,error);
+ actions.append(cancel,confirmBtn);panel.append(title,msg,error,actions);overlay.append(panel);overlay.addEventListener('click',e=>{if(e.target===overlay)overlay.remove()});document.body.append(overlay);
+}
+async function performAccountDeletion(button,errorEl){
+ button.disabled=true;button.textContent='Deleting…';errorEl.style.display='none';
  try{
-  const token=authStorage.getItem('nh_access');
-  if(!token)throw new Error('Please sign in again before deleting your account.');
-  const r=await fetch(SB_URL+'/functions/v1/delete-my-account',{method:'POST',headers:{'apikey':SB_KEY,'Authorization':'Bearer '+token,'Content-Type':'application/json'},body:'{}'});
-  const raw=await r.text();let d={};try{d=raw?JSON.parse(raw):{}}catch(_){d={error:raw||'The deletion service returned an invalid response.'}}
-  if(!r.ok||d.success!==true)throw new Error(d.error||'Account deletion failed. Please try again.');
-  authStorage.removeItem('nh_access');authStorage.removeItem('nh_refresh');
-  if(android){localStorage.removeItem('nh_access');localStorage.removeItem('nh_refresh');sessionStorage.removeItem('nh_access');sessionStorage.removeItem('nh_refresh');alert('Your Namhohind account and profile have been permanently deleted.');location.reload();return;}
-  currentUser=null;currentProfile=null;updateLearningProgressVisibility(false);updateAccountButton();closeModal();alert('Your account has been permanently deleted.');
- }catch(e){showMessage('accountMessage',e.message,'error');if(button){button.disabled=false;button.textContent=originalText;}}
+  const token=authStorage.getItem('nh_access')||localStorage.getItem('nh_access')||sessionStorage.getItem('nh_access');
+  if(!token)throw new Error('Your login session has expired. Sign in again and retry.');
+  const response=await fetch(SB_URL+'/functions/v1/delete-my-account',{method:'POST',headers:{'apikey':SB_KEY,'Authorization':'Bearer '+token,'Content-Type':'application/json'},body:'{}'});
+  const raw=await response.text();let data={};try{data=raw?JSON.parse(raw):{}}catch(_){data={error:raw||'Invalid response from deletion service.'}}
+  if(!response.ok||data.success!==true)throw new Error(data.error||'Account deletion failed. Please try again.');
+  ['nh_access','nh_refresh','nh_auth_mode'].forEach(k=>{localStorage.removeItem(k);sessionStorage.removeItem(k)});
+  currentUser=null;currentProfile=null;
+  const dialog=document.getElementById('nhDeleteConfirm');if(dialog)dialog.remove();
+  alert('Your Namhohind account has been permanently deleted.');
+  location.reload();
+ }catch(err){errorEl.textContent=err&&err.message?err.message:'Account deletion failed. Please try again.';errorEl.style.display='block';button.disabled=false;button.textContent='Yes, delete account';}
 }
 async function loadStudents(){const el=document.getElementById('studentTable');el.textContent='Loading students…';try{const rows=await api('profiles?select=full_name,phone,role,created_at&order=created_at.desc');if(!rows.length){el.textContent='No registered students yet.';return}el.innerHTML='<table class="student-list"><thead><tr><th>Name</th><th>Mobile</th><th>Role</th><th>Joined</th></tr></thead><tbody>'+rows.map(s=>'<tr><td>'+safe(s.full_name||'—')+'</td><td>'+safe(s.phone||'—')+'</td><td>'+safe(s.role)+'</td><td>'+new Date(s.created_at).toLocaleDateString('en-IN')+'</td></tr>').join('')+'</tbody></table>'}catch(e){el.textContent='Unable to load students: '+e.message}}
 function safe(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
