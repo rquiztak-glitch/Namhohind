@@ -1079,4 +1079,14 @@ restoreNamhohindRoute();
   document.body.appendChild(gate);
 })();
 </script>
+<script>
+(function(){
+ if(/NamhohindAndroid/i.test(navigator.userAgent)){
+  var brain=document.createElement('script');
+  brain.src='brain-arena.js?v=13bf2ab';
+  brain.defer=true;
+  document.body.appendChild(brain);
+ }
+})();
+</script>
 </body></html>
