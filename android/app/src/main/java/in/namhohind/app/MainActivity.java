@@ -8,6 +8,7 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
 import android.view.ViewGroup;
+import android.view.MotionEvent;
 import android.view.Window;
 import android.view.WindowManager;
 import android.webkit.WebResourceRequest;
@@ -36,6 +37,9 @@ public class MainActivity extends FragmentActivity {
     private WebView webView;
     private String pendingAuthCallback;
     private int callbackAttempts;
+    private float backSwipeStartX;
+    private float backSwipeStartY;
+    private boolean trackingBackSwipe;
     private static final String HOME = "https://rquiztak-glitch.github.io/Namhohind/";
     private static final String AUTH_SCHEME = "namhohind";
 
@@ -422,6 +426,29 @@ public class MainActivity extends FragmentActivity {
         });
         webView.setFitsSystemWindows(true);
 
+        // Android edge-swipe navigation for the app's in-page route history.
+        webView.setOnTouchListener((view, event) -> {
+            float edge = dp(24);
+            if (event.getAction() == MotionEvent.ACTION_DOWN) {
+                backSwipeStartX = event.getX();
+                backSwipeStartY = event.getY();
+                trackingBackSwipe = backSwipeStartX <= edge
+                    || backSwipeStartX >= webView.getWidth() - edge;
+            } else if (event.getAction() == MotionEvent.ACTION_UP && trackingBackSwipe) {
+                float dx = event.getX() - backSwipeStartX;
+                float dy = event.getY() - backSwipeStartY;
+                trackingBackSwipe = false;
+                boolean fromLeft = backSwipeStartX <= edge && dx >= dp(90);
+                boolean fromRight = backSwipeStartX >= webView.getWidth() - edge && dx <= -dp(90);
+                if ((fromLeft || fromRight) && Math.abs(dy) < dp(80)) {
+                    navigateBackInApp();
+                }
+            } else if (event.getAction() == MotionEvent.ACTION_CANCEL) {
+                trackingBackSwipe = false;
+            }
+            return false;
+        });
+
         webView.addJavascriptInterface(new AppLockBridge(), "NamhohindDeviceLock");
         webView.addJavascriptInterface(new ExternalLinkBridge(), "NamhohindExternal");
         WebSettings settings = webView.getSettings();
@@ -530,8 +557,23 @@ public class MainActivity extends FragmentActivity {
         if (webView != null) webView.saveState(out);
     }
 
+    private void navigateBackInApp() {
+        if (webView == null) {
+            finish();
+            return;
+        }
+        // The site uses History API routes; WebView.canGoBack() does not see pushState entries.
+        webView.evaluateJavascript(
+            "(function(){if(history.length>1){history.back();return true;}return false;})()",
+            value -> {
+                if ("true".equals(value)) return;
+                if (webView != null && webView.canGoBack()) webView.goBack();
+                else finish();
+            }
+        );
+    }
+
     @Override public void onBackPressed() {
-        if (webView != null && webView.canGoBack()) webView.goBack();
-        else super.onBackPressed();
+        navigateBackInApp();
     }
 }
