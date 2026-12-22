@@ -393,6 +393,43 @@ public class MainActivity extends FragmentActivity {
         settings.setSupportZoom(false);
 
         webView.setWebViewClient(new WebViewClient() {
+            private boolean openExternal(Uri uri) {
+                if (uri == null) return false;
+                String scheme = uri.getScheme() == null ? "" : uri.getScheme().toLowerCase();
+                if ("https".equals(scheme) || "http".equals(scheme)) {
+                    String host = uri.getHost();
+                    if (isTrustedHost(host)) return false;
+                } else if (!("mailto".equals(scheme) || "tel".equals(scheme)
+                        || "sms".equals(scheme) || "smsto".equals(scheme)
+                        || "whatsapp".equals(scheme))) {
+                    return false;
+                }
+                try {
+                    Intent intent;
+                    if ("mailto".equals(scheme)) {
+                        intent = new Intent(Intent.ACTION_SENDTO, uri);
+                    } else {
+                        intent = new Intent(Intent.ACTION_VIEW, uri);
+                    }
+                    intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                    startActivity(intent);
+                    return true;
+                } catch (android.content.ActivityNotFoundException e) {
+                    if ("https".equals(scheme) || "http".equals(scheme)) {
+                        try {
+                            startActivity(new Intent(Intent.ACTION_VIEW, uri));
+                            return true;
+                        } catch (Exception ignored) { }
+                    }
+                    new android.app.AlertDialog.Builder(MainActivity.this)
+                        .setMessage("No app is available to open this link. Please install or set up the required app.")
+                        .setPositiveButton("OK", null).show();
+                    return true;
+                } catch (Exception e) {
+                    return true;
+                }
+            }
+
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 Uri uri = request.getUrl();
                 if (AUTH_SCHEME.equals(uri.getScheme())) {
@@ -402,16 +439,22 @@ public class MainActivity extends FragmentActivity {
                     return true;
                 }
                 String host = uri.getHost();
-                if (host != null && (host.equals("qrgbwqujgbkknhhvohvs.supabase.co")
-                        && uri.getPath() != null && uri.getPath().startsWith("/auth/v1/authorize"))) {
-                    try {
-                        startActivity(new Intent(Intent.ACTION_VIEW, uri));
-                    } catch (Exception ignored) {
-                        // Keep the OAuth attempt visible if no browser can open it.
-                    }
+                if (host != null && host.equals("qrgbwqujgbkknhhvohvs.supabase.co")
+                        && uri.getPath() != null && uri.getPath().startsWith("/auth/v1/authorize")) {
+                    return openExternal(uri);
+                }
+                return openExternal(uri);
+            }
+
+            @Override public boolean shouldOverrideUrlLoading(WebView view, String url) {
+                Uri uri = Uri.parse(url);
+                if (AUTH_SCHEME.equals(uri.getScheme())) {
+                    pendingAuthCallback = uri.toString();
+                    callbackAttempts = 0;
+                    deliverPendingCallback();
                     return true;
                 }
-                return !isTrustedHost(host);
+                return openExternal(uri);
             }
 
             @Override public void onPageFinished(WebView view, String url) {
