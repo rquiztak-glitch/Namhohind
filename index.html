@@ -816,7 +816,23 @@ const patch={full_name,phone,father_name:document.getElementById('profileFather'
 await api('profiles?id=eq.'+encodeURIComponent(currentUser.sub),{method:'PATCH',headers:{'Prefer':'return=minimal'},body:JSON.stringify(patch)});
 Object.assign(currentProfile,patch);document.getElementById('welcomeName').textContent='Hello, '+full_name;showMessage('accountMessage','Profile saved successfully.','ok')
 }catch(e){showMessage('accountMessage',e.message,'error')}}
-async function deleteMyAccount(){if(!confirm('Permanently delete your Namhohind account and profile? This cannot be undone.'))return;if(!confirm('Final confirmation: delete this account now?'))return;try{const r=await fetch(SB_URL+'/functions/v1/delete-my-account',{method:'POST',headers:{'apikey':SB_KEY,'Authorization':'Bearer '+authStorage.getItem('nh_access'),'Content-Type':'application/json'},body:'{}'});const d=await r.json();if(!r.ok)throw new Error(d.error||'Account deletion failed.');authStorage.removeItem('nh_access');authStorage.removeItem('nh_refresh');currentUser=null;currentProfile=null;updateLearningProgressVisibility(false);updateAccountButton();closeModal();alert('Your account has been permanently deleted.')}catch(e){showMessage('accountMessage',e.message,'error')}}
+async function deleteMyAccount(){
+ const android=/NamhohindAndroid/i.test(navigator.userAgent);
+ if(!confirm('Permanently delete your Namhohind account and all associated profile data? This cannot be undone.'))return;
+ const button=document.querySelector('button[onclick="deleteMyAccount()"]');
+ const originalText=button?button.textContent:'Delete My Account';
+ if(button){button.disabled=true;button.textContent='Deleting account…';}
+ try{
+  const token=authStorage.getItem('nh_access');
+  if(!token)throw new Error('Please sign in again before deleting your account.');
+  const r=await fetch(SB_URL+'/functions/v1/delete-my-account',{method:'POST',headers:{'apikey':SB_KEY,'Authorization':'Bearer '+token,'Content-Type':'application/json'},body:'{}'});
+  const raw=await r.text();let d={};try{d=raw?JSON.parse(raw):{}}catch(_){d={error:raw||'The deletion service returned an invalid response.'}}
+  if(!r.ok||d.success!==true)throw new Error(d.error||'Account deletion failed. Please try again.');
+  authStorage.removeItem('nh_access');authStorage.removeItem('nh_refresh');
+  if(android){localStorage.removeItem('nh_access');localStorage.removeItem('nh_refresh');sessionStorage.removeItem('nh_access');sessionStorage.removeItem('nh_refresh');alert('Your Namhohind account and profile have been permanently deleted.');location.reload();return;}
+  currentUser=null;currentProfile=null;updateLearningProgressVisibility(false);updateAccountButton();closeModal();alert('Your account has been permanently deleted.');
+ }catch(e){showMessage('accountMessage',e.message,'error');if(button){button.disabled=false;button.textContent=originalText;}}
+}
 async function loadStudents(){const el=document.getElementById('studentTable');el.textContent='Loading students…';try{const rows=await api('profiles?select=full_name,phone,role,created_at&order=created_at.desc');if(!rows.length){el.textContent='No registered students yet.';return}el.innerHTML='<table class="student-list"><thead><tr><th>Name</th><th>Mobile</th><th>Role</th><th>Joined</th></tr></thead><tbody>'+rows.map(s=>'<tr><td>'+safe(s.full_name||'—')+'</td><td>'+safe(s.phone||'—')+'</td><td>'+safe(s.role)+'</td><td>'+new Date(s.created_at).toLocaleDateString('en-IN')+'</td></tr>').join('')+'</tbody></table>'}catch(e){el.textContent='Unable to load students: '+e.message}}
 function safe(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 async function signOut(){try{await authRequest('logout',{})}catch(e){}authStorage.removeItem('nh_access');authStorage.removeItem('nh_refresh');currentUser=null;currentProfile=null;updateAccountButton();document.getElementById('accountView').classList.add('hidden');document.getElementById('authView').classList.remove('hidden');document.getElementById('signupFields').classList.add('hidden');document.getElementById('googleSignInBtn').classList.remove('hidden');setAuthMode()}
