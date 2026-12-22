@@ -595,7 +595,7 @@ header{background:rgba(255,255,255,.96)!important;border-bottom:1px solid #dce6f
 <body>
 <header><div class="container nav">
 <a class="logo" href="#home"><div class="logo-mark"><img class="brand-emblem" src="01_brand_logo.png" alt="Namhohind logo"></div><div><div class="logo-name">Nam<span>hohind</span></div><div class="tagline">All India Exam Preparation Platform</div></div></a>
-<nav class="navlinks" id="navlinks"><a href="#home"><span class="nav-emoji">🏠</span>Home</a><a href="#exams"><span class="nav-emoji">🧭</span>Exams <span class="nav-chevron">⌄</span></a><a href="#courses"><span class="nav-emoji">📚</span>Courses</a><a href="#tests"><span class="nav-emoji">📝</span>Mock Tests</a><a href="#study"><span class="nav-emoji">📖</span>Study Material</a><a href="#current"><span class="nav-emoji">📰</span>Current Affairs</a><a class="mobile-contact-link" href="mailto:bharvanyaenterprise@gmail.com"><span class="nav-emoji">✉️</span>Contact Us</a><a href="#" onclick="handleAccountButton();document.getElementById('navlinks').classList.remove('open');return false"><span class="nav-emoji">👤</span><span id="accountMenuLabel">Login / My Account</span></a></nav>
+<nav class="navlinks" id="navlinks"><a href="#home"><span class="nav-emoji">🏠</span>Home</a><a href="#exams"><span class="nav-emoji">🧭</span>Exams <span class="nav-chevron">⌄</span></a><a href="#courses"><span class="nav-emoji">📚</span>Courses</a><a href="#tests"><span class="nav-emoji">📝</span>Mock Tests</a><a href="#study"><span class="nav-emoji">📖</span>Study Material</a><a href="#current"><span class="nav-emoji">📰</span>Current Affairs</a><a href="#bharvanya-education" onclick="openBharvanyaEducation();return false"><span class="nav-emoji">🎓</span>Online Degrees</a><a class="mobile-contact-link" href="mailto:bharvanyaenterprise@gmail.com"><span class="nav-emoji">✉️</span>Contact Us</a><a href="#" onclick="handleAccountButton();document.getElementById('navlinks').classList.remove('open');return false"><span class="nav-emoji">👤</span><span id="accountMenuLabel">Login / My Account</span></a></nav>
 <div class="nav-actions"><button id="accountNavBtn" class="btn outline" onclick="handleAccountButton()">Login</button><button class="iconbtn searchbtn" aria-label="Search" onclick="document.getElementById('searchBox').focus()">⌕</button><a class="btn orange" href="#premium">♛ Join Premium</a><button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button></div>
 </div></header>
 <main id="home"><section class="hero"><div class="container"><div class="hero-panel"><div class="mobile-hero-assets"><img src="01_parliament_government_exams_banner.png" alt="Namhohind government exams banner"></div><div class="hero-copy"><span class="pill" id="homeWelcome">🎯 YOUR SUCCESS STARTS HERE</span><h1>Prepare for<br><span>All India Government</span><br>Exams</h1><p>Learn smarter with expert video classes, practice MCQs, take mock tests and stay updated with current affairs — all in one place.</p><div class="hero-actions"><a class="btn whitebtn" href="#exams">▶ Explore Exams</a><a class="btn orange" href="#premium">♛ Join Premium</a></div></div><div class="hero-visual"><div class="floating">⭐ Learn • Practice • Succeed</div><div class="student-card main"><div class="student-emoji">🎓</div><div><strong>Your dream. Your dedication.</strong><br><small>One step closer to success.</small></div></div><div class="student-card side"><div class="student-emoji">📖</div><strong>Study smart!</strong><br><small>Every day counts.</small></div></div></div>
@@ -643,7 +643,82 @@ header{background:rgba(255,255,255,.96)!important;border-bottom:1px solid #dce6f
 <div class="la-grid" id="laStats"></div>
 <div class="la-nav" id="laNav"><button data-view="overview" class="active" onclick="laView('overview',this)">Overview</button><button data-view="syllabus" onclick="laView('syllabus',this)">Syllabus</button><button data-view="notes" onclick="laView('notes',this)">Study Notes</button><button data-view="mcq" onclick="laView('mcq',this)">MCQ Practice</button><button data-view="tests" onclick="laView('tests',this)">Quiz & Mock Tests</button><button data-view="performance" onclick="laView('performance',this)">My Performance</button><button id="laAdminTab" class="la-hidden" data-view="admin" onclick="laView('admin',this)">Admin</button></div>
 <div id="laContent" class="la-card">Loading your learning dashboard…</div>
-</div></section></main>
+</div></section>\n
+<section id="bharvanyaEducationView" class="bh-education-page" hidden>
+<style>
+.bh-education-page{padding:34px 0 60px;background:linear-gradient(145deg,#f4f7ff,#fff8ef)}
+.bh-wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+.bh-hero{background:linear-gradient(115deg,#102b59,#1d5792 66%,#ef7b21);padding:38px;border-radius:24px;color:white;box-shadow:0 18px 42px #12366b24}
+.bh-kicker{font-size:11px;letter-spacing:1.5px;font-weight:900;color:#ffd18a}
+.bh-hero h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:12px 0}
+.bh-hero p{max-width:680px;color:#e2ecfb;line-height:1.7}
+.bh-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.bh-btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 17px;border-radius:11px;font-weight:850;font-size:13px;background:#fff;color:#102b59}
+.bh-btn.alt{background:#ff8a24;color:#fff}
+.bh-note{font-size:12px;color:#64728a;line-height:1.65}
+.bh-section{padding:30px 0 8px}.bh-section h2{margin:0 0 6px;font-size:23px;color:#142d59}.bh-section>p{color:#66738a;font-size:13px}
+.bh-tabs{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}.bh-tabs button{border:1px solid #d9e3f5;border-radius:999px;padding:10px 15px;background:white;color:#17345f;font-weight:800}.bh-tabs button.active{background:#173f79;color:white}
+.bh-course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.bh-course{background:white;border:1px solid #e2e9f5;border-radius:16px;padding:17px;box-shadow:0 7px 18px #1a3c7010}
+.bh-course .bh-code{font-size:12px;color:#e87519;font-weight:950;letter-spacing:1px}.bh-course h3{margin:8px 0 5px;color:#132e5d}.bh-course p{font-size:12px;line-height:1.55;color:#68768e;margin:0}
+.bh-course a{display:inline-block;margin-top:12px;color:#1a5da6;font-size:12px;font-weight:900}
+.bh-two{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.bh-panel{background:white;border:1px solid #e1e8f4;border-radius:17px;padding:19px}
+.bh-panel h3{margin:0 0 10px;color:#142d59}.bh-panel ul{margin:0;padding-left:19px;color:#5f6e87;font-size:13px;line-height:1.9}
+.bh-contact{background:#102b59;color:white;border-radius:18px;padding:22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.bh-contact p{color:#d8e5f8;font-size:13px;margin:6px 0 0}
+@media(max-width:760px){.bh-hero{padding:25px 21px}.bh-course-grid{grid-template-columns:repeat(2,1fr)}.bh-two{grid-template-columns:1fr}}
+@media(max-width:480px){.bh-course-grid{grid-template-columns:1fr}.bh-education-page{padding-top:18px}}
+</style>
+<div class="bh-wrap">
+ <div class="bh-hero">
+  <div class="bh-kicker">BHARVANYA EDUCATION • EDUCATION ASSISTANCE</div>
+  <h1>Take the next step<br>in your education.</h1>
+  <p>Explore online and distance-learning degree options from Sikkim Manipal University. Get independent course information and application guidance before applying through the university's official admission process.</p>
+  <div class="bh-actions">
+   <a class="bh-btn alt" href="https://www.onlinemanipal.com/" target="_blank" rel="noopener">Explore Online Manipal ↗</a>
+   <a class="bh-btn" href="https://smu.edu.in/" target="_blank" rel="noopener">Visit SMU ↗</a>
+   <a class="bh-btn" href="https://wa.me/?text=Hello%2C%20I%20want%20course%20information%20for%20SMU%20online%20or%20distance%20programmes." target="_blank" rel="noopener">Ask for course guidance</a>
+  </div>
+ </div>
+ <div class="bh-section">
+  <h2>Explore degree programmes</h2>
+  <p>Programme availability, delivery mode, duration, eligibility and fees may change by admission session. Confirm the current details on the official university website before applying.</p>
+  <div class="bh-tabs" role="group" aria-label="Filter programmes">
+   <button class="active" type="button" data-mode="all" onclick="filterBharvanyaCourses('all',this)">All listed options</button>
+   <button type="button" data-mode="online" onclick="filterBharvanyaCourses('online',this)">Online listing</button>
+   <button type="button" data-mode="distance" onclick="filterBharvanyaCourses('distance',this)">Distance listing</button>
+  </div>
+  <div class="bh-course-grid" id="bhCourseGrid">
+   <article class="bh-course" data-modes="online"><div class="bh-code">UG • ONLINE LISTING</div><h3>BA</h3><p>Bachelor of Arts. Check current specialisation, eligibility and admission status.</p><a href="https://www.onlinemanipal.com/" target="_blank" rel="noopener">Official programme details ↗</a></article>
+   <article class="bh-course" data-modes="online distance"><div class="bh-code">UG • LISTED OPTIONS</div><h3>BBA</h3><p>Bachelor of Business Administration. Confirm the available mode and current intake.</p><a href="https://www.onlinemanipal.com/" target="_blank" rel="noopener">Official programme details ↗</a></article>
+   <article class="bh-course" data-modes="online"><div class="bh-code">UG • ONLINE LISTING</div><h3>BCom</h3><p>Bachelor of Commerce. Confirm current eligibility and programme availability.</p><a href="https://www.onlinemanipal.com/" target="_blank" rel="noopener">Official programme details ↗</a></article>
+   <article class="bh-course" data-modes="online distance"><div class="bh-code">PG • LISTED OPTIONS</div><h3>MBA</h3><p>Master of Business Administration. Check the current specialisations and entry requirements.</p><a href="https://www.onlinemanipal.com/" target="_blank" rel="noopener">Official programme details ↗</a></article>
+   <article class="bh-course" data-modes="online distance"><div class="bh-code">PG • LISTED OPTIONS</div><h3>MCA</h3><p>Master of Computer Applications. Confirm current eligibility and admission availability.</p><a href="https://www.onlinemanipal.com/" target="_blank" rel="noopener">Official programme details ↗</a></article>
+   <article class="bh-course" data-modes="online"><div class="bh-code">PG • ONLINE LISTING</div><h3>MCom</h3><p>Master of Commerce. Confirm programme details for the current session.</p><a href="https://www.onlinemanipal.com/" target="_blank" rel="noopener">Official programme details ↗</a></article>
+   <article class="bh-course" data-modes="online"><div class="bh-code">PG • ONLINE LISTING</div><h3>MA English</h3><p>Master of Arts in English. Confirm current intake and eligibility.</p><a href="https://www.onlinemanipal.com/" target="_blank" rel="noopener">Official programme details ↗</a></article>
+   <article class="bh-course" data-modes="online"><div class="bh-code">PG • ONLINE LISTING</div><h3>MA Sociology</h3><p>Master of Arts in Sociology. Confirm current intake and eligibility.</p><a href="https://www.onlinemanipal.com/" target="_blank" rel="noopener">Official programme details ↗</a></article>
+   <article class="bh-course" data-modes="online"><div class="bh-code">PG • ONLINE LISTING</div><h3>MA Political Science</h3><p>Master of Arts in Political Science. Confirm current intake and eligibility.</p><a href="https://www.onlinemanipal.com/" target="_blank" rel="noopener">Official programme details ↗</a></article>
+   <article class="bh-course" data-modes="distance"><div class="bh-code">UG • HISTORICAL DISTANCE LISTING</div><h3>BCA</h3><p>Listed in SMU's distance-education information; current intake must be reconfirmed.</p><a href="https://smu.edu.in/" target="_blank" rel="noopener">Check with SMU ↗</a></article>
+   <article class="bh-course" data-modes="distance"><div class="bh-code">UG • HISTORICAL DISTANCE LISTING</div><h3>BSc IT</h3><p>Listed in SMU's distance-education information; current intake must be reconfirmed.</p><a href="https://smu.edu.in/" target="_blank" rel="noopener">Check with SMU ↗</a></article>
+   <article class="bh-course" data-modes="distance"><div class="bh-code">PG • HISTORICAL DISTANCE LISTING</div><h3>MSc IT</h3><p>Listed in SMU's distance-education information; current intake must be reconfirmed.</p><a href="https://smu.edu.in/" target="_blank" rel="noopener">Check with SMU ↗</a></article>
+  </div>
+ </div>
+ <div class="bh-section">
+  <h2>How we assist</h2>
+  <div class="bh-two">
+   <div class="bh-panel"><h3>Student guidance</h3><ul><li>Understand course options and learning modes</li><li>Initial eligibility and document checklist guidance</li><li>Official fee and admission-process navigation</li><li>Help finding the university's official programme pages</li></ul></div>
+   <div class="bh-panel"><h3>Transparent process</h3><ul><li>Applications and payments are completed through official university channels</li><li>No admission, degree, job or placement guarantee</li><li>Programme recognition and current approval should be verified for the relevant session</li><li>Referral eligibility and rewards are governed only by the university's written terms</li></ul></div>
+  </div>
+ </div>
+ <div class="bh-section">
+  <div class="bh-contact"><div><strong>Need help choosing a programme?</strong><p>Contact Bharvanya Education for independent course information and guidance.</p></div><a class="bh-btn alt" href="mailto:bharvanyaenterprise@gmail.com?subject=SMU%20Course%20Enquiry">Send an enquiry ↗</a></div>
+ </div>
+ <p class="bh-note" style="margin-top:18px">Bharvanya Education is an independent education-assistance and referral initiative of Bharvanya Enterprise. It is not an SMU campus, franchise, official admission office or authorised university representative. Sikkim Manipal University and Online Manipal are university/provider names used only to identify the programmes discussed. The programme list is indicative, not a confirmation of current admissions or regulatory approval. Always verify the latest course, mode, UGC-DEB entitlement, fees, eligibility and referral terms directly with the university.</p>
+ <div style="margin-top:20px"><button class="btn outline" type="button" onclick="showHomePage()">← Back to Namhohind</button></div>
+</div>
+</section>
+\n</main>
 <nav class="mobile-bottom-nav" aria-label="Mobile navigation"><a class="active" href="#home"><span>⌂</span><small>Home</small></a><a href="#courses"><span>▤</span><small>Courses</small></a><a href="#tests"><span>☑</span><small>Tests</small></a><a href="#study"><span>⇩</span><small>Downloads</small></a><a href="#" onclick="handleAccountButton();return false"><span>♙</span><small>Profile</small></a></nav>
 
 <footer class="site-footer"><div class="container footerrow"><div class="footer-brand"><a class="logo" href="#home"><div class="logo-mark"><img class="brand-emblem" src="01_brand_logo.png" alt="Namhohind logo"></div><div><div class="logo-name" style="color:#fff">Nam<span>hohind</span></div><div class="tagline" style="color:#b9c8dd">All India Exam Preparation Platform</div></div></a><p>Prepare with confidence. Move towards your goals.</p><p class="footer-owner">A brand by <strong>Bharvanya Enterprise</strong></p></div><div class="footerlinks"><a href="mailto:bharvanyaenterprise@gmail.com">Contact Us ↗</a></div><div class="footer-copyright">© 2026 Namhohind. All rights reserved.<br><span>Owned and operated by Bharvanya Enterprise.</span></div></div></footer>
@@ -815,7 +890,21 @@ function setStateRegion(region,button){activeStateRegion=region;document.querySe
 function clearStateSearch(){const input=document.getElementById('stateSearchInput');if(input){input.value='';filterStateCards();input.focus();}}
 function setStateView(view){const grid=document.getElementById('stateCardsGrid');grid.classList.toggle('list-view',view==='list');document.getElementById('stateGridBtn').classList.toggle('active',view==='grid');document.getElementById('stateListBtn').classList.toggle('active',view==='list');}
 function showStateExams(){document.querySelectorAll('main>section').forEach(x=>x.hidden=true);document.getElementById('stateExamsView').hidden=false;document.getElementById('navlinks').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});if(location.hash!=='#state-exams')history.pushState({page:'states'},'','#state-exams');filterStateCards();}
-function showHomePage(skipHistory=false){document.querySelectorAll('main>section').forEach(x=>x.hidden=false);['stateExamsView','biharDashboard','biharCategoryView','biharDetailPage','learningApp'].forEach(id=>{const el=document.getElementById(id);if(el)el.hidden=true;});document.getElementById('navlinks')?.classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});if(!skipHistory&&location.hash!=='#home')history.pushState({page:'home'},'','#home');}
+function openBharvanyaEducation(){
+ document.querySelectorAll('main>section').forEach(x=>x.hidden=true);
+ document.getElementById('bharvanyaEducationView').hidden=false;
+ document.getElementById('navlinks')?.classList.remove('open');
+ window.scrollTo({top:0,behavior:'smooth'});
+ if(location.hash!=='#bharvanya-education')history.pushState({page:'bharvanya-education'},'','#bharvanya-education');
+}
+function filterBharvanyaCourses(mode,button){
+ document.querySelectorAll('#bharvanyaEducationView .bh-tabs button').forEach(b=>b.classList.toggle('active',b===button));
+ document.querySelectorAll('#bhCourseGrid .bh-course').forEach(card=>{
+  const modes=(card.dataset.modes||'').split(/\\s+/);
+  card.hidden=mode!=='all'&&!modes.includes(mode);
+ });
+}
+function showHomePage(skipHistory=false){document.querySelectorAll('main>section').forEach(x=>x.hidden=false);['stateExamsView','biharDashboard','biharCategoryView','biharDetailPage','learningApp','bharvanyaEducationView'].forEach(id=>{const el=document.getElementById(id);if(el)el.hidden=true;});document.getElementById('navlinks')?.classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});if(!skipHistory&&location.hash!=='#home')history.pushState({page:'home'},'','#home');}
 function openStateExam(state){renderStateGovernmentDashboard(state);}
 window.addEventListener('popstate',()=>{if(location.hash==='#state-exams')showStateExams();else restoreNamhohindRoute();});
 if(location.hash==='#state-exams')showStateExams();
@@ -863,7 +952,7 @@ async function laAdminInsert(table,data){try{if(!data.name&&!data.title&&!data.q
 function restoreNamhohindRoute(){
  const hash=decodeURIComponent(location.hash||'');
  if(!hash||hash==='#home'){document.querySelectorAll('main>section').forEach(x=>x.hidden=false);['stateExamsView','biharDashboard','biharCategoryView','biharDetailPage','learningApp'].forEach(id=>{const el=document.getElementById(id);if(el)el.hidden=true;});return;}
- if(hash==='#state-exams'){showStateExams();return;}
+ if(hash==='#state-exams'){showStateExams();return;}\n if(hash==='#bharvanya-education'){openBharvanyaEducation();return;}
  if(hash==='#bihar-exams'){openBiharDashboard(true);return;}
  if(hash.startsWith('#state-dashboard-')){
   const slug=hash.slice('#state-dashboard-'.length);
