@@ -111,6 +111,16 @@ public class MainActivity extends FragmentActivity {
         brand.setGravity(android.view.Gravity.CENTER);
         splash.addView(brand, new LinearLayout.LayoutParams(-1, -2));
 
+        TextView slogan = new TextView(this);
+        slogan.setText("LEARN  •  PRACTICE  •  SUCCEED");
+        slogan.setTextSize(16);
+        slogan.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
+        slogan.setTextColor(0xFF6C7C99);
+        slogan.setGravity(android.view.Gravity.CENTER);
+        LinearLayout.LayoutParams sloganParams = new LinearLayout.LayoutParams(-1, -2);
+        sloganParams.topMargin = dp(10);
+        splash.addView(slogan, sloganParams);
+
         TextView tagline = new TextView(this);
         tagline.setText("A BHARVANYA ENTERPRISE INITIATIVE");
         tagline.setTextSize(12);
