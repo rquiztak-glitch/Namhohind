@@ -1661,8 +1661,77 @@ restoreNamhohindRoute();
  function L(h,e){return lang==='hi'?h:e;}
  function toolbar(){return '<div class="nm-toolbar"><span class="nh-muted">'+L('अध्याय और सभी महत्वपूर्ण उप-विषय','Chapters and all important sub-topics')+'</span><div class="nh-lang"><button type="button" data-lang="hi" class="'+(lang==='hi'?'active':'')+'">अ हिंदी</button><button type="button" data-lang="en" class="'+(lang==='en'?'active':'')+'">A English</button></div></div>';}
  function list(){active=-1;app.innerHTML=toolbar()+'<div class="nm-list">'+chapters.map(function(ch,i){return '<button class="nm-chapter" type="button" data-med-ch="'+i+'">'+(i+1)+'. '+ch[lang==='hi'?0:1]+'<small>'+ch[2].length+' '+L('मुख्य उप-विषय','key sub-topics')+'</small></button>';}).join('')+'</div>';bind();}
- function detail(i){active=i;var ch=chapters[i];var pdfBlock=i===0?'<section style="margin:14px 0;padding:12px;border:1px solid #dce6f3;border-radius:12px;background:#fff"><h4>'+L('पूर्व-मध्यकालीन भारत — मूल अध्ययन PDF','Early Medieval India — Original Study PDF')+'</h4><p class="nh-muted">'+L('अपलोड की गई हिंदी-अंग्रेज़ी PDF नीचे पढ़ें।','Read the uploaded Hindi-English PDF below.')+'</p><div id="nmEarlyPdfStatus" role="status" style="padding:10px;color:#52627a">'+L('PDF लोड हो रही है…','Loading PDF…')+'</div><div id="nmEarlyPdfPages" style="width:100%;display:grid;gap:14px;overflow-x:auto"></div></section>':'';app.innerHTML=toolbar()+'<button type="button" class="nh-back" data-med-back>← '+L('सभी अध्याय','All chapters')+'</button><div class="nm-content"><h3>'+(i+1)+'. '+ch[lang==='hi'?0:1]+'</h3>'+pdfBlock+ch[2].map(function(t,j){return '<div class="nm-topic"><b>'+(j+1)+'. '+t[lang==='hi'?0:1]+'</b><p>'+t[lang==='hi'?2:3]+'</p>'+(i===0&&j===0?'<section style="margin:12px 0;padding:10px;border:1px solid #dce6f3;border-radius:10px"><a href="https://rquiztak-glitch.github.io/Namhohind/assets/The%20Rajput%20Period%2010-Page%20Bilingual%20Guide.pdf" target="_blank" rel="noopener" style="display:inline-block;padding:8px 12px;border-radius:8px;background:#eaf1fb;color:#17477e;font-weight:700;text-decoration:none">'+L('PDF अलग से खोलें','Open PDF separately')+'</a><div id="nmTripPdfStatus" style="padding:8px;color:#52627a">'+L('PDF लोड हो रही है…','Loading PDF…')+'</div><div id="nmTripPdfPages" style="display:grid;gap:12px;overflow-x:auto"></div></section>':'')+'</div>';}).join('')+'</div>';bind();if(i===0){renderEarlyPdf();renderTripartitePdf();}}
- function renderTripartitePdf(){var status=document.getElementById('nmTripPdfStatus'),pages=document.getElementById('nmTripPdfPages');if(!status||!pages)return;var url='https://rquiztak-glitch.github.io/Namhohind/assets/The%20Rajput%20Period%2010-Page%20Bilingual%20Guide.pdf';function draw(){if(!window.pdfjsLib){status.textContent=L('PDF रीडर लोड नहीं हो पाया।','PDF reader could not be loaded.');return;}window.pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';window.pdfjsLib.getDocument({url:url}).promise.then(function(pdf){status.textContent=L('कुल पृष्ठ: ','Total pages: ')+pdf.numPages;for(let n=1;n<=pdf.numPages;n++){pdf.getPage(n).then(function(page){var vp=page.getViewport({scale:1.2}),canvas=document.createElement('canvas'),ctx=canvas.getContext('2d');canvas.width=vp.width;canvas.height=vp.height;canvas.style.width='100%';canvas.style.height='auto';canvas.style.borderRadius='8px';canvas.style.boxShadow='0 2px 8px #0002';pages.appendChild(canvas);page.render({canvasContext:ctx,viewport:vp});});}}).catch(function(){status.textContent=L('PDF नहीं खुल पाई। ऊपर दिए अलग लिंक से खोलें।','PDF could not be rendered. Use the separate link above.');});}if(window.pdfjsLib){draw();return;}var script=document.createElement('script');script.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';script.onload=draw;script.onerror=function(){status.textContent=L('PDF रीडर लोड नहीं हो पाया।','Could not load PDF reader.');};document.head.appendChild(script);}
+ function detail(i){active=i;var ch=chapters[i];var pdfBlock='';if(i===0)pdfBlock='<section id="nhMedievalTripPdf" style="margin:18px 0;padding:12px;border:1px solid #dce6f3;border-radius:12px;background:#fff"><h4>'+L('त्रिपक्षीय संघर्ष — मूल PDF','Tripartite Struggle — Original PDF')+'</h4><p class="nh-muted">'+L('मूल PDF नीचे उसी PDF Viewer में पढ़ें।','Read the original PDF below in the same PDF viewer.')+'</p><div id="nhPdfStatusTrip" role="status" style="padding:12px;color:#52627a">'+L('PDF लोड हो रही है…','Loading PDF…')+'</div><div id="nhPdfPagesTrip" style="width:100%;display:grid;gap:14px"></div></section>';app.innerHTML=toolbar()+'<button type="button" class="nh-back" data-med-back>← '+L('सभी अध्याय','All chapters')+'</button><div class="nm-content"><h3>'+(i+1)+'. '+ch[lang==='hi'?0:1]+'</h3>'+ch[2].map(function(t,j){return '<div class="nm-topic"><b>'+(j+1)+'. '+t[lang==='hi'?0:1]+'</b><p>'+t[lang==='hi'?2:3]+'</p></div>';}).join('')+pdfBlock+'</div>';bind();if(i===0)renderMedievalPdf('https://rquiztak-glitch.github.io/Namhohind/assets/The%20Rajput%20Period%2010-Page%20Bilingual%20Guide.pdf',lang,'Trip');}
+  function renderMedievalPdf(pdfUrl,language,suffix){
+    suffix=suffix||'';
+    var status=document.getElementById('nhPdfStatus'+suffix);
+    var pages=document.getElementById('nhPdfPages'+suffix);
+    if(!status||!pages)return;
+    var labels=language==='hi'
+      ? {loading:'PDF लोड हो रही है…',error:'PDF अभी लोड नहीं हो पाई। इंटरनेट कनेक्शन जाँचें।',zoomIn:'ज़ूम +',zoomOut:'ज़ूम −',reset:'रीसेट'}
+      : {loading:'Loading PDF…',error:'The PDF could not be loaded. Check your internet connection.',zoomIn:'Zoom +',zoomOut:'Zoom −',reset:'Reset'};
+    status.textContent=labels.loading;
+    pages.style.cssText='width:100%;display:grid;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;padding-bottom:8px';
+    pages.addEventListener('contextmenu',function(e){e.preventDefault();});
+    pages.addEventListener('dragstart',function(e){e.preventDefault();});
+    var zoom=1,pdfDoc=null,renderToken=0;
+    var controls=document.createElement('div');
+    controls.setAttribute('aria-label',language==='hi'?'PDF ज़ूम नियंत्रण':'PDF zoom controls');
+    controls.style.cssText='display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;padding:8px 0;position:sticky;left:0';
+    function makeButton(label,action){
+      var b=document.createElement('button');b.type='button';b.textContent=label;
+      b.style.cssText='min-width:76px;padding:10px 14px;border:1px solid #b8c7da;border-radius:9px;background:#f4f7fb;color:#174782;font-weight:700;font-size:15px;cursor:pointer;touch-action:manipulation';
+      b.addEventListener('click',action);controls.appendChild(b);return b;
+    }
+    var zoomLabel=document.createElement('span');
+    zoomLabel.style.cssText='min-width:54px;text-align:center;font-weight:700;color:#334155;font-size:14px';
+    makeButton(labels.zoomOut,function(){zoom=Math.max(.6,Math.round((zoom-.2)*10)/10);renderAll();});
+    controls.appendChild(zoomLabel);
+    makeButton(labels.zoomIn,function(){zoom=Math.min(2.5,Math.round((zoom+.2)*10)/10);renderAll();});
+    makeButton(labels.reset,function(){zoom=1;renderAll();});
+    status.parentNode.insertBefore(controls,status.nextSibling);
+    function renderAll(){
+      if(!pdfDoc)return;
+      var token=++renderToken;
+      zoomLabel.textContent=Math.round(zoom*100)+'%';
+      pages.innerHTML='';
+      status.textContent=(language==='hi'?'कुल पृष्ठ: ':'Total pages: ')+pdfDoc.numPages+' • '+Math.round(zoom*100)+'%';
+      var renderPage=function(n){
+        if(token!==renderToken||n>pdfDoc.numPages)return Promise.resolve();
+        return pdfDoc.getPage(n).then(function(page){
+          if(token!==renderToken)return;
+          var fitWidth=Math.max(260,pages.clientWidth||window.innerWidth-56);
+          var base=page.getViewport({scale:1});
+          var viewport=page.getViewport({scale:(fitWidth/base.width)*zoom});
+          var wrap=document.createElement('div');
+          wrap.style.cssText='position:relative;overflow:hidden;width:'+Math.ceil(viewport.width)+'px;max-width:none;background:#fff;box-shadow:0 2px 10px rgba(20,33,59,.12);border:1px solid #dce3ed;border-radius:4px;user-select:none;-webkit-user-select:none';
+          var canvas=document.createElement('canvas');
+          canvas.style.cssText='display:block;width:100%;height:auto;background:#fff';
+          var dpr=Math.min(window.devicePixelRatio||1,2);
+          canvas.width=Math.ceil(viewport.width*dpr);canvas.height=Math.ceil(viewport.height*dpr);
+          var context=canvas.getContext('2d');
+          var watermark=document.createElement('div');
+          watermark.setAttribute('aria-hidden','true');
+          watermark.style.cssText='position:absolute;inset:0;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;overflow:hidden;opacity:.16;color:#174782;font-size:clamp(15px,3vw,26px);font-weight:800;letter-spacing:2px;transform:rotate(-24deg) scale(1.2);text-align:center';
+          for(var wi=0;wi<12;wi++){var mark=document.createElement('span');mark.textContent='NAMHOHIND • STUDY COPY';mark.style.cssText='white-space:nowrap;padding:22px 10px;text-shadow:0 0 2px #fff';watermark.appendChild(mark);}
+          wrap.appendChild(canvas);wrap.appendChild(watermark);pages.appendChild(wrap);
+          return page.render({canvasContext:context,viewport:viewport,transform:dpr>1?[dpr,0,0,dpr,0,0]:null}).promise.then(function(){return renderPage(n+1);});
+        });
+      };
+      renderPage(1);
+    }
+    function draw(){
+      if(!window.pdfjsLib){status.textContent=labels.error;return;}
+      window.pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+      window.pdfjsLib.getDocument({url:pdfUrl}).promise.then(function(pdf){pdfDoc=pdf;renderAll();}).catch(function(){status.textContent=labels.error;});
+    }
+    if(window.pdfjsLib){draw();return;}
+    var script=document.createElement('script');
+    script.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+    script.onload=draw;
+    script.onerror=function(){status.textContent=labels.error;};
+    document.head.appendChild(script);
+  }
  function renderEarlyPdf(){var status=document.getElementById('nmEarlyPdfStatus'),pages=document.getElementById('nmEarlyPdfPages');if(!status||!pages)return;var url='assets/'+encodeURIComponent('Early Medieval India Bilingual Guide.pdf');function draw(){if(!window.pdfjsLib){status.textContent=L('PDF.js लोड नहीं हो पाया।','PDF.js could not be loaded.');return;}window.pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';window.pdfjsLib.getDocument({url:url}).promise.then(function(pdf){status.textContent=L('कुल पृष्ठ: ','Total pages: ')+pdf.numPages;for(let n=1;n<=pdf.numPages;n++){pdf.getPage(n).then(function(page){var vp=page.getViewport({scale:1.35});var canvas=document.createElement('canvas');var ctx=canvas.getContext('2d');canvas.width=vp.width;canvas.height=vp.height;canvas.style.width='100%';canvas.style.height='auto';canvas.style.borderRadius='8px';canvas.style.boxShadow='0 2px 8px #0002';var wrap=document.createElement('div');wrap.style.position='relative';wrap.appendChild(canvas);var wm=document.createElement('div');wm.textContent='NAMHOHIND • STUDY COPY';wm.style.cssText='position:absolute;left:10%;top:48%;font-size:clamp(16px,4vw,30px);font-weight:800;color:#173f78;opacity:.16;transform:rotate(-28deg);pointer-events:none;white-space:nowrap';wrap.appendChild(wm);pages.appendChild(wrap);page.render({canvasContext:ctx,viewport:vp});});}}).catch(function(){status.textContent=L('PDF लोड नहीं हो पाई।','Could not load the PDF.');});}if(window.pdfjsLib){draw();return;}var s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';s.onload=draw;s.onerror=function(){status.textContent=L('PDF.js लोड नहीं हो पाया।','Could not load PDF.js.');};document.head.appendChild(s);}
  function bind(){app.querySelectorAll('[data-lang]').forEach(function(b){b.onclick=function(){lang=b.dataset.lang;if(active<0)list();else detail(active);};});app.querySelectorAll('[data-med-ch]').forEach(function(b){b.onclick=function(){detail(Number(b.dataset.medCh));};});var back=app.querySelector('[data-med-back]');if(back)back.onclick=list;}
  function open(){panel.querySelectorAll('article').forEach(function(a){a.hidden=a!==card;});app.hidden=false;list();app.scrollIntoView({behavior:'smooth',block:'start'});}
