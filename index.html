@@ -1383,7 +1383,7 @@ restoreNamhohindRoute();
  var tabs=section.querySelectorAll('[data-ki]');
  var subjectHome=section.querySelector('#kiSubjectHome');
  var backButton=section.querySelector('#kiBackButton');
- function openSubject(key){subjectHome.hidden=true;backButton.hidden=false;section.querySelector('.ki-tabs').hidden=true;section.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==key;});tabs.forEach(function(t){t.classList.toggle('active',t.dataset.ki===key);});}
+ function openSubject(key){subjectHome.hidden=true;backButton.hidden=false;section.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==key;});tabs.forEach(function(t){t.classList.toggle('active',t.dataset.ki===key);});}
  function showSubjectHome(){subjectHome.hidden=false;backButton.hidden=true;section.querySelector('.ki-tabs').hidden=true;section.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=true;});}
  section.querySelectorAll('[data-open-ki]').forEach(function(btn){btn.addEventListener('click',function(){openSubject(btn.dataset.openKi);window.scrollTo({top:0,behavior:'smooth'});});});
  backButton.addEventListener('click',function(){showSubjectHome();window.scrollTo({top:0,behavior:'smooth'});});
