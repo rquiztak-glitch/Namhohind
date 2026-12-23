@@ -1535,8 +1535,8 @@ restoreNamhohindRoute();
           var context=canvas.getContext('2d');
           var watermark=document.createElement('div');
           watermark.setAttribute('aria-hidden','true');
-          watermark.style.cssText='position:absolute;inset:0;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;align-items:center;overflow:hidden;opacity:.055;transform:rotate(-24deg) scale(1.12)';
-          for(var wi=0;wi<12;wi++){var mark=document.createElement('img');mark.src='assets/01_brand_logo.png';mark.alt='';mark.draggable=false;mark.style.cssText='display:block;width:clamp(64px,12vw,112px);height:auto;max-height:58px;object-fit:contain;padding:24px 18px;filter:grayscale(1)';watermark.appendChild(mark);}
+          watermark.style.cssText='position:absolute;inset:0;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;overflow:hidden;opacity:.16;color:#174782;font-size:clamp(15px,3vw,26px);font-weight:800;letter-spacing:2px;transform:rotate(-24deg) scale(1.2);text-align:center';
+          for(var wi=0;wi<12;wi++){var mark=document.createElement('span');mark.textContent='NAMHOHIND • STUDY COPY';mark.style.cssText='white-space:nowrap;padding:22px 10px;text-shadow:0 0 2px #fff';watermark.appendChild(mark);}
           wrap.appendChild(canvas);wrap.appendChild(watermark);pages.appendChild(wrap);
           return page.render({canvasContext:context,viewport:viewport,transform:dpr>1?[dpr,0,0,dpr,0,0]:null}).promise.then(function(){return renderPage(n+1);});
         });
