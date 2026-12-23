@@ -1461,7 +1461,7 @@ restoreNamhohindRoute();
     var html=toolbar()+'<button class="nh-back" type="button" data-list>← '+L('सभी अध्याय','All chapters')+'</button><div class="nh-content"><h3>'+(i+1)+'. '+title+'</h3><h4>'+L('1. संक्षिप्त परिचय','1. Overview')+'</h4><p>'+intro+'</p>';
     if(i===0){
       var sourcePdf='assets/'+encodeURIComponent('पाषाण काल और सिंधु घाटी सभ्यता (Stone Age & Indus Valley Civilization).pdf');
-      html+='<section id="nhFullSource" style="margin:18px 0;padding:12px;border:1px solid #dce6f3;border-radius:12px;background:#fff"><h4>'+L('मूल PDF — पाषाण काल और सिंधु घाटी सभ्यता','Original PDF — Stone Age & Indus Valley Civilization')+'</h4><p class="nh-muted">'+L('मूल 8-पृष्ठ PDF उसी डिजाइन, तालिकाओं और चित्रों के साथ नीचे पढ़ें।','Read the original 8-page PDF below with its original layout, tables and illustrations.')+'</p><div id="nhPdfStatus" role="status" style="padding:12px;color:#52627a">'+L('PDF लोड हो रही है…','Loading PDF…')+'</div><div id="nhPdfPages" style="width:100%;display:grid;gap:14px"></div><p style="margin:10px 0 0"><a href="'+sourcePdf+'" target="_blank" rel="noopener" style="color:#174782;font-weight:700;text-decoration:underline">'+L('PDF अलग से खोलें','Open PDF separately')+'</a></p></section>';
+      html+='<section id="nhFullSource" style="margin:18px 0;padding:12px;border:1px solid #dce6f3;border-radius:12px;background:#fff"><h4>'+L('मूल PDF — पाषाण काल और सिंधु घाटी सभ्यता','Original PDF — Stone Age & Indus Valley Civilization')+'</h4><p class="nh-muted">'+L('मूल 8-पृष्ठ PDF उसी डिजाइन, तालिकाओं और चित्रों के साथ नीचे पढ़ें।','Read the original 8-page PDF below with its original layout, tables and illustrations.')+'</p><div id="nhPdfStatus" role="status" style="padding:12px;color:#52627a">'+L('PDF लोड हो रही है…','Loading PDF…')+'</div><div id="nhPdfPages" style="width:100%;display:grid;gap:14px"></div><p style="margin:10px 0 0;color:#64748b;font-size:12px">'+L('अध्ययन सामग्री — Namhohind. कृपया इसे साझा या पुनः प्रकाशित न करें।','Study material — Namhohind. Please do not redistribute or republish.')+'</p></section>';
       html+='<h4>'+key[0]+'</h4><ul><li>'+key[1]+'</li><li>'+ (lang==='hi'?'पुरापाषाण, मध्यपाषाण और नवपाषाण क्रमशः तकनीक और जीवन-शैली में बदलाव दर्शाते हैं।':'Palaeolithic, Mesolithic and Neolithic mark changes in technology and ways of life.')+'</li></ul><h4>'+L('2. मुख्य बिंदु','2. Key Points')+'</h4><ul><li>'+key[2]+'</li><li>'+key[3]+'</li><li>'+key[4]+'</li><li>'+L('प्रमुख स्थल: हड़प्पा, मोहनजोदड़ो, धोलावीरा, राखीगढ़ी, लोथल और कालीबंगन।','Major sites include Harappa, Mohenjo-daro, Dholavira, Rakhigarhi, Lothal and Kalibangan.')+'</li><li>'+L('हड़प्पाई सभ्यता कांस्य युगीन थी; लोहे का व्यापक उपयोग इसका लक्षण नहीं था।','The Harappan Civilization was Bronze Age; widespread iron use was not a feature.')+'</li></ul><h4>'+L('3. महत्वपूर्ण तथ्य','3. Important Facts')+'</h4><div style="overflow-x:auto"><table><thead><tr><th>'+L('विषय','Topic')+'</th><th>'+L('तथ्य','Fact')+'</th></tr></thead><tbody>'+facts.map(function(f){return '<tr><td>'+f[lang==='hi'?0:1]+'</td><td>'+f[lang==='hi'?2:3]+'</td></tr>';}).join('')+'</tbody></table></div>';
     }else{
       html+='<h4>'+L('2. मुख्य बिंदु','2. Key Points')+'</h4><ul><li>'+starters[i-1][lang==='hi'?0:1]+'</li><li>'+starters[i-1][lang==='hi'?2:3]+'</li><li>'+L('इस विषय को कालक्रम, प्रमुख व्यक्तियों, स्थलों और स्रोतों के आधार पर पढ़ें।','Study this topic through chronology, key figures, places and historical sources.')+'</li></ul><h4>'+L('3. महत्वपूर्ण तथ्य','3. Important Facts')+'</h4><p>'+L('यह अध्याय प्रारंभिक अध्ययन सामग्री के रूप में उपलब्ध है; विस्तृत तथ्य और स्रोत आगे जोड़े जाएंगे।','This chapter is available as starter learning material; detailed facts and sources will be expanded.')+'</p>';
@@ -1482,6 +1482,8 @@ restoreNamhohindRoute();
       ? {loading:'PDF लोड हो रही है…',error:'PDF अभी लोड नहीं हो पाई। इंटरनेट कनेक्शन जाँचें या PDF अलग से खोलें।'}
       : {loading:'Loading PDF…',error:'The PDF could not be loaded. Check your internet connection or open the PDF separately.'};
     status.textContent=labels.loading;
+    pages.addEventListener('contextmenu',function(e){e.preventDefault();});
+    pages.addEventListener('dragstart',function(e){e.preventDefault();});
     function draw(){
       if(!window.pdfjsLib){status.textContent=labels.error;return;}
       window.pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
@@ -1495,12 +1497,18 @@ restoreNamhohindRoute();
             var base=page.getViewport({scale:1});
             var scale=width/base.width;
             var viewport=page.getViewport({scale:scale});
+            var wrap=document.createElement('div');
+            wrap.style.cssText='position:relative;overflow:hidden;width:100%;background:#fff;box-shadow:0 2px 10px rgba(20,33,59,.12);border:1px solid #dce3ed;border-radius:4px;user-select:none;-webkit-user-select:none';
             var canvas=document.createElement('canvas');
-            canvas.style.cssText='display:block;width:100%;height:auto;background:#fff;box-shadow:0 2px 10px rgba(20,33,59,.12);border:1px solid #dce3ed;border-radius:4px';
+            canvas.style.cssText='display:block;width:100%;height:auto;background:#fff';
             canvas.width=Math.ceil(viewport.width* Math.min(window.devicePixelRatio||1,2));
             canvas.height=Math.ceil(viewport.height* Math.min(window.devicePixelRatio||1,2));
             var context=canvas.getContext('2d');
-            pages.appendChild(canvas);
+            var watermark=document.createElement('div');
+            watermark.setAttribute('aria-hidden','true');
+            watermark.style.cssText='position:absolute;inset:0;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;overflow:hidden;opacity:.16;color:#174782;font-size:clamp(15px,3vw,26px);font-weight:800;letter-spacing:2px;transform:rotate(-24deg) scale(1.2);text-align:center';
+            for(var wi=0;wi<12;wi++){var mark=document.createElement('span');mark.textContent='NAMHOHIND • STUDY COPY';mark.style.cssText='white-space:nowrap;padding:22px 10px;text-shadow:0 0 2px #fff';watermark.appendChild(mark);}
+            wrap.appendChild(canvas);wrap.appendChild(watermark);pages.appendChild(wrap);
             return page.render({canvasContext:context,viewport:viewport,transform:(window.devicePixelRatio||1)>1?[Math.min(window.devicePixelRatio,2),0,0,Math.min(window.devicePixelRatio,2),0,0]:null}).promise.then(function(){return renderPage(n+1);});
           });
         };
