@@ -1328,13 +1328,13 @@ restoreNamhohindRoute();
  <div class="ki-subject-home" id="kiSubjectHome">
  <h3>भारत को जानने के 7 विषय चुनें</h3>
  <div class="ki-subject-grid">
-  <button type="button" data-open-ki="history"><span>🏛️</span><b>1. भारतीय इतिहास</b><small>Ancient • Medieval • Modern</small></button>
-  <button type="button" data-open-ki="geo"><span>🌏</span><b>2. भारतीय भूगोल</b><small>भौतिक स्वरूप • नदियां • जलवायु</small></button>
-  <button type="button" data-open-ki="economy"><span>📈</span><b>3. भारतीय अर्थव्यवस्था</b><small>GDP • बैंकिंग • योजनाएं</small></button>
-  <button type="button" data-open-ki="polity"><span>⚖️</span><b>4. भारतीय राजव्यवस्था</b><small>संविधान • संसद • न्यायपालिका</small></button>
-  <button type="button" data-open-ki="culture"><span>🎭</span><b>5. कला और संस्कृति</b><small>नृत्य • त्योहार • विरासत</small></button>
-  <button type="button" data-open-ki="states"><span>🗺️</span><b>6. राज्य और केंद्र शासित प्रदेश</b><small>28 राज्य • 8 केंद्र शासित प्रदेश</small></button>
-  <button type="button" data-open-ki="glance"><span>🇮🇳</span><b>7. सामान्य भारत</b><small>राष्ट्रीय प्रतीक • प्रथम • प्रमुख तथ्य</small></button>
+  <button type="button" data-open-ki="history"><span>🏛️</span><b>1. भारतीय इतिहास</b></button>
+  <button type="button" data-open-ki="geo"><span>🌏</span><b>2. भारतीय भूगोल</b></button>
+  <button type="button" data-open-ki="economy"><span>📈</span><b>3. भारतीय अर्थव्यवस्था</b></button>
+  <button type="button" data-open-ki="polity"><span>⚖️</span><b>4. भारतीय राजव्यवस्था</b></button>
+  <button type="button" data-open-ki="culture"><span>🎭</span><b>5. कला और संस्कृति</b></button>
+  <button type="button" data-open-ki="states"><span>🗺️</span><b>6. राज्य और केंद्र शासित प्रदेश</b></button>
+  <button type="button" data-open-ki="glance"><span>🇮🇳</span><b>7. सामान्य भारत</b></button>
  </div>
 </div>
 <button type="button" class="ki-back" id="kiBackButton" hidden>← सभी 7 विषयों पर वापस जाएं</button>
@@ -1384,7 +1384,7 @@ restoreNamhohindRoute();
  var tabs=section.querySelectorAll('[data-ki]');
  var subjectHome=section.querySelector('#kiSubjectHome');
  var backButton=section.querySelector('#kiBackButton');
- function openSubject(key){subjectHome.hidden=true;backButton.hidden=false;section.querySelector('.ki-tabs').hidden=false;section.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==key;});tabs.forEach(function(t){t.classList.toggle('active',t.dataset.ki===key);});}
+ function openSubject(key){subjectHome.hidden=true;backButton.hidden=false;section.querySelector('.ki-tabs').hidden=true;section.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==key;});tabs.forEach(function(t){t.classList.toggle('active',t.dataset.ki===key);});}
  function showSubjectHome(){subjectHome.hidden=false;backButton.hidden=true;section.querySelector('.ki-tabs').hidden=true;section.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=true;});}
  section.querySelectorAll('[data-open-ki]').forEach(function(btn){btn.addEventListener('click',function(){openSubject(btn.dataset.openKi);window.scrollTo({top:0,behavior:'smooth'});});});
  backButton.addEventListener('click',function(){showSubjectHome();window.scrollTo({top:0,behavior:'smooth'});});
