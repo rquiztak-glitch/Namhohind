@@ -1395,4 +1395,100 @@ restoreNamhohindRoute();
 })();
 </script>
 
+
+<script id="namhohind-ancient-india">
+(function(){
+  'use strict';
+  var section=document.getElementById('know-india');
+  if(!section || document.getElementById('nhAncientChapters')) return;
+  var panel=section.querySelector('[data-panel="history"]');
+  if(!panel) return;
+  var card=[].slice.call(panel.querySelectorAll('article')).find(function(a){return /प्राचीन भारत/.test(a.textContent);});
+  if(!card) return;
+  var chapters=[
+    ['पाषाण काल और सिंधु घाटी सभ्यता','Stone Age & Indus Valley Civilization'],
+    ['वैदिक काल','Vedic Period'],['महाजनपद काल','Mahajanapadas'],
+    ['बौद्ध और जैन धर्म','Buddhism & Jainism'],['मौर्य साम्राज्य','Mauryan Empire'],
+    ['मौर्योत्तर काल','Post-Mauryan Period'],['गुप्त साम्राज्य','Gupta Empire'],
+    ['संगम युग और प्राचीन विज्ञान-साहित्य','Sangam Age & Ancient Science and Literature']
+  ];
+  var facts=[
+    ['हड़प्पा','Harappa','दयाराम साहनी, 1921','Daya Ram Sahni, 1921'],
+    ['मोहनजोदड़ो','Mohenjo-daro','राखालदास बनर्जी, 1922','R. D. Banerji, 1922'],
+    ['महान स्नानागार','Great Bath','मोहनजोदड़ो','Mohenjo-daro'],
+    ['गोदी / डॉकयार्ड','Dockyard','लोथल','Lothal'],
+    ['जुता हुआ खेत','Ploughed field','कालीबंगन','Kalibangan'],
+    ['परिपक्व हड़प्पा चरण','Mature Harappan phase','लगभग 2600–1900 ईसा पूर्व','c. 2600–1900 BCE'],
+    ['घोड़े के अवशेष का दावा','Claimed horse remains','सुरकोटड़ा; पहचान/व्याख्या पर बहस है','Surkotada; identification remains debated'],
+    ['कपास के शुरुआती प्रमाण','Early cotton evidence','मेहरगढ़ सहित उत्तर-पश्चिमी उपमहाद्वीप के नवपाषाण/हड़प्पा संदर्भ','Mehrgarh and north-western South Asian Neolithic/Harappan contexts']
+  ];
+  var quiz=[
+    {q:['महान स्नानागार कहाँ मिला है?','Where was the Great Bath found?'],o:[['हड़प्पा','Harappa'],['मोहनजोदड़ो','Mohenjo-daro'],['लोथल','Lothal'],['कालीबंगन','Kalibangan']],a:1,e:['महान स्नानागार मोहनजोदड़ो में मिला है।','The Great Bath was found at Mohenjo-daro.']},
+    {q:['लोथल किस विशेषता के लिए प्रसिद्ध है?','Lothal is especially known for its:'],o:[['विशाल स्तूप','Large stupa'],['गोदी / डॉकयार्ड','Dockyard'],['लौह स्तंभ','Iron pillar'],['गुफा मंदिर','Cave temple']],a:1,e:['लोथल को उसके गोदी/बंदरगाह-संबंधी ढाँचे के लिए जाना जाता है।','Lothal is known for its dockyard-like basin and maritime trade connections.']},
+    {q:['हड़प्पा स्थल की खुदाई 1921 में किसने की?','Who excavated Harappa in 1921?'],o:[['जॉन मार्शल','John Marshall'],['दयाराम साहनी','Daya Ram Sahni'],['आर. डी. बनर्जी','R. D. Banerji'],['अलेक्जेंडर कनिंघम','Alexander Cunningham']],a:1,e:['हड़प्पा की खुदाई दयाराम साहनी ने 1921 में शुरू की।','Daya Ram Sahni began excavations at Harappa in 1921.']},
+    {q:['कालीबंगन से किसका प्रमाण मिला है?','Which evidence is associated with Kalibangan?'],o:[['जुता हुआ खेत','Ploughed field'],['महान स्नानागार','Great Bath'],['गोदी','Dockyard'],['अशोक स्तंभ','Ashokan pillar']],a:0,e:['कालीबंगन से जुते हुए खेत के निशान मिले हैं।','Traces of a ploughed field were found at Kalibangan.']},
+    {q:['परिपक्व हड़प्पा सभ्यता का सामान्य काल कौन-सा है?','What is the commonly accepted Mature Harappan period?'],o:[['4000–3000 BCE','4000–3000 BCE'],['2600–1900 BCE','2600–1900 BCE'],['1500–600 BCE','1500–600 BCE'],['600–300 BCE','600–300 BCE']],a:1,e:['परिपक्व हड़प्पा चरण लगभग 2600–1900 ईसा पूर्व माना जाता है।','The Mature Harappan phase is generally dated to c. 2600–1900 BCE.']},
+    {q:['हड़प्पाई लिपि के बारे में सही कथन क्या है?','Which statement about the Harappan script is correct?'],o:[['पूरी तरह पढ़ ली गई है','It has been fully deciphered'],['केवल संस्कृत में है','It is only in Sanskrit'],['अब तक पढ़ी नहीं जा सकी है','It remains undeciphered'],['ब्राह्मी लिपि है','It is Brahmi']],a:2,e:['हड़प्पाई लिपि अब तक निर्णायक रूप से पढ़ी नहीं जा सकी है।','The Harappan script has not yet been conclusively deciphered.']},
+    {q:['मोहनजोदड़ो की खोज/पहचान 1922 में किससे जुड़ी है?','Who is associated with the discovery of Mohenjo-daro in 1922?'],o:[['राखालदास बनर्जी','R. D. Banerji'],['दयाराम साहनी','Daya Ram Sahni'],['बी. बी. लाल','B. B. Lal'],['मोर्टिमर व्हीलर','Mortimer Wheeler']],a:0,e:['मोहनजोदड़ो की खोज 1922 में राखालदास बनर्जी से जुड़ी है।','R. D. Banerji is associated with the discovery of Mohenjo-daro in 1922.']},
+    {q:['निम्न में से कौन हड़प्पाई नगरों की प्रमुख विशेषता थी?','Which was a major feature of Harappan cities?'],o:[['योजनाबद्ध सड़कें और जल-निकासी','Planned streets and drainage'],['केवल लकड़ी के मकान','Only wooden houses'],['लोहे के औजारों का व्यापक उपयोग','Widespread iron tools'],['विशाल पत्थर के पिरामिड','Large stone pyramids']],a:0,e:['हड़प्पाई नगर अपनी योजनाबद्ध बसावट और विकसित जल-निकासी के लिए प्रसिद्ध हैं।','Harappan cities are noted for planned layouts and sophisticated drainage.']}
+  ];
+  var starters=[
+    ['ऋग्वेद सबसे प्राचीन वेद है।','The Rigveda is the oldest Veda.','प्रारंभिक वैदिक समाज मुख्यतः पशुपालन और जन-आधारित था।','Early Vedic society was largely pastoral and organised around tribes.'],
+    ['बौद्ध ग्रंथों में सोलह महाजनपदों का उल्लेख मिलता है।','Buddhist texts refer to sixteen Mahajanapadas.','मगध, कोशल, वत्स और अवंति प्रमुख महाजनपद थे।','Magadha, Kosala, Vatsa and Avanti were major Mahajanapadas.'],
+    ['बौद्ध धर्म के प्रवर्तक गौतम बुद्ध और जैन धर्म के 24वें तीर्थंकर महावीर थे।','Gautama Buddha founded Buddhism; Mahavira was the 24th Jain Tirthankara.','दोनों परंपराओं ने अहिंसा और नैतिक आचरण पर बल दिया।','Both traditions emphasised non-violence and ethical conduct.'],
+    ['मौर्य साम्राज्य की स्थापना चंद्रगुप्त मौर्य ने की।','Chandragupta Maurya founded the Mauryan Empire.','अशोक के अभिलेख धम्म और प्रशासन के महत्वपूर्ण स्रोत हैं।','Ashoka’s inscriptions are key sources for dhamma and administration.'],
+    ['मौर्योत्तर काल में शुंग, सातवाहन, शक और कुषाण शक्तियाँ उभरीं।','The Shungas, Satavahanas, Shakas and Kushanas rose in the post-Mauryan age.','कनिष्क का शासन कुषाण इतिहास का प्रमुख विषय है।','Kanishka is a major figure in Kushana history.'],
+    ['गुप्त काल में साहित्य, गणित, खगोल और कला का उल्लेखनीय विकास हुआ।','Literature, mathematics, astronomy and art flourished under the Guptas.','समुद्रगुप्त की प्रयाग प्रशस्ति एक महत्वपूर्ण स्रोत है।','Samudragupta’s Prayaga Prashasti is an important source.'],
+    ['संगम साहित्य प्रारंभिक तमिल समाज और राजनीति का महत्वपूर्ण स्रोत है।','Sangam literature is a key source for early Tamil society and polity.','प्राचीन भारत में गणित, धातुकर्म, चिकित्सा और साहित्य की समृद्ध परंपराएँ थीं।','Ancient India had rich traditions in mathematics, metallurgy, medicine and literature.']
+  ];
+  var style=document.createElement('style');
+  style.textContent='#nhAncientChapters{margin-top:14px}#nhAncientChapters .nh-toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}#nhAncientChapters .nh-lang{display:flex;border:1px solid #d8e3f3;border-radius:999px;padding:3px;background:#fff}#nhAncientChapters .nh-lang button{border:0;background:transparent;padding:8px 13px;border-radius:999px;font-weight:800;color:#25466e}#nhAncientChapters .nh-lang button.active{background:#173f78;color:#fff}#nhAncientChapters .nh-chapter-list{display:grid;gap:10px}#nhAncientChapters .nh-chapter{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;width:100%;padding:16px;border:1px solid #dfe8f5;border-radius:14px;background:linear-gradient(145deg,#fff,#f4f7ff);color:#18375f;font-weight:800}#nhAncientChapters .nh-chapter small{display:block;color:#77859b;font-size:11px;margin-top:4px}#nhAncientChapters .nh-arrow{font-size:23px;color:#e87919}#nhAncientChapters .nh-content{background:#fff;border:1px solid #e1e9f3;border-radius:16px;padding:18px;margin-top:12px}#nhAncientChapters .nh-content h4{color:#173f78;margin:18px 0 8px}#nhAncientChapters .nh-content p,#nhAncientChapters .nh-content li{font-size:13px;line-height:1.65;color:#405570}#nhAncientChapters .nh-content table{width:100%;border-collapse:collapse;font-size:12px}#nhAncientChapters .nh-content td,#nhAncientChapters .nh-content th{padding:9px;border:1px solid #e3eaf4;text-align:left;vertical-align:top}#nhAncientChapters .nh-content th{background:#f1f5fc;color:#173f78}#nhAncientChapters .nh-question{padding:13px 0;border-top:1px solid #e6edf6}#nhAncientChapters .nh-option{display:block;width:100%;text-align:left;margin:7px 0;padding:10px 12px;border:1px solid #dce5f2;border-radius:10px;background:#f8faff;color:#233c5c;font-size:12px}#nhAncientChapters .nh-option.correct{background:#e9f8ef;border-color:#39a86a}#nhAncientChapters .nh-option.wrong{background:#fff0ef;border-color:#db665e}#nhAncientChapters .nh-explain{font-size:12px;color:#31734c;margin:7px 0}#nhAncientChapters .nh-back{border:1px solid #d7e3f4;background:#fff;color:#17477e;padding:9px 13px;border-radius:10px;font-weight:800}#nhAncientChapters .nh-muted{font-size:11px;color:#718198}@media(max-width:600px){#nhAncientChapters .nh-content{padding:12px}#nhAncientChapters .nh-content table{font-size:11px}}';
+  document.head.appendChild(style);
+  var app=document.createElement('div');app.id='nhAncientChapters';app.hidden=true;panel.appendChild(app);
+  var lang=localStorage.getItem('nh_ancient_language')==='en'?'en':'hi',activeChapter=-1,score=0,answered={};
+  function L(hi,en){return lang==='hi'?hi:en;}
+  function toggle(){return '<div class="nh-lang" role="group" aria-label="Language"><button type="button" data-lang="hi" class="'+(lang==='hi'?'active':'')+'">अ हिंदी</button><button type="button" data-lang="en" class="'+(lang==='en'?'active':'')+'">A English</button></div>';}
+  function toolbar(){return '<div class="nh-toolbar"><span class="nh-muted">'+L('अध्याय पढ़ें और अभ्यास करें','Study the chapter and practise')+'</span>'+toggle()+'</div>';}
+  function showList(){
+    activeChapter=-1;card.hidden=true;app.hidden=false;
+    app.innerHTML=toolbar()+'<div class="nh-chapter-list">'+chapters.map(function(c,i){return '<button type="button" class="nh-chapter" data-chapter="'+i+'"><span>'+(i+1)+'. '+c[lang==='hi'?0:1]+'<small>'+L('अध्याय','Chapter')+' '+(i+1)+'</small></span><span class="nh-arrow">→</span></button>';}).join('')+'</div>';
+    bind();
+  }
+  function showChapter(i){
+    activeChapter=i;card.hidden=true;app.hidden=false;
+    var title=chapters[i][lang==='hi'?0:1],intro=i===0?(lang==='hi'?'पाषाण काल मानव इतिहास का प्रारंभिक चरण है। इसके बाद उत्तर-पश्चिमी दक्षिण एशिया में हड़प्पा/सिंधु सभ्यता का विकास हुआ। परिपक्व हड़प्पा नगर लगभग 2600–1900 ईसा पूर्व के बीच फले-फूले।':'The Stone Age is the earliest broad phase of human history. Later, the Harappan or Indus Civilization developed in north-western South Asia, with its Mature phase flourishing around 2600–1900 BCE.'):(starters[i-1][lang==='hi'?0:1]+' '+starters[i-1][lang==='hi'?2:3]);
+    var key=i===0?(lang==='hi'?['पाषाण काल','पुरापाषाण काल में मानव शिकार और संग्रह पर निर्भर था। मध्यपाषाण काल में सूक्ष्म पाषाण औजार (microliths) प्रचलित हुए। नवपाषाण काल में खेती, पशुपालन और स्थायी बस्तियों का विकास हुआ।','हड़प्पाई नगरों में योजनाबद्ध सड़कें, पकी ईंटें, जल-निकासी, कुएँ और सार्वजनिक इमारतें थीं।','अर्थव्यवस्था में गेहूँ-जौ की खेती, पशुपालन, मनके बनाना, धातुकर्म और दूरस्थ व्यापार शामिल थे।','मुहरों और मानकीकृत बाटों का उपयोग होता था। लिपि अभी तक पढ़ी नहीं जा सकी है।']:['Stone Age','Palaeolithic communities relied on hunting and gathering. Mesolithic communities used microliths. In the Neolithic period, farming, animal domestication and settled villages expanded.','Harappan towns featured planned streets, baked bricks, drainage, wells and public buildings.','The economy included wheat and barley cultivation, animal husbandry, bead-making, metallurgy and long-distance trade.','Seals and standardised weights were used. The script remains undeciphered.']):null;
+    var html=toolbar()+'<button class="nh-back" type="button" data-list>← '+L('सभी अध्याय','All chapters')+'</button><div class="nh-content"><h3>'+(i+1)+'. '+title+'</h3><h4>'+L('1. संक्षिप्त परिचय','1. Overview')+'</h4><p>'+intro+'</p>';
+    if(i===0){
+      html+='<h4>'+key[0]+'</h4><ul><li>'+key[1]+'</li><li>'+ (lang==='hi'?'पुरापाषाण, मध्यपाषाण और नवपाषाण क्रमशः तकनीक और जीवन-शैली में बदलाव दर्शाते हैं।':'Palaeolithic, Mesolithic and Neolithic mark changes in technology and ways of life.')+'</li></ul><h4>'+L('2. मुख्य बिंदु','2. Key Points')+'</h4><ul><li>'+key[2]+'</li><li>'+key[3]+'</li><li>'+key[4]+'</li><li>'+L('प्रमुख स्थल: हड़प्पा, मोहनजोदड़ो, धोलावीरा, राखीगढ़ी, लोथल और कालीबंगन।','Major sites include Harappa, Mohenjo-daro, Dholavira, Rakhigarhi, Lothal and Kalibangan.')+'</li><li>'+L('हड़प्पाई सभ्यता कांस्य युगीन थी; लोहे का व्यापक उपयोग इसका लक्षण नहीं था।','The Harappan Civilization was Bronze Age; widespread iron use was not a feature.')+'</li></ul><h4>'+L('3. महत्वपूर्ण तथ्य','3. Important Facts')+'</h4><div style="overflow-x:auto"><table><thead><tr><th>'+L('विषय','Topic')+'</th><th>'+L('तथ्य','Fact')+'</th></tr></thead><tbody>'+facts.map(function(f){return '<tr><td>'+f[lang==='hi'?0:1]+'</td><td>'+f[lang==='hi'?2:3]+'</td></tr>';}).join('')+'</tbody></table></div>';
+    }else{
+      html+='<h4>'+L('2. मुख्य बिंदु','2. Key Points')+'</h4><ul><li>'+starters[i-1][lang==='hi'?0:1]+'</li><li>'+starters[i-1][lang==='hi'?2:3]+'</li><li>'+L('इस विषय को कालक्रम, प्रमुख व्यक्तियों, स्थलों और स्रोतों के आधार पर पढ़ें।','Study this topic through chronology, key figures, places and historical sources.')+'</li></ul><h4>'+L('3. महत्वपूर्ण तथ्य','3. Important Facts')+'</h4><p>'+L('यह अध्याय प्रारंभिक अध्ययन सामग्री के रूप में उपलब्ध है; विस्तृत तथ्य और स्रोत आगे जोड़े जाएंगे।','This chapter is available as starter learning material; detailed facts and sources will be expanded.')+'</p>';
+    }
+    html+='<h4>'+L('4. त्वरित अभ्यास — 8 MCQ','4. Quick Quiz — 8 MCQs')+'</h4><p class="nh-muted">'+L('अपना उत्तर चुनें। प्रत्येक प्रश्न का स्पष्टीकरण तुरंत दिखेगा।','Choose an answer. An explanation appears immediately for each question.')+'</p>';
+    if(i===0){html+=quiz.map(function(q,n){return '<div class="nh-question" data-q="'+n+'"><b>'+ (n+1)+'. '+q.q[lang==='hi'?0:1]+'</b>'+q.o.map(function(o,j){return '<button type="button" class="nh-option" data-answer="'+j+'" data-question="'+n+'">'+String.fromCharCode(65+j)+'. '+o[lang==='hi'?0:1]+'</button>';}).join('')+'<div class="nh-explain" hidden></div></div>';}).join('');}
+    else {html+='<div class="nh-question"><b>'+L('प्रश्न: इस अध्याय के प्रमुख अध्ययन स्रोतों में कौन-सा शामिल है?','Question: Which is an important source for studying this chapter?')+'</b><button type="button" class="nh-option" data-starter="1">'+L('अभिलेख, साहित्य और पुरातात्विक साक्ष्य','Inscriptions, literature and archaeological evidence')+'</button><button type="button" class="nh-option" data-starter="0">'+L('केवल आधुनिक समाचार','Only modern news reports')+'</button><div class="nh-explain" hidden></div></div>';}
+    html+='<p class="nh-muted" id="nhScore">'+L('सही उत्तर','Correct answers')+': '+score+'</p></div>';
+    app.innerHTML=html;bind();
+  }
+  function bind(){
+    app.querySelectorAll('[data-lang]').forEach(function(b){b.onclick=function(){lang=b.dataset.lang;localStorage.setItem('nh_ancient_language',lang);if(activeChapter<0)showList();else showChapter(activeChapter);};});
+    app.querySelectorAll('[data-chapter]').forEach(function(b){b.onclick=function(){score=0;answered={};showChapter(Number(b.dataset.chapter));};});
+    var back=app.querySelector('[data-list]');if(back)back.onclick=showList;
+    app.querySelectorAll('[data-question]').forEach(function(b){b.onclick=function(){var n=b.dataset.question;if(answered[n])return;answered[n]=true;var q=quiz[n],ok=Number(b.dataset.answer)===q.a;if(ok)score++;var wrap=app.querySelector('[data-q="'+n+'"]');wrap.querySelectorAll('button').forEach(function(x){x.disabled=true;if(Number(x.dataset.answer)===q.a)x.classList.add('correct');});if(!ok)b.classList.add('wrong');var e=wrap.querySelector('.nh-explain');e.hidden=false;e.textContent=(ok?'✓ ':'✕ ')+q.e[lang==='hi'?0:1];var s=app.querySelector('#nhScore');if(s)s.textContent=L('सही उत्तर','Correct answers')+': '+score+'/'+quiz.length;};});
+    app.querySelectorAll('[data-starter]').forEach(function(b){b.onclick=function(){var e=app.querySelector('.nh-explain');e.hidden=false;var ok=b.dataset.starter==='1';e.textContent=ok?L('सही! अभिलेख, साहित्य और पुरातात्विक साक्ष्य महत्वपूर्ण स्रोत हैं।','Correct! Inscriptions, literature and archaeological evidence are important sources.') :L('फिर कोशिश करें।','Try again.');b.classList.add(ok?'correct':'wrong');};});
+  }
+  card.style.cursor='pointer';card.setAttribute('role','button');card.setAttribute('tabindex','0');
+  function openAncient(){panel.querySelectorAll('article').forEach(function(a){a.hidden=a!==card;});app.hidden=false;showList();app.scrollIntoView({behavior:'smooth',block:'start'});}
+  card.addEventListener('click',openAncient);card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openAncient();}});
+  var backExisting=section.querySelector('#kiBackButton');
+  if(backExisting){var original=backExisting.onclick;backExisting.addEventListener('click',function(){app.hidden=true;card.hidden=false;panel.querySelectorAll('article').forEach(function(a){a.hidden=false;});});}
+  var subjectBack=document.createElement('button');subjectBack.type='button';subjectBack.className='nh-back';subjectBack.textContent='← '+ 'Indian History';subjectBack.hidden=true;app.insertAdjacentElement('afterend',subjectBack);
+  subjectBack.onclick=function(){app.hidden=true;subjectBack.hidden=true;card.hidden=false;panel.querySelectorAll('article').forEach(function(a){a.hidden=false;});};
+  var oldOpen=section.querySelector('[data-open-ki="history"]');
+  if(oldOpen){oldOpen.addEventListener('click',function(){setTimeout(function(){if(!panel.hidden){subjectBack.hidden=false;card.hidden=false;app.hidden=true;}},0);});}
+  var originalShow=window.showKnowIndiaPage;
+  if(originalShow)window.showKnowIndiaPage=function(skip){originalShow(skip);app.hidden=true;subjectBack.hidden=true;card.hidden=false;panel.querySelectorAll('article').forEach(function(a){a.hidden=false;});};
+})();
+</script>
+
 </body></html>
