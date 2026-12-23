@@ -1260,4 +1260,103 @@ restoreNamhohindRoute();
  var observer=new MutationObserver(lockStateCards);observer.observe(document.documentElement,{childList:true,subtree:true});
 })();
 </script>
+
+<script id="nh-know-india-section">
+(function(){
+ if(!/NamhohindAndroid/i.test(navigator.userAgent)) return;
+ var nav=document.querySelector('.mobile-bottom-nav');
+ if(nav){
+  var old=nav.querySelector('a[href="#study"]');
+  if(old){old.href='#know-india';old.innerHTML='<span>🇮🇳</span><small>Know India</small>';old.setAttribute('aria-label','Know India');}
+ }
+ var main=document.querySelector('main');
+ if(!main || document.getElementById('know-india')) return;
+ var states=[
+ ['Andhra Pradesh','Amaravati','Telugu','Pulihora','Tirupati, Araku Valley'],
+ ['Arunachal Pradesh','Itanagar','English, Nyishi, Adi and others','Thukpa','Tawang, Ziro Valley'],
+ ['Assam','Dispur','Assamese, Bodo, Bengali','Khar','Kaziranga, Majuli'],
+ ['Bihar','Patna','Hindi, Urdu, Maithili, Bhojpuri','Litti Chokha','Bodh Gaya, Nalanda'],
+ ['Chhattisgarh','Raipur','Hindi, Chhattisgarhi','Chila','Chitrakote Falls, Sirpur'],
+ ['Goa','Panaji','Konkani, Marathi','Goan fish curry','Basilica of Bom Jesus, beaches'],
+ ['Gujarat','Gandhinagar','Gujarati, Hindi','Dhokla, Thepla','Statue of Unity, Rann of Kutch'],
+ ['Haryana','Chandigarh','Hindi, Haryanvi, Punjabi','Bajra khichdi','Kurukshetra, Sultanpur National Park'],
+ ['Himachal Pradesh','Shimla (summer), Dharamshala (winter)','Hindi, Pahari languages','Dham','Shimla, Spiti Valley'],
+ ['Jharkhand','Ranchi','Hindi, Santali, Nagpuri','Dhuska','Betla National Park, Hundru Falls'],
+ ['Karnataka','Bengaluru','Kannada','Bisi Bele Bath','Hampi, Mysuru Palace'],
+ ['Kerala','Thiruvananthapuram','Malayalam','Appam with stew','Alappuzha, Munnar'],
+ ['Madhya Pradesh','Bhopal','Hindi','Poha-Jalebi','Khajuraho, Sanchi'],
+ ['Maharashtra','Mumbai','Marathi, Hindi','Vada Pav, Puran Poli','Ajanta Caves, Gateway of India'],
+ ['Manipur','Imphal','Meitei (Manipuri), English','Eromba','Loktak Lake, Kangla Fort'],
+ ['Meghalaya','Shillong','Khasi, Garo, English','Jadoh','Living root bridges, Cherrapunji'],
+ ['Mizoram','Aizawl','Mizo, English','Bai','Reiek, Phawngpui'],
+ ['Nagaland','Kohima','English, Nagamese and Naga languages','Smoked pork with bamboo shoot','Kohima War Cemetery, Dzukou Valley'],
+ ['Odisha','Bhubaneswar','Odia','Pakhala Bhata','Konark Sun Temple, Puri'],
+ ['Punjab','Chandigarh','Punjabi','Sarson da Saag, Makki di Roti','Golden Temple, Anandpur Sahib'],
+ ['Rajasthan','Jaipur','Hindi, Rajasthani languages','Dal Baati Churma','Jaipur, Jaisalmer Fort'],
+ ['Sikkim','Gangtok','Nepali, Sikkimese, Lepcha, English','Momos, Thukpa','Tsomgo Lake, Kanchenjunga National Park'],
+ ['Tamil Nadu','Chennai','Tamil','Pongal, Idli','Mahabalipuram, Madurai Meenakshi Temple'],
+ ['Telangana','Hyderabad','Telugu, Urdu','Hyderabadi Biryani','Charminar, Ramappa Temple'],
+ ['Tripura','Agartala','Bengali, Kokborok','Mui Borok','Ujjayanta Palace, Neermahal'],
+ ['Uttar Pradesh','Lucknow','Hindi, Urdu','Kachori, kebabs','Taj Mahal, Varanasi'],
+ ['Uttarakhand','Dehradun (winter), Gairsain (summer)','Hindi, Garhwali, Kumaoni','Kafuli','Kedarnath, Valley of Flowers'],
+ ['West Bengal','Kolkata','Bengali','Macher Jhol, Rasgulla','Victoria Memorial, Sundarbans']
+ ];
+ var uts=[
+ ['Andaman and Nicobar Islands','Sri Vijaya Puram (Port Blair)','Hindi, Bengali, Tamil, Nicobarese and others','Seafood','Cellular Jail, Havelock/Swaraj Dweep'],
+ ['Chandigarh','Chandigarh','Hindi, Punjabi, English','Chole Bhature','Rock Garden, Sukhna Lake'],
+ ['Dadra and Nagar Haveli and Daman and Diu','Daman','Gujarati, Hindi, Marathi and tribal languages','Ubadiyu','Diu Fort, Silvassa'],
+ ['Delhi (NCT)','New Delhi','Hindi, English, Punjabi, Urdu','Chaat, Chole Bhature','Red Fort, Qutub Minar'],
+ ['Jammu and Kashmir','Srinagar (summer), Jammu (winter)','Kashmiri, Dogri, Urdu, Hindi, English','Wazwan','Dal Lake, Gulmarg'],
+ ['Ladakh','Leh','Ladakhi, Purgi, Balti, Hindi, English','Thukpa, Skyu','Pangong Lake, monasteries'],
+ ['Lakshadweep','Kavaratti','Malayalam, Jeseri, Mahl','Tuna dishes','Agatti, Bangaram'],
+ ['Puducherry','Puducherry','Tamil, Telugu, Malayalam, English, French','French-Tamil cuisine','Promenade, Auroville']
+ ];
+ var esc=function(x){return String(x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
+ var cards=function(arr){return arr.map(function(a){return '<article class="ki-state"><h4>'+esc(a[0])+'</h4><p><b>राजधानी:</b> '+esc(a[1])+'</p><p><b>भाषाएं:</b> '+esc(a[2])+'</p><p><b>प्रसिद्ध भोजन:</b> '+esc(a[3])+'</p><p><b>घूमने की जगहें:</b> '+esc(a[4])+'</p></article>';}).join('');};
+ var section=document.createElement('section');
+ section.id='know-india';section.className='container';
+ section.innerHTML=`
+ <div class="ki-head"><div class="ki-flag">🇮🇳</div><div><p class="ki-kicker">EXPLORE • DISCOVER • LEARN</p><h2>Know India | भारत को जानें</h2><p>भारत के इतिहास, भूगोल, संस्कृति, राज्यों और उपलब्धियों की ज्ञान-यात्रा।</p></div></div>
+ <div class="ki-tabs" role="tablist"><button data-ki="glance" class="active">एक नज़र में</button><button data-ki="history">इतिहास</button><button data-ki="geo">भूगोल</button><button data-ki="states">राज्य और UTs</button><button data-ki="culture">कला-संस्कृति</button><button data-ki="people">महान व्यक्तित्व</button><button data-ki="space">विज्ञान और अंतरिक्ष</button></div>
+ <div class="ki-panel" data-panel="glance"><h3>एक नज़र में भारत</h3><div class="ki-grid">
+ <article><strong>राष्ट्रीय ध्वज</strong><p>तिरंगा — केसरिया, सफेद और हरा; बीच में अशोक चक्र।</p></article><article><strong>राष्ट्रीय चिह्न</strong><p>सारनाथ का अशोक सिंह स्तंभ; आदर्श वाक्य — सत्यमेव जयते।</p></article><article><strong>राष्ट्रीय पशु</strong><p>बाघ (रॉयल बंगाल टाइगर)</p></article><article><strong>राष्ट्रीय पक्षी</strong><p>भारतीय मोर</p></article><article><strong>क्षेत्रफल</strong><p>लगभग 32.87 लाख वर्ग किलोमीटर; विश्व में सातवां स्थान।</p></article><article><strong>जनसंख्या</strong><p>जनगणना 2011: लगभग 121.1 करोड़। वर्तमान अनुमान अलग हो सकते हैं।</p></article><article><strong>सबसे ऊंची चोटी</strong><p>कंचनजंघा (भारत की सीमा के भीतर सर्वोच्च चोटी के रूप में सामान्यतः मान्य)।</p></article><article><strong>सबसे लंबी नदी</strong><p>गंगा — भारत के भीतर बहने वाली सबसे लंबी नदी।</p></article></div><h3>भारत में प्रसिद्ध ‘सबसे बड़े’</h3><p>क्षेत्रफल में सबसे बड़ा राज्य — राजस्थान। जनसंख्या में सबसे बड़ा राज्य — उत्तर प्रदेश (जनगणना 2011)। भारत का सबसे बड़ा राज्य/झील/बांध जैसे तथ्यों में मापदंड के अनुसार उत्तर बदल सकता है; इसलिए हर तथ्य के साथ उसका आधार पढ़ें।</p></div>
+ <div class="ki-panel" data-panel="history" hidden><h3>भारतीय इतिहास — समयरेखा</h3><div class="ki-timeline"><article><b>लगभग 2600–1900 ईसा पूर्व</b><p>सिंधु-सरस्वती/हड़प्पा सभ्यता — नगर योजना, जल निकासी और व्यापार।</p></article><article><b>लगभग 1500–600 ईसा पूर्व</b><p>वैदिक काल — वैदिक साहित्य और सामाजिक-राजनीतिक बदलाव।</p></article><article><b>6वीं शताब्दी ईसा पूर्व</b><p>महाजनपदों का उदय; बौद्ध और जैन परंपराओं का विकास।</p></article><article><b>लगभग 322 ईसा पूर्व</b><p>चंद्रगुप्त मौर्य ने मौर्य साम्राज्य की स्थापना की।</p></article><article><b>3री शताब्दी ईसा पूर्व</b><p>सम्राट अशोक; कलिंग युद्ध के बाद धम्म और शिलालेख।</p></article><article><b>4–6वीं शताब्दी ईस्वी</b><p>गुप्त काल — साहित्य, गणित, खगोल और कला की उल्लेखनीय प्रगति।</p></article><article><b>1206 ईस्वी</b><p>दिल्ली सल्तनत की स्थापना।</p></article><article><b>1526 ईस्वी</b><p>पानीपत के प्रथम युद्ध के बाद मुगल सत्ता की शुरुआत।</p></article><article><b>1757 ईस्वी</b><p>प्लासी का युद्ध — बंगाल में ईस्ट इंडिया कंपनी का प्रभाव बढ़ा।</p></article><article><b>1857 ईस्वी</b><p>1857 का विद्रोह — औपनिवेशिक शासन के विरुद्ध व्यापक संघर्ष।</p></article><article><b>1885 ईस्वी</b><p>भारतीय राष्ट्रीय कांग्रेस की स्थापना।</p></article><article><b>1919–1942</b><p>जलियांवाला बाग, असहयोग, सविनय अवज्ञा और भारत छोड़ो आंदोलन।</p></article><article><b>15 अगस्त 1947</b><p>भारत स्वतंत्र हुआ।</p></article><article><b>26 जनवरी 1950</b><p>संविधान लागू हुआ; भारत गणराज्य बना।</p></article></div></div>
+ <div class="ki-panel" data-panel="geo" hidden><h3>भारत का भूगोल</h3><div class="ki-grid"><article><strong>प्रमुख नदियां</strong><p>गंगा, यमुना, ब्रह्मपुत्र, सिंधु, गोदावरी, कृष्णा, नर्मदा, तापी और कावेरी।</p></article><article><strong>पर्वत और पर्वतमालाएं</strong><p>हिमालय, अरावली, विंध्य, सतपुड़ा, पश्चिमी घाट और पूर्वी घाट।</p></article><article><strong>प्रमुख झीलें</strong><p>वुलर, डल, चिलिका, लोकटक, सांभर और वेम्बनाड।</p></article><article><strong>प्रमुख बांध</strong><p>भाखड़ा-नांगल, टिहरी, हीराकुंड, सरदार सरोवर, नागार्जुन सागर।</p></article><article><strong>राष्ट्रीय उद्यान</strong><p>जिम कॉर्बेट, काजीरंगा, गिर, कान्हा, रणथंभौर, सुंदरबन और पेरियार।</p></article><article><strong>भौतिक विभाग</strong><p>हिमालयी पर्वत, उत्तरी मैदान, प्रायद्वीपीय पठार, थार मरुस्थल, तटीय मैदान और द्वीप समूह।</p></article></div><p class="ki-note">नक्शा और फोटो आधारित भूगोल गैलरी अगले कंटेंट अपडेट में जोड़ी जाएगी।</p></div>
+ <div class="ki-panel" data-panel="states" hidden><h3>राज्यों की सैर — 28 राज्य</h3><div class="ki-state-grid">${cards(states)}</div><h3>8 केंद्र शासित प्रदेश</h3><div class="ki-state-grid">${cards(uts)}</div><p class="ki-note">राजधानी के मौसमी/प्रशासनिक विवरण जहां लागू हों, वहां अलग से दर्शाए गए हैं। भाषाओं की सूची प्रमुख भाषाओं का संक्षिप्त परिचय है, पूरी सूची नहीं।</p></div>
+ <div class="ki-panel" data-panel="culture" hidden><h3>कला, संस्कृति और त्योहार</h3><div class="ki-grid"><article><strong>लोक नृत्य</strong><p>भांगड़ा-गिद्धा (पंजाब), गरबा (गुजरात), घूमर (राजस्थान), बिहू (असम), छऊ (पूर्वी भारत), लावणी (महाराष्ट्र), कथकली (केरल), यक्षगान (कर्नाटक)।</p></article><article><strong>प्रमुख त्योहार</strong><p>दीपावली, होली, ईद, क्रिसमस, पोंगल, ओणम, बिहू, बैसाखी, दुर्गा पूजा, गणेश चतुर्थी और हॉर्नबिल महोत्सव।</p></article><article><strong>पारंपरिक पहनावे</strong><p>साड़ी, धोती-कुर्ता, फुलकारी, फेरेन, मुंडू, मेखला-चादर, घाघरा-ओढ़नी और विभिन्न जनजातीय परिधान।</p></article><article><strong>विरासत स्थल</strong><p>ताजमहल, कुतुब मीनार, अजंता-एलोरा, कोणार्क सूर्य मंदिर, हम्पी, सांची स्तूप और महाबलीपुरम।</p></article></div></div>
+ <div class="ki-panel" data-panel="people" hidden><h3>भारत के महान व्यक्तित्व</h3><div class="ki-grid"><article><strong>स्वतंत्रता सेनानी</strong><p>महात्मा गांधी — अहिंसक जन-आंदोलन; सुभाष चंद्र बोस — आजाद हिंद फौज; सरदार वल्लभभाई पटेल — राष्ट्रीय एकीकरण; भगत सिंह — क्रांतिकारी स्वतंत्रता सेनानी; रानी लक्ष्मीबाई — 1857 के विद्रोह की वीरांगना।</p></article><article><strong>वैज्ञानिक</strong><p>सी. वी. रमन — रमन प्रभाव; ए. पी. जे. अब्दुल कलाम — मिसाइल और अंतरिक्ष कार्यक्रम; होमी जहांगीर भाभा — परमाणु कार्यक्रम; एम. एस. स्वामीनाथन — हरित क्रांति में योगदान।</p></article><article><strong>खिलाड़ी</strong><p>मेजर ध्यानचंद — हॉकी; पी. वी. सिंधु — बैडमिंटन; नीरज चोपड़ा — भाला फेंक; सचिन तेंदुलकर — क्रिकेट; मैरी कॉम — मुक्केबाजी।</p></article><article><strong>भारत रत्न</strong><p>डॉ. सर्वपल्ली राधाकृष्णन, सी. राजगोपालाचारी, मदर टेरेसा, डॉ. ए. पी. जे. अब्दुल कलाम, लता मंगेशकर और अनेक अन्य विभूतियां।</p></article></div></div>
+ <div class="ki-panel" data-panel="space" hidden><h3>विज्ञान और अंतरिक्ष</h3><div class="ki-timeline"><article><b>1969</b><p>भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) की स्थापना।</p></article><article><b>1975</b><p>आर्यभट्ट — भारत का पहला उपग्रह।</p></article><article><b>1980</b><p>रोहिणी उपग्रह को स्वदेशी प्रक्षेपण यान से कक्षा में स्थापित किया गया।</p></article><article><b>2008</b><p>चंद्रयान-1 — चंद्रमा पर जल-अणुओं के प्रमाण खोजने में अहम योगदान।</p></article><article><b>2013</b><p>मंगलयान (Mars Orbiter Mission) का प्रक्षेपण।</p></article><article><b>2019</b><p>चंद्रयान-2 मिशन; ऑर्बिटर ने चंद्र विज्ञान जारी रखा।</p></article><article><b>2023</b><p>चंद्रयान-3 की सफल सॉफ्ट लैंडिंग; आदित्य-L1 का प्रक्षेपण।</p></article><article><b>2024</b><p>आदित्य-L1 सूर्य अध्ययन मिशन हेलो कक्षा में पहुंचा।</p></article></div></div>
+ <p class="ki-disclaimer">शैक्षिक जानकारी: तथ्य समय के साथ अपडेट हो सकते हैं। परीक्षा या आधिकारिक उपयोग से पहले नवीनतम सरकारी स्रोतों से पुष्टि करें।</p>`;
+ main.insertAdjacentElement('beforeend',section);
+ var css=document.createElement('style');
+ css.textContent=`
+ #know-india{padding-top:25px;padding-bottom:35px;scroll-margin-top:18px;color:#183153}
+ .ki-head{display:flex;align-items:center;gap:16px;padding:20px;border-radius:18px;background:linear-gradient(120deg,#fff3df,#e9f3ff);margin-bottom:16px}
+ .ki-flag{font-size:42px}.ki-kicker{font-size:10px;letter-spacing:2px;font-weight:900;color:#d36b12;margin:0 0 4px}
+ .ki-head h2{margin:0 0 5px;font-size:25px}.ki-head p:last-child{margin:0;color:#536780;font-size:13px}
+ .ki-tabs{display:flex;gap:8px;overflow-x:auto;padding:5px 1px 12px;scrollbar-width:thin}
+ .ki-tabs button{flex:0 0 auto;border:1px solid #d9e3f0;background:#fff;color:#294363;border-radius:999px;padding:9px 13px;font-weight:800;font-size:12px}
+ .ki-tabs button.active{background:#123d78;color:#fff;border-color:#123d78}
+ .ki-panel{background:#fff;border:1px solid #e1e9f3;border-radius:16px;padding:18px;box-shadow:0 8px 25px #1831530b}
+ .ki-panel h3{font-size:19px;margin:0 0 14px;color:#143b70}.ki-panel h3:not(:first-child){margin-top:20px}
+ .ki-grid,.ki-state-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .ki-grid article,.ki-state{background:#f5f8fc;border:1px solid #e4ebf4;border-radius:12px;padding:13px;min-width:0}
+ .ki-grid strong,.ki-state h4{display:block;color:#17477e;margin:0 0 6px;font-size:14px}
+ .ki-grid p,.ki-state p{font-size:12px;line-height:1.55;color:#465b75;margin:4px 0}
+ .ki-state-grid{margin-bottom:18px}.ki-state h4{font-size:15px}
+ .ki-timeline{border-left:3px solid #f3a43b;margin-left:7px;padding-left:17px}
+ .ki-timeline article{position:relative;padding:0 0 15px}.ki-timeline article:before{content:'';position:absolute;width:10px;height:10px;border-radius:50%;background:#e88b23;left:-23px;top:4px}
+ .ki-timeline b{color:#17477e;font-size:14px}.ki-timeline p{font-size:13px;line-height:1.55;color:#465b75;margin:4px 0}
+ .ki-note,.ki-disclaimer{font-size:11px;line-height:1.5;color:#718198;margin:14px 0 0}.ki-disclaimer{text-align:center;padding:12px}
+ @media(max-width:700px){#know-india{padding-top:16px}.ki-head{padding:15px;gap:11px}.ki-flag{font-size:34px}.ki-head h2{font-size:21px}.ki-grid,.ki-state-grid{grid-template-columns:1fr}.ki-panel{padding:13px}}
+ `;
+ document.head.appendChild(css);
+ var tabs=section.querySelectorAll('[data-ki]');
+ tabs.forEach(function(btn){btn.addEventListener('click',function(){tabs.forEach(function(t){t.classList.toggle('active',t===btn);});section.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==btn.dataset.ki;});});});
+ var download=section.querySelector('[data-panel="glance"]');
+ if(nav){nav.querySelectorAll('a').forEach(function(a){a.classList.toggle('active',a===nav.querySelector('a[href="#know-india"]'));});}
+ document.addEventListener('click',function(e){var a=e.target.closest('.mobile-bottom-nav a[href="#know-india"]');if(a){setTimeout(function(){section.scrollIntoView({behavior:'smooth',block:'start'});},0);}});
+})();
+</script>
+
 </body></html>
