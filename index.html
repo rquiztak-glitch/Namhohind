@@ -1410,7 +1410,8 @@ restoreNamhohindRoute();
     ['वैदिक काल','Vedic Period'],['महाजनपद काल','Mahajanapadas'],
     ['बौद्ध और जैन धर्म','Buddhism & Jainism'],['मौर्य साम्राज्य','Mauryan Empire'],
     ['मौर्योत्तर काल','Post-Mauryan Period'],['गुप्त साम्राज्य','Gupta Empire'],
-    ['संगम युग और प्राचीन विज्ञान-साहित्य','Sangam Age & Ancient Science and Literature']
+    ['संगम युग और प्राचीन विज्ञान-साहित्य','Sangam Age & Ancient Science and Literature'],
+    ['100 महत्वपूर्ण वन-लाइनर प्रश्न और उत्तर','100 Important One-Liner Questions & Answers']
   ];
   var facts=[
     ['हड़प्पा','Harappa','दयाराम साहनी, 1921','Daya Ram Sahni, 1921'],
@@ -1456,7 +1457,7 @@ restoreNamhohindRoute();
   }
   function showChapter(i){
     activeChapter=i;card.hidden=true;app.hidden=false;
-    var title=chapters[i][lang==='hi'?0:1],intro=i===0?(lang==='hi'?'पाषाण काल मानव इतिहास का प्रारंभिक चरण है। इसके बाद उत्तर-पश्चिमी दक्षिण एशिया में हड़प्पा/सिंधु सभ्यता का विकास हुआ। परिपक्व हड़प्पा नगर लगभग 2600–1900 ईसा पूर्व के बीच फले-फूले।':'The Stone Age is the earliest broad phase of human history. Later, the Harappan or Indus Civilization developed in north-western South Asia, with its Mature phase flourishing around 2600–1900 BCE.'):(starters[i-1][lang==='hi'?0:1]+' '+starters[i-1][lang==='hi'?2:3]);
+    var title=chapters[i][lang==='hi'?0:1],intro=i===8?L('प्राचीन भारतीय इतिहास के 100 महत्वपूर्ण वन-लाइनर प्रश्न और उत्तर। यह अभ्यास सामग्री अलग अध्याय में रखी गई है।','100 important one-line questions and answers on ancient Indian history, kept as a separate study section.'):i===0?(lang==='hi'?'पाषाण काल मानव इतिहास का प्रारंभिक चरण है। इसके बाद उत्तर-पश्चिमी दक्षिण एशिया में हड़प्पा/सिंधु सभ्यता का विकास हुआ। परिपक्व हड़प्पा नगर लगभग 2600–1900 ईसा पूर्व के बीच फले-फूले।':'The Stone Age is the earliest broad phase of human history. Later, the Harappan or Indus Civilization developed in north-western South Asia, with its Mature phase flourishing around 2600–1900 BCE.'):(starters[i-1][lang==='hi'?0:1]+' '+starters[i-1][lang==='hi'?2:3]);
     var key=i===0?(lang==='hi'?['पाषाण काल','पुरापाषाण काल में मानव शिकार और संग्रह पर निर्भर था। मध्यपाषाण काल में सूक्ष्म पाषाण औजार (microliths) प्रचलित हुए। नवपाषाण काल में खेती, पशुपालन और स्थायी बस्तियों का विकास हुआ।','हड़प्पाई नगरों में योजनाबद्ध सड़कें, पकी ईंटें, जल-निकासी, कुएँ और सार्वजनिक इमारतें थीं।','अर्थव्यवस्था में गेहूँ-जौ की खेती, पशुपालन, मनके बनाना, धातुकर्म और दूरस्थ व्यापार शामिल थे।','मुहरों और मानकीकृत बाटों का उपयोग होता था। लिपि अभी तक पढ़ी नहीं जा सकी है।']:['Stone Age','Palaeolithic communities relied on hunting and gathering. Mesolithic communities used microliths. In the Neolithic period, farming, animal domestication and settled villages expanded.','Harappan towns featured planned streets, baked bricks, drainage, wells and public buildings.','The economy included wheat and barley cultivation, animal husbandry, bead-making, metallurgy and long-distance trade.','Seals and standardised weights were used. The script remains undeciphered.']):null;
     var html=toolbar()+'<button class="nh-back" type="button" data-list>← '+L('सभी अध्याय','All chapters')+'</button><div class="nh-content"><h3>'+(i+1)+'. '+title+'</h3><h4>'+L('1. संक्षिप्त परिचय','1. Overview')+'</h4><p>'+intro+'</p>';
     if(i===0){
@@ -1486,9 +1487,10 @@ restoreNamhohindRoute();
     }else if(i===6){
       var sourcePdf='assets/'+encodeURIComponent('गुप्त साम्राज्य (The Gupta Empire).pdf');
       html+='<section id="nhFullSource" style="margin:18px 0;padding:12px;border:1px solid #dce6f3;border-radius:12px;background:#fff"><h4>'+L('गुप्त साम्राज्य — मूल अध्ययन PDF','Gupta Empire — Original Study PDF')+'</h4><p class="nh-muted">'+L('अपलोड की गई PDF को उसके मूल पृष्ठ-विन्यास में नीचे पढ़ें।','Read the uploaded PDF below in its original page layout.')+'</p><div id="nhPdfStatus" role="status" style="padding:12px;color:#52627a">'+L('PDF लोड हो रही है…','Loading PDF…')+'</div><div id="nhPdfPages" style="width:100%;display:grid;gap:14px"></div><p style="margin:10px 0 0;color:#64748b;font-size:12px">'+L('अध्ययन सामग्री — Namhohind. कृपया इसे साझा या पुनः प्रकाशित न करें।','Study material — Namhohind. Please do not redistribute or republish.')+'</p></section>';
-      var oneLinerPdf='assets/'+encodeURIComponent('प्राचीन भारतीय इतिहास — 100 महत्वपूर्ण वन-लाइनर प्रश्न और उत्तर (Hindi & English).pdf');
-      html+='<section id="nhOneLinerSource" style="margin:18px 0;padding:12px;border:1px solid #dce6f3;border-radius:12px;background:#fff"><h4>'+L('100 महत्वपूर्ण वन-लाइनर प्रश्न और उत्तर','100 Important One-Liner Questions & Answers')+'</h4><p class="nh-muted">'+L('हिंदी और अंग्रेज़ी में 100 प्रश्न-उत्तर — पाषाण काल से गुप्त साम्राज्य तक।','100 bilingual questions and answers — from the Stone Age to the Gupta Empire.')+'</p><div id="nhPdfStatus100" role="status" style="padding:12px;color:#52627a">'+L('PDF लोड हो रही है…','Loading PDF…')+'</div><div id="nhPdfPages100" style="width:100%;display:grid;gap:14px"></div></section>';
       html+='<h4>'+L('2. मुख्य बिंदु','2. Key Points')+'</h4><ul><li>'+starters[i-1][lang==='hi'?0:1]+'</li><li>'+starters[i-1][lang==='hi'?2:3]+'</li></ul>';
+    }else if(i===8){
+      var sourcePdf='assets/'+encodeURIComponent('प्राचीन भारतीय इतिहास — 100 महत्वपूर्ण वन-लाइनर प्रश्न और उत्तर (Hindi & English).pdf');
+      html+='<section id="nhOneLinerSource" style="margin:18px 0;padding:12px;border:1px solid #dce6f3;border-radius:12px;background:#fff"><h4>'+L('100 महत्वपूर्ण वन-लाइनर प्रश्न और उत्तर','100 Important One-Liner Questions & Answers')+'</h4><p class="nh-muted">'+L('हिंदी और अंग्रेज़ी में 100 प्रश्न-उत्तर — पाषाण काल से गुप्त साम्राज्य तक।','100 bilingual questions and answers — from the Stone Age to the Gupta Empire.')+'</p><div id="nhPdfStatus" role="status" style="padding:12px;color:#52627a">'+L('PDF लोड हो रही है…','Loading PDF…')+'</div><div id="nhPdfPages" style="width:100%;display:grid;gap:14px"></div></section>';
     }else{
       html+='<h4>'+L('2. मुख्य बिंदु','2. Key Points')+'</h4><ul><li>'+starters[i-1][lang==='hi'?0:1]+'</li><li>'+starters[i-1][lang==='hi'?2:3]+'</li><li>'+L('इस विषय को कालक्रम, प्रमुख व्यक्तियों, स्थलों और स्रोतों के आधार पर पढ़ें।','Study this topic through chronology, key figures, places and historical sources.')+'</li></ul><h4>'+L('3. महत्वपूर्ण तथ्य','3. Important Facts')+'</h4><p>'+L('यह अध्याय प्रारंभिक अध्ययन सामग्री के रूप में उपलब्ध है; विस्तृत तथ्य और स्रोत आगे जोड़े जाएंगे।','This chapter is available as starter learning material; detailed facts and sources will be expanded.')+'</p>';
     }
@@ -1497,8 +1499,7 @@ restoreNamhohindRoute();
     else {html+='<div class="nh-question"><b>'+L('प्रश्न: इस अध्याय के प्रमुख अध्ययन स्रोतों में कौन-सा शामिल है?','Question: Which is an important source for studying this chapter?')+'</b><button type="button" class="nh-option" data-starter="1">'+L('अभिलेख, साहित्य और पुरातात्विक साक्ष्य','Inscriptions, literature and archaeological evidence')+'</button><button type="button" class="nh-option" data-starter="0">'+L('केवल आधुनिक समाचार','Only modern news reports')+'</button><div class="nh-explain" hidden></div></div>';}
     html+='<p class="nh-muted" id="nhScore">'+L('सही उत्तर','Correct answers')+': '+score+'</p></div>';
     app.innerHTML=html;bind();
-    if(i===0 || i===1 || i===2 || i===3 || i===4 || i===5 || i===6) renderAncientPdf(sourcePdf,lang);
-    if(i===6) renderAncientPdf(oneLinerPdf,lang,'100');
+    if(i===0 || i===1 || i===2 || i===3 || i===4 || i===5 || i===6 || i===8) renderAncientPdf(sourcePdf,lang);
 
   }
   function renderAncientPdf(pdfUrl,language,suffix){
