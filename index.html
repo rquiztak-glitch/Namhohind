@@ -1597,4 +1597,80 @@ restoreNamhohindRoute();
 })();
 </script>
 
+
+<script id="nh-medieval-india">
+(function(){
+ 'use strict';
+ var section=document.getElementById('know-india');
+ if(!section||document.getElementById('nhMedievalApp'))return;
+ var panel=section.querySelector('[data-panel="history"]');
+ if(!panel)return;
+ var card=[].slice.call(panel.querySelectorAll('article')).find(function(a){return /मध्यकालीन भारत/.test(a.textContent);});
+ if(!card)return;
+ var chapters=[
+  ['पूर्व-मध्यकालीन भारत (750–1200 ई.)','Early Medieval India (750–1200 CE)',[
+   ['त्रिपक्षीय संघर्ष','Tripartite Struggle','कन्नौज पर अधिकार के लिए पाल, प्रतिहार और राष्ट्रकूट वंशों का संघर्ष।','Struggle among the Palas, Pratiharas and Rashtrakutas for control of Kannauj.'],
+   ['राजपूत काल','Rajput Period','चौहान (पृथ्वीराज चौहान), चंदेल (खजुराहो मंदिर), परमार और सोलंकी वंश।','Chauhans (Prithviraj Chauhan), Chandelas (Khajuraho temples), Paramaras and Solankis.'],
+   ['दक्षिण भारत के राज्य','South Indian Kingdoms','चोल साम्राज्य: राजराजा I, राजेंद्र I, स्थानीय स्वशासन/ग्रामीण प्रशासन और बृहदीश्वर मंदिर; पल्लव और चालुक्य।','Cholas: Rajaraja I, Rajendra I, local self-government/rural administration and Brihadeeswarar Temple; Pallavas and Chalukyas.'],
+   ['अरब और तुर्की आक्रमण','Arab and Turkish Invasions','मुहम्मद बिन कासिम (712 ई.), महमूद गजनवी (सोमनाथ, 1025 ई.), मुहम्मद गोरी तथा तराइन के प्रथम और द्वितीय युद्ध (1191, 1192 ई.)।','Muhammad bin Qasim (712 CE), Mahmud of Ghazni (Somnath, 1025 CE), Muhammad Ghori and the First and Second Battles of Tarain (1191, 1192 CE).']
+  ]],
+  ['दिल्ली सल्तनत (1206–1526 ई.)','Delhi Sultanate (1206–1526 CE)',[
+   ['गुलाम/ममलूक वंश','Mamluk Dynasty','कुतुबुद्दीन ऐबक और कुतुब मीनार; इल्तुतमिश, इक्ता प्रथा और चहलगानी; रजिया सुल्तान; बलबन की रक्त और लौह नीति।','Qutb al-Din Aibak and Qutub Minar; Iltutmish, iqta and Chahalgani; Razia Sultan; Balban’s Blood and Iron policy.'],
+   ['खिलजी वंश','Khalji Dynasty','अलाउद्दीन खिलजी की बाजार नियंत्रण नीति, दाग और हुलिया प्रथा तथा स्थायी सेना।','Alauddin Khalji’s market-control policy, dagh and huliya system, and standing army.'],
+   ['तुगलक वंश','Tughlaq Dynasty','मुहम्मद बिन तुगलक: राजधानी परिवर्तन और सांकेतिक मुद्रा; फिरोज शाह तुगलक: नहरें और दीवान-ए-खैरात।','Muhammad bin Tughlaq: transfer of capital and token currency; Firoz Shah Tughlaq: canals and Diwan-i-Khairat.'],
+   ['सैयद और लोदी वंश','Sayyid and Lodi Dynasties','खिज्र खान, सिकंदर लोदी और आगरा की स्थापना (1504), इब्राहिम लोदी तथा पानीपत का प्रथम युद्ध (1526)।','Khizr Khan, Sikandar Lodi and the foundation of Agra (1504), Ibrahim Lodi and the First Battle of Panipat (1526).'],
+   ['सल्तनत प्रशासन और विदेशी यात्री','Sultanate Administration and Foreign Travellers','इक्ता व्यवस्था, दीवान-ए-अर्ज, दीवान-ए-विजारत; इब्न बतूता और अल-बिरूनी।','Iqta system, Diwan-i-Arz, Diwan-i-Wizarat; Ibn Battuta and Al-Biruni.']
+  ]],
+  ['विजयनगर और बहमनी राज्य','Vijayanagara and Bahmani Kingdoms',[
+   ['विजयनगर साम्राज्य (1336–1646)','Vijayanagara Empire (1336–1646)','हरिहर और बुक्का; चार वंश—संगम, सालुव, तुलुव और अराविडु।','Harihara and Bukka; four dynasties—Sangama, Saluva, Tuluva and Aravidu.'],
+   ['कृष्णदेवराय','Krishnadevaraya','अष्टदिग्गज (आठ तेलुगु कवि), आमुक्तमाल्यद, नायकंकार व्यवस्था और तालीकोटा का युद्ध (1565 ई.)।','Ashtadiggajas (eight Telugu poets), Amuktamalyada, Nayankara system and Battle of Talikota (1565 CE).'],
+   ['बहमनी साम्राज्य (1347–1527)','Bahmani Kingdom (1347–1527)','अलाउद्दीन बहमन शाह (हसन गंगू); बाद में बीजापुर, गोलकुंडा, अहमदनगर, बीदर और बरार में विभाजन।','Alauddin Bahman Shah (Hasan Gangu); later divided into Bijapur, Golconda, Ahmadnagar, Bidar and Berar.']
+  ]],
+  ['मुगल साम्राज्य (1526–1707 ई.)','Mughal Empire (1526–1707 CE)',[
+   ['बाबर और हुमायूँ','Babur and Humayun','पानीपत (1526), खानवा (1527), चंदेरी (1528), घाघरा (1529); चौसा और कन्नौज के युद्ध; तुजुक-ए-बाबरी और हुमायूँनामा।','Panipat (1526), Khanwa (1527), Chanderi (1528), Ghaghra (1529); battles of Chausa and Kannauj; Tuzuk-i-Baburi and Humayunama.'],
+   ['शेरशाह सूरी','Sher Shah Suri','सूर वंश; ग्रैंड ट्रंक रोड, रुपया (चाँदी का सिक्का), पट्टा और कबूलियत के जरिए भूमि सुधार।','Sur dynasty; Grand Trunk Road, rupiya (silver coin), and land reforms through patta and qabuliyat.'],
+   ['अकबर','Akbar','मनसबदारी, जजिया समाप्त करना, इबादतखाना, दीन-ए-इलाही, सुलह-ए-कुल, नवरत्न और हल्दीघाटी का युद्ध (1576)।','Mansabdari, abolition of jizya, Ibadat Khana, Din-i-Ilahi, Sulh-i-Kul, Navratnas and Battle of Haldighati (1576).'],
+   ['जहाँगीर, शाहजहाँ और औरंगजेब','Jahangir, Shah Jahan and Aurangzeb','जहाँगीर: न्याय की जंजीर और चित्रकला; शाहजहाँ: स्थापत्य कला; औरंगजेब: जजिया की पुनः स्थापना और दक्कन नीति।','Jahangir: Chain of Justice and painting; Shah Jahan: architecture; Aurangzeb: reimposition of jizya and Deccan policy.'],
+   ['मुगल प्रशासन','Mughal Administration','सूबा, सरकार, परगना; टोडरमल की जब्ती/बंदोबस्त व्यवस्था।','Suba, Sarkar, Pargana; Todar Mal’s zabti revenue-settlement system.']
+  ]],
+  ['मराठा शक्ति','Maratha Power',[
+   ['छत्रपति शिवाजी महाराज','Chhatrapati Shivaji Maharaj','जीवन परिचय, पुरंदर की संधि (1665), रायगढ़ में राज्याभिषेक (1674)।','Life and career, Treaty of Purandar (1665), coronation at Raigad (1674).'],
+   ['शिवाजी का प्रशासन','Shivaji’s Administration','अष्टप्रधान (आठ मंत्री), चौथ (एक-चौथाई) और सरदेशमुखी (एक-दसवाँ) कर।','Ashtapradhan (eight ministers), chauth (one-fourth) and sardeshmukhi (one-tenth) taxes.'],
+   ['पेशवा काल','Peshwa Period','बालाजी विश्वनाथ, बाजीराव प्रथम, बालाजी बाजीराव और पानीपत का तीसरा युद्ध (1761)।','Balaji Vishwanath, Baji Rao I, Balaji Baji Rao and the Third Battle of Panipat (1761).']
+  ]],
+  ['भक्ति और सूफी आंदोलन','Bhakti and Sufi Movements',[
+   ['भक्ति आंदोलन','Bhakti Movement','दक्षिण के आलवार (वैष्णव) और नयनार (शैव); उत्तर की सगुण और निर्गुण धाराएँ।','Alvars (Vaishnava) and Nayanars (Shaiva) in the south; Saguna and Nirguna traditions in the north.'],
+   ['प्रमुख संत','Major Saints','रामानंद, कबीर, गुरु नानक, तुलसीदास, सूरदास, मीराबाई, चैतन्य महाप्रभु, नामदेव और तुकाराम।','Ramananda, Kabir, Guru Nanak, Tulsidas, Surdas, Mirabai, Chaitanya Mahaprabhu, Namdev and Tukaram.'],
+   ['सूफी आंदोलन','Sufi Movement','चिश्ती (मोइनुद्दीन चिश्ती, निजामुद्दीन औलिया), सुहरावर्दी और कादिरी सिलसिले; खानकाह और समा।','Chishti (Moinuddin Chishti, Nizamuddin Auliya), Suhrawardi and Qadiri orders; khanqah and sama.']
+  ]],
+  ['क्षेत्रीय राज्य और उत्तर-मुगल काल','Regional States and Later Mughals',[
+   ['सल्तनत कालीन क्षेत्रीय राज्य','Regional States during the Sultanate','जौनपुर (शर्की), बंगाल, मालवा, गुजरात और मेवाड़ (राणा कुंभा, राणा सांगा)।','Jaunpur (Sharqi), Bengal, Malwa, Gujarat and Mewar (Rana Kumbha, Rana Sanga).'],
+   ['18वीं सदी के स्वतंत्र राज्य','Independent States in the 18th Century','अवध (सआदत खान), बंगाल (मुर्शिद कुली खान), हैदराबाद (निजाम-उल-मुल्क), मैसूर (हैदर अली, टीपू सुल्तान) और पंजाब/सिख (महाराजा रणजीत सिंह)।','Awadh (Saadat Khan), Bengal (Murshid Quli Khan), Hyderabad (Nizam-ul-Mulk), Mysore (Haider Ali, Tipu Sultan) and Punjab/Sikhs (Maharaja Ranjit Singh).']
+  ]],
+  ['मध्यकालीन स्थापत्य, कला और साहित्य','Medieval Architecture, Art and Literature',[
+   ['इंडो-इस्लामिक स्थापत्य','Indo-Islamic Architecture','मेहराब, गुंबद, मीनार, चारबाग शैली और पिएत्रा ड्यूरा।','Arch, dome, minaret, Charbagh layout and Pietra Dura.'],
+   ['प्रमुख इमारतें','Major Monuments','कुतुब मीनार, अलाई दरवाजा, गोल गुम्बज, चारमीनार, हम्पी, हुमायूँ का मकबरा, फतेहपुर सीकरी (बुलंद दरवाजा), ताजमहल, लाल किला और जामा मस्जिद।','Qutub Minar, Alai Darwaza, Gol Gumbaz, Charminar, Hampi, Humayun’s Tomb, Fatehpur Sikri (Buland Darwaza), Taj Mahal, Red Fort and Jama Masjid.'],
+   ['साहित्य और संगीत','Literature and Music','अकबरनामा/आइन-ए-अकबरी (अबुल फजल), पृथ्वीराज रासो (चंदबरदाई), पद्मावत (मलिक मुहम्मद जायसी), अमीर खुसरो और तानसेन।','Ain-i-Akbari (Abul Fazl), Prithviraj Raso (Chand Bardai), Padmavat (Malik Muhammad Jayasi), Amir Khusrau and Tansen.']
+  ]]
+ ];
+ var lang='hi',active=-1;
+ var style=document.createElement('style');
+ style.textContent='#nhMedievalApp{margin-top:14px}#nhMedievalApp .nm-toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}#nhMedievalApp .nm-list{display:grid;gap:9px}#nhMedievalApp .nm-chapter{width:100%;text-align:left;padding:14px;border:1px solid #dfe8f5;border-radius:13px;background:linear-gradient(145deg,#fff,#f4f7ff);color:#18375f;font-weight:800}#nhMedievalApp .nm-chapter small{display:block;color:#77859b;font-size:11px;margin-top:4px}#nhMedievalApp .nm-content{background:#fff;border:1px solid #e1e9f3;border-radius:14px;padding:15px;margin-top:12px}#nhMedievalApp .nm-topic{padding:12px 0;border-bottom:1px solid #e6edf6}#nhMedievalApp .nm-topic:last-child{border:0}#nhMedievalApp .nm-topic b{color:#173f78}#nhMedievalApp .nm-topic p{font-size:13px;line-height:1.65;color:#405570;margin:6px 0 0}';
+ document.head.appendChild(style);
+ var app=document.createElement('div');app.id='nhMedievalApp';app.hidden=true;panel.appendChild(app);
+ function L(h,e){return lang==='hi'?h:e;}
+ function toolbar(){return '<div class="nm-toolbar"><span class="nh-muted">'+L('अध्याय और सभी महत्वपूर्ण उप-विषय','Chapters and all important sub-topics')+'</span><div class="nh-lang"><button type="button" data-lang="hi" class="'+(lang==='hi'?'active':'')+'">अ हिंदी</button><button type="button" data-lang="en" class="'+(lang==='en'?'active':'')+'">A English</button></div></div>';}
+ function list(){active=-1;app.innerHTML=toolbar()+'<div class="nm-list">'+chapters.map(function(ch,i){return '<button class="nm-chapter" type="button" data-med-ch="'+i+'">'+(i+1)+'. '+ch[lang==='hi'?0:1]+'<small>'+ch[2].length+' '+L('मुख्य उप-विषय','key sub-topics')+'</small></button>';}).join('')+'</div>';bind();}
+ function detail(i){active=i;var ch=chapters[i];app.innerHTML=toolbar()+'<button type="button" class="nh-back" data-med-back>← '+L('सभी अध्याय','All chapters')+'</button><div class="nm-content"><h3>'+(i+1)+'. '+ch[lang==='hi'?0:1]+'</h3>'+ch[2].map(function(t,j){return '<div class="nm-topic"><b>'+(j+1)+'. '+t[lang==='hi'?0:1]+'</b><p>'+t[lang==='hi'?2:3]+'</p></div>';}).join('')+'</div>';bind();}
+ function bind(){app.querySelectorAll('[data-lang]').forEach(function(b){b.onclick=function(){lang=b.dataset.lang;if(active<0)list();else detail(active);};});app.querySelectorAll('[data-med-ch]').forEach(function(b){b.onclick=function(){detail(Number(b.dataset.medCh));};});var back=app.querySelector('[data-med-back]');if(back)back.onclick=list;}
+ function open(){panel.querySelectorAll('article').forEach(function(a){a.hidden=a!==card;});app.hidden=false;list();app.scrollIntoView({behavior:'smooth',block:'start'});}
+ card.style.cursor='pointer';card.setAttribute('role','button');card.setAttribute('tabindex','0');card.addEventListener('click',open);card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+ var backExisting=section.querySelector('#kiBackButton');if(backExisting)backExisting.addEventListener('click',function(){app.hidden=true;card.hidden=false;});
+ var subjectBack=document.createElement('button');subjectBack.type='button';subjectBack.className='nh-back';subjectBack.textContent='← Indian History';subjectBack.hidden=true;app.insertAdjacentElement('afterend',subjectBack);
+ subjectBack.onclick=function(){app.hidden=true;subjectBack.hidden=true;card.hidden=false;panel.querySelectorAll('article').forEach(function(a){a.hidden=false;});};
+ var oldOpen=section.querySelector('[data-open-ki="history"]');if(oldOpen)oldOpen.addEventListener('click',function(){setTimeout(function(){if(!panel.hidden){subjectBack.hidden=false;card.hidden=false;app.hidden=true;}},0);});
+ var original=window.showKnowIndiaPage;if(original)window.showKnowIndiaPage=function(skip){original(skip);app.hidden=true;subjectBack.hidden=true;card.hidden=false;panel.querySelectorAll('article').forEach(function(a){a.hidden=false;});};
+})();
+</script>
+
 </body></html>
