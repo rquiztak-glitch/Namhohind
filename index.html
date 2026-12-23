@@ -1483,41 +1483,62 @@ restoreNamhohindRoute();
     var pages=document.getElementById('nhPdfPages');
     if(!status||!pages)return;
     var labels=language==='hi'
-      ? {loading:'PDF लोड हो रही है…',error:'PDF अभी लोड नहीं हो पाई। इंटरनेट कनेक्शन जाँचें या PDF अलग से खोलें।'}
-      : {loading:'Loading PDF…',error:'The PDF could not be loaded. Check your internet connection or open the PDF separately.'};
+      ? {loading:'PDF लोड हो रही है…',error:'PDF अभी लोड नहीं हो पाई। इंटरनेट कनेक्शन जाँचें।',zoomIn:'ज़ूम +',zoomOut:'ज़ूम −',reset:'रीसेट'}
+      : {loading:'Loading PDF…',error:'The PDF could not be loaded. Check your internet connection.',zoomIn:'Zoom +',zoomOut:'Zoom −',reset:'Reset'};
     status.textContent=labels.loading;
+    pages.style.cssText='width:100%;display:grid;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;padding-bottom:8px';
     pages.addEventListener('contextmenu',function(e){e.preventDefault();});
     pages.addEventListener('dragstart',function(e){e.preventDefault();});
+    var zoom=1,pdfDoc=null,renderToken=0;
+    var controls=document.createElement('div');
+    controls.setAttribute('aria-label',language==='hi'?'PDF ज़ूम नियंत्रण':'PDF zoom controls');
+    controls.style.cssText='display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;padding:8px 0;position:sticky;left:0';
+    function makeButton(label,action){
+      var b=document.createElement('button');b.type='button';b.textContent=label;
+      b.style.cssText='min-width:76px;padding:10px 14px;border:1px solid #b8c7da;border-radius:9px;background:#f4f7fb;color:#174782;font-weight:700;font-size:15px;cursor:pointer;touch-action:manipulation';
+      b.addEventListener('click',action);controls.appendChild(b);return b;
+    }
+    var zoomLabel=document.createElement('span');
+    zoomLabel.style.cssText='min-width:54px;text-align:center;font-weight:700;color:#334155;font-size:14px';
+    makeButton(labels.zoomOut,function(){zoom=Math.max(.6,Math.round((zoom-.2)*10)/10);renderAll();});
+    controls.appendChild(zoomLabel);
+    makeButton(labels.zoomIn,function(){zoom=Math.min(2.5,Math.round((zoom+.2)*10)/10);renderAll();});
+    makeButton(labels.reset,function(){zoom=1;renderAll();});
+    status.parentNode.insertBefore(controls,status.nextSibling);
+    function renderAll(){
+      if(!pdfDoc)return;
+      var token=++renderToken;
+      zoomLabel.textContent=Math.round(zoom*100)+'%';
+      pages.innerHTML='';
+      status.textContent=(language==='hi'?'कुल पृष्ठ: ':'Total pages: ')+pdfDoc.numPages+' • '+Math.round(zoom*100)+'%';
+      var renderPage=function(n){
+        if(token!==renderToken||n>pdfDoc.numPages)return Promise.resolve();
+        return pdfDoc.getPage(n).then(function(page){
+          if(token!==renderToken)return;
+          var fitWidth=Math.max(260,pages.clientWidth||window.innerWidth-56);
+          var base=page.getViewport({scale:1});
+          var viewport=page.getViewport({scale:(fitWidth/base.width)*zoom});
+          var wrap=document.createElement('div');
+          wrap.style.cssText='position:relative;overflow:hidden;width:'+Math.ceil(viewport.width)+'px;max-width:none;background:#fff;box-shadow:0 2px 10px rgba(20,33,59,.12);border:1px solid #dce3ed;border-radius:4px;user-select:none;-webkit-user-select:none';
+          var canvas=document.createElement('canvas');
+          canvas.style.cssText='display:block;width:100%;height:auto;background:#fff';
+          var dpr=Math.min(window.devicePixelRatio||1,2);
+          canvas.width=Math.ceil(viewport.width*dpr);canvas.height=Math.ceil(viewport.height*dpr);
+          var context=canvas.getContext('2d');
+          var watermark=document.createElement('div');
+          watermark.setAttribute('aria-hidden','true');
+          watermark.style.cssText='position:absolute;inset:0;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;overflow:hidden;opacity:.16;color:#174782;font-size:clamp(15px,3vw,26px);font-weight:800;letter-spacing:2px;transform:rotate(-24deg) scale(1.2);text-align:center';
+          for(var wi=0;wi<12;wi++){var mark=document.createElement('span');mark.textContent='NAMHOHIND • STUDY COPY';mark.style.cssText='white-space:nowrap;padding:22px 10px;text-shadow:0 0 2px #fff';watermark.appendChild(mark);}
+          wrap.appendChild(canvas);wrap.appendChild(watermark);pages.appendChild(wrap);
+          return page.render({canvasContext:context,viewport:viewport,transform:dpr>1?[dpr,0,0,dpr,0,0]:null}).promise.then(function(){return renderPage(n+1);});
+        });
+      };
+      renderPage(1);
+    }
     function draw(){
       if(!window.pdfjsLib){status.textContent=labels.error;return;}
       window.pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
-      window.pdfjsLib.getDocument({url:pdfUrl}).promise.then(function(pdf){
-        pages.innerHTML='';
-        status.textContent=(language==='hi'?'कुल पृष्ठ: ':'Total pages: ')+pdf.numPages;
-        var renderPage=function(n){
-          if(n>pdf.numPages)return Promise.resolve();
-          return pdf.getPage(n).then(function(page){
-            var width=Math.max(260,pages.clientWidth||window.innerWidth-56);
-            var base=page.getViewport({scale:1});
-            var scale=width/base.width;
-            var viewport=page.getViewport({scale:scale});
-            var wrap=document.createElement('div');
-            wrap.style.cssText='position:relative;overflow:hidden;width:100%;background:#fff;box-shadow:0 2px 10px rgba(20,33,59,.12);border:1px solid #dce3ed;border-radius:4px;user-select:none;-webkit-user-select:none';
-            var canvas=document.createElement('canvas');
-            canvas.style.cssText='display:block;width:100%;height:auto;background:#fff';
-            canvas.width=Math.ceil(viewport.width* Math.min(window.devicePixelRatio||1,2));
-            canvas.height=Math.ceil(viewport.height* Math.min(window.devicePixelRatio||1,2));
-            var context=canvas.getContext('2d');
-            var watermark=document.createElement('div');
-            watermark.setAttribute('aria-hidden','true');
-            watermark.style.cssText='position:absolute;inset:0;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;overflow:hidden;opacity:.16;color:#174782;font-size:clamp(15px,3vw,26px);font-weight:800;letter-spacing:2px;transform:rotate(-24deg) scale(1.2);text-align:center';
-            for(var wi=0;wi<12;wi++){var mark=document.createElement('span');mark.textContent='NAMHOHIND • STUDY COPY';mark.style.cssText='white-space:nowrap;padding:22px 10px;text-shadow:0 0 2px #fff';watermark.appendChild(mark);}
-            wrap.appendChild(canvas);wrap.appendChild(watermark);pages.appendChild(wrap);
-            return page.render({canvasContext:context,viewport:viewport,transform:(window.devicePixelRatio||1)>1?[Math.min(window.devicePixelRatio,2),0,0,Math.min(window.devicePixelRatio,2),0,0]:null}).promise.then(function(){return renderPage(n+1);});
-          });
-        };
-        return renderPage(1);
-      }).catch(function(){status.textContent=labels.error;});
+      window.pdfjsLib.getDocument({url:pdfUrl}).promise.then(function(pdf){pdfDoc=pdf;renderAll();}).catch(function(){status.textContent=labels.error;});
     }
     if(window.pdfjsLib){draw();return;}
     var script=document.createElement('script');
