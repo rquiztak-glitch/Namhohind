@@ -1237,26 +1237,34 @@ restoreNamhohindRoute();
 </script>
 <script id="nh-state-coming-soon-guard">
 (function(){
+ var style=document.createElement('style');
+ style.textContent='#stateCardsGrid .state-card[aria-disabled="true"]{opacity:.82;pointer-events:auto!important}#stateCardsGrid .state-card[aria-disabled="true"] .state-cta{justify-content:center}.nh-state-status{display:inline-flex;align-items:center;justify-content:center;padding:5px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.2px;line-height:1.2;white-space:nowrap}.nh-state-soon{background:#fff0d8;color:#965400;border:1px solid #f1d09a}.nh-state-working{background:#e2f5e9;color:#176b38;border:1px solid #a9dfba}';
+ document.head.appendChild(style);
+ var queued=false;
  function lockStateCards(){
+  queued=false;
   document.querySelectorAll('#stateCardsGrid .state-card').forEach(function(card){
    var state=(card.dataset.state||'').toLowerCase();
-   card.removeAttribute('onclick');
-   card.setAttribute('aria-disabled','true');
-   card.setAttribute('tabindex','-1');
-   card.setAttribute('href','#');
-   card.style.cursor='not-allowed';
+   if(card.hasAttribute('onclick'))card.removeAttribute('onclick');
+   if(card.getAttribute('aria-disabled')!=='true')card.setAttribute('aria-disabled','true');
+   if(card.getAttribute('tabindex')!=='-1')card.setAttribute('tabindex','-1');
+   if(card.getAttribute('href')!=='#')card.setAttribute('href','#');
+   if(card.style.cursor!=='not-allowed')card.style.cursor='not-allowed';
    card.onclick=function(ev){ev.preventDefault();ev.stopPropagation();return false;};
    var cta=card.querySelector('.state-cta');
-   if(cta){cta.innerHTML=state==='andhra pradesh'?'<span class="nh-state-status nh-state-working">Working</span>':'<span class="nh-state-status nh-state-soon">Coming Soon</span>';}
+   if(cta){
+    var label=state==='andhra pradesh'?'<span class="nh-state-status nh-state-working">Working</span>':'<span class="nh-state-status nh-state-soon">Coming Soon</span>';
+    if(cta.innerHTML!==label)cta.innerHTML=label;
+   }
   });
   var all=document.querySelector('#stateExamsView [data-filter="All States"]');
   if(all&&!all.querySelector('.nh-state-status'))all.insertAdjacentHTML('beforeend',' <span class="nh-state-status nh-state-soon">Coming Soon</span>');
  }
- var style=document.createElement('style');
- style.textContent='#stateCardsGrid .state-card[aria-disabled="true"]{opacity:.82;pointer-events:auto!important}#stateCardsGrid .state-card[aria-disabled="true"] .state-cta{justify-content:center}.nh-state-status{display:inline-flex;align-items:center;justify-content:center;padding:5px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.2px;line-height:1.2;white-space:nowrap}.nh-state-soon{background:#fff0d8;color:#965400;border:1px solid #f1d09a}.nh-state-working{background:#e2f5e9;color:#176b38;border:1px solid #a9dfba}';
- document.head.appendChild(style);
- if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',lockStateCards);else lockStateCards();
- var observer=new MutationObserver(lockStateCards);observer.observe(document.documentElement,{childList:true,subtree:true});
+ function schedule(){if(queued)return;queued=true;Promise.resolve().then(lockStateCards);}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',lockStateCards,{once:true});else lockStateCards();
+ var root=document.getElementById('stateExamsView')||document.body;
+ var observer=new MutationObserver(schedule);
+ observer.observe(root,{childList:true,subtree:true});
 })();
 </script>
 
