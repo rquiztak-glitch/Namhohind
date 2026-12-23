@@ -1497,12 +1497,14 @@ restoreNamhohindRoute();
     else {html+='<div class="nh-question"><b>'+L('प्रश्न: इस अध्याय के प्रमुख अध्ययन स्रोतों में कौन-सा शामिल है?','Question: Which is an important source for studying this chapter?')+'</b><button type="button" class="nh-option" data-starter="1">'+L('अभिलेख, साहित्य और पुरातात्विक साक्ष्य','Inscriptions, literature and archaeological evidence')+'</button><button type="button" class="nh-option" data-starter="0">'+L('केवल आधुनिक समाचार','Only modern news reports')+'</button><div class="nh-explain" hidden></div></div>';}
     html+='<p class="nh-muted" id="nhScore">'+L('सही उत्तर','Correct answers')+': '+score+'</p></div>';
     app.innerHTML=html;bind();
-    if(i===0 || i===1 || i===2 || i===3 || i===4 || i===5 || i===6) renderAncientPdf(sourcePdf,lang);\n    if(i===6) renderAncientPdf(oneLinerPdf,lang,'100');
+    if(i===0 || i===1 || i===2 || i===3 || i===4 || i===5 || i===6) renderAncientPdf(sourcePdf,lang);
+    if(i===6) renderAncientPdf(oneLinerPdf,lang,'100');
 
   }
-  function renderAncientPdf(pdfUrl,language){
-    var status=document.getElementById('nhPdfStatus');
-    var pages=document.getElementById('nhPdfPages');
+  function renderAncientPdf(pdfUrl,language,suffix){
+    suffix=suffix||'';
+    var status=document.getElementById('nhPdfStatus'+suffix);
+    var pages=document.getElementById('nhPdfPages'+suffix);
     if(!status||!pages)return;
     var labels=language==='hi'
       ? {loading:'PDF लोड हो रही है…',error:'PDF अभी लोड नहीं हो पाई। इंटरनेट कनेक्शन जाँचें।',zoomIn:'ज़ूम +',zoomOut:'ज़ूम −',reset:'रीसेट'}
