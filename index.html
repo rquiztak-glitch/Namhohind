@@ -1488,6 +1488,10 @@ restoreNamhohindRoute();
       var sourcePdf='assets/'+encodeURIComponent('गुप्त साम्राज्य (The Gupta Empire).pdf');
       html+='<section id="nhFullSource" style="margin:18px 0;padding:12px;border:1px solid #dce6f3;border-radius:12px;background:#fff"><h4>'+L('गुप्त साम्राज्य — मूल अध्ययन PDF','Gupta Empire — Original Study PDF')+'</h4><p class="nh-muted">'+L('अपलोड की गई PDF को उसके मूल पृष्ठ-विन्यास में नीचे पढ़ें।','Read the uploaded PDF below in its original page layout.')+'</p><div id="nhPdfStatus" role="status" style="padding:12px;color:#52627a">'+L('PDF लोड हो रही है…','Loading PDF…')+'</div><div id="nhPdfPages" style="width:100%;display:grid;gap:14px"></div><p style="margin:10px 0 0;color:#64748b;font-size:12px">'+L('अध्ययन सामग्री — Namhohind. कृपया इसे साझा या पुनः प्रकाशित न करें।','Study material — Namhohind. Please do not redistribute or republish.')+'</p></section>';
       html+='<h4>'+L('2. मुख्य बिंदु','2. Key Points')+'</h4><ul><li>'+starters[i-1][lang==='hi'?0:1]+'</li><li>'+starters[i-1][lang==='hi'?2:3]+'</li></ul>';
+    }else if(i===7){
+      var sourcePdf='assets/'+encodeURIComponent('संगम युग और प्राचीन विज्ञान-साहित्य (Sangam Age & Ancient Science-Literature) (1).pdf');
+      html+='<section id="nhFullSource" style="margin:18px 0;padding:12px;border:1px solid #dce6f3;border-radius:12px;background:#fff"><h4>'+L('संगम युग और प्राचीन विज्ञान-साहित्य — मूल अध्ययन PDF','Sangam Age & Ancient Science-Literature — Original Study PDF')+'</h4><p class="nh-muted">'+L('अपलोड की गई PDF को उसके मूल पृष्ठ-विन्यास में नीचे पढ़ें।','Read the uploaded PDF below in its original page layout.')+'</p><div id="nhPdfStatus" role="status" style="padding:12px;color:#52627a">'+L('PDF लोड हो रही है…','Loading PDF…')+'</div><div id="nhPdfPages" style="width:100%;display:grid;gap:14px"></div></section>';
+      html+='<h4>'+L('2. मुख्य बिंदु','2. Key Points')+'</h4><ul><li>'+starters[i-1][lang==='hi'?0:1]+'</li><li>'+starters[i-1][lang==='hi'?2:3]+'</li></ul>';
     }else if(i===8){
       var sourcePdf='assets/'+encodeURIComponent('प्राचीन भारतीय इतिहास — 100 महत्वपूर्ण वन-लाइनर प्रश्न और उत्तर (Hindi & English).pdf');
       html+='<section id="nhOneLinerSource" style="margin:18px 0;padding:12px;border:1px solid #dce6f3;border-radius:12px;background:#fff"><h4>'+L('100 महत्वपूर्ण वन-लाइनर प्रश्न और उत्तर','100 Important One-Liner Questions & Answers')+'</h4><p class="nh-muted">'+L('हिंदी और अंग्रेज़ी में 100 प्रश्न-उत्तर — पाषाण काल से गुप्त साम्राज्य तक।','100 bilingual questions and answers — from the Stone Age to the Gupta Empire.')+'</p><div id="nhPdfStatus" role="status" style="padding:12px;color:#52627a">'+L('PDF लोड हो रही है…','Loading PDF…')+'</div><div id="nhPdfPages" style="width:100%;display:grid;gap:14px"></div></section>';
@@ -1499,7 +1503,7 @@ restoreNamhohindRoute();
     else {html+='<div class="nh-question"><b>'+L('प्रश्न: इस अध्याय के प्रमुख अध्ययन स्रोतों में कौन-सा शामिल है?','Question: Which is an important source for studying this chapter?')+'</b><button type="button" class="nh-option" data-starter="1">'+L('अभिलेख, साहित्य और पुरातात्विक साक्ष्य','Inscriptions, literature and archaeological evidence')+'</button><button type="button" class="nh-option" data-starter="0">'+L('केवल आधुनिक समाचार','Only modern news reports')+'</button><div class="nh-explain" hidden></div></div>';}
     html+='<p class="nh-muted" id="nhScore">'+L('सही उत्तर','Correct answers')+': '+score+'</p></div>';
     app.innerHTML=html;bind();
-    if(i===0 || i===1 || i===2 || i===3 || i===4 || i===5 || i===6 || i===8) renderAncientPdf(sourcePdf,lang);
+    if(i===0 || i===1 || i===2 || i===3 || i===4 || i===5 || i===6 || i===7 || i===8) renderAncientPdf(sourcePdf,lang);
 
   }
   function renderAncientPdf(pdfUrl,language,suffix){
