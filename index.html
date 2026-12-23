@@ -1237,7 +1237,6 @@ restoreNamhohindRoute();
 </script>
 <script id="nh-state-coming-soon-guard">
 (function(){
- if(!/NamhohindAndroid/i.test(navigator.userAgent)) return;
  function lockStateCards(){
   document.querySelectorAll('#stateCardsGrid .state-card').forEach(function(card){
    var state=(card.dataset.state||'').toLowerCase();
@@ -1263,7 +1262,6 @@ restoreNamhohindRoute();
 
 <script id="nh-know-india-section">
 (function(){
- if(!/NamhohindAndroid/i.test(navigator.userAgent)) return;
  var nav=document.querySelector('.mobile-bottom-nav');
  if(nav){
   var old=nav.querySelector('a[href="#study"]');
