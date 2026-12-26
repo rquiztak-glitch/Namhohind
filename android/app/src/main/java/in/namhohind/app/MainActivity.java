@@ -467,6 +467,18 @@ public class MainActivity extends FragmentActivity {
                 if (uri == null) return false;
                 String scheme = uri.getScheme() == null ? "" : uri.getScheme().toLowerCase();
                 if ("https".equals(scheme) || "http".equals(scheme)) {
+                    String path = uri.getPath() == null ? "" : uri.getPath().toLowerCase();
+                    if (path.endsWith(".pdf")) {
+                        try {
+                            Intent pdfIntent = new Intent(Intent.ACTION_VIEW, uri);
+                            startActivity(Intent.createChooser(pdfIntent, "PDF खोलें"));
+                        } catch (Exception e) {
+                            new android.app.AlertDialog.Builder(MainActivity.this)
+                                .setMessage("PDF खोलने के लिए PDF viewer या browser उपलब्ध नहीं है।")
+                                .setPositiveButton("OK", null).show();
+                        }
+                        return true;
+                    }
                     String host = uri.getHost();
                     if (isTrustedHost(host)) return false;
                 } else if (!("mailto".equals(scheme) || "tel".equals(scheme)
