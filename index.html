@@ -678,6 +678,8 @@ header .nav-toggle{display:none!important}
 .app-download-button small{font-size:10px;background:#fff2e7;color:#a74708;border-radius:5px;padding:3px 5px}
 @media(max-width:700px){.app-download-banner{width:calc(100% - 24px);padding:13px;margin-top:10px}.app-download-inner{align-items:flex-start;flex-direction:column}.app-download-copy img{width:46px;height:46px}.app-download-copy strong{font-size:15px}.app-download-copy span{font-size:12px}.app-download-copy small{font-size:10px}.app-download-button{width:100%;padding:12px}}
 </style>
+<style id="nh-native-app-download-hide">html.native-android-app #download-app,html.native-android-app #download-app-nav{display:none!important}</style>
+<script>(function(){if(/NamhohindAndroid/i.test(navigator.userAgent)){document.documentElement.classList.add('native-android-app');}})();</script>
 </head>
 <body>
 <header><div class="container nav">
