@@ -858,32 +858,37 @@ header .logo-name,header .logo .tagline{display:none!important}
 
 <style id="nh-mobile-menu-right-fix">
 @media(max-width:700px){
-  header .container.nav{position:relative!important}
-  header .navlinks.open{
+  header .nav{position:relative!important}
+  header #navlinks.navlinks.open{
+    display:flex!important;
     position:absolute!important;
     top:calc(100% + 8px)!important;
     left:auto!important;
     right:0!important;
-    width:min(320px,calc(100vw - 24px))!important;
-    max-width:calc(100vw - 24px)!important;
-    box-sizing:border-box!important;
+    width:min(320px,calc(100vw - 26px))!important;
+    max-width:calc(100vw - 26px)!important;
     margin:0!important;
     padding:12px!important;
+    box-sizing:border-box!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    gap:4px!important;
+    background:#fff!important;
     border:1px solid #dce6f5!important;
     border-radius:18px!important;
-    background:#fff!important;
     box-shadow:0 16px 36px rgba(15,42,80,.20)!important;
     z-index:1000!important;
     max-height:calc(100dvh - 100px)!important;
     overflow-y:auto!important;
-    flex-direction:column!important;
-    align-items:stretch!important;
-    gap:4px!important;
   }
-  header .navlinks.open a{
-    display:flex!important;align-items:center!important;
-    min-height:44px!important;padding:9px 10px!important;
-    border-radius:10px!important;white-space:normal!important;
+  header #navlinks.navlinks.open a{
+    display:flex!important;
+    align-items:center!important;
+    min-height:44px!important;
+    width:100%!important;
+    padding:9px 10px!important;
+    border-radius:10px!important;
+    white-space:normal!important;
   }
 }
 </style>
