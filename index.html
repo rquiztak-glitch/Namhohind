@@ -2412,4 +2412,24 @@ body.nh-reader-open{overflow:hidden!important}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
 </script>
+
+<style id="nh-knowindia-subject-page">
+/* Open a selected Know India category as its own full-screen mobile page. */
+#know-india .ki-panel:not([hidden]){
+ position:fixed!important;inset:0!important;z-index:99980!important;
+ width:100%!important;height:100vh!important;height:100dvh!important;
+ max-height:100dvh!important;overflow-y:auto!important;overflow-x:hidden!important;
+ margin:0!important;padding:76px 16px calc(28px + env(safe-area-inset-bottom))!important;
+ border:0!important;border-radius:0!important;box-sizing:border-box!important;
+ background:#f4f7fc!important;overscroll-behavior:contain!important;
+}
+#know-india #kiBackButton:not([hidden]){
+ position:fixed!important;top:calc(10px + env(safe-area-inset-top))!important;
+ left:14px!important;z-index:100000!important;margin:0!important;
+ max-width:calc(100vw - 28px)!important;
+ box-shadow:0 4px 18px rgba(0,0,0,.16)!important;
+}
+#know-india .ki-panel:not([hidden])>h3{margin-top:0!important}
+body.nh-reader-open{overflow:hidden!important}
+</style>
 </body></html>
