@@ -1870,4 +1870,40 @@ function open(e){if(e){e.preventDefault();e.stopPropagation();}panel.hidden=fals
 card.style.cursor='pointer';card.setAttribute('role','button');card.setAttribute('tabindex','0');card.addEventListener('click',open,true);card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){open(e);}});
 back.onclick=function(){renderToken++;app.hidden=true;back.hidden=true;card.hidden=false;panel.hidden=false;panel.querySelectorAll('article').forEach(function(item){item.hidden=false;});};
 var original=window.showKnowIndiaPage;if(original)window.showKnowIndiaPage=function(skip){original(skip);renderToken++;app.hidden=true;back.hidden=true;card.hidden=false;panel.querySelectorAll('article').forEach(function(a){a.hidden=false;});};
+})();</script><script id="nh-current-india">(function(){
+'use strict';
+var section=document.getElementById('know-india');
+if(!section||document.getElementById('nhCurrentIndiaApp'))return;
+var panel=section.querySelector('[data-panel="history"]');
+var grid=panel&&panel.querySelector('.ki-grid');
+if(!grid)return;
+var card=document.createElement('article');
+card.className='ki-modern-revision';
+card.innerHTML='<strong>वर्तमान भारत (Independent & Contemporary India)</strong><p>1947 के बाद भारत का विकास: रियासतों का विलय, संविधान, अर्थव्यवस्था, कृषि, विज्ञान, विदेश नीति, सामाजिक विकास और समकालीन घटनाएँ।</p>';
+grid.appendChild(card);
+var topics=[
+'स्वतंत्रता के बाद भारत का पुनर्गठन और रियासतों का विलय',
+'संविधान लागू होना और लोकतांत्रिक व्यवस्था',
+'पंचवर्षीय योजनाएँ और आर्थिक विकास',
+'कृषि, हरित क्रांति और औद्योगीकरण',
+'विज्ञान, अंतरिक्ष और तकनीकी विकास',
+'युद्ध, विदेश नीति और पड़ोसी देशों से संबंध',
+'शिक्षा, स्वास्थ्य और सामाजिक विकास',
+'परिवहन, संचार और डिजिटल भारत',
+'राज्यों का गठन और प्रशासनिक परिवर्तन',
+'महत्वपूर्ण राष्ट्रीय घटनाएँ और समकालीन भारत'
+];
+var app=document.createElement('section');
+app.id='nhCurrentIndiaApp';
+app.hidden=true;
+app.style.cssText='margin:18px 0;padding:18px;border:1px solid #d8e5f3;border-radius:18px;background:#fff;box-shadow:0 8px 24px rgba(20,50,90,.08)';
+app.innerHTML='<button type="button" class="nh-back" data-ci-back>← भारतीय इतिहास</button><h2 style="margin:14px 0;color:#174782">वर्तमान भारत (1947–2026)</h2><p style="color:#64748b">इन 10 विषयों की PDF आप देंगे; PDF मिलने पर हर विषय के साथ जोड़ी जाएगी।</p><div class="ki-grid" data-ci-list></div>';
+var list=app.querySelector('[data-ci-list]');
+topics.forEach(function(t,i){var item=document.createElement('article');item.style.cssText='padding:14px;border:1px solid #dbe6f2;border-radius:12px;background:#f8fbff';item.innerHTML='<strong>'+(i+1)+'. '+t+'</strong><p style="margin:8px 0 0;color:#64748b;font-size:13px">PDF प्रतीक्षित — अभी उपलब्ध नहीं</p>';list.appendChild(item);});
+panel.appendChild(app);
+function open(e){if(e){e.preventDefault();e.stopPropagation();}panel.querySelectorAll(':scope > .ki-grid').forEach(function(x){x.hidden=true;});panel.querySelectorAll(':scope > article').forEach(function(x){x.hidden=true;});app.hidden=false;card.hidden=true;app.scrollIntoView({behavior:'smooth',block:'start'});}
+card.style.cursor='pointer';card.setAttribute('role','button');card.setAttribute('tabindex','0');card.addEventListener('click',open);card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){open(e);}});
+app.querySelector('[data-ci-back]').addEventListener('click',function(){app.hidden=true;panel.querySelectorAll(':scope > .ki-grid').forEach(function(x){x.hidden=false;});panel.querySelectorAll(':scope > article').forEach(function(x){x.hidden=false;});});
+var original=window.showKnowIndiaPage;
+if(original)window.showKnowIndiaPage=function(skip){original(skip);app.hidden=true;panel.querySelectorAll(':scope > .ki-grid').forEach(function(x){x.hidden=false;});panel.querySelectorAll(':scope > article').forEach(function(x){x.hidden=false;});};
 })();</script></body></html>
