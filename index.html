@@ -1783,7 +1783,73 @@ restoreNamhohindRoute();
  @media(max-width:700px){#know-india{padding-top:15px}#know-india .ki-hero{padding:22px 18px 27px;border-radius:20px}#know-india .ki-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}#know-india .ki-topic-card{padding:12px}#know-india .ki-grid,#know-india .ki-state-grid{grid-template-columns:1fr}#know-india .ki-panel{padding:13px}}
  `;
 ;
+
+ /* Know India visual refresh — CSS only; existing topic data, PDF handlers and rules remain untouched */
+ css.textContent += `
+ #know-india{max-width:1240px!important;padding:26px 20px 44px!important;color:#172b4d}
+ #know-india .ki-hero{min-height:190px;padding:32px 34px 38px!important;border-radius:28px!important;background:radial-gradient(circle at 88% 12%,rgba(255,255,255,.16),transparent 28%),linear-gradient(120deg,#102b59 0%,#17477e 62%,#f47716 145%)!important;box-shadow:0 18px 45px rgba(16,43,89,.15)!important}
+ #know-india .ki-hero:after{content:'🇮🇳';position:absolute;right:5%;bottom:-34px;font-size:150px;opacity:.10;filter:grayscale(1);pointer-events:none}
+ #know-india .ki-kicker{display:inline-flex!important;padding:8px 13px!important;border:1px solid rgba(255,255,255,.28)!important;border-radius:999px!important;background:rgba(255,255,255,.12)!important;color:#ffe0a8!important;letter-spacing:1.3px!important}
+ #know-india .ki-hero h2{font-size:clamp(28px,4.2vw,42px)!important;letter-spacing:-.7px!important;margin-top:12px!important}
+ #know-india .ki-hero p{max-width:760px!important;font-size:15px!important;color:#eaf1fc!important}
+ #know-india .ki-tricolor{height:5px!important}
+ #know-india .ki-search-wrap{margin:20px 0 15px!important}
+ #know-india .ki-search-wrap input{height:54px!important;border-radius:16px!important;border-color:#dce5f1!important;padding-left:50px!important;font-size:14px!important;box-shadow:0 8px 22px rgba(16,43,89,.055)!important}
+ #know-india .ki-fact{align-items:center!important;padding:17px 18px!important;border-radius:18px!important;background:linear-gradient(110deg,#fff8e9,#fffdf8)!important;border-color:#f4dfb7!important;box-shadow:0 8px 20px rgba(116,77,18,.045)!important}
+ #know-india .ki-fact-icon{width:44px!important;height:44px!important;border-radius:14px!important}
+ #know-india .ki-fact p{font-size:13px!important}
+ #know-india .ki-filters{padding:4px 1px 15px!important}
+ #know-india .ki-filters button{padding:9px 16px!important;font-size:12px!important;transition:all .18s ease}
+ #know-india .ki-filters button.active{background:#102f63!important;box-shadow:0 5px 14px rgba(16,47,99,.16)!important}
+ #know-india .ki-topics-heading{margin:9px 0 14px!important}
+ #know-india .ki-topics-heading h3{font-size:23px!important;letter-spacing:-.3px}
+ #know-india .ki-topic-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:14px!important}
+ #know-india .ki-topic-card{min-height:158px!important;padding:17px!important;border-radius:20px!important;border-color:#e1e9f4!important;background:linear-gradient(150deg,#fff 0%,#f7faff 100%)!important;box-shadow:0 8px 24px rgba(16,43,89,.065)!important;position:relative!important;overflow:hidden!important}
+ #know-india .ki-topic-card:after{content:'';position:absolute;right:-28px;bottom:-38px;width:96px;height:96px;border-radius:50%;background:rgba(22,59,135,.045);pointer-events:none}
+ #know-india .ki-topic-card:hover{transform:translateY(-3px)!important;box-shadow:0 14px 30px rgba(16,43,89,.11)!important;border-color:#b8cbe4!important}
+ #know-india .ki-topic-icon{width:48px!important;height:48px!important;border-radius:15px!important;font-size:26px!important}
+ #know-india .ki-topic-card b{font-size:14px!important;line-height:1.45!important}
+ #know-india .ki-topic-card small{font-size:11px!important}
+ #know-india .ki-topic-card em{font-size:11px!important}
+ #know-india .ki-panel{padding:22px!important;border-radius:22px!important;border-color:#e2eaf4!important;box-shadow:0 12px 30px rgba(16,43,89,.07)!important}
+ #know-india .ki-panel h3{font-size:22px!important;margin-bottom:18px!important;letter-spacing:-.35px}
+ #know-india .ki-grid,#know-india .ki-state-grid{gap:14px!important}
+ #know-india .ki-grid article,#know-india .ki-state{padding:17px!important;border-radius:17px!important;background:linear-gradient(145deg,#f9fbfe,#f2f6fb)!important;border-color:#e2eaf4!important}
+ #know-india .ki-grid strong,#know-india .ki-state h4{font-size:15px!important;line-height:1.45!important}
+ #know-india .ki-grid p,#know-india .ki-state p{font-size:13px!important;line-height:1.7!important}
+ #know-india .ki-back{border-radius:999px!important;padding:11px 17px!important;box-shadow:0 5px 15px rgba(16,43,89,.06)!important}
+ #know-india .ki-disclaimer{padding:17px!important;margin-top:20px!important;border-top:1px solid #e2eaf4!important}
+ @media(max-width:900px){#know-india .ki-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+ @media(max-width:700px){
+  #know-india{width:100%!important;padding:14px 14px 32px!important}
+  #know-india .ki-hero{min-height:0!important;padding:25px 20px 31px!important;border-radius:23px!important}
+  #know-india .ki-hero:after{right:-4px;bottom:-26px;font-size:112px}
+  #know-india .ki-kicker{font-size:9px!important;letter-spacing:1px!important}
+  #know-india .ki-hero h2{font-size:27px!important;line-height:1.22!important}
+  #know-india .ki-hero p{font-size:13px!important;line-height:1.65!important}
+  #know-india .ki-search-wrap{margin:15px 0 12px!important}
+  #know-india .ki-search-wrap input{height:50px!important;font-size:12px!important}
+  #know-india .ki-fact{padding:13px!important;gap:10px!important}
+  #know-india .ki-fact-icon{width:38px!important;height:38px!important}
+  #know-india .ki-fact-top b,#know-india .ki-fact-top button{font-size:10px!important}
+  #know-india .ki-fact p{font-size:12px!important}
+  #know-india .ki-filters{gap:7px!important}
+  #know-india .ki-filters button{padding:8px 12px!important;font-size:10px!important}
+  #know-india .ki-topics-heading h3{font-size:19px!important}
+  #know-india .ki-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+  #know-india .ki-topic-card{min-height:142px!important;padding:13px!important;border-radius:17px!important;gap:4px!important}
+  #know-india .ki-topic-icon{width:42px!important;height:42px!important;border-radius:13px!important;font-size:23px!important}
+  #know-india .ki-topic-card b{font-size:12px!important}
+  #know-india .ki-topic-card small,#know-india .ki-topic-card em{font-size:9px!important}
+  #know-india .ki-panel{padding:14px!important;border-radius:18px!important}
+  #know-india .ki-panel h3{font-size:19px!important}
+  #know-india .ki-grid,#know-india .ki-state-grid{grid-template-columns:1fr!important;gap:10px!important}
+  #know-india .ki-grid article,#know-india .ki-state{padding:14px!important;border-radius:15px!important}
+ }
+ @media(prefers-reduced-motion:reduce){#know-india .ki-topic-card{transition:none!important}}
+ `;
  document.head.appendChild(css);
+
  var topicGrid=section.querySelector('#kiTopicGrid'),backButton=section.querySelector('#kiBackButton');
  var facts=['भारतीय संविधान विश्व का सबसे लंबा लिखित संविधान है।','भारत में 28 राज्य और 8 केंद्र शासित प्रदेश हैं।','कर्क रेखा भारत के 8 राज्यों से होकर गुजरती है।','नालंदा प्राचीन भारत के प्रसिद्ध शिक्षा केंद्रों में से एक था।'];var factIndex=0;
  section.querySelector('#kiNextFact').addEventListener('click',function(){factIndex=(factIndex+1)%facts.length;section.querySelector('#kiFactText').textContent=facts[factIndex];});
