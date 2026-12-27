@@ -48,7 +48,7 @@ BEGIN
 
   -- Serialize simultaneous requests for the same user/game pair.
   PERFORM pg_catalog.pg_advisory_xact_lock(
-    pg_catalog.hashtextextended(v_user_id::text || ':' || p_game_id, 0)
+    pg_catalog.hashtextextended(v_user_id::text, 0)
   );
 
   SELECT max(e.awarded_at)
@@ -67,10 +67,9 @@ BEGIN
     INTO v_daily_awards
   FROM public.brain_arena_score_events AS e
   WHERE e.user_id = v_user_id
-    AND e.game_id = p_game_id
     AND e.awarded_at >= pg_catalog.date_trunc('day', pg_catalog.now());
 
-  IF v_daily_awards >= 300 THEN
+  IF v_daily_awards >= 500 THEN
     RAISE EXCEPTION 'Daily score limit reached'
       USING ERRCODE = 'P0001';
   END IF;
