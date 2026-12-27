@@ -40,12 +40,13 @@ public class MainActivity extends FragmentActivity {
     private float backSwipeStartX;
     private float backSwipeStartY;
     private boolean trackingBackSwipe;
-    private static final String HOME = "https://rquiztak-glitch.github.io/Namhohind/";
+    private static final String HOME = "https://namhohind.in/";
     private static final String AUTH_SCHEME = "namhohind";
 
     private boolean isTrustedHost(String host) {
         if (host == null) return false;
-        return host.equals("rquiztak-glitch.github.io")
+        return host.equals("namhohind.in") || host.equals("www.namhohind.in")
+            || host.equals("rquiztak-glitch.github.io")
             || host.equals("google.com") || host.endsWith(".google.com")
             || host.equals("gstatic.com") || host.endsWith(".gstatic.com")
             || host.equals("googleusercontent.com") || host.endsWith(".googleusercontent.com")
