@@ -1,6 +1,7 @@
 package in.namhohind.app;
 
 import androidx.fragment.app.FragmentActivity;
+import androidx.activity.OnBackPressedCallback;
 import androidx.biometric.BiometricPrompt;
 import androidx.biometric.BiometricManager;
 import androidx.core.content.ContextCompat;
@@ -91,6 +92,9 @@ public class MainActivity extends FragmentActivity {
         window.setStatusBarColor(0xFF102B59);
         window.setNavigationBarColor(0xFF102B59);
         window.getDecorView().setSystemUiVisibility(0);
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override public void handleOnBackPressed() { navigateBackInApp(); }
+        });
         showSplash();
 
     }
@@ -577,7 +581,7 @@ public class MainActivity extends FragmentActivity {
         }
         // The site uses History API routes; WebView.canGoBack() does not see pushState entries.
         webView.evaluateJavascript(
-            "(function(){if(history.length>1){history.back();return true;}return false;})()",
+            "(function(){try{if(typeof window.nhHandleNativeBack==='function'&&window.nhHandleNativeBack())return true;if(history.length>1){history.back();return true;}return false;}catch(e){return false;}})()",
             value -> {
                 if ("true".equals(value)) return;
                 if (webView != null && webView.canGoBack()) webView.goBack();
@@ -586,7 +590,4 @@ public class MainActivity extends FragmentActivity {
         );
     }
 
-    @Override public void onBackPressed() {
-        navigateBackInApp();
-    }
 }
