@@ -2381,4 +2381,35 @@ if(original)window.showKnowIndiaPage=function(skip){original(skip);app.hidden=tr
  nav.addEventListener('click',function(e){var a=e.target.closest('a[data-nav]');if(a)setActive(a.getAttribute('data-nav'));});
  window.addEventListener('hashchange',sync);window.addEventListener('popstate',sync);sync();
 })();
-</script></body></html>
+</script><style id="nh-subject-fullpage-fix">
+/* Subject readers open as a dedicated full-screen page, never inline below the topic card. */
+#nhAncientChapters,#nhModernApp,#nhCurrentIndiaApp{
+ position:fixed!important;inset:0!important;z-index:99990!important;
+ width:100%!important;height:100dvh!important;max-height:100dvh!important;
+ overflow-y:auto!important;overflow-x:hidden!important;margin:0!important;
+ padding:calc(18px + env(safe-area-inset-top)) 16px calc(28px + env(safe-area-inset-bottom))!important;
+ border:0!important;border-radius:0!important;background:#f4f7fc!important;
+ box-shadow:none!important;box-sizing:border-box!important;
+}
+#nhAncientChapters[hidden],#nhModernApp[hidden],#nhCurrentIndiaApp[hidden]{display:none!important}
+#nhAncientChapters>*,#nhModernApp>*,#nhCurrentIndiaApp>*{max-width:900px;margin-left:auto;margin-right:auto}
+body.nh-reader-open{overflow:hidden!important}
+</style>
+<script id="nh-subject-fullpage-controller">
+(function(){
+ 'use strict';
+ var ids=['nhAncientChapters','nhModernApp','nhCurrentIndiaApp'];
+ function sync(){
+   var open=ids.some(function(id){var el=document.getElementById(id);return el&&!el.hidden;});
+   document.body.classList.toggle('nh-reader-open',open);
+ }
+ var observer=new MutationObserver(sync);
+ function start(){
+   ids.forEach(function(id){var el=document.getElementById(id);if(el)observer.observe(el,{attributes:true,attributeFilter:['hidden','style','class']});});
+   observer.observe(document.body,{childList:true,subtree:true});
+   sync();
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script>
+</body></html>
