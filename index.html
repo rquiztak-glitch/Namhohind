@@ -824,7 +824,7 @@ function deleteMyAccount(){
  overlay.style.cssText='position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(8,20,43,.62)';
  const panel=document.createElement('div');panel.style.cssText='width:min(100%,420px);background:#fff;border-radius:18px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.25);font-family:inherit;color:#14294e';
  const title=document.createElement('h3');title.textContent='Delete your account?';title.style.cssText='margin:0 0 12px;font-size:21px';
- const msg=document.createElement('p');msg.textContent='This permanently deletes your Namhohind login, profile and learning progress. This action cannot be undone.';msg.style.cssText='line-height:1.5;color:#53627c;margin:0 0 20px';
+ const msg=document.createElement('p');msg.textContent='WARNING: If you continue, your Namhohind account, profile, uploaded profile photos stored in your account folder, learning progress, quiz and assessment answers, scores, bookmarks and Brain Arena scores will be permanently deleted. Any subscription access linked to this account will end. Payments already made are non-refundable. This action cannot be undone.';msg.style.cssText='line-height:1.5;color:#53627c;margin:0 0 20px';
  const error=document.createElement('p');error.id='nhDeleteError';error.style.cssText='display:none;color:#b42318;font-size:13px;margin:0 0 14px;overflow-wrap:anywhere';
  const actions=document.createElement('div');actions.style.cssText='display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap';
  const cancel=document.createElement('button');cancel.type='button';cancel.className='btn outline';cancel.textContent='Cancel';cancel.onclick=()=>overlay.remove();
