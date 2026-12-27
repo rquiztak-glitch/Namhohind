@@ -1698,21 +1698,23 @@ restoreNamhohindRoute();
  var section=document.createElement('section');
  section.id='know-india';section.className='container';section.hidden=true;
  section.innerHTML=`
- <div class="ki-head"><div class="ki-flag">🇮🇳</div><div><p class="ki-kicker">EXPLORE • DISCOVER • LEARN</p><h2>Know India | भारत को जानें</h2><p>भारत के इतिहास, भूगोल, संस्कृति, राज्यों और उपलब्धियों की ज्ञान-यात्रा।</p></div></div>
- <div class="ki-subject-home" id="kiSubjectHome">
- <div class="ki-subject-grid">
-  <button type="button" data-open-ki="history"><span>🏛️</span><b>1. भारतीय इतिहास (Indian History)</b></button>
-  <button type="button" data-open-ki="geo"><span>🌏</span><b>2. भारतीय भूगोल (Indian Geography)</b></button>
-  <button type="button" data-open-ki="economy"><span>📈</span><b>3. भारतीय अर्थव्यवस्था (Indian Economy)</b></button>
-  <button type="button" data-open-ki="polity"><span>⚖️</span><b>4. भारतीय राजव्यवस्था (Indian Polity & Constitution)</b></button>
-  <button type="button" data-open-ki="culture"><span>🎭</span><b>5. कला और संस्कृति (Art & Culture)</b></button>
-  <button type="button" data-open-ki="states"><span>🗺️</span><b>6. राज्य और केंद्र शासित प्रदेश (States & Union Territories)</b></button>
-  <button type="button" data-open-ki="glance"><span>🇮🇳</span><b>7. सामान्य भारत (General India)</b></button>
- </div>
-</div>
-<button type="button" class="ki-back" id="kiBackButton" hidden>← सभी 7 विषयों पर वापस जाएं</button>
-
- <div class="ki-panel" data-panel="history" hidden><h3>1. भारतीय इतिहास (Indian History)</h3><div class="ki-grid"><article><strong>प्राचीन भारत (Ancient India)</strong><p>सिंधु घाटी सभ्यता, वैदिक काल, महाजनपद, बौद्ध और जैन धर्म, मौर्य तथा गुप्त साम्राज्य, संगम युग और प्राचीन विज्ञान-साहित्य।</p></article><article><strong>मध्यकालीन भारत (Medieval India)</strong><p>दिल्ली सल्तनत, विजयनगर और बहमनी राज्य, मुगल साम्राज्य, मराठा शक्ति, भक्ति और सूफी आंदोलन, क्षेत्रीय राज्य तथा स्थापत्य कला।</p></article><article class="ki-modern-revision"><strong>आधुनिक भारत और स्वतंत्रता संग्राम (Modern India & Freedom Struggle)</strong><p>यूरोपीय व्यापारिक कंपनियां, ब्रिटिश विस्तार, 1857 का विद्रोह, सामाजिक-धार्मिक सुधार, राष्ट्रीय आंदोलन, गांधी युग, क्रांतिकारी गतिविधियां और स्वतंत्रता-प्राप्ति।</p></article></div></div>
+ <section class="ki-hero"><div class="ki-hero-inner"><div class="ki-kicker"><span>🇮🇳</span> EXPLORE • DISCOVER • LEARN</div><h2>Know India | भारत को जानें</h2><p>भारत के इतिहास, भूगोल, अर्थव्यवस्था, राजव्यवस्था, संस्कृति, राज्यों और विज्ञान की संपूर्ण सचित्र ज्ञान-यात्रा।</p></div><div class="ki-tricolor"><i></i><i></i><i></i></div></section>
+ <section class="ki-search-wrap"><span>⌕</span><input id="kiSearch" type="search" placeholder="इतिहास, संविधान, राज्य, भूगोल खोजें..." aria-label="Know India topics खोजें"></section>
+ <section class="ki-fact"><div class="ki-fact-icon">💡</div><div><div class="ki-fact-top"><b>आज का रोचक तथ्य (Daily Fact)</b><button type="button" id="kiNextFact">अगला तथ्य →</button></div><p id="kiFactText">भारतीय संविधान विश्व का सबसे लंबा लिखित संविधान है।</p></div></section>
+ <div class="ki-filters" id="kiFilters"><button class="active" data-filter="All">All (सभी)</button><button data-filter="History">History</button><button data-filter="Polity">Polity</button><button data-filter="Geography">Geography</button><button data-filter="Static GK">Static GK</button><button data-filter="Culture">Culture</button></div>
+ <div class="ki-topics-heading"><h3>प्रमुख विषय (Explore Topics)</h3><span id="kiTopicCount">8 Topics</span></div>
+ <div class="ki-topic-grid" id="kiTopicGrid">
+ <button class="ki-topic-card" data-open-ki="history" data-category="History" data-search="भारतीय इतिहास indian history history"><span class="ki-topic-icon amber">🏛️</span><b>1. भारतीय इतिहास</b><small>Indian History</small><em>Notes • Quiz →</em></button>
+ <button class="ki-topic-card" data-open-ki="geo" data-category="Geography" data-search="भारतीय भूगोल indian geography geography"><span class="ki-topic-icon green">🌍</span><b>2. भारतीय भूगोल</b><small>Indian Geography</small><em>Maps • Notes →</em></button>
+ <button class="ki-topic-card" data-open-ki="economy" data-category="Static GK" data-search="भारतीय अर्थव्यवस्था indian economy budget rbi"><span class="ki-topic-icon blue">📈</span><b>3. भारतीय अर्थव्यवस्था</b><small>Indian Economy</small><em>Notes • Quiz →</em></button>
+ <button class="ki-topic-card" data-open-ki="polity" data-category="Polity" data-search="भारतीय राजव्यवस्था संविधान polity constitution"><span class="ki-topic-icon violet">⚖️</span><b>4. भारतीय राजव्यवस्था</b><small>Indian Polity & Constitution</small><em>Articles • Quiz →</em></button>
+ <button class="ki-topic-card" data-open-ki="culture" data-category="Culture" data-search="कला संस्कृति त्योहार art culture"><span class="ki-topic-icon rose">🎭</span><b>5. कला और संस्कृति</b><small>Art & Culture</small><em>Notes • Quiz →</em></button>
+ <button class="ki-topic-card" data-open-ki="states" data-category="Geography" data-search="राज्य केंद्र शासित प्रदेश states union territories capital"><span class="ki-topic-icon teal">🗺️</span><b>6. राज्य और केंद्र शासित प्रदेश</b><small>States & Union Territories</small><em>Explore States →</em></button>
+ <button class="ki-topic-card" data-open-ki="glance" data-category="Static GK" data-search="सामान्य भारत general india national symbols first in india"><span class="ki-topic-icon saffron">🇮🇳</span><b>7. सामान्य भारत</b><small>General India / At a Glance</small><em>Quick Facts →</em></button>
+ <button class="ki-topic-card" data-open-ki="people" data-category="Static GK" data-search="महान व्यक्तित्व वैज्ञानिक खिलाड़ी freedom fighters personalities"><span class="ki-topic-icon indigo">🌟</span><b>8. भारत के महान व्यक्तित्व</b><small>Great Personalities</small><em>Explore →</em></button>
+ </div><p class="ki-empty" id="kiEmpty" hidden>कोई विषय नहीं मिला। दूसरा शब्द खोजें या All (सभी) चुनें।</p>
+ <button type="button" class="ki-back" id="kiBackButton" hidden>← सभी विषयों पर वापस जाएं</button>
+  <div class="ki-panel" data-panel="history" hidden><h3>1. भारतीय इतिहास (Indian History)</h3><div class="ki-grid"><article><strong>प्राचीन भारत (Ancient India)</strong><p>सिंधु घाटी सभ्यता, वैदिक काल, महाजनपद, बौद्ध और जैन धर्म, मौर्य तथा गुप्त साम्राज्य, संगम युग और प्राचीन विज्ञान-साहित्य।</p></article><article><strong>मध्यकालीन भारत (Medieval India)</strong><p>दिल्ली सल्तनत, विजयनगर और बहमनी राज्य, मुगल साम्राज्य, मराठा शक्ति, भक्ति और सूफी आंदोलन, क्षेत्रीय राज्य तथा स्थापत्य कला।</p></article><article class="ki-modern-revision"><strong>आधुनिक भारत और स्वतंत्रता संग्राम (Modern India & Freedom Struggle)</strong><p>यूरोपीय व्यापारिक कंपनियां, ब्रिटिश विस्तार, 1857 का विद्रोह, सामाजिक-धार्मिक सुधार, राष्ट्रीय आंदोलन, गांधी युग, क्रांतिकारी गतिविधियां और स्वतंत्रता-प्राप्ति।</p></article></div></div>
  <div class="ki-panel" data-panel="geo" hidden><h3>2. भारत का भूगोल (Indian Geography)</h3><div class="ki-grid"><article><strong>भौतिक स्वरूप</strong><p>हिमालय, उत्तरी मैदान, प्रायद्वीपीय पठार, तटीय मैदान, द्वीप समूह, अरावली, विंध्य और सतपुड़ा।</p></article><article><strong>नदियां, झीलें और जलवायु</strong><p>हिमालयी और प्रायद्वीपीय नदी प्रणालियां, प्रमुख झीलें, मानसून, ऋतुएं, वर्षा और जलवायु क्षेत्र।</p></article><article><strong>कृषि, मिट्टी और खनिज संसाधन</strong><p>खरीफ-रबी-जायद फसलें, प्रमुख कृषि क्षेत्र, जलोढ़-काली-लाल-लेटराइट मिट्टी, कोयला, लौह अयस्क, बॉक्साइट और पेट्रोलियम।</p></article><article><strong>राष्ट्रीय उद्यान और वन्यजीव</strong><p>कॉर्बेट, काजीरंगा, गिर, कान्हा, रणथंभौर, सुंदरबन, पेरियार; जैव विविधता, बायोस्फीयर रिजर्व और संरक्षण परियोजनाएं।</p></article></div><p class="ki-note">इंटरैक्टिव भारत मानचित्र और स्थानों की फोटो गैलरी को अगले कंटेंट चरण में जोड़ा जाएगा।</p></div>
  <div class="ki-panel" data-panel="economy" hidden><h3>3. भारतीय अर्थव्यवस्था (Indian Economy)</h3><div class="ki-grid"><article><strong>अर्थव्यवस्था की बुनियादी बातें</strong><p>GDP, GVA, राष्ट्रीय आय, मुद्रास्फीति, बेरोजगारी, राजकोषीय घाटा, केंद्रीय बजट और पंचवर्षीय योजनाओं का इतिहास।</p></article><article><strong>बैंकिंग और मुद्रा</strong><p>भारतीय रिजर्व बैंक (RBI), मौद्रिक नीति, वाणिज्यिक बैंक, वित्तीय समावेशन, मुद्रा के कार्य, UPI और डिजिटल भुगतान।</p></article><article><strong>प्रमुख उद्योग और व्यापार</strong><p>कृषि, विनिर्माण, सेवा क्षेत्र, MSME, ऊर्जा, IT, घरेलू और विदेशी व्यापार, निर्यात-आयात तथा व्यापार संतुलन।</p></article><article><strong>सरकारी योजनाएं</strong><p>जन-धन योजना, मनरेगा, आयुष्मान भारत, पीएम-किसान, मुद्रा योजना, उज्ज्वला और अन्य प्रमुख सामाजिक-आर्थिक योजनाएं।</p></article></div></div>
  <div class="ki-panel" data-panel="polity" hidden><h3>4. भारतीय राजव्यवस्था और संविधान (Indian Polity & Constitution)</h3><div class="ki-grid"><article><strong>संविधान का परिचय और मौलिक अधिकार</strong><p>संविधान सभा, प्रस्तावना, संविधान की विशेषताएं, मौलिक अधिकार, राज्य के नीति-निदेशक तत्व, मौलिक कर्तव्य और संशोधन।</p></article><article><strong>संसद, राष्ट्रपति और प्रधानमंत्री</strong><p>लोकसभा, राज्यसभा, विधायी प्रक्रिया, राष्ट्रपति की शक्तियां, उपराष्ट्रपति, प्रधानमंत्री और मंत्रिपरिषद।</p></article><article><strong>न्यायपालिका और चुनाव आयोग</strong><p>सर्वोच्च न्यायालय, उच्च न्यायालय, न्यायिक समीक्षा, चुनाव आयोग, निर्वाचन प्रक्रिया, संघवाद, राज्यपाल और मुख्यमंत्री।</p></article></div></div>
@@ -1725,45 +1727,57 @@ restoreNamhohindRoute();
  main.insertAdjacentElement('beforeend',section);
  var css=document.createElement('style');
  css.textContent=`
- #know-india{padding-top:25px;padding-bottom:35px;scroll-margin-top:18px;color:#183153}
- .ki-head{display:flex;align-items:center;gap:16px;padding:20px;border-radius:18px;background:linear-gradient(120deg,#fff3df,#e9f3ff);margin-bottom:16px}
- .ki-flag{font-size:42px}.ki-kicker{font-size:10px;letter-spacing:2px;font-weight:900;color:#d36b12;margin:0 0 4px}
- .ki-head h2{margin:0 0 5px;font-size:25px}.ki-head p:last-child{margin:0;color:#536780;font-size:13px}
- .ki-subject-home h3{margin:8px 0 14px;color:#173b70;font-size:19px}
- .ki-subject-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
- .ki-subject-grid button{display:flex;flex-direction:column;align-items:flex-start;gap:7px;text-align:left;min-height:112px;padding:16px;border:1px solid #dfe8f6;border-radius:15px;background:linear-gradient(145deg,#fff,#f1f6ff);color:#18375f;box-shadow:0 6px 18px #173b750c}
- .ki-subject-grid button:active{transform:scale(.99)}
- .ki-subject-grid button span{font-size:25px}
- .ki-subject-grid button b{font-size:15px}
- .ki-subject-grid button small{font-size:11px;color:#687b96;line-height:1.4}
- .ki-back{border:1px solid #d7e3f4;background:#fff;color:#17477e;padding:10px 14px;border-radius:10px;font-weight:800;margin:0 0 12px}
- .ki-tabs{display:flex;gap:8px;overflow-x:auto;padding:5px 1px 12px;scrollbar-width:thin}
- .ki-tabs button{flex:0 0 auto;border:1px solid #d9e3f0;background:#fff;color:#294363;border-radius:999px;padding:9px 13px;font-weight:800;font-size:12px}
- .ki-tabs button.active{background:#123d78;color:#fff;border-color:#123d78}
- .ki-panel{background:#fff;border:1px solid #e1e9f3;border-radius:16px;padding:18px;box-shadow:0 8px 25px #1831530b}
- .ki-panel h3{font-size:19px;margin:0 0 14px;color:#143b70}.ki-panel h3:not(:first-child){margin-top:20px}
- .ki-grid,.ki-state-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
- .ki-grid article,.ki-state{background:#f5f8fc;border:1px solid #e4ebf4;border-radius:12px;padding:13px;min-width:0}
- .ki-grid strong,.ki-state h4{display:block;color:#17477e;margin:0 0 6px;font-size:14px}
- .ki-grid p,.ki-state p{font-size:12px;line-height:1.55;color:#465b75;margin:4px 0}
- .ki-state-grid{margin-bottom:18px}.ki-state h4{font-size:15px}
- .ki-timeline{border-left:3px solid #f3a43b;margin-left:7px;padding-left:17px}
- .ki-timeline article{position:relative;padding:0 0 15px}.ki-timeline article:before{content:'';position:absolute;width:10px;height:10px;border-radius:50%;background:#e88b23;left:-23px;top:4px}
- .ki-timeline b{color:#17477e;font-size:14px}.ki-timeline p{font-size:13px;line-height:1.55;color:#465b75;margin:4px 0}
- .ki-note,.ki-disclaimer{font-size:11px;line-height:1.5;color:#718198;margin:14px 0 0}.ki-disclaimer{text-align:center;padding:12px}
- @media(max-width:700px){#know-india{padding-top:16px}.ki-head{padding:15px;gap:11px}.ki-flag{font-size:34px}.ki-head h2{font-size:21px}.ki-grid,.ki-state-grid,.ki-subject-grid{grid-template-columns:1fr}.ki-subject-grid button{min-height:96px}.ki-panel{padding:13px}}
+ #know-india{padding:22px 0 35px;scroll-margin-top:18px;color:#183153}
+ #know-india .ki-hero{position:relative;overflow:hidden;border-radius:25px;padding:26px 25px 30px;color:#fff;background:linear-gradient(135deg,#0b2559 0%,#163b87 58%,#ff7a00 135%);box-shadow:0 12px 30px #0b25591a}
+ #know-india .ki-hero-inner{max-width:720px;position:relative;z-index:1}
+ #know-india .ki-kicker{display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:1.6px;font-weight:900;color:#ffd17a;margin:0 0 9px}
+ #know-india .ki-kicker span{font-size:20px}#know-india .ki-hero h2{margin:0 0 9px;font-size:clamp(24px,4vw,36px);line-height:1.2;font-weight:900;color:#fff}
+ #know-india .ki-hero p{margin:0;color:#eef4ff;font-size:14px;line-height:1.7}
+ #know-india .ki-tricolor{position:absolute;bottom:0;left:0;right:0;height:6px;display:flex}#know-india .ki-tricolor i{flex:1}#know-india .ki-tricolor i:nth-child(1){background:#ff9933}#know-india .ki-tricolor i:nth-child(2){background:#fff}#know-india .ki-tricolor i:nth-child(3){background:#138808}
+ #know-india .ki-search-wrap{position:relative;margin:16px 0 13px}#know-india .ki-search-wrap span{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:25px;color:#8291a8}
+ #know-india .ki-search-wrap input{width:100%;height:48px;border:1px solid #dfe6f0;border-radius:13px;background:#fff;padding:0 14px 0 46px;outline:none;font:inherit;font-size:13px;box-shadow:0 4px 12px #173b7508}
+ #know-india .ki-search-wrap input:focus{border-color:#ff7a00;box-shadow:0 0 0 3px #ff7a0020}
+ #know-india .ki-fact{display:flex;gap:12px;padding:14px;border:1px solid #f4d89d;border-radius:16px;background:#fff8e9;margin-bottom:15px}
+ #know-india .ki-fact-icon{width:38px;height:38px;border-radius:11px;background:#ff7a00;color:white;display:grid;place-items:center;flex-shrink:0;font-size:20px}
+ #know-india .ki-fact>div:last-child{min-width:0;flex:1}#know-india .ki-fact-top{display:flex;justify-content:space-between;gap:8px;align-items:center}
+ #know-india .ki-fact-top b{font-size:11px;color:#8a4c08}#know-india .ki-fact-top button{border:0;background:none;color:#0b2559;font-size:11px;font-weight:800;white-space:nowrap}
+ #know-india .ki-fact p{font-size:13px;line-height:1.55;color:#334155;margin:5px 0 0}
+ #know-india .ki-filters{display:flex;gap:8px;overflow-x:auto;padding:2px 1px 12px;scrollbar-width:none}#know-india .ki-filters::-webkit-scrollbar{display:none}
+ #know-india .ki-filters button{flex:0 0 auto;border:1px solid #d9e3f0;background:#fff;color:#52647d;border-radius:999px;padding:8px 14px;font-weight:800;font-size:11px}
+ #know-india .ki-filters button.active{background:#0b2559;color:#fff;border-color:#0b2559}
+ #know-india .ki-topics-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 0 12px}#know-india .ki-topics-heading h3{margin:0;color:#173b70;font-size:19px;font-weight:900}#know-india .ki-topics-heading span{font-size:11px;color:#72829a;font-weight:700}
+ #know-india .ki-topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
+ #know-india .ki-topic-card{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:5px;text-align:left;padding:15px;border:1px solid #dfe8f6;border-radius:16px;background:linear-gradient(145deg,#fff,#f7f9fd);color:#18375f;box-shadow:0 6px 18px #173b750c;transition:transform .18s,box-shadow .18s,border-color .18s}
+ #know-india .ki-topic-card:hover{transform:translateY(-2px);box-shadow:0 12px 24px #173b7518;border-color:#9db6dc}
+ #know-india .ki-topic-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:23px;margin-bottom:5px}
+ #know-india .ki-topic-icon.amber{background:#fff4dc}#know-india .ki-topic-icon.green{background:#e6f7ed}#know-india .ki-topic-icon.blue{background:#e8f2ff}#know-india .ki-topic-icon.violet{background:#eeeaff}#know-india .ki-topic-icon.rose{background:#fff0f2}#know-india .ki-topic-icon.teal{background:#e4f8f6}#know-india .ki-topic-icon.saffron{background:#fff0df}#know-india .ki-topic-icon.indigo{background:#eef0ff}
+ #know-india .ki-topic-card b{font-size:13px;font-weight:900;line-height:1.4;color:#0b2559}#know-india .ki-topic-card small{font-size:10px;color:#687b96;font-weight:700}#know-india .ki-topic-card em{font-style:normal;font-size:10px;font-weight:800;color:#e87512;margin-top:5px}
+ #know-india .ki-empty{padding:22px;text-align:center;color:#718198;background:white;border:1px dashed #cbd5e1;border-radius:14px}
+ #know-india .ki-back{border:1px solid #d7e3f4;background:#fff;color:#17477e;padding:10px 14px;border-radius:10px;font-weight:800;margin:0 0 12px}
+ #know-india .ki-panel{background:#fff;border:1px solid #e1e9f3;border-radius:16px;padding:18px;box-shadow:0 8px 25px #1831530b}
+ #know-india .ki-panel h3{font-size:19px;margin:0 0 14px;color:#143b70}#know-india .ki-panel h3:not(:first-child){margin-top:20px}
+ #know-india .ki-grid,#know-india .ki-state-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ #know-india .ki-grid article,#know-india .ki-state{background:#f5f8fc;border:1px solid #e4ebf4;border-radius:12px;padding:13px;min-width:0}
+ #know-india .ki-grid strong,#know-india .ki-state h4{display:block;color:#17477e;margin:0 0 6px;font-size:14px}
+ #know-india .ki-grid p,#know-india .ki-state p{font-size:12px;line-height:1.55;color:#465b75;margin:4px 0}
+ #know-india .ki-state-grid{margin-bottom:18px}#know-india .ki-state h4{font-size:15px}
+ #know-india .ki-timeline{border-left:3px solid #f3a43b;margin-left:7px;padding-left:17px}#know-india .ki-timeline article{position:relative;padding:0 0 15px}#know-india .ki-timeline article:before{content:'';position:absolute;width:10px;height:10px;border-radius:50%;background:#e88b23;left:-23px;top:4px}
+ #know-india .ki-timeline b{color:#17477e;font-size:14px}#know-india .ki-timeline p{font-size:13px;line-height:1.55;color:#465b75;margin:4px 0}
+ #know-india .ki-note,#know-india .ki-disclaimer{font-size:11px;line-height:1.5;color:#718198;margin:14px 0 0}#know-india .ki-disclaimer{text-align:center;padding:12px}
+ @media(max-width:700px){#know-india{padding-top:15px}#know-india .ki-hero{padding:22px 18px 27px;border-radius:20px}#know-india .ki-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}#know-india .ki-topic-card{padding:12px}#know-india .ki-grid,#know-india .ki-state-grid{grid-template-columns:1fr}#know-india .ki-panel{padding:13px}}
  `;
+;
  document.head.appendChild(css);
- var tabs=section.querySelectorAll('[data-ki]');
- var subjectHome=section.querySelector('#kiSubjectHome');
- var backButton=section.querySelector('#kiBackButton');
- function openSubject(key){subjectHome.hidden=true;backButton.hidden=false;section.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==key;});tabs.forEach(function(t){t.classList.toggle('active',t.dataset.ki===key);});}
- function showSubjectHome(){subjectHome.hidden=false;backButton.hidden=true;section.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=true;});}
+ var topicGrid=section.querySelector('#kiTopicGrid'),backButton=section.querySelector('#kiBackButton');
+ var facts=['भारतीय संविधान विश्व का सबसे लंबा लिखित संविधान है।','भारत में 28 राज्य और 8 केंद्र शासित प्रदेश हैं।','कर्क रेखा भारत के 8 राज्यों से होकर गुजरती है।','नालंदा प्राचीन भारत के प्रसिद्ध शिक्षा केंद्रों में से एक था।'];var factIndex=0;
+ section.querySelector('#kiNextFact').addEventListener('click',function(){factIndex=(factIndex+1)%facts.length;section.querySelector('#kiFactText').textContent=facts[factIndex];});
+ function filterTopics(){var q=(section.querySelector('#kiSearch').value||'').trim().toLowerCase(),active=section.querySelector('#kiFilters button.active')?.dataset.filter||'All',shown=0;topicGrid.querySelectorAll('.ki-topic-card').forEach(function(card){var ok=(active==='All'||card.dataset.category===active)&&(!q||card.dataset.search.includes(q));card.hidden=!ok;if(ok)shown++;});section.querySelector('#kiTopicCount').textContent=shown+' Topics';section.querySelector('#kiEmpty').hidden=shown!==0;}
+ section.querySelector('#kiSearch').addEventListener('input',filterTopics);
+ section.querySelectorAll('#kiFilters button').forEach(function(btn){btn.addEventListener('click',function(){section.querySelectorAll('#kiFilters button').forEach(function(b){b.classList.toggle('active',b===btn);});filterTopics();});});
+ function openSubject(key){topicGrid.hidden=true;section.querySelector('.ki-search-wrap').hidden=true;section.querySelector('.ki-fact').hidden=true;section.querySelector('#kiFilters').hidden=true;section.querySelector('.ki-topics-heading').hidden=true;section.querySelector('#kiEmpty').hidden=true;backButton.hidden=false;section.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==key;});}
+ function showSubjectHome(){topicGrid.hidden=false;section.querySelector('.ki-search-wrap').hidden=false;section.querySelector('.ki-fact').hidden=false;section.querySelector('#kiFilters').hidden=false;section.querySelector('.ki-topics-heading').hidden=false;backButton.hidden=true;section.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=true;});}
  section.querySelectorAll('[data-open-ki]').forEach(function(btn){btn.addEventListener('click',function(){openSubject(btn.dataset.openKi);window.scrollTo({top:0,behavior:'smooth'});});});
- backButton.addEventListener('click',function(){showSubjectHome();window.scrollTo({top:0,behavior:'smooth'});});
- tabs.forEach(function(btn){btn.addEventListener('click',function(){openSubject(btn.dataset.ki);});});
- showSubjectHome();
- var download=section.querySelector('[data-panel="glance"]');
+ backButton.addEventListener('click',function(){showSubjectHome();window.scrollTo({top:0,behavior:'smooth'});});showSubjectHome();
  if(nav){nav.querySelectorAll('a').forEach(function(a){a.classList.toggle('active',a===nav.querySelector('a[href="#know-india"]'));});}
  window.showKnowIndiaPage=async function(skipHistory){var signedIn=await restoreSavedSession();if(!signedIn){section.hidden=true;document.querySelectorAll('main>section').forEach(function(x){if(x.id!=='know-india')x.hidden=true;});await openModal('Sign in to Explore Know India');showMessage('authMessage','Please sign in or create a free account to view Know India learning content.','error');return;}document.querySelectorAll('main>section').forEach(function(x){x.hidden=true;});section.hidden=false;document.getElementById('navlinks')?.classList.remove('open');if(nav){nav.querySelectorAll('a').forEach(function(a){a.classList.toggle('active',a===nav.querySelector('a[href="#know-india"]'));});}window.scrollTo({top:0,behavior:'smooth'});if(!skipHistory&&location.hash!=='#know-india')history.pushState({page:'know-india'},'','#know-india');};
 })();
