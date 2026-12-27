@@ -2509,4 +2509,67 @@ body.nh-reader-open{overflow:hidden!important}
  obs.observe(document.documentElement,{childList:true,subtree:true});
 })();
 </script>
+
+<script id="nh-knowindia-native-back-stack">
+(function(){
+ 'use strict';
+ var section=document.getElementById('know-india');
+ if(!section)return;
+ var grid=section.querySelector('#kiTopicGrid');
+ var back=section.querySelector('#kiBackButton');
+ function setGrid(){
+  if(!grid)return;
+  grid.hidden=false;
+  ['.ki-search-wrap','.ki-fact','#kiFilters','.ki-topics-heading'].forEach(function(sel){var el=section.querySelector(sel);if(el)el.hidden=false;});
+  var empty=section.querySelector('#kiEmpty');if(empty)empty.hidden=true;
+  section.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=true;});
+  if(back)back.hidden=true;
+  window.scrollTo({top:0,behavior:'auto'});
+ }
+ function setSubject(key){
+  if(!grid)return;
+  grid.hidden=true;
+  ['.ki-search-wrap','.ki-fact','#kiFilters','.ki-topics-heading','#kiEmpty'].forEach(function(sel){var el=section.querySelector(sel);if(el)el.hidden=true;});
+  section.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==key;});
+  if(back)back.hidden=false;
+  window.scrollTo({top:0,behavior:'auto'});
+ }
+ function isKnowIndiaVisible(){return section&&!section.hidden;}
+ document.addEventListener('click',function(e){
+  var topic=e.target.closest&&e.target.closest('#know-india [data-open-ki]');
+  if(topic&&isKnowIndiaVisible()){
+   var key=topic.getAttribute('data-open-ki');
+   if(key){
+    history.pushState({nhRoute:'know-india-subject',subject:key},'','#know-india');
+    setTimeout(function(){setSubject(key);},0);
+   }
+   return;
+  }
+  var backClick=e.target.closest&&e.target.closest('#know-india #kiBackButton');
+  if(backClick&&isKnowIndiaVisible()){
+   if(history.state&&history.state.nhRoute==='know-india-subject'){e.preventDefault();e.stopImmediatePropagation();history.back();}
+  }
+ },true);
+ window.addEventListener('popstate',function(ev){
+  if(!isKnowIndiaVisible())return;
+  var st=ev.state||{};
+  if(st.nhRoute==='know-india-subject'&&st.subject){setSubject(st.subject);}
+  else if(location.hash==='#know-india'||st.page==='know-india'||st.nhRoute==='know-india-grid'){setGrid();}
+ });
+ // Replace the initial Know India entry with an explicit grid state once it is opened.
+ var oldShow=window.showKnowIndiaPage;
+ if(typeof oldShow==='function'){
+  window.showKnowIndiaPage=function(skipHistory){
+   var result=oldShow.apply(this,arguments);
+   Promise.resolve(result).then(function(){
+    if(isKnowIndiaVisible()&&(!history.state||history.state.nhRoute!=='know-india-subject')){
+     history.replaceState({nhRoute:'know-india-grid',page:'know-india'},'','#know-india');
+     setGrid();
+    }
+   });
+   return result;
+  };
+ }
+})();
+</script>
 </body></html>
