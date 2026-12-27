@@ -1531,7 +1531,7 @@ restoreNamhohindRoute();
  showSubjectHome();
  var download=section.querySelector('[data-panel="glance"]');
  if(nav){nav.querySelectorAll('a').forEach(function(a){a.classList.toggle('active',a===nav.querySelector('a[href="#know-india"]'));});}
- window.showKnowIndiaPage=function(skipHistory){document.querySelectorAll('main>section').forEach(function(x){x.hidden=true;});section.hidden=false;document.getElementById('navlinks')?.classList.remove('open');if(nav){nav.querySelectorAll('a').forEach(function(a){a.classList.toggle('active',a===nav.querySelector('a[href="#know-india"]'));});}window.scrollTo({top:0,behavior:'smooth'});if(!skipHistory&&location.hash!=='#know-india')history.pushState({page:'know-india'},'','#know-india');};
+ window.showKnowIndiaPage=async function(skipHistory){var signedIn=await restoreSavedSession();if(!signedIn){section.hidden=true;document.querySelectorAll('main>section').forEach(function(x){if(x.id!=='know-india')x.hidden=true;});await openModal('Sign in to Explore Know India');showMessage('authMessage','Please sign in or create a free account to view Know India learning content.','error');return;}document.querySelectorAll('main>section').forEach(function(x){x.hidden=true;});section.hidden=false;document.getElementById('navlinks')?.classList.remove('open');if(nav){nav.querySelectorAll('a').forEach(function(a){a.classList.toggle('active',a===nav.querySelector('a[href="#know-india"]'));});}window.scrollTo({top:0,behavior:'smooth'});if(!skipHistory&&location.hash!=='#know-india')history.pushState({page:'know-india'},'','#know-india');};
 })();
 </script>
 
