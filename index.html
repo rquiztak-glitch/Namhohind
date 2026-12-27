@@ -591,6 +591,76 @@ header{background:rgba(255,255,255,.96)!important;border-bottom:1px solid #dce6f
 
 </style>
 <style>.state-page{min-height:65vh;padding:28px 0 55px;background:radial-gradient(circle at 10% 8%,#e5efff,transparent 28%),radial-gradient(circle at 95% 15%,#fff0df,transparent 26%),#f6f8ff}.state-page-hero{position:relative;overflow:hidden;padding:34px 38px;border-radius:23px;color:#fff;background:linear-gradient(112deg,#102b59,#1c5b9d 70%,#f47716);box-shadow:0 18px 36px #102b5924}.state-page-hero:after{content:'🇮🇳';position:absolute;right:7%;top:15px;font-size:100px;opacity:.15}.state-eyebrow{font-size:11px;font-weight:900;letter-spacing:1.5px;color:#ffd08a}.state-page-hero h1{font-size:clamp(27px,4vw,42px);margin:12px 0 8px}.state-page-hero p{margin:0;max-width:600px;color:#e4edff}.state-count{position:absolute;right:38px;bottom:28px;display:flex;align-items:baseline;gap:8px;background:#ffffff20;padding:10px 15px;border-radius:12px}.state-count strong{font-size:28px}.state-count span{font-size:12px}.state-section-heading{display:flex;justify-content:space-between;align-items:end;margin:28px 0 15px}.state-section-heading h2{margin:0;font-size:22px;color:#172d58}.state-section-heading p{margin:5px 0 0;color:#687895;font-size:13px}.state-badge{background:#fff0df;color:#b65a13;border:1px solid #ffddb8;border-radius:20px;padding:7px 12px;font-size:12px;font-weight:800}.state-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.state-card{position:relative;min-width:0;display:flex;flex-direction:column;gap:9px;padding:17px;border:1px solid #e3eafa;border-radius:16px;background:linear-gradient(145deg,#fff,#f3f6ff);box-shadow:0 7px 18px #173b750b;transition:.2s;color:#1a2d52}.state-card:hover{transform:translateY(-4px);border-color:#f5a04b;box-shadow:0 14px 25px #173b7519}.state-number{position:absolute;right:14px;top:12px;font-size:11px;color:#98a6bc;font-weight:900}.state-symbol{display:grid;place-items:center;width:43px;height:43px;border-radius:13px;background:linear-gradient(135deg,#e9f0ff,#fff0df);font-size:23px}.state-card strong{font-size:15px;min-height:38px}.state-cta{display:flex;justify-content:space-between;align-items:center;padding-top:8px;border-top:1px solid #e9eef7;color:#62728e;font-size:11px;font-weight:750}.state-cta b{color:#f47716;font-size:17px}.state-back{margin-top:25px}@media(max-width:900px){.state-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:600px){.state-page{padding:14px 0 35px}.state-page-hero{padding:23px 19px;border-radius:17px}.state-page-hero:after{right:4%;top:20px;font-size:68px}.state-page-hero h1{font-size:27px;max-width:75%}.state-page-hero p{font-size:12px;max-width:85%;line-height:1.5}.state-count{position:static;display:inline-flex;margin-top:14px;padding:6px 10px}.state-count strong{font-size:21px}.state-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.state-card{padding:12px;border-radius:13px;gap:7px}.state-card strong{font-size:13px;min-height:34px}.state-symbol{width:37px;height:37px;font-size:20px}.state-cta{font-size:10px}.state-section-heading h2{font-size:19px}}</style>
+
+<style id="namhohind-header-only-fix">
+/* Header-only responsive cleanup */
+header .container.nav{
+  display:flex!important;align-items:center!important;gap:clamp(14px,2vw,28px)!important;
+  min-width:0!important;
+}
+header .logo{
+  flex:0 1 260px!important;min-width:0!important;max-width:290px!important;
+  gap:11px!important;overflow:visible!important;
+}
+header .logo-mark{
+  flex:0 0 46px!important;width:46px!important;height:46px!important;
+}
+header .logo-mark img.brand-emblem{
+  content:url('02_app_icon_dark.png')!important;object-fit:contain!important;
+}
+header .logo-name{white-space:nowrap!important;font-size:clamp(21px,2vw,27px)!important;letter-spacing:-1px!important}
+header .tagline{white-space:nowrap!important;font-size:10px!important}
+header .navlinks{
+  flex:1 1 auto!important;min-width:0!important;margin-left:auto!important;
+  justify-content:center!important;gap:clamp(10px,1.25vw,19px)!important;
+}
+header .navlinks a{display:inline-flex!important;align-items:center!important;gap:6px!important;white-space:nowrap!important}
+header .navlinks a[href="#exams"]{gap:5px!important}
+header .navlinks a[href="#exams"] .nav-chevron{display:inline-block!important;margin:0!important;line-height:1!important}
+header .nav-actions{flex:0 0 auto!important;display:flex!important;align-items:center!important;gap:8px!important;margin-left:0!important}
+header .nav-actions .searchbtn,
+header .nav-actions #accountNavBtn{
+  height:44px!important;min-height:44px!important;width:auto!important;min-width:44px!important;
+  padding:0 13px!important;border-radius:12px!important;display:inline-flex!important;
+  align-items:center!important;justify-content:center!important;font-size:13px!important;
+}
+header .nav-actions .searchbtn{width:44px!important;padding:0!important;font-size:24px!important}
+header .nav-toggle{display:none!important}
+@media(max-width:1190px){
+  header{height:76px!important}
+  header .container.nav{width:calc(100% - 28px)!important;gap:14px!important}
+  header .logo{flex:1 1 auto!important;max-width:none!important}
+  header .navlinks{display:none!important}
+  header .nav-actions{margin-left:auto!important}
+  header .nav-actions #accountNavBtn{display:inline-flex!important}
+  header .nav-actions .orange{display:none!important}
+  header .nav-toggle{
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    width:44px!important;height:44px!important;flex:0 0 44px!important;padding:0!important;
+    border:1px solid #d8e4f7!important;border-radius:12px!important;background:#eef4ff!important;
+    color:#12386d!important;font-size:23px!important;line-height:1!important;
+  }
+  header .navlinks.open{
+    display:flex!important;position:absolute!important;top:76px!important;left:0!important;right:0!important;
+    z-index:30!important;max-height:calc(100vh - 76px)!important;overflow-y:auto!important;
+    flex-direction:column!important;align-items:stretch!important;gap:4px!important;
+    margin:0!important;padding:12px 18px 18px!important;background:#fff!important;
+    box-shadow:0 14px 24px #14213b20!important;
+  }
+  header .navlinks.open a{padding:10px 8px!important}
+}
+@media(max-width:480px){
+  header .container.nav{width:calc(100% - 18px)!important;gap:8px!important}
+  header .logo{gap:7px!important}
+  header .logo-mark{width:39px!important;height:39px!important;flex-basis:39px!important}
+  header .logo-name{font-size:20px!important;letter-spacing:-.7px!important}
+  header .tagline{font-size:8px!important;letter-spacing:0!important}
+  header .nav-actions{gap:6px!important}
+  header .nav-actions #accountNavBtn{min-width:44px!important;padding:0 9px!important;font-size:11px!important}
+  header .nav-actions .searchbtn{display:inline-flex!important;width:40px!important;min-width:40px!important;height:40px!important;min-height:40px!important}
+  header .nav-toggle{width:40px!important;height:40px!important;flex-basis:40px!important}
+}
+</style>
 </head>
 <body>
 <header><div class="container nav">
