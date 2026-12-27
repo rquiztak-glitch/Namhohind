@@ -18,7 +18,30 @@
  .mobile-bottom-nav a[data-nav=arena]:active{transform:translateY(-7px) scale(.96)}
 }
 @media(min-width:701px){.mobile-bottom-nav{display:none!important}}
-</style></head><body>
+</style>
+<style id="nh-tab-navigation-ux-v2">
+@media (max-width:700px){
+  body{padding-bottom:calc(108px + env(safe-area-inset-bottom,0px))!important}
+  .mobile-bottom-nav{min-height:72px!important;height:auto!important;padding:7px 8px calc(7px + env(safe-area-inset-bottom,0px))!important;gap:3px!important;border-radius:22px!important}
+  .mobile-bottom-nav a{min-height:56px!important;min-width:0!important;gap:5px!important;padding:7px 2px!important;border-radius:15px!important;-webkit-tap-highlight-color:transparent}
+  .mobile-bottom-nav a span{width:30px!important;height:28px!important;font-size:23px!important}
+  .mobile-bottom-nav a small{font-size:10px!important;font-weight:750!important;letter-spacing:-.1px}
+  .mobile-bottom-nav a.active:not([data-nav=arena]){background:#eaf2ff!important;color:#174782!important}
+  .mobile-bottom-nav a.active:not([data-nav=arena]):after{content:"";position:absolute;top:4px;left:50%;width:17px;height:3px;border-radius:4px;background:#f47716;transform:translateX(-50%)}
+  .mobile-bottom-nav a[data-nav=arena]{min-height:66px!important;transform:translateY(-7px)!important;border-radius:19px!important}
+  .mobile-bottom-nav a:focus-visible{outline:3px solid #f47716!important;outline-offset:2px!important}
+}
+@media (max-width:360px){.mobile-bottom-nav{left:7px!important;right:7px!important;padding-left:5px!important;padding-right:5px!important}.mobile-bottom-nav a small{font-size:9px!important}.mobile-bottom-nav a span{font-size:21px!important}}
+@media (prefers-reduced-motion:reduce){.mobile-bottom-nav a{transition:none!important}}
+</style>
+
+<style id="nh-test-instructions-modal-layer-fix">
+/* Test instruction/result sheets must sit above the persistent mobile tab bar. */
+.modal{z-index:10020!important;padding:calc(12px + env(safe-area-inset-top,0px)) 12px calc(12px + env(safe-area-inset-bottom,0px))!important}
+.modal .sheet{position:relative;z-index:1;max-height:calc(100dvh - 24px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))!important;overflow-y:auto!important;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-bottom:calc(22px + env(safe-area-inset-bottom,0px))!important}
+@media(max-width:700px){.modal{align-items:flex-end!important}.modal .sheet{width:100%!important;border-radius:22px 22px 16px 16px!important}}
+</style>
+</head><body>
 <header id="mainHeader"><div class="wrap head"><a class="brand" href="/"><img src="/01_brand_logo.png" alt="Namhohind"></a><nav class="nav"><a href="/">Home</a><a href="/courses.html">Courses</a><a class="active" href="/tests.html">Tests</a><a href="/#know-india">Know India</a></nav><button class="account" onclick="location.href='/#account'">My Account</button></div></header>
 <main class="wrap"><section class="intro"><div><span class="eyebrow">BILINGUAL CBT ENGINE • EN / हिन्दी</span><h1>Test Series & CBT Mocks</h1><p>Full Mocks, Subject Tests, PYQs & Daily Quizzes</p></div><div class="search"><input id="search" placeholder="Search SSC, Railway, History, Polity…"></div></section>
 <section class="stats"><div class="stat"><small>Tests Attempted</small><b>—</b></div><div class="stat"><small>Avg. Accuracy</small><b>—</b></div><div class="stat"><small>Avg. Percentile</small><b>—</b></div><div class="stat"><small>Current Streak</small><b>—</b></div></section>
