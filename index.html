@@ -2433,4 +2433,48 @@ body.nh-reader-open{overflow:hidden!important}
 #know-india button[hidden],#know-india .nh-back[hidden],.nh-back[hidden]{display:none!important}
 body.nh-reader-open{overflow:hidden!important}
 </style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style id="nh-knowindia-sample-ui-v1">
+/* Know India visual system based on the supplied reference HTML */
+#know-india{font-family:Inter,'Noto Sans Devanagari',sans-serif!important;background:#f4f7fb!important;padding:20px 14px 34px!important;color:#1e293b!important}
+#know-india .ki-hero{border-radius:26px!important;padding:26px 22px 32px!important;background:linear-gradient(135deg,#0b2559 0%,#163b87 58%,#ff7a00 138%)!important;box-shadow:0 14px 32px rgba(11,37,89,.16)!important}
+#know-india .ki-hero h2{font-size:clamp(25px,5vw,36px)!important;font-weight:800!important;line-height:1.2!important}
+#know-india .ki-search-wrap{position:relative!important;margin:18px 0!important;border:1px solid #e2e8f0!important;border-radius:16px!important;background:#fff!important;box-shadow:0 2px 8px #0b25590c!important}
+#know-india .ki-search-wrap input{width:100%!important;min-height:48px!important;border:0!important;background:transparent!important;padding:12px 14px 12px 42px!important;font-size:14px!important}
+#know-india .ki-fact{border:1px solid #f5d58b!important;background:#fffbeb!important;border-radius:18px!important;padding:16px!important;box-shadow:0 2px 8px #0b25590a!important}
+#know-india .ki-filters{display:flex!important;gap:8px!important;overflow-x:auto!important;padding:18px 0 8px!important}
+#know-india .ki-filters button{border:1px solid #e2e8f0!important;border-radius:999px!important;background:#fff!important;color:#475569!important;padding:9px 15px!important;font-size:12px!important;font-weight:700!important;white-space:nowrap!important}
+#know-india .ki-filters button.active{background:#0b2559!important;color:#fff!important;border-color:#0b2559!important}
+#know-india .ki-topics-heading{display:flex!important;align-items:center!important;justify-content:space-between!important;margin:12px 0!important}
+#know-india .ki-topics-heading h3{font-size:18px!important;font-weight:800!important;color:#0b2559!important}
+#know-india .ki-topic-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+#know-india .ki-topic-card{min-height:158px!important;padding:16px!important;border:1px solid #e2e8f0!important;border-radius:18px!important;background:#fff!important;box-shadow:0 4px 14px rgba(11,37,89,.055)!important;text-align:left!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:9px!important}
+#know-india .ki-topic-card:active{transform:scale(.985)!important}
+#know-india .ki-topic-card b{font-size:13px!important;line-height:1.45!important;color:#0b2559!important;font-weight:800!important}
+#know-india .ki-topic-card small{font-size:10px!important;color:#64748b!important}
+#know-india .ki-topic-card em{font-size:10px!important;color:#f07816!important;font-style:normal!important;font-weight:800!important;margin-top:auto!important}
+#know-india .ki-topic-icon{width:42px!important;height:42px!important;border-radius:13px!important;display:grid!important;place-items:center!important;font-size:22px!important}
+#know-india .ki-panel:not([hidden]){position:fixed!important;inset:0!important;z-index:99980!important;width:100%!important;height:100vh!important;height:100dvh!important;max-height:100dvh!important;overflow:auto!important;margin:0!important;padding:calc(116px + env(safe-area-inset-top)) 16px calc(28px + env(safe-area-inset-bottom))!important;border:0!important;border-radius:0!important;background:#f4f7fb!important;box-sizing:border-box!important}
+#know-india .ki-panel:not([hidden])>h3{margin:0 0 18px!important;padding:20px!important;border-radius:22px!important;background:linear-gradient(135deg,#0b2559,#163b87 70%,#ff7a00)!important;color:#fff!important;font-size:22px!important;line-height:1.35!important;box-shadow:0 10px 24px #0b25591c!important}
+#know-india .ki-panel .ki-grid{display:grid!important;grid-template-columns:1fr!important;gap:14px!important}
+#know-india .ki-panel .ki-grid article,#know-india .ki-panel article{padding:19px!important;border:1px solid #e2e8f0!important;border-radius:20px!important;background:#fff!important;box-shadow:0 3px 12px #0b25590a!important}
+#know-india .ki-panel article strong{display:block!important;color:#174782!important;font-size:17px!important;line-height:1.5!important;margin-bottom:8px!important}
+#know-india .ki-panel article p{color:#526782!important;font-size:14px!important;line-height:1.8!important}
+#know-india #kiBackButton:not([hidden]){position:fixed!important;top:calc(56px + env(safe-area-inset-top))!important;left:16px!important;right:auto!important;z-index:100001!important;border:1px solid #dce6f4!important;border-radius:999px!important;background:#fff!important;color:#174782!important;padding:12px 18px!important;font-weight:800!important;box-shadow:0 8px 22px #0b25591a!important}
+#know-india .nh-back,.nh-back{display:none!important}
+#know-india .ki-panel button.nh-back{display:none!important}
+@media(max-width:520px){#know-india .ki-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}#know-india .ki-topic-card{min-height:150px!important;padding:13px!important}#know-india .ki-panel:not([hidden]){padding-top:calc(112px + env(safe-area-inset-top))!important}}
+</style>
+<script id="nh-knowindia-remove-duplicate-back">
+(function(){
+ function hideDuplicateBack(){
+  document.querySelectorAll('#know-india .nh-back,#nhAncientChapters + .nh-back,#nhModernApp + .nh-back,#nhCurrentIndiaApp + .nh-back').forEach(function(b){b.hidden=true;b.style.display='none';});
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',hideDuplicateBack);else hideDuplicateBack();
+ new MutationObserver(hideDuplicateBack).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
 </body></html>
