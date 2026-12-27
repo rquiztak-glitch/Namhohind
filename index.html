@@ -723,7 +723,7 @@ restoreNamhohindRoute();
     pages.style.cssText='width:100%;display:grid;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;padding-bottom:8px';
     pages.addEventListener('contextmenu',function(e){e.preventDefault();});
     pages.addEventListener('dragstart',function(e){e.preventDefault();});
-    var zoom=1,pdfDoc=null,renderToken=0;
+    var zoom=.8,pdfDoc=null,renderToken=0;
     var controls=document.createElement('div');
     controls.setAttribute('aria-label',language==='hi'?'PDF ज़ूम नियंत्रण':'PDF zoom controls');
     controls.style.cssText='display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;padding:8px 0;position:sticky;left:0';
@@ -734,10 +734,10 @@ restoreNamhohindRoute();
     }
     var zoomLabel=document.createElement('span');
     zoomLabel.style.cssText='min-width:54px;text-align:center;font-weight:700;color:#334155;font-size:14px';
-    makeButton(labels.zoomOut,function(){zoom=Math.max(.6,Math.round((zoom-.2)*10)/10);renderAll();});
+    makeButton(labels.zoomOut,function(){zoom=Math.max(.4,Math.round((zoom-.2)*10)/10);renderAll();});
     controls.appendChild(zoomLabel);
     makeButton(labels.zoomIn,function(){zoom=Math.min(2.5,Math.round((zoom+.2)*10)/10);renderAll();});
-    makeButton(labels.reset,function(){zoom=1;renderAll();});
+    makeButton(labels.reset,function(){zoom=.8;renderAll();});
     status.parentNode.insertBefore(controls,status.nextSibling);
     function renderAll(){
       if(!pdfDoc)return;
@@ -895,7 +895,7 @@ restoreNamhohindRoute();
     pages.style.cssText='width:100%;display:grid;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;padding-bottom:8px';
     pages.addEventListener('contextmenu',function(e){e.preventDefault();});
     pages.addEventListener('dragstart',function(e){e.preventDefault();});
-    var zoom=1,pdfDoc=null,renderToken=0;
+    var zoom=.8,pdfDoc=null,renderToken=0;
     var controls=document.createElement('div');
     controls.setAttribute('aria-label',language==='hi'?'PDF ज़ूम नियंत्रण':'PDF zoom controls');
     controls.style.cssText='display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;padding:8px 0;position:sticky;left:0';
@@ -906,10 +906,10 @@ restoreNamhohindRoute();
     }
     var zoomLabel=document.createElement('span');
     zoomLabel.style.cssText='min-width:54px;text-align:center;font-weight:700;color:#334155;font-size:14px';
-    makeButton(labels.zoomOut,function(){zoom=Math.max(.6,Math.round((zoom-.2)*10)/10);renderAll();});
+    makeButton(labels.zoomOut,function(){zoom=Math.max(.4,Math.round((zoom-.2)*10)/10);renderAll();});
     controls.appendChild(zoomLabel);
     makeButton(labels.zoomIn,function(){zoom=Math.min(2.5,Math.round((zoom+.2)*10)/10);renderAll();});
-    makeButton(labels.reset,function(){zoom=1;renderAll();});
+    makeButton(labels.reset,function(){zoom=.8;renderAll();});
     status.parentNode.insertBefore(controls,status.nextSibling);
     function renderAll(){
       if(!pdfDoc)return;
@@ -965,7 +965,7 @@ restoreNamhohindRoute();
     pages.style.cssText='width:100%;display:grid;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;padding-bottom:8px';
     pages.addEventListener('contextmenu',function(e){e.preventDefault();});
     pages.addEventListener('dragstart',function(e){e.preventDefault();});
-    var zoom=1,pdfDoc=null,renderToken=0;
+    var zoom=.8,pdfDoc=null,renderToken=0;
     var controls=document.createElement('div');
     controls.setAttribute('aria-label',language==='hi'?'PDF ज़ूम नियंत्रण':'PDF zoom controls');
     controls.style.cssText='display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;padding:8px 0;position:sticky;left:0';
@@ -976,10 +976,10 @@ restoreNamhohindRoute();
     }
     var zoomLabel=document.createElement('span');
     zoomLabel.style.cssText='min-width:54px;text-align:center;font-weight:700;color:#334155;font-size:14px';
-    makeButton(labels.zoomOut,function(){zoom=Math.max(.6,Math.round((zoom-.2)*10)/10);renderAll();});
+    makeButton(labels.zoomOut,function(){zoom=Math.max(.4,Math.round((zoom-.2)*10)/10);renderAll();});
     controls.appendChild(zoomLabel);
     makeButton(labels.zoomIn,function(){zoom=Math.min(2.5,Math.round((zoom+.2)*10)/10);renderAll();});
-    makeButton(labels.reset,function(){zoom=1;renderAll();});
+    makeButton(labels.reset,function(){zoom=.8;renderAll();});
     status.parentNode.insertBefore(controls,status.nextSibling);
     function renderAll(){
       if(!pdfDoc)return;
