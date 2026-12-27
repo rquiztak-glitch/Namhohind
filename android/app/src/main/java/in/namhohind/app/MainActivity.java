@@ -20,6 +20,7 @@ import android.webkit.JavascriptInterface;
 import android.widget.TextView;
 import android.widget.Button;
 import android.widget.LinearLayout;
+import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.view.animation.Animation;
 import android.view.animation.AnimationSet;
@@ -420,16 +421,26 @@ public class MainActivity extends FragmentActivity {
     }
 
     private void openApp() {
-        webView = new WebView(this);
-        webView.setLayoutParams(new ViewGroup.LayoutParams(
+        // Keep the WebView viewport physically inside Android's system bars.
+        // Applying insets as WebView padding is not sufficient for CSS fixed-position
+        // CBT screens: fixed elements can still render behind the status/navigation bars.
+        FrameLayout appRoot = new FrameLayout(this);
+        appRoot.setLayoutParams(new ViewGroup.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-        webView.setOnApplyWindowInsetsListener((view, insets) -> {
-            int extraTopSpace = (int) (48 * getResources().getDisplayMetrics().density);
-            view.setPadding(0, insets.getSystemWindowInsetTop() + extraTopSpace,
-                    0, insets.getSystemWindowInsetBottom());
-            return insets;
+        webView = new WebView(this);
+        FrameLayout.LayoutParams webParams = new FrameLayout.LayoutParams(
+            ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT);
+        appRoot.addView(webView, webParams);
+        appRoot.setOnApplyWindowInsetsListener((view, insets) -> {
+            ViewGroup.MarginLayoutParams params =
+                (ViewGroup.MarginLayoutParams) webView.getLayoutParams();
+            params.topMargin = insets.getSystemWindowInsetTop();
+            params.bottomMargin = insets.getSystemWindowInsetBottom();
+            params.leftMargin = insets.getSystemWindowInsetLeft();
+            params.rightMargin = insets.getSystemWindowInsetRight();
+            webView.setLayoutParams(params);
+            return insets.consumeSystemWindowInsets();
         });
-        webView.setFitsSystemWindows(true);
 
         // Android edge-swipe navigation for the app's in-page route history.
         webView.setOnTouchListener((view, event) -> {
@@ -553,7 +564,7 @@ public class MainActivity extends FragmentActivity {
             }
         });
 
-        setContentView(webView);
+        setContentView(appRoot);
         webView.loadUrl(HOME + "?app_refresh=" + System.currentTimeMillis());
         acceptCallback(getIntent());
     }
