@@ -46,7 +46,7 @@ BEGIN
     RAISE EXCEPTION 'Invalid game' USING ERRCODE = '22023';
   END IF;
 
-  -- Serialize simultaneous requests for the same user/game pair.
+  -- Serialize score awards for this user to enforce a global daily cap.
   PERFORM pg_catalog.pg_advisory_xact_lock(
     pg_catalog.hashtextextended(v_user_id::text, 0)
   );
