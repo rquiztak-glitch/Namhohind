@@ -43,9 +43,10 @@ set search_path = ''
 as $$
 declare
   v_id uuid;
+  v_recent integer;
 begin
   if p_user_id is null then raise exception 'Authentication required'; end if;
-  if p_game_id not in ('sequence','memory','sudoku','pattern','logic','math','reaction','chess','words','spatial') then
+  if p_game_id is null or p_game_id not in ('sequence','memory','sudoku','pattern','logic','math','reaction','chess','words','spatial') then
     raise exception 'Invalid game';
   end if;
   if jsonb_typeof(p_challenge) <> 'object' or jsonb_typeof(p_expected_answer) is null then
@@ -53,6 +54,11 @@ begin
   end if;
   if p_points < 1 or p_points > 5 then raise exception 'Invalid points'; end if;
   if p_min_duration_ms < 0 or p_min_duration_ms > 300000 then raise exception 'Invalid duration'; end if;
+
+  select count(*) into v_recent
+  from brain_arena_private.challenge_sessions
+  where user_id = p_user_id and issued_at > now() - interval '1 minute';
+  if v_recent >= 30 then raise exception 'Too many challenges; try again shortly'; end if;
 
   insert into brain_arena_private.challenge_sessions
     (user_id, game_id, challenge, expected_answer, points, min_duration_ms, expires_at)
@@ -76,6 +82,7 @@ as $$
 declare
   v_session brain_arena_private.challenge_sessions%rowtype;
   v_score bigint;
+  v_answer_ok boolean;
 begin
   if p_user_id is null then raise exception 'Authentication required'; end if;
 
@@ -90,9 +97,14 @@ begin
   if extract(epoch from (now() - v_session.issued_at)) * 1000 < v_session.min_duration_ms then
     raise exception 'Challenge completed too quickly';
   end if;
-  if p_answer is distinct from v_session.expected_answer then
-    raise exception 'Incorrect answer';
+
+  if v_session.game_id = 'chess' then
+    v_answer_ok := (p_answer ? 'destination')
+      and (v_session.expected_answer->'allowedDestinations' ? (p_answer->>'destination'));
+  else
+    v_answer_ok := p_answer is not distinct from v_session.expected_answer;
   end if;
+  if not coalesce(v_answer_ok, false) then raise exception 'Incorrect answer'; end if;
 
   update brain_arena_private.challenge_sessions
   set completed_at = now()
