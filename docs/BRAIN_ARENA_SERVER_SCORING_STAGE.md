@@ -12,6 +12,9 @@ This is an isolated GitHub staging branch. No Edge Function was deployed and no 
   - Adds service-role-only RPCs to issue one-time, expiring challenges and atomically award points after validation.
   - Enforces one-minute issuance throttling, expiry, minimum duration, one-time completion, per-user ownership and server-stored point values.
   - Stores expected answers only in the private schema.
+- `brain-arena-secure.js` plus the loader update in `index.html`
+  - Replaces the legacy browser-generated questions with server-issued challenges for the ten game IDs and submits structured answers.
+  - Keeps the existing leaderboard read flow and uses the public publishable key only.
 - `supabase/functions/brain-arena-score/index.ts`
   - Requires a valid Supabase user access token and derives the user ID from Auth rather than trusting a user ID supplied by the browser.
   - Issues server-generated challenge payloads and accepts answer submissions through service-role-only database RPCs.
@@ -20,9 +23,9 @@ This is an isolated GitHub staging branch. No Edge Function was deployed and no 
 
 ## Important: not yet production-ready
 
-The current `brain-arena.js` still generates questions in the browser and calls the old direct score RPC. The browser client has **not** yet been migrated to request server-issued challenges and submit the server session ID plus the structured answer. Therefore the staged Edge Function is not yet wired into gameplay and must not be deployed as a completed replacement.
+The legacy `brain-arena.js` remains as the UI bootstrap, but the staged `index.html` loader now loads `brain-arena-secure.js` after it; the secure script overrides the game entry points and uses server-issued challenges. This integration is staged in Git only and has not been run against a real disposable Supabase database. Do not merge or deploy until the end-to-end verification gates below pass.
 
-The current game UI requires per-game integration:
+The staged browser integration maps the current games as follows:
 - sequence, pattern, logic, math and spatial: render server-issued prompts/options and submit the selected/typed answer;
 - memory: submit the completed matched-index pairs;
 - sudoku: submit the completed 81-cell grid;
