@@ -2606,4 +2606,14 @@ body.nh-reader-open{overflow:hidden!important}
  }
 })();
 </script>
+<!-- Deployment refresh: mobile navigation hardening 2026-12-30 -->
+<script id="nh-legacy-mobile-nav-cleanup">
+(function(){
+ function clean(){
+  document.querySelectorAll('.mobile-bottom-nav a[href="#brain-arena"]').forEach(function(link){link.remove();});
+ }
+ clean();
+ new MutationObserver(clean).observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script>
 </body></html>
