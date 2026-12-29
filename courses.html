@@ -10,11 +10,11 @@
  .mobile-bottom-nav a span{display:grid!important;place-items:center!important;width:30px!important;height:28px!important;font-size:24px!important;line-height:1!important}
  .mobile-bottom-nav a small{display:block!important;font-size:10px!important;line-height:1.1!important;white-space:nowrap!important}
  .mobile-bottom-nav a.active,.mobile-bottom-nav a:focus-visible{color:#174782!important;background:#eaf2ff!important;outline:none!important}
- .mobile-bottom-nav a[data-nav=arena]{flex:1.12 1 0!important;transform:translateY(-9px)!important;min-height:68px!important;color:#fff!important;background:linear-gradient(145deg,#ff9a24,#f47716)!important;border:4px solid #fff!important;box-shadow:0 7px 18px rgba(244,119,22,.34)!important;border-radius:20px!important}
- .mobile-bottom-nav a[data-nav=arena] span{width:34px!important;height:32px!important;font-size:27px!important}
- .mobile-bottom-nav a[data-nav=arena] small{font-size:9px!important;color:#fff!important}
+ 
+ 
+ 
  .mobile-bottom-nav a:active{transform:scale(.96)}
- .mobile-bottom-nav a[data-nav=arena]:active{transform:translateY(-7px) scale(.96)}
+ 
 }
 @media(min-width:701px){.mobile-bottom-nav{display:none!important}}
 </style>
@@ -25,9 +25,9 @@
   .mobile-bottom-nav a{min-height:56px!important;min-width:0!important;gap:5px!important;padding:7px 2px!important;border-radius:15px!important;-webkit-tap-highlight-color:transparent}
   .mobile-bottom-nav a span{width:30px!important;height:28px!important;font-size:23px!important}
   .mobile-bottom-nav a small{font-size:10px!important;font-weight:750!important;letter-spacing:-.1px}
-  .mobile-bottom-nav a.active:not([data-nav=arena]){background:#eaf2ff!important;color:#174782!important}
-  .mobile-bottom-nav a.active:not([data-nav=arena]):after{content:"";position:absolute;top:4px;left:50%;width:17px;height:3px;border-radius:4px;background:#f47716;transform:translateX(-50%)}
-  .mobile-bottom-nav a[data-nav=arena]{min-height:66px!important;transform:translateY(-7px)!important;border-radius:19px!important}
+  .mobile-bottom-nav a.active{background:#eaf2ff!important;color:#174782!important}
+  .mobile-bottom-nav a.active:after{content:"";position:absolute;top:4px;left:50%;width:17px;height:3px;border-radius:4px;background:#f47716;transform:translateX(-50%)}
+  
   .mobile-bottom-nav a:focus-visible{outline:3px solid #f47716!important;outline-offset:2px!important}
 }
 @media (max-width:360px){.mobile-bottom-nav{left:7px!important;right:7px!important;padding-left:5px!important;padding-right:5px!important}.mobile-bottom-nav a small{font-size:9px!important}.mobile-bottom-nav a span{font-size:21px!important}}
@@ -36,7 +36,7 @@
 </head><body><header><div class="wrap head"><a class="brand" href="/"><img src="/01_brand_logo.png" alt="Namhohind"></a><nav class="nav"><a href="/">Home</a><a class="active" href="/courses.html">Courses</a><a href="/#tests">Tests</a><a href="/#know-india">Know India</a></nav><button class="account" onclick="location.href='/#account'">My Account</button></div></header>
 <main class="wrap"><section class="intro"><span class="eyebrow">BILINGUAL BATCHES • EN / हिन्दी</span><h1>Explore Courses</h1><p>Structured batches for All India Government Exams</p></section><div class="search"><input id="q" placeholder="Search SSC, Railway, UPSC, Maths, Reasoning…"></div><div class="chips" id="chips"><button class="chip active" data-cat="All">All Exams</button><button class="chip" data-cat="SSC">SSC</button><button class="chip" data-cat="Railway">Railway</button><button class="chip" data-cat="Banking">Banking</button><button class="chip" data-cat="UPSC">UPSC & PCS</button><button class="chip" data-cat="Defence">Defence & Police</button><button class="chip" data-cat="Teaching">Teaching (TET)</button><button class="chip" data-cat="State">State Exams</button></div>
 <section class="pass"><div><span class="eyebrow">★ NAMHOHIND ALL-ACCESS PASS</span><h2>Coming soon</h2><p>Courses, PYQ और PDF notes अभी तैयार हो रहे हैं।</p></div><button disabled>Coming soon</button></section><div class="section"><h2>All Courses</h2><span class="muted" id="count">7 courses</span></div><section class="grid" id="grid"></section><div class="empty" id="empty">No courses found. Try another search.</div></main>
-<nav class="mobile-bottom-nav" aria-label="Mobile navigation"><a data-nav="home" href="/" aria-label="Home"><span>🏠</span><small>Home</small></a><a data-nav="courses" href="/courses.html" aria-label="Courses"><span>📘</span><small>Courses</small></a><a data-nav="arena" href="/#brain-arena" aria-label="Brain Arena"><span>🧠</span><small>Brain Arena</small></a><a data-nav="tests" href="/tests.html" aria-label="Tests"><span>✅</span><small>Tests</small></a><a data-nav="india" href="/#know-india" aria-label="Know India"><span>🇮🇳</span><small>Know India</small></a></nav>
+<nav class="mobile-bottom-nav" aria-label="Mobile navigation"><a data-nav="home" href="/" aria-label="Home"><span>🏠</span><small>Home</small></a><a data-nav="courses" href="/courses.html" aria-label="Courses"><span>📘</span><small>Courses</small></a><a data-nav="tests" href="/tests.html" aria-label="Tests"><span>✅</span><small>Tests</small></a><a data-nav="india" href="/#know-india" aria-label="Know India"><span>🇮🇳</span><small>Know India</small></a></nav>
 <div class="modal" id="modal" onclick="if(event.target===this)closeCourse()"><div class="sheet"><div class="sheethead"><div><span class="eyebrow" id="cat"></span><h2 id="title"></h2><p class="muted">Hindi + English • Video Classes • Mock Tests</p></div><button onclick="closeCourse()">✕</button></div><div class="tabs"><button class="active" data-tab="syllabus">Syllabus</button><button data-tab="notes">PDF Notes</button><button data-tab="tests">Mock Tests</button></div><div class="panel" id="panel"></div><div class="actions"><button onclick="location.href='/#account'">My Account</button><button class="primary" onclick="location.href='/#tests'">Explore Tests →</button></div></div></div>
 <script>
 var data=[['SSC','SSC CGL Complete Course','Bestseller','240+ Videos','50 Mock Tests','', ['Quantitative Aptitude','Reasoning','English Comprehension','General Awareness']],['Railway','Railway NTPC / Group D','Trending','180+ Videos','40 Mock Tests','rail',['Mathematics','Reasoning','General Awareness','General Science']],['Banking','Banking (IBPS | SBI | RRB)','Popular','200+ Videos','45 Mock Tests','bank',['Quantitative Aptitude','Reasoning Ability','English Language','Banking Awareness']],['UPSC','UPSC & State PCS Foundation','Complete Prep','300+ Lessons','35 Mock Tests','upsc',['Indian History','Indian Polity','Geography','Economy','Environment & Current Affairs']],['Defence','Defence & Police Exams','Exam Ready','150+ Videos','30 Mock Tests','def',['General Knowledge','Reasoning','Mathematics','General Science']],['Teaching','Teaching (CTET / TET)','Bilingual','160+ Videos','25 Mock Tests','teach',['Child Development & Pedagogy','Language I & II','Mathematics Pedagogy','Environmental Studies']],['State','State Government Exams','State Focus','120+ Videos','25 Mock Tests','',['State History & Geography','Indian Constitution','General Knowledge','Current Affairs']]];
