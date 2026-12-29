@@ -552,11 +552,11 @@ header .logo-name,header .logo .tagline{display:none}
  .mobile-bottom-nav a span{display:grid!important;place-items:center!important;width:30px!important;height:28px!important;font-size:24px!important;line-height:1!important}
  .mobile-bottom-nav a small{display:block!important;font-size:10px!important;line-height:1.1!important;white-space:nowrap!important}
  .mobile-bottom-nav a.active,.mobile-bottom-nav a:focus-visible{color:#174782!important;background:#eaf2ff!important;outline:none!important}
- .mobile-bottom-nav a[data-nav=arena]{flex:1.12 1 0!important;transform:translateY(-9px)!important;min-height:68px!important;color:#fff!important;background:linear-gradient(145deg,#ff9a24,#f47716)!important;border:4px solid #fff!important;box-shadow:0 7px 18px rgba(244,119,22,.34)!important;border-radius:20px!important}
- .mobile-bottom-nav a[data-nav=arena] span{width:34px!important;height:32px!important;font-size:27px!important}
- .mobile-bottom-nav a[data-nav=arena] small{font-size:9px!important;color:#fff!important}
+ 
+ 
+ 
  .mobile-bottom-nav a:active{transform:scale(.96)}
- .mobile-bottom-nav a[data-nav=arena]:active{transform:translateY(-7px) scale(.96)}
+ 
 }
 @media(min-width:701px){.mobile-bottom-nav{display:none!important}}
 
@@ -787,7 +787,7 @@ header .nav-toggle{display:none!important}
 @media(max-width:700px){.app-download-banner{width:calc(100% - 24px);padding:13px;margin-top:10px}.app-download-inner{align-items:flex-start;flex-direction:column}.app-download-copy img{width:46px;height:46px}.app-download-copy strong{font-size:15px}.app-download-copy span{font-size:12px}.app-download-copy small{font-size:10px}.app-download-button{width:100%;padding:12px}}
 </style>
 <style id="nh-native-app-download-hide">html.native-android-app #download-app,html.native-android-app #download-app-nav{display:none!important}</style>
-<script>(function(){if(/NamhohindAndroid/i.test(navigator.userAgent)){document.documentElement.classList.add('native-android-app');}})();</script>
+
 
 <style id="nh-final-home-ui">
 /* Responsive homepage aligned with the supplied Namhohind mobile + desktop reference */
@@ -947,9 +947,9 @@ header .logo-name,header .logo .tagline{display:none!important}
   .mobile-bottom-nav a{min-height:56px!important;min-width:0!important;gap:5px!important;padding:7px 2px!important;border-radius:15px!important;-webkit-tap-highlight-color:transparent}
   .mobile-bottom-nav a span{width:30px!important;height:28px!important;font-size:23px!important}
   .mobile-bottom-nav a small{font-size:10px!important;font-weight:750!important;letter-spacing:-.1px}
-  .mobile-bottom-nav a.active:not([data-nav=arena]){background:#eaf2ff!important;color:#174782!important}
-  .mobile-bottom-nav a.active:not([data-nav=arena]):after{content:"";position:absolute;top:4px;left:50%;width:17px;height:3px;border-radius:4px;background:#f47716;transform:translateX(-50%)}
-  .mobile-bottom-nav a[data-nav=arena]{min-height:66px!important;transform:translateY(-7px)!important;border-radius:19px!important}
+  .mobile-bottom-nav a.active{background:#eaf2ff!important;color:#174782!important}
+  .mobile-bottom-nav a.active:after{content:"";position:absolute;top:4px;left:50%;width:17px;height:3px;border-radius:4px;background:#f47716;transform:translateX(-50%)}
+  
   .mobile-bottom-nav a:focus-visible{outline:3px solid #f47716!important;outline-offset:2px!important}
 }
 @media (max-width:360px){.mobile-bottom-nav{left:7px!important;right:7px!important;padding-left:5px!important;padding-right:5px!important}.mobile-bottom-nav a small{font-size:9px!important}.mobile-bottom-nav a span{font-size:21px!important}}
@@ -1142,7 +1142,7 @@ header .logo-name,header .logo .tagline{display:none!important}
 </div>
 </section>
 </main>
-<nav class="mobile-bottom-nav" aria-label="Mobile navigation"><a class="active" data-nav="home" href="#home" aria-label="Home"><span>🏠</span><small>Home</small></a><a data-nav="courses" href="/courses.html" aria-label="Courses"><span>📘</span><small>Courses</small></a><a data-nav="arena" href="#brain-arena" onclick="if(window.openBrainArena){openBrainArena();}return false" aria-label="Brain Arena"><span>🧠</span><small>Brain Arena</small></a><a data-nav="tests" href="/tests.html" onclick="openLearningExam();return false" aria-label="Tests"><span>✅</span><small>Tests</small></a><a data-nav="india" href="#know-india" onclick="showKnowIndiaPage();return false" aria-label="Know India"><span>🇮🇳</span><small>Know India</small></a></nav>
+<nav class="mobile-bottom-nav" aria-label="Mobile navigation"><a class="active" data-nav="home" href="#home" aria-label="Home"><span>🏠</span><small>Home</small></a><a data-nav="courses" href="/courses.html" aria-label="Courses"><span>📘</span><small>Courses</small></a><a data-nav="tests" href="/tests.html" onclick="openLearningExam();return false" aria-label="Tests"><span>✅</span><small>Tests</small></a><a data-nav="india" href="#know-india" onclick="showKnowIndiaPage();return false" aria-label="Know India"><span>🇮🇳</span><small>Know India</small></a></nav>
 
 <footer class="site-footer"><div class="container footerrow"><div class="footer-brand"><a class="logo" href="#home"><div class="logo-mark"><img class="brand-emblem" src="01_brand_logo.png" alt="Namhohind logo"></div><div><div class="logo-name" style="color:#fff">Nam<span>hohind</span></div><div class="tagline" style="color:#b9c8dd">All India Exam Preparation Platform</div></div></a><p>Prepare with confidence. Move towards your goals.</p><p class="footer-owner">A brand by <strong>Bharvanya Enterprise</strong></p></div><div class="footerlinks"><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="mailto:bharvanyaenterprise@gmail.com">Contact Us ↗</a></div><div class="footer-copyright">© 2026 Namhohind. All rights reserved.<br><span>Owned and operated by Bharvanya Enterprise.</span></div></div></footer>
 <div class="modal-backdrop" id="modal" onclick="if(event.target===this)closeModal()"><div class="modal auth-modal">
@@ -2425,7 +2425,7 @@ if(original)window.showKnowIndiaPage=function(skip){original(skip);app.hidden=tr
 (function(){
  var nav=document.querySelector('.mobile-bottom-nav');if(!nav)return;
  function setActive(key){nav.querySelectorAll('a[data-nav]').forEach(function(a){var on=a.getAttribute('data-nav')===key;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});}
- function sync(){var path=(location.pathname||'/').toLowerCase();if(path.indexOf('courses')>=0){setActive('courses');return;}if(path.indexOf('tests')>=0){setActive('tests');return;}if(location.hash==='#know-india'){setActive('india');return;}if(location.hash==='#brain-arena'){setActive('arena');return;}setActive('home');}
+ function sync(){var path=(location.pathname||'/').toLowerCase();if(path.indexOf('courses')>=0){setActive('courses');return;}if(path.indexOf('tests')>=0){setActive('tests');return;}if(location.hash==='#know-india'){setActive('india');return;}setActive('home');}
  nav.addEventListener('click',function(e){var a=e.target.closest('a[data-nav]');if(a)setActive(a.getAttribute('data-nav'));});
  window.addEventListener('hashchange',sync);window.addEventListener('popstate',sync);sync();
 })();
