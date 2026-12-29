@@ -1,4 +1,5 @@
 -- Brain Arena RPC hardening.
+create schema if not exists private;
 -- SECURITY DEFINER is intentional here: students must submit scores without
 -- receiving direct INSERT/UPDATE access to the leaderboard tables. Both RPCs
 -- are restricted to authenticated callers and use an empty search_path.
