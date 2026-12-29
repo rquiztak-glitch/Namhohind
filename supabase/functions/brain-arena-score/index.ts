@@ -75,7 +75,7 @@ function makeChallenge(game: string, level: number) {
     const map = shuffle([1,2,3,4,5,6,7,8,9]);
     const mappedSolution = solution.map(v => map[v - 1]);
     const mappedPuzzle = base.map(v => v ? map[v - 1] : 0);
-    const blanks = Math.min(52, 30 + (lv - 1) * 2);
+    const blanks = Math.min(48, 30 + (lv - 1) * 2);
     const filled = mappedPuzzle.map((v,i)=>v?i:-1).filter(i=>i>=0);
     shuffle(filled).slice(0, blanks - 30).forEach(i => mappedPuzzle[i] = 0);
     return { challenge: { puzzle: mappedPuzzle }, answer: { grid: mappedSolution }, points: 5, minDuration: 0 };
@@ -86,7 +86,7 @@ function makeChallenge(game: string, level: number) {
   }
   if (game === "chess") {
     const safeSquares = [51,53,59,61];
-    return { challenge: { board: { blackKing: 0, blackRook: 4, whiteKing: 60 }, safeSquares }, answer: { destination: safeSquares[rand(0, safeSquares.length - 1)] }, points: 1, minDuration: 0 };
+    return { challenge: { board: { blackKing: 0, blackRook: 4, whiteKing: 60 }, safeSquares }, answer: { allowedDestinations: safeSquares }, points: 1, minDuration: 0 };
   }
   if (game === "words") {
     const size = 10;
@@ -134,7 +134,7 @@ Deno.serve(async (req: Request) => {
     if (!url || !serviceKey) throw new Error("Server configuration unavailable");
 
     const authorization = req.headers.get("Authorization") || "";
-    const bearer = authorization.match(/^Bearer\s+(.+)$/i)?.[1];
+    const bearer = authorization.match(/^Bearer\\s+(.+)$/i)?.[1];
     const clientKey = req.headers.get("apikey");
     if (!bearer || !clientKey) return Response.json({ error: "Sign in required" }, { status: 401, headers: cors });
 
