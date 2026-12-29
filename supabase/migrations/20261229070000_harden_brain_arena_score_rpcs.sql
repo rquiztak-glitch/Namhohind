@@ -49,8 +49,8 @@ begin
     raise exception 'Invalid points' using errcode = '22023';
   end if;
 
-  -- Server-enforced per-user/per-game daily ceiling and a minimum interval
-  -- between accepted score events. A client cannot choose another user_id.
+  -- Server-enforced per-user/per-game daily ceiling and a short minimum interval
+  -- between accepted score events (kept below the Memory Match reveal delay). A client cannot choose another user_id.
   insert into private.brain_arena_daily_limits
     (user_id, game_id, score_date, points_awarded, last_awarded_at)
   values
@@ -61,7 +61,7 @@ begin
     where private.brain_arena_daily_limits.points_awarded + excluded.points_awarded <= 100
       and (
         private.brain_arena_daily_limits.last_awarded_at is null
-        or private.brain_arena_daily_limits.last_awarded_at <= now() - interval '1 second'
+        or private.brain_arena_daily_limits.last_awarded_at <= now() - interval '350 milliseconds'
       )
   returning points_awarded into v_limit_points;
 
