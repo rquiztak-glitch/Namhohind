@@ -24,6 +24,9 @@ create table if not exists brain_arena_private.challenge_sessions (
   constraint challenge_expiry_after_issue check (expires_at > issued_at)
 );
 
+create index if not exists brain_arena_challenge_user_issued_idx on brain_arena_private.challenge_sessions(user_id, issued_at desc);
+create index if not exists brain_arena_challenge_expiry_idx on brain_arena_private.challenge_sessions(expires_at);
+
 alter table brain_arena_private.challenge_sessions enable row level security;
 revoke all on brain_arena_private.challenge_sessions from public, anon, authenticated;
 grant select, insert, update on brain_arena_private.challenge_sessions to service_role;
@@ -54,6 +57,8 @@ begin
   end if;
   if p_points < 1 or p_points > 5 then raise exception 'Invalid points'; end if;
   if p_min_duration_ms < 0 or p_min_duration_ms > 300000 then raise exception 'Invalid duration'; end if;
+
+  delete from brain_arena_private.challenge_sessions where expires_at < now() - interval '1 day';
 
   select count(*) into v_recent
   from brain_arena_private.challenge_sessions
@@ -100,7 +105,11 @@ begin
 
   if v_session.game_id = 'chess' then
     v_answer_ok := (p_answer ? 'destination')
-      and (v_session.expected_answer->'allowedDestinations' ? (p_answer->>'destination'));
+      and exists (
+        select 1
+        from jsonb_array_elements_text(v_session.expected_answer->'allowedDestinations') as allowed(value)
+        where allowed.value = p_answer->>'destination'
+      );
   else
     v_answer_ok := p_answer is not distinct from v_session.expected_answer;
   end if;
