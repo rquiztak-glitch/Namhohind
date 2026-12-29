@@ -134,7 +134,7 @@ Deno.serve(async (req: Request) => {
     if (!url || !serviceKey) throw new Error("Server configuration unavailable");
 
     const authorization = req.headers.get("Authorization") || "";
-    const bearer = authorization.match(/^Bearer\\s+(.+)$/i)?.[1];
+    const bearer = authorization.match(/^Bearer\s+(.+)$/i)?.[1];
     const clientKey = req.headers.get("apikey");
     if (!bearer || !clientKey) return Response.json({ error: "Sign in required" }, { status: 401, headers: cors });
 
