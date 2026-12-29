@@ -6,3 +6,10 @@
 revoke truncate, references, trigger
 on all tables in schema public
 from public, anon, authenticated;
+
+-- Internal helpers are not API endpoints. Keep the admin predicate available
+-- to authenticated RLS policy evaluation, but do not expose it to anonymous
+-- callers. Trigger functions are invoked by PostgreSQL, not by API clients.
+revoke all on function public.is_namhohind_admin() from public, anon;
+grant execute on function public.is_namhohind_admin() to authenticated;
+revoke all on function public.prevent_role_change() from public, anon, authenticated;
