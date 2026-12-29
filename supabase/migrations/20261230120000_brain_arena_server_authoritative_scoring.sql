@@ -58,6 +58,7 @@ begin
   if p_points < 1 or p_points > 5 then raise exception 'Invalid points'; end if;
   if p_min_duration_ms < 0 or p_min_duration_ms > 300000 then raise exception 'Invalid duration'; end if;
 
+  perform pg_advisory_xact_lock(hashtextextended(p_user_id::text, 0));
   delete from brain_arena_private.challenge_sessions where expires_at < now() - interval '1 day';
 
   select count(*) into v_recent
