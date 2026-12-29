@@ -40,7 +40,7 @@ The chess validator accepts only a destination included in the server-held allow
 - A separate Supabase staging database is not currently available. Supabase database branching can incur charges, so it is deliberately not used under the user's ₹0 budget.
 - Docker/Supabase CLI are not available in the connected execution environment, so local Supabase integration tests cannot be run here.
 - This branch can be reviewed without changing the live site. Before any production migration or Edge Function deployment, the full browser integration must be completed and tested against a disposable local database or a separately approved no-cost staging environment.
-- Do not merge/deploy this backend-only stage as a completed scoring system.
+- Do not merge/deploy this staged implementation as a completed scoring system until all verification gates pass.
 - Never place a service-role key in browser code, Git, or chat.
 
 ## API contract
