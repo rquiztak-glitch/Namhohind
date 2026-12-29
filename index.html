@@ -1666,6 +1666,11 @@ restoreNamhohindRoute();
   var brain=document.createElement('script');
   brain.src='brain-arena.js?v=88ece71';
   brain.defer=true;
+  brain.onload=function(){
+   var secureBrain=document.createElement('script');
+   secureBrain.src='brain-arena-secure.js?v=server-score-v1';
+   document.body.appendChild(secureBrain);
+  };
   document.body.appendChild(brain);
  }
 })();
