@@ -142,3 +142,19 @@ Update the existing account-deletion Edge Function in the same reviewed release 
 ## 10. Explicit non-actions
 
 No provider was selected or contacted. No credentials, secrets, or verification evidence were created. No Supabase schema, RLS, Auth setting, Storage policy, Edge Function, user data, website runtime, or Android runtime was changed. No legal-compliance claim is made. This is a design blueprint only.
+
+
+## 11. India legal timing and verification-method clarification (reviewed 30 Dec 2026)
+
+The official commencement notification G.S.R. 843(E), dated 13 November 2025, schedules DPDP Act sections 3–5, sections 6(1)–(8) and (10), sections 7–10, and related provisions to commence eighteen months after publication. On that notified schedule, section 9 is due to commence on 13 May 2027. The DPDP Rules, 2025 notification G.S.R. 846(E) separately schedules Rules 3, 5–16, 22 and 23 to commence eighteen months after publication; Rule 10 is therefore also scheduled for 13 May 2027. This date is calculated from the Gazette's commencement clauses and is not a statement that those provisions are already in force on 30 December 2026. Re-check for later amendments, corrigenda, or commencement notifications before launch.
+
+Rule 10's text identifies two routes for checking that the person presenting as parent is an adult: reliable identity/age details already available to the Data Fiduciary, or identity/age details voluntarily provided by the person or through a virtual token mapped to those details and issued by an authorised entity. Its definition includes a Digital Locker service provider as specified in the Rule. This does not mean every KYC, OTP, Aadhaar, PAN, or commercial identity-verification vendor automatically qualifies. Do not treat a provider as legally sufficient merely because it can perform age checks.
+
+### Provider/method screening position
+
+- **Digital Locker / DigiLocker route:** a plausible route to investigate because Rule 10 expressly refers to verified details or tokens made available by a Digital Locker service provider. Before adoption, confirm the exact provider's notified/authorised status, supported parent flow, token semantics, permitted purpose, integration terms, data minimisation, and legal interpretation with counsel.
+- **Other authorised-entity / virtual-token route:** potentially viable only if the issuer meets the Rule's definition and can provide verifiable adult identity/age evidence and a suitable consent flow. Obtain documentary proof of authority and legal review.
+- **Commercial KYC / OTP / document-upload vendor:** do not assume it is sufficient. It may be usable only if the exact legal route, issuer authority, evidence, consent capture, and contractual obligations are established.
+- **Self-declaration, checkbox, email link, SMS OTP alone, or a parent-entered date of birth:** not accepted as the verification solution in this design unless counsel confirms a specific compliant evidence basis; an OTP by itself establishes control of a channel, not necessarily adult status or parent relationship.
+
+The Act's Section 9 and Rule 10 commencement schedule is not a reason to rush an unverified vendor into production. Build and test the technical architecture in a non-production environment, and obtain a written India-specific legal/privacy review before enabling child account creation or processing.
