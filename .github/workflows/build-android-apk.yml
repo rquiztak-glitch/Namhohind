@@ -38,7 +38,7 @@ jobs:
         run: cp android/app/build/outputs/apk/debug/app-debug.apk android/app/build/outputs/apk/debug/Namhohind.apk
       - name: Upload APK
         if: github.event_name != 'pull_request'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Namhohind-Android-APK
           path: android/app/build/outputs/apk/debug/Namhohind.apk
