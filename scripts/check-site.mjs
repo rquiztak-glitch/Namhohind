@@ -61,6 +61,13 @@ async function checkLocalFile(filePath, description) {
 
 for (const htmlFile of htmlFiles) {
   const source = await readFile(htmlFile, "utf8");
+  const images = [...source.matchAll(new RegExp("<img\\b[^>]*>", "gi"))];
+  for (const image of images) {
+    if (!new RegExp("\\balt\\s*=\\s*([\'\"]).*?\\1", "i").test(image[0])) {
+      failures.push(path.relative(root, htmlFile) + ": img element is missing an alt attribute");
+    }
+  }
+
   const refs = [...source.matchAll(/\b(?:href|src)\s*=\s*(["'])(.*?)\1/gi)];
   for (const match of refs) {
     const ref = cleanReference(match[2]);
