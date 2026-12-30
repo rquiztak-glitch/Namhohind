@@ -36,13 +36,10 @@ import java.util.concurrent.Executor;
 // Native app lock uses fingerprint or the device PIN / pattern.
 public class MainActivity extends FragmentActivity {
     private WebView webView;
-    private String pendingAuthCallback;
-    private int callbackAttempts;
     private float backSwipeStartX;
     private float backSwipeStartY;
     private boolean trackingBackSwipe;
     private static final String HOME = "https://namhohind.in/";
-    private static final String AUTH_SCHEME = "namhohind";
 
     private boolean isTrustedHost(String host) {
         if (host == null) return false;
@@ -52,34 +49,6 @@ public class MainActivity extends FragmentActivity {
             || host.equals("gstatic.com") || host.endsWith(".gstatic.com")
             || host.equals("googleusercontent.com") || host.endsWith(".googleusercontent.com")
             || host.equals("supabase.co") || host.endsWith(".supabase.co");
-    }
-
-    private void acceptCallback(Intent intent) {
-        if (intent == null || intent.getData() == null) return;
-        Uri uri = intent.getData();
-        if (AUTH_SCHEME.equals(uri.getScheme()) && "auth".equals(uri.getHost())
-                && "/callback".equals(uri.getPath())) {
-            pendingAuthCallback = uri.toString();
-            callbackAttempts = 0;
-            deliverPendingCallback();
-        }
-    }
-
-    private void deliverPendingCallback() {
-        if (webView == null || pendingAuthCallback == null) return;
-        final String callback = pendingAuthCallback;
-        String jsValue = org.json.JSONObject.quote(callback);
-        webView.evaluateJavascript(
-            "(function(){if(typeof handleNativeGoogleCallback==='function'){handleNativeGoogleCallback("
-                + jsValue + ");return true;}return false;})()",
-            value -> {
-                if ("true".equals(value) && callback.equals(pendingAuthCallback)) {
-                    pendingAuthCallback = null;
-                } else if (pendingAuthCallback != null && callbackAttempts++ < 40) {
-                    webView.postDelayed(this::deliverPendingCallback, 250);
-                }
-            }
-        );
     }
 
     @Override public void onCreate(Bundle state) {
@@ -518,56 +487,28 @@ public class MainActivity extends FragmentActivity {
             }
 
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
-                Uri uri = request.getUrl();
-                if (AUTH_SCHEME.equals(uri.getScheme())) {
-                    pendingAuthCallback = uri.toString();
-                    callbackAttempts = 0;
-                    deliverPendingCallback();
-                    return true;
-                }
-                String host = uri.getHost();
-                if (host != null && host.equals("qrgbwqujgbkknhhvohvs.supabase.co")
-                        && uri.getPath() != null && uri.getPath().startsWith("/auth/v1/authorize")) {
-                    try {
-                        startActivity(new Intent(Intent.ACTION_VIEW, uri));
-                    } catch (Exception ignored) { }
-                    return true;
-                }
-                return openExternal(uri);
+                return openExternal(request.getUrl());
             }
 
             @Override public boolean shouldOverrideUrlLoading(WebView view, String url) {
-                Uri uri = Uri.parse(url);
-                if (AUTH_SCHEME.equals(uri.getScheme())) {
-                    pendingAuthCallback = uri.toString();
-                    callbackAttempts = 0;
-                    deliverPendingCallback();
-                    return true;
-                }
-                return openExternal(uri);
+                return openExternal(Uri.parse(url));
             }
 
             @Override public void onPageFinished(WebView view, String url) {
                 view.evaluateJavascript("(function(){if(window.__nhExternalLinksBound)return;window.__nhExternalLinksBound=true;document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.href||'';if(/^mailto:/i.test(h)||/^whatsapp:/i.test(h)||/^tel:/i.test(h)||/^sms:/i.test(h)||/^smsto:/i.test(h)||/^https?:\\/\\/(wa\\.me|api\\.whatsapp\\.com|www\\.whatsapp\\.com|whatsapp\\.com)(\\/|$)/i.test(h)){e.preventDefault();e.stopPropagation();if(window.NamhohindExternal)window.NamhohindExternal.openExternal(h);}},true);})()", null);
-                deliverPendingCallback();
             }
         });
 
         setContentView(webView);
         webView.loadUrl(HOME + "?app_refresh=" + System.currentTimeMillis());
-        acceptCallback(getIntent());
     }
 
     @Override protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         setIntent(intent);
-        acceptCallback(intent);
     }
 
-    @Override protected void onResume() {
-        super.onResume();
-        deliverPendingCallback();
-    }
+    @Override protected void onResume() { super.onResume(); }
 
     @Override protected void onSaveInstanceState(Bundle out) {
         super.onSaveInstanceState(out);
