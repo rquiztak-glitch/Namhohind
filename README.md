@@ -62,4 +62,4 @@ Namo Hind is maintained as an evolving project. The repository's issue tracker a
 
 ## License
 
-A repository-wide open-source license has not yet been selected. Until a license is added, do not assume that the code, content, images, or other assets are available for reuse. Third-party assets may have separate terms.
+The project code is licensed under the MIT License. See [LICENSE](LICENSE) for the full text. Third-party assets, images, fonts, datasets, and other materials may be subject to separate licenses or permissions; check their individual terms before reuse.
