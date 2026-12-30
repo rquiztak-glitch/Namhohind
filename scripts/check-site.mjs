@@ -3,6 +3,7 @@ import path from "node:path";
 import process from "node:process";
 
 const root = process.cwd();
+const siteOrigin = "https://namhohind.in";
 const ignoredDirs = new Set([".git", "node_modules", ".next", "dist"]);
 const htmlFiles = [];
 const jsFiles = [];
@@ -14,7 +15,7 @@ async function walk(dir) {
     if (entry.isDirectory()) await walk(full);
     else if (entry.isFile()) {
       if (entry.name.toLowerCase().endsWith(".html")) htmlFiles.push(full);
-      if (entry.name.toLowerCase().endsWith(".js") && !full.includes(`${path.sep}.github${path.sep}`)) jsFiles.push(full);
+      if (entry.name.toLowerCase().endsWith(".js") && !full.includes(path.join(".github", ""))) jsFiles.push(full);
     }
   }
 }
@@ -38,6 +39,26 @@ function cleanReference(value) {
   return { file: decoded, fragment: trimmed.includes("#") ? trimmed.split("#").slice(1).join("#") : "" };
 }
 
+async function checkLocalFile(filePath, description) {
+  const relative = path.relative(root, filePath);
+  if (relative.startsWith("..") || path.isAbsolute(relative)) {
+    failures.push(description + ": path escapes repository");
+    return;
+  }
+  try {
+    const info = await stat(filePath);
+    if (info.isDirectory()) {
+      const indexFile = path.join(filePath, "index.html");
+      const indexInfo = await stat(indexFile).catch(() => null);
+      if (!indexInfo?.isFile()) failures.push(description + ": directory has no index.html");
+    } else if (!info.isFile()) {
+      failures.push(description + ": not a file");
+    }
+  } catch {
+    failures.push(description + ": missing local file");
+  }
+}
+
 for (const htmlFile of htmlFiles) {
   const source = await readFile(htmlFile, "utf8");
   const refs = [...source.matchAll(/\b(?:href|src)\s*=\s*(["'])(.*?)\1/gi)];
@@ -50,32 +71,51 @@ for (const htmlFile of htmlFiles) {
       : ref.file.startsWith("/")
         ? path.resolve(root, ref.file.slice(1) || "index.html")
         : path.resolve(path.dirname(htmlFile), ref.file);
-    const relative = path.relative(root, target);
-    if (relative.startsWith("..") || path.isAbsolute(relative)) {
-      failures.push(`${path.relative(root, htmlFile)}: reference escapes repository: ${match[2]}`);
-      continue;
-    }
-    try {
-      const info = await stat(target);
-      if (info.isDirectory()) {
-        const indexFile = path.join(target, "index.html");
-        const indexInfo = await stat(indexFile).catch(() => null);
-        if (!indexInfo?.isFile()) failures.push(`${path.relative(root, htmlFile)}: directory has no index.html: ${match[2]}`);
-      } else if (!info.isFile()) {
-        failures.push(`${path.relative(root, htmlFile)}: not a file: ${match[2]}`);
-      }
-    } catch {
-      failures.push(`${path.relative(root, htmlFile)}: missing local file: ${match[2]}`);
-    }
+    await checkLocalFile(target, path.relative(root, htmlFile) + ": " + match[2]);
   }
 }
 
-if (failures.length) {
-  console.error(`Local reference check failed (${failures.length} issue(s), ${checkedReferences} reference(s) checked):`);
-  for (const failure of failures) console.error(`- ${failure}`);
-  process.exitCode = 1;
-} else {
-  console.log(`Local reference check passed: ${htmlFiles.length} HTML page(s), ${checkedReferences} local reference(s).`);
+// Validate sitemap entries against the production site's local files.
+try {
+  const sitemap = await readFile(path.join(root, "sitemap.xml"), "utf8");
+  const locations = [...sitemap.matchAll(/<loc>\s*(.*?)\s*<\/loc>/gi)].map((match) => match[1]);
+  if (!locations.length) failures.push("sitemap.xml: no <loc> entries found");
+  for (const location of locations) {
+    try {
+      const url = new URL(location);
+      if (url.origin !== siteOrigin) {
+        failures.push("sitemap.xml: unexpected URL origin: " + location);
+        continue;
+      }
+      let pathname;
+      try { pathname = decodeURIComponent(url.pathname); }
+      catch { pathname = url.pathname; }
+      const target = path.resolve(root, pathname.replace(/^\/+/, "") || "index.html");
+      await checkLocalFile(target, "sitemap.xml: " + location);
+    } catch {
+      failures.push("sitemap.xml: invalid URL: " + location);
+    }
+  }
+  console.log("Sitemap check: " + locations.length + " URL(s) inspected.");
+} catch {
+  failures.push("sitemap.xml: file is missing or unreadable");
 }
 
-console.log(`Discovered ${jsFiles.length} JavaScript file(s) for syntax checks in CI.`);
+try {
+  const robots = await readFile(path.join(root, "robots.txt"), "utf8");
+  if (!/^Sitemap:\s*https:\/\/namhohind\.in\/sitemap\.xml\s*$/im.test(robots)) {
+    failures.push("robots.txt: expected sitemap declaration is missing");
+  }
+} catch {
+  failures.push("robots.txt: file is missing or unreadable");
+}
+
+if (failures.length) {
+  console.error("Site quality check failed (" + failures.length + " issue(s), " + checkedReferences + " local HTML reference(s) checked):");
+  for (const failure of failures) console.error("- " + failure);
+  process.exitCode = 1;
+} else {
+  console.log("Site quality check passed: " + htmlFiles.length + " HTML page(s), " + checkedReferences + " local HTML reference(s), sitemap and robots.txt.");
+}
+
+console.log("Discovered " + jsFiles.length + " JavaScript file(s) for syntax checks in CI.");

@@ -66,4 +66,4 @@ The project code is licensed under the MIT License. See [LICENSE](LICENSE) for t
 
 ## Automated quality checks
 
-Pull requests and pushes to `main` run the **Site quality checks** GitHub Actions workflow. It checks local file references used by HTML pages and validates JavaScript syntax with Node.js. These checks are intentionally dependency-free and do not replace browser, accessibility, or manual content review.
+Pull requests and pushes to `main` run the **Site quality checks** GitHub Actions workflow. It checks local file references used by HTML pages, validates sitemap URLs against repository files, confirms that robots.txt advertises the sitemap, and validates JavaScript syntax with Node.js. These checks are intentionally dependency-free and do not replace browser, accessibility, or manual content review.
