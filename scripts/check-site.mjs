@@ -70,6 +70,11 @@ async function checkLocalFile(filePath, description) {
   }
 }
 
+// These hashes are application routes handled by JavaScript, not literal HTML anchors.
+const virtualFragments = new Map([
+  [path.resolve(root, "index.html"), new Set(["state-exams", "bharvanya-education"])],
+]);
+
 async function checkLocalFragment(filePath, fragment, description) {
   if (!fragment || !filePath.toLowerCase().endsWith(".html")) return;
   let target = filePath;
@@ -77,7 +82,8 @@ async function checkLocalFragment(filePath, fragment, description) {
     if ((await stat(target)).isDirectory()) target = path.join(target, "index.html");
     const html = await readFile(target, "utf8");
     const attributes = [...html.matchAll(/\b(?:id|name)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi)];
-    const exists = attributes.some((match) => (match[1] ?? match[2] ?? match[3]) === fragment);
+    const exists = attributes.some((match) => (match[1] ?? match[2] ?? match[3]) === fragment)
+      || virtualFragments.get(path.resolve(target))?.has(fragment);
     checkedFragments++;
     if (!exists) failures.push(description + ": missing HTML fragment #" + fragment);
   } catch {
