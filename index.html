@@ -1401,7 +1401,7 @@ function openStateResource(name,skipHistory=false){
  let body='';
  if(name==='MCQ Practice'&&window.NH_STATE_GK&&window.NH_STATE_GK[state]){
   const qs=window.NH_STATE_GK[state];
-  body='<p class="bihar-verification-note">राज्य-विशेष सामान्य ज्ञान अभ्यास • '+qs.length+' प्रश्न • हिंदी</p><div class="nh-state-gk-list">'+qs.map((q,i)=>'<article class="nh-state-gk-q"><div class="nh-state-gk-meta">प्रश्न '+(i+1)+' / '+qs.length+'</div><h3>'+esc(q[0])+'</h3><ol type="A">'+q.slice(1,5).map((o,j)=>'<li'+(j===q[5]?' class="nh-state-gk-correct"':'')+'>'+esc(o)+(j===q[5]?' ✓':'')+'</li>').join('')+'</ol><p class="nh-state-gk-answer"><strong>सही उत्तर:</strong> '+esc(q[q[5]+1])+'</p><p class="nh-state-gk-explain">'+esc(q[6])+'</p></article>').join('')+'</div>';
+  body='<p class="bihar-verification-note">राज्य-विशेष सामान्य ज्ञान अभ्यास • '+qs.length+' प्रश्न • हिंदी + English</p><div class="nh-state-gk-list">'+qs.map((q,i)=>'<article class="nh-state-gk-q"><div class="nh-state-gk-meta">प्रश्न '+(i+1)+' / '+qs.length+'</div><h3>'+esc(q[0])+'</h3><ol type="A">'+q.slice(1,5).map((o,j)=>'<li'+(j===q[5]?' class="nh-state-gk-correct"':'')+'>'+esc(o)+(j===q[5]?' ✓':'')+'</li>').join('')+'</ol><p class="nh-state-gk-answer"><strong>सही उत्तर:</strong> '+esc(q[q[5]+1])+'</p><p class="nh-state-gk-explain">'+esc(q[6])+'</p></article>').join('')+'</div>';
  }else{
   const displayName=name==='Video Classes'?'Video Classes: Coming soon':name;
   body='<p>'+esc(displayName)+' resources for candidates preparing for '+esc(state)+' state examinations.</p><p>State-specific material is being added in text format. No external PDF or third-party resource is embedded here.</p>';
