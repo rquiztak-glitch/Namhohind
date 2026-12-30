@@ -42,13 +42,7 @@ public class MainActivity extends FragmentActivity {
     private static final String HOME = "https://namhohind.in/";
 
     private boolean isTrustedHost(String host) {
-        if (host == null) return false;
-        return host.equals("namhohind.in") || host.equals("www.namhohind.in")
-            || host.equals("rquiztak-glitch.github.io")
-            || host.equals("google.com") || host.endsWith(".google.com")
-            || host.equals("gstatic.com") || host.endsWith(".gstatic.com")
-            || host.equals("googleusercontent.com") || host.endsWith(".googleusercontent.com")
-            || host.equals("supabase.co") || host.endsWith(".supabase.co");
+        return TrustedHostPolicy.isTrustedHost(host);
     }
 
     @Override public void onCreate(Bundle state) {
