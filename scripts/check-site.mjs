@@ -26,36 +26,62 @@ jsFiles.sort();
 
 const failures = [];
 let checkedReferences = 0;
+let checkedFragments = 0;
 
 function cleanReference(value) {
   const trimmed = value.trim();
   if (!trimmed || trimmed === "#" || /^(?:https?:|mailto:|tel:|data:|javascript:|blob:)/i.test(trimmed)) return null;
   if (/[<>]|\$\{|\{\{|\}\}/.test(trimmed)) return null;
   const withoutHash = trimmed.split("#", 1)[0].split("?", 1)[0];
-  if (!withoutHash) return { file: null, fragment: trimmed.slice(1) };
+  let fragment = trimmed.includes("#") ? trimmed.split("#").slice(1).join("#") : "";
+  try { fragment = decodeURIComponent(fragment); } catch { /* Keep the original fragment. */ }
+  if (!withoutHash) return { file: null, fragment };
   let decoded;
   try { decoded = decodeURIComponent(withoutHash); }
   catch { decoded = withoutHash; }
-  return { file: decoded, fragment: trimmed.includes("#") ? trimmed.split("#").slice(1).join("#") : "" };
+  return { file: decoded, fragment };
 }
 
 async function checkLocalFile(filePath, description) {
   const relative = path.relative(root, filePath);
   if (relative.startsWith("..") || path.isAbsolute(relative)) {
     failures.push(description + ": path escapes repository");
-    return;
+    return false;
   }
   try {
     const info = await stat(filePath);
     if (info.isDirectory()) {
       const indexFile = path.join(filePath, "index.html");
       const indexInfo = await stat(indexFile).catch(() => null);
-      if (!indexInfo?.isFile()) failures.push(description + ": directory has no index.html");
-    } else if (!info.isFile()) {
-      failures.push(description + ": not a file");
+      if (!indexInfo?.isFile()) {
+        failures.push(description + ": directory has no index.html");
+        return false;
+      }
+      return true;
     }
+    if (!info.isFile()) {
+      failures.push(description + ": not a file");
+      return false;
+    }
+    return true;
   } catch {
     failures.push(description + ": missing local file");
+    return false;
+  }
+}
+
+async function checkLocalFragment(filePath, fragment, description) {
+  if (!fragment || !filePath.toLowerCase().endsWith(".html")) return;
+  let target = filePath;
+  try {
+    if ((await stat(target)).isDirectory()) target = path.join(target, "index.html");
+    const html = await readFile(target, "utf8");
+    const attributes = [...html.matchAll(/\b(?:id|name)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi)];
+    const exists = attributes.some((match) => (match[1] ?? match[2] ?? match[3]) === fragment);
+    checkedFragments++;
+    if (!exists) failures.push(description + ": missing HTML fragment #" + fragment);
+  } catch {
+    // The file check above reports missing or unreadable targets.
   }
 }
 
@@ -63,7 +89,7 @@ for (const htmlFile of htmlFiles) {
   const source = await readFile(htmlFile, "utf8");
   const images = [...source.matchAll(new RegExp("<img\\b[^>]*>", "gi"))];
   for (const image of images) {
-    if (!new RegExp("\\balt\\s*=\\s*([\'\"]).*?\\1", "i").test(image[0])) {
+    if (!new RegExp("\\balt\\s*=\\s*(['\"]).*?\\1", "i").test(image[0])) {
       failures.push(path.relative(root, htmlFile) + ": img element is missing an alt attribute");
     }
   }
@@ -78,7 +104,10 @@ for (const htmlFile of htmlFiles) {
       : ref.file.startsWith("/")
         ? path.resolve(root, ref.file.slice(1) || "index.html")
         : path.resolve(path.dirname(htmlFile), ref.file);
-    await checkLocalFile(target, path.relative(root, htmlFile) + ": " + match[2]);
+    const description = path.relative(root, htmlFile) + ": " + match[2];
+    if (await checkLocalFile(target, description)) {
+      await checkLocalFragment(target, ref.fragment, description);
+    }
   }
 }
 
@@ -129,11 +158,11 @@ try {
 }
 
 if (failures.length) {
-  console.error("Site quality check failed (" + failures.length + " issue(s), " + checkedReferences + " local HTML reference(s) checked):");
+  console.error("Site quality check failed (" + failures.length + " issue(s), " + checkedReferences + " local HTML reference(s), " + checkedFragments + " HTML fragment(s) checked):");
   for (const failure of failures) console.error("- " + failure);
   process.exitCode = 1;
 } else {
-  console.log("Site quality check passed: " + htmlFiles.length + " HTML page(s), " + checkedReferences + " local HTML reference(s), sitemap and robots.txt.");
+  console.log("Site quality check passed: " + htmlFiles.length + " HTML page(s), " + checkedReferences + " local HTML reference(s), " + checkedFragments + " HTML fragment(s), sitemap and robots.txt.");
 }
 
 console.log("Discovered " + jsFiles.length + " JavaScript file(s) for syntax checks in CI.");
