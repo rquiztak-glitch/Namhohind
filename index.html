@@ -1407,14 +1407,30 @@ function nhRenderStateGKPage(){
  const host=document.getElementById('nhStateGKContent');
  if(host)host.innerHTML='<p class="bihar-verification-note">राज्य-विशेष वन लाइनर सामान्य ज्ञान • कुल '+qs.length+' प्रश्न-उत्तर • हर पेज पर अधिकतम 10</p><div class="nh-state-gk-list">'+cards+'</div>'+nav;
 }
+function nhRenderStateMockTests(state){
+ const host=document.getElementById('nhStateMockContent');if(!host)return;
+ const qs=(window.NH_STATE_GK&&window.NH_STATE_GK[state]||[]).slice(0,100);
+ if(qs.length<100){host.innerHTML='<p class="bihar-verification-note">इस राज्य में अभी '+qs.length+' प्रश्न उपलब्ध हैं। चारों सेट के लिए 100 प्रश्न पूरे होने चाहिए।</p>';return;}
+ host.innerHTML='<p class="bihar-verification-note">कुल 100 प्रश्न · 4 सेट · हर सेट में 25 प्रश्न।</p><div class="nh-state-mock-sets">'+[0,1,2,3].map(i=>'<button class="btn outline" onclick="nhStartStateMock(\''+state+'\','+i+')"><strong>Set '+(i+1)+'</strong><span>Questions '+(i*25+1)+'–'+((i+1)*25)+'</span></button>').join('')+'</div><div id="nhStateMockQuiz"></div>';
+}
+function nhStartStateMock(state,setIndex){
+ nhStateMockState=state;nhStateMockSet=setIndex;const host=document.getElementById('nhStateMockQuiz');if(!host)return;
+ const qs=(window.NH_STATE_GK[state]||[]).slice(setIndex*25,setIndex*25+25);
+ const all=(window.NH_STATE_GK[state]||[]).map(x=>String(x[1]||'').trim()).filter(Boolean);
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const cards=qs.map((q,i)=>{const correct=String(q[1]||'').trim();const pool=[...new Set(all.filter(x=>x!==correct))];const picks=[];for(let k=0;k<pool.length&&picks.length<3;k++){const val=pool[(setIndex*29+i*17+k*31)%pool.length];if(!picks.includes(val))picks.push(val);}const opts=[correct,...picks];for(let k=opts.length-1;k>0;k--){const z=(i*13+setIndex*7+k*11)%(k+1);[opts[k],opts[z]]=[opts[z],opts[k]];}return '<article class="nh-state-gk-q nh-state-mock-q" data-correct="'+esc(correct)+'"><div class="nh-state-gk-meta">Question '+(i+1)+' / 25</div><h3>'+esc(q[0])+'</h3><div class="nh-state-mock-options">'+opts.map((v,j)=>'<label><input type="radio" name="nhmock'+i+'" value="'+esc(v)+'"><span>'+String.fromCharCode(65+j)+'. '+esc(v)+'</span></label>').join('')+'</div></article>';}).join('');
+ host.innerHTML='<h2>Set '+(setIndex+1)+' · '+state+'</h2>'+cards+'<button class="btn" onclick="nhSubmitStateMock()">Submit Test</button><button class="btn outline" onclick="nhRenderStateMockTests(\''+state+'\')">Back to Sets</button><div id="nhStateMockResult"></div>';
+}
+let nhStateMockState='',nhStateMockSet=0;
+function nhSubmitStateMock(){const host=document.getElementById('nhStateMockQuiz');if(!host)return;const cards=[...host.querySelectorAll('.nh-state-mock-q')];let score=0;cards.forEach(c=>{const chosen=c.querySelector('input:checked');if(chosen&&chosen.value===c.dataset.correct)score++;});const result=document.getElementById('nhStateMockResult');if(result)result.innerHTML='<h3>Your Score: '+score+' / 25</h3><p>'+Math.round(score/25*100)+'% · '+(score>=20?'Excellent work!':score>=13?'Good effort. Keep practising.':'Keep practising and try again.')+'</p>';host.querySelectorAll('input').forEach(x=>x.disabled=true);}
 function openStateResource(name,skipHistory=false){
  const state=activeGovernmentState||'Bihar';
- if(name==='Mock Tests'&&state==='Bihar'){openLearningExam();return;}
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  let body='';
  if(name==='MCQ Practice'&&window.NH_STATE_GK&&window.NH_STATE_GK[state]){
-  const qs=window.NH_STATE_GK[state];
   body='<div id="nhStateGKContent"></div>';nhStateGKPage=1;
+ }else if(name==='Mock Tests'&&window.NH_STATE_GK&&window.NH_STATE_GK[state]&&window.NH_STATE_GK[state].length>=100){
+  body='<div id="nhStateMockContent"></div>';
  }else{
   const displayName=name==='Video Classes'?'Video Classes: Coming soon':name;
   body='<p>'+esc(displayName)+' resources for candidates preparing for '+esc(state)+' state examinations.</p><p>State-specific material is being added in text format. No external PDF or third-party resource is embedded here.</p>';
@@ -1422,6 +1438,7 @@ function openStateResource(name,skipHistory=false){
  const content='<div class="bihar-resource-panel"><button class="btn outline" onclick="renderStateGovernmentDashboard(&quot;'+esc(state)+'&quot;)">← Back to '+esc(state)+' Exams</button><span class="bihar-kicker">'+esc(state.toUpperCase())+' PREPARATION</span><h1>'+esc(state)+' · '+esc(name)+'</h1>'+body+'</div>';
  document.getElementById('biharDetailContent').innerHTML=content;
  if(name==='MCQ Practice')nhRenderStateGKPage();
+ if(name==='Mock Tests'&&window.NH_STATE_GK&&window.NH_STATE_GK[state]?.length>=100)nhRenderStateMockTests(state);
  document.getElementById('biharDashboard').hidden=true;
  document.querySelectorAll('main>section').forEach(s=>{if(s.id!=='biharDetailPage')s.hidden=true;});
  document.getElementById('biharDetailPage').hidden=false;
