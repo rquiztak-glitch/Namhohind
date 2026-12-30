@@ -85,15 +85,15 @@ for (const htmlFile of htmlFiles) {
 // Validate sitemap entries against the production site's local files.
 try {
   const sitemap = await readFile(path.join(root, "sitemap.xml"), "utf8");
-  const urlEntries = [...sitemap.matchAll(/<url>\\s*([\\s\\S]*?)\\s*<\\/url>/gi)].map((match) => match[1]);
-  const locations = urlEntries.map((entry) => entry.match(/<loc>\\s*(.*?)\\s*<\\/loc>/i)?.[1]).filter(Boolean);
+  const urlEntries = [...sitemap.matchAll(/<url>\s*([\s\S]*?)\s*<\/url>/gi)].map((match) => match[1]);
+  const locations = urlEntries.map((entry) => entry.match(/<loc>\s*(.*?)\s*<\/loc>/i)?.[1]).filter(Boolean);
   if (!locations.length) failures.push("sitemap.xml: no <loc> entries found");
   if (locations.length !== new Set(locations).size) failures.push("sitemap.xml: duplicate <loc> URL found");
   for (const entry of urlEntries) {
-    const lastmod = entry.match(/<lastmod>\\s*(.*?)\\s*<\\/lastmod>/i)?.[1];
-    const changefreq = entry.match(/<changefreq>\\s*(.*?)\\s*<\\/changefreq>/i)?.[1];
-    const priority = entry.match(/<priority>\\s*(.*?)\\s*<\\/priority>/i)?.[1];
-    if (lastmod && !/^\\d{4}-\\d{2}-\\d{2}$/.test(lastmod)) failures.push("sitemap.xml: invalid lastmod date: " + lastmod);
+    const lastmod = entry.match(/<lastmod>\s*(.*?)\s*<\/lastmod>/i)?.[1];
+    const changefreq = entry.match(/<changefreq>\s*(.*?)\s*<\/changefreq>/i)?.[1];
+    const priority = entry.match(/<priority>\s*(.*?)\s*<\/priority>/i)?.[1];
+    if (lastmod && !/^\d{4}-\d{2}-\d{2}$/.test(lastmod)) failures.push("sitemap.xml: invalid lastmod date: " + lastmod);
     if (changefreq && !/^(?:always|hourly|daily|weekly|monthly|yearly|never)$/i.test(changefreq)) failures.push("sitemap.xml: invalid changefreq: " + changefreq);
     if (priority && (!Number.isFinite(Number(priority)) || Number(priority) < 0 || Number(priority) > 1)) failures.push("sitemap.xml: priority must be between 0.0 and 1.0: " + priority);
   }
