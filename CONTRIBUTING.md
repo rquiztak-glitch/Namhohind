@@ -40,4 +40,6 @@ A maintainer will review submissions for correctness, maintainability, accessibi
 
 ## License and contributions
 
-The repository-wide license has not yet been selected. Do not assume that submitting a contribution grants permission to reuse other project files or assets. Please discuss licensing questions with the maintainer before contributing substantial material.
+The repository's original project code and documentation are licensed under the MIT License; see [LICENSE](LICENSE). Contributions merged into the repository are intended to be distributed under the same license unless a different license is explicitly agreed and documented. Do not submit material unless you have the right to contribute it under the applicable license.
+
+Third-party images, fonts, datasets, trademarks, and other assets may have separate licenses or usage restrictions. The MIT License does not automatically grant rights to those materials. Clearly identify any third-party material and its license or source when proposing it.
