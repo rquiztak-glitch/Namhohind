@@ -1633,7 +1633,7 @@ restoreNamhohindRoute();
  ['Puducherry','Puducherry','Tamil, Telugu, Malayalam, English, French','French-Tamil cuisine','Promenade, Auroville']
  ];
  var esc=function(x){return String(x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
- var cards=function(arr){return arr.map(function(a){return '<article class="ki-state"><h4>'+esc(a[0])+'</h4><p><b>राजधानी:</b> '+esc(a[1])+'</p><p><b>भाषाएं:</b> '+esc(a[2])+'</p><p><b>प्रसिद्ध भोजन:</b> '+esc(a[3])+'</p><p><b>घूमने की जगहें:</b> '+esc(a[4])+'</p></article>';}).join('');};
+ var cards=function(arr){return arr.map(function(a){return '<article class="ki-state"><h4>'+esc(a[0])+'</h4><p lang="hi"><b>राजधानी:</b> '+esc(a[1])+'</p><p lang="hi"><b>भाषाएं:</b> '+esc(a[2])+'</p><p lang="hi"><b>प्रसिद्ध भोजन:</b> '+esc(a[3])+'</p><p lang="hi"><b>घूमने की जगहें:</b> '+esc(a[4])+'</p></article>';}).join('');};
  var section=document.createElement('section');
  section.id='know-india';section.className='container';section.hidden=true;
  section.innerHTML=`
