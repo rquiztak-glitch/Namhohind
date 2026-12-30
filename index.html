@@ -961,7 +961,7 @@ header .logo-name,header .logo .tagline{display:none!important}
 <body>
 <header><div class="container nav">
 <a class="logo" href="#home"><div class="logo-mark"><img class="brand-emblem" src="01_brand_logo.png" alt="Namhohind logo"></div><div><div class="logo-name">Nam<span>hohind</span></div><div class="tagline">All India Exam Preparation Platform</div></div></a>
-<nav class="navlinks" id="navlinks"><a href="#home"><span class="nav-emoji">🏠</span>Home</a><a href="#exams"><span class="nav-emoji">🧭</span>Exams <span class="nav-chevron">⌄</span></a><a href="/courses.html"><span class="nav-emoji">📚</span>Courses</a><a href="/tests.html" onclick="openLearningExam();return false"><span class="nav-emoji">📝</span>Mock Tests</a><a href="#study"><span class="nav-emoji">📖</span>Study Material</a><a href="#current"><span class="nav-emoji">📰</span>Current Affairs</a><a href="#know-india" onclick="showKnowIndiaPage();return false"><span class="nav-emoji">🇮🇳</span>Know India</a><a href="#bharvanya-education" onclick="openBharvanyaEducation();return false"><span class="nav-emoji">🎓</span>Online Degrees</a><a id="download-app-nav" class="download-app-nav" href="#download-app"><span aria-hidden="true">📲</span> Download App</a><a href="/faq.html"><span class="nav-emoji">❓</span>FAQs</a><a class="mobile-contact-link" href="mailto:bharvanyaenterprise@gmail.com"><span class="nav-emoji">✉️</span>Contact Us</a></nav>
+<nav class="navlinks" id="navlinks"><a href="#home"><span class="nav-emoji">🏠</span>Home</a><a href="#exams"><span class="nav-emoji">🧭</span>Exams <span class="nav-chevron">⌄</span></a><a href="/courses.html"><span class="nav-emoji">📚</span>Courses</a><a href="/tests.html" onclick="openLearningExam();return false"><span class="nav-emoji">📝</span>Mock Tests</a><a href="#" aria-disabled="true" title="Study Material — coming soon" onclick="return false"><span class="nav-emoji">📖</span>Study Material <small>(Coming soon)</small></a><a href="#" aria-disabled="true" title="Current Affairs — coming soon" onclick="return false"><span class="nav-emoji">📰</span>Current Affairs <small>(Coming soon)</small></a><a href="#know-india" onclick="showKnowIndiaPage();return false"><span class="nav-emoji">🇮🇳</span>Know India</a><a href="#bharvanya-education" onclick="openBharvanyaEducation();return false"><span class="nav-emoji">🎓</span>Online Degrees</a><a id="download-app-nav" class="download-app-nav" href="#download-app"><span aria-hidden="true">📲</span> Download App</a><a href="/faq.html"><span class="nav-emoji">❓</span>FAQs</a><a class="mobile-contact-link" href="mailto:bharvanyaenterprise@gmail.com"><span class="nav-emoji">✉️</span>Contact Us</a></nav>
 <div class="nav-actions"><button class="iconbtn searchbtn" aria-label="Search" onclick="document.getElementById('searchBox').focus()">⌕</button><button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button></div>
 </div></header>
 <main id="home"><section id="download-app" class="app-download-banner" aria-label="Download Namhohind Android app">
@@ -1020,8 +1020,8 @@ header .logo-name,header .logo .tagline{display:none!important}
     <section class="nh-feature-section" id="dashboard-features"><h2>Explore Features</h2><div class="nh-feature-grid">
       <a href="#courses"><span>▶️</span><b>Live Classes</b><p>Coming soon</p></a>
       <a href="/tests.html" onclick="openLearningExam();return false"><span>📝</span><b>MCQ Practice &amp; Mock Tests</b><p>Practice exam-style questions and improve accuracy.</p></a>
-      <a href="#current"><span>📰</span><b>Current Affairs</b><p>Daily national, international &amp; exam-focused updates.</p></a>
-      <a href="#study"><span>📚</span><b>PYQs &amp; Daily Quiz</b><p>Coming soon</p></a>
+      <a href="#" aria-disabled="true" title="Current Affairs — coming soon" onclick="return false"><span>📰</span><b>Current Affairs</b><p>Daily national, international &amp; exam-focused updates. Coming soon.</p></a>
+      <a href="#" aria-disabled="true" title="PYQs and Daily Quiz — coming soon" onclick="return false"><span>📚</span><b>PYQs &amp; Daily Quiz</b><p>Coming soon</p></a>
     </div></section>
   </div>
 </section>
@@ -1588,8 +1588,6 @@ restoreNamhohindRoute();
 (function(){
  var nav=document.querySelector('.mobile-bottom-nav');
  if(nav){
-  var old=nav.querySelector('a[href="#study"]');
-  if(old){old.href='#know-india';old.innerHTML='<span>🇮🇳</span><small>Know India</small>';old.setAttribute('aria-label','Know India');old.onclick=function(e){e.preventDefault();showKnowIndiaPage();};}
  }
  var main=document.querySelector('main');
  if(!main || document.getElementById('know-india')) return;
