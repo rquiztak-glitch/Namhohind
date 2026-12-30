@@ -2,12 +2,12 @@ plugins { id 'com.android.application' }
 
 dependencies {
     testImplementation 'junit:junit:4.13.2'
-    implementation 'androidx.biometric:biometric:1.1.0'
+    implementation 'androidx.biometric:biometric:1.4.0'
 }
 
 android {
     namespace 'in.namhohind.app'
-    compileSdk 35
+    compileSdk 36
     defaultConfig {
         applicationId 'in.namhohind.app'
         minSdk 23
