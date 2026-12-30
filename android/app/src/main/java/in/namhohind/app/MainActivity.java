@@ -382,6 +382,40 @@ public class MainActivity extends FragmentActivity {
         prompt.authenticate(info);
     }
 
+    private void showLoadError(String detail) {
+        LinearLayout page = new LinearLayout(this);
+        page.setOrientation(LinearLayout.VERTICAL);
+        page.setGravity(android.view.Gravity.CENTER);
+        page.setPadding(dp(28), dp(24), dp(28), dp(24));
+        page.setBackgroundColor(Color.WHITE);
+
+        TextView title = new TextView(this);
+        title.setText("Namhohind could not load");
+        title.setTextSize(22);
+        title.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
+        title.setTextColor(0xFF102B59);
+        title.setGravity(android.view.Gravity.CENTER);
+        page.addView(title, new LinearLayout.LayoutParams(-1, -2));
+
+        TextView message = new TextView(this);
+        message.setText("Please check your internet connection and try again.\n\n" + detail);
+        message.setTextSize(14);
+        message.setTextColor(0xFF536078);
+        message.setGravity(android.view.Gravity.CENTER);
+        LinearLayout.LayoutParams messageParams = new LinearLayout.LayoutParams(-1, -2);
+        messageParams.topMargin = dp(16);
+        page.addView(message, messageParams);
+
+        Button retry = new Button(this);
+        retry.setText("Retry");
+        LinearLayout.LayoutParams retryParams = new LinearLayout.LayoutParams(-1, -2);
+        retryParams.topMargin = dp(24);
+        page.addView(retry, retryParams);
+        retry.setOnClickListener(v -> openApp());
+
+        setContentView(page);
+    }
+
     private void openApp() {
         webView = new WebView(this);
         webView.setLayoutParams(new ViewGroup.LayoutParams(
@@ -494,6 +528,28 @@ public class MainActivity extends FragmentActivity {
 
             @Override public void onPageFinished(WebView view, String url) {
                 view.evaluateJavascript("(function(){if(window.__nhExternalLinksBound)return;window.__nhExternalLinksBound=true;document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.href||'';if(/^mailto:/i.test(h)||/^whatsapp:/i.test(h)||/^tel:/i.test(h)||/^sms:/i.test(h)||/^smsto:/i.test(h)||/^https?:\\/\\/(wa\\.me|api\\.whatsapp\\.com|www\\.whatsapp\\.com|whatsapp\\.com)(\\/|$)/i.test(h)){e.preventDefault();e.stopPropagation();if(window.NamhohindExternal)window.NamhohindExternal.openExternal(h);}},true);})()", null);
+            }
+
+            @Override public void onReceivedError(WebView view, WebResourceRequest request,
+                    android.webkit.WebResourceError error) {
+                super.onReceivedError(view, request, error);
+                if (request.isForMainFrame()) {
+                    showLoadError("Load error: " + error.getDescription());
+                }
+            }
+
+            @Override public void onReceivedHttpError(WebView view, WebResourceRequest request,
+                    android.webkit.WebResourceResponse response) {
+                super.onReceivedHttpError(view, request, response);
+                if (request.isForMainFrame() && response.getStatusCode() >= 400) {
+                    showLoadError("Server response: HTTP " + response.getStatusCode());
+                }
+            }
+
+            @Override public void onReceivedSslError(WebView view,
+                    android.webkit.SslErrorHandler handler, android.net.http.SslError error) {
+                handler.cancel();
+                showLoadError("Secure connection failed. Please check your device date, time, and network.");
             }
         });
 
