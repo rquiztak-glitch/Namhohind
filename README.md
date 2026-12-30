@@ -1,69 +1,85 @@
 # Namo Hind
 
-Namo Hind is an India-focused educational and exam-preparation project. It brings together state-wise general knowledge, bilingual learning material, and resources intended to help learners explore topics relevant to competitive examinations.
+**Namo Hind** is an India-focused, open-source educational project for general knowledge and competitive-exam preparation. It brings together state-wise learning resources, Hindi and English question content, and an Android application.
 
-**Website:** https://namhohind.in  
-**Repository:** https://github.com/rquiztak-glitch/Namhohind
+- **Website:** https://namhohind.in
+- **Source code:** https://github.com/rquiztak-glitch/Namhohind
+- **Issues and feature requests:** https://github.com/rquiztak-glitch/Namhohind/issues
 
-## Project scope
+> The project is actively evolving. Check the live website and the current source before assuming that a planned, illustrated, or partially implemented feature is available to users.
 
-The repository currently includes:
+## What the project aims to provide
 
-- A web-based learning interface.
-- State-wise GK content for Indian states.
-- Hindi and English learning material in the question bank.
+- State-wise general knowledge resources for India.
+- Bilingual (Hindi and English) learning material and question banks.
 - Exam-preparation and current-affairs resources.
-- An Android project and an APK build workflow.
-- GitHub Pages deployment automation.
+- A mobile-friendly web learning experience and an Android application.
+- Public source code and a contribution process that welcomes educators, learners, and developers.
 
-Features and content are being actively developed. Please verify current availability on the live website; repository assets or mock-ups do not necessarily mean a feature is live.
-
-## Repository structure
+## Repository map
 
 | Path | Purpose |
-|---|---|
+| --- | --- |
 | `index.html` | Main website entry point |
 | `state-gk.js` | State-wise GK question data |
 | `current-affairs-2022.js` | Current-affairs archive data |
 | `content/` | Supporting educational content |
 | `android/` | Android application project |
 | `supabase/` | Database migrations and related configuration |
-| `.github/workflows/` | Website deployment and Android build workflows |
+| `.github/workflows/` | Automated website checks, deployment, and Android build workflows |
+| `docs/` | Project and content documentation |
 
-## Run locally
+The repository may contain additional assets and supporting files. This table describes key areas, not an exhaustive file inventory.
 
-The web project is primarily static HTML, CSS, and JavaScript. You can preview it with any local static web server.
+## Run the website locally
 
-For example, with Python installed:
+The web project is primarily static HTML, CSS, and JavaScript. From the repository root, start a local static server:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then open http://localhost:8000 in your browser.
+Open http://localhost:8000 in a browser. If Python is unavailable, use another static HTTP server.
 
-Some functionality may depend on external services or configuration. Never commit private keys, access tokens, service-role credentials, or other secrets.
+Some features may rely on external services or environment-specific configuration. A local preview may therefore differ from the deployed website.
+
+## Development and quality checks
+
+Before submitting a change:
+
+1. Read [CONTRIBUTING.md](CONTRIBUTING.md).
+2. Keep the change focused and avoid unrelated formatting or generated files.
+3. Test the affected page or Android component on the relevant device or emulator.
+4. Check browser-console output and affected links for web changes.
+5. Run the repository's available automated checks. Pull requests and pushes to `main` run the **Site quality checks** workflow; Android changes also use the Android build workflow.
+6. Describe what you tested and what remains untested in the pull request.
+
+Automated checks do not replace manual browser, accessibility, content-accuracy, and device testing.
+
+## Educational content standards
+
+Accuracy matters more than volume. Prefer official or primary sources for government, examination, policy, and current-affairs facts. Include dates for time-sensitive claims, and provide a source when proposing a correction. See [docs/CONTENT_GUIDELINES.md](docs/CONTENT_GUIDELINES.md).
 
 ## Contributing
 
-Bug reports, corrections to educational content, accessibility improvements, documentation, and code contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
+Bug reports, verified educational corrections, accessibility improvements, documentation, and code contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request. Please search existing issues first and provide enough detail for another person to reproduce or review your proposal.
 
-## Security
+## Security and community
 
-Please do not publish exploitable security details in public issues. Follow the private reporting guidance in [SECURITY.md](SECURITY.md).
+- For responsible vulnerability reporting, follow [SECURITY.md](SECURITY.md). Do not publish exploitable details in public issues.
+- Please follow the community expectations in [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- For general help, see [SUPPORT.md](SUPPORT.md).
 
-## Content accuracy
+Never commit private keys, access tokens, service-role credentials, passwords, personal data, or other secrets.
 
-Educational content can change and may contain errors. Please cross-check exam dates, eligibility, official notifications, and other time-sensitive facts with the relevant official authority. If you find an error, open an issue with the question, proposed correction, and a reliable reference.
+## License and third-party materials
 
-## Project status
+The project code is licensed under the MIT License; see [LICENSE](LICENSE). Third-party images, fonts, datasets, trademarks, and other materials may have separate licenses or restrictions. The MIT License does not automatically grant permission to reuse third-party material. Check and document the applicable terms before contributing or reusing assets.
 
-Namo Hind is maintained as an evolving project. The repository's issue tracker and pull requests are the source of truth for planned work and current development.
+## Project documentation
 
-## License
-
-The project code is licensed under the MIT License. See [LICENSE](LICENSE) for the full text. Third-party assets, images, fonts, datasets, and other materials may be subject to separate licenses or permissions; check their individual terms before reuse.
-
-## Automated quality checks
-
-Pull requests and pushes to `main` run the **Site quality checks** GitHub Actions workflow. It checks local file references used by HTML pages, validates sitemap URLs against repository files, confirms that robots.txt advertises the sitemap, and validates JavaScript syntax with Node.js. These checks are intentionally dependency-free and do not replace browser, accessibility, or manual content review.
+- [Project overview and development workflow](docs/PROJECT_OVERVIEW.md)
+- [Educational content and sourcing guidelines](docs/CONTENT_GUIDELINES.md)
+- [Contribution guide](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Support](SUPPORT.md)
