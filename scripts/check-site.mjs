@@ -47,7 +47,9 @@ for (const htmlFile of htmlFiles) {
     checkedReferences++;
     const target = ref.file === null
       ? htmlFile
-      : path.resolve(path.dirname(htmlFile), ref.file.startsWith("/") ? ref.file.slice(1) : ref.file);
+      : ref.file.startsWith("/")
+        ? path.resolve(root, ref.file.slice(1) || "index.html")
+        : path.resolve(path.dirname(htmlFile), ref.file);
     const relative = path.relative(root, target);
     if (relative.startsWith("..") || path.isAbsolute(relative)) {
       failures.push(`${path.relative(root, htmlFile)}: reference escapes repository: ${match[2]}`);
@@ -55,7 +57,13 @@ for (const htmlFile of htmlFiles) {
     }
     try {
       const info = await stat(target);
-      if (!info.isFile()) failures.push(`${path.relative(root, htmlFile)}: not a file: ${match[2]}`);
+      if (info.isDirectory()) {
+        const indexFile = path.join(target, "index.html");
+        const indexInfo = await stat(indexFile).catch(() => null);
+        if (!indexInfo?.isFile()) failures.push(`${path.relative(root, htmlFile)}: directory has no index.html: ${match[2]}`);
+      } else if (!info.isFile()) {
+        failures.push(`${path.relative(root, htmlFile)}: not a file: ${match[2]}`);
+      }
     } catch {
       failures.push(`${path.relative(root, htmlFile)}: missing local file: ${match[2]}`);
     }
