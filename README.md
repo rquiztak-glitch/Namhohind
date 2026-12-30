@@ -63,3 +63,7 @@ Namo Hind is maintained as an evolving project. The repository's issue tracker a
 ## License
 
 The project code is licensed under the MIT License. See [LICENSE](LICENSE) for the full text. Third-party assets, images, fonts, datasets, and other materials may be subject to separate licenses or permissions; check their individual terms before reuse.
+
+## Automated quality checks
+
+Pull requests and pushes to `main` run the **Site quality checks** GitHub Actions workflow. It checks local file references used by HTML pages and validates JavaScript syntax with Node.js. These checks are intentionally dependency-free and do not replace browser, accessibility, or manual content review.
