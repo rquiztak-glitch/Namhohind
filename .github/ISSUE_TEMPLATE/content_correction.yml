@@ -1,0 +1,30 @@
+name: Educational content correction
+description: Suggest a sourced correction to a question or learning resource
+title: "[Content]: "
+labels: ["content"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Page, state, topic, or question identifier
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current wording or answer
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Reliable source URL
+      description: Prefer an official or primary source.
+    validations:
+      required: true
