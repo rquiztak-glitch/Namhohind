@@ -252,5 +252,5 @@ render();
 })();
 </script>
 
-<script id="nh-master-cbt-launcher">window.startTest=function(){if(!window.questions||!window.questions.length){alert('इस टेस्ट में प्रश्न उपलब्ध नहीं हैं।');return;}document.getElementById('instructions')?.classList.remove('show');document.getElementById('mainHeader').style.display='none';document.querySelector('.mobile-bottom-nav').style.display='none';window.nhStartMaster();};</script>
+<script id="nh-master-cbt-launcher">window.startTest=function(){if(typeof questions==='undefined'||!questions.length){alert('इस टेस्ट में प्रश्न उपलब्ध नहीं हैं।');return;}document.getElementById('instructions')?.classList.remove('show');document.getElementById('mainHeader').style.display='none';document.querySelector('.mobile-bottom-nav').style.display='none';window.nhStartMaster();};</script>
 </body></html>
