@@ -170,6 +170,19 @@ public class MainActivity extends FragmentActivity {
         }
     }
 
+    private class TestScreenProtectionBridge {
+        @JavascriptInterface
+        public void setTestProtection(boolean enabled) {
+            runOnUiThread(() -> {
+                if (enabled) {
+                    getWindow().addFlags(WindowManager.LayoutParams.FLAG_SECURE);
+                } else {
+                    getWindow().clearFlags(WindowManager.LayoutParams.FLAG_SECURE);
+                }
+            });
+        }
+    }
+
     private class AppLockBridge {
         @JavascriptInterface
         public void showDeviceSecuritySetup(String userName) {
@@ -455,6 +468,7 @@ public class MainActivity extends FragmentActivity {
         });
 
         webView.addJavascriptInterface(new AppLockBridge(), "NamhohindDeviceLock");
+        webView.addJavascriptInterface(new TestScreenProtectionBridge(), "NamhohindTestSecurity");
         webView.addJavascriptInterface(new ExternalLinkBridge(), "NamhohindExternal");
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
