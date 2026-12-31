@@ -2588,7 +2588,13 @@ function nhCaReveal(button){
  'use strict';
  var months=['January','February','March','April','May','June','July','August','September','October','November','December'];
  function byId(id){return document.getElementById(id);}
- function setView(view){var root=byId('currentAffairsView');if(root)root.setAttribute('data-ca-view',view);}
+ function setView(view){
+  var root=byId('currentAffairsView');if(root)root.setAttribute('data-ca-view',view);
+  var years=byId('nhCaYearGrid'),monthsView=byId('nhCaMonthView'),questions=byId('nhCaQuestionView');
+  if(years)years.hidden=view!=='years';
+  if(monthsView)monthsView.hidden=view!=='months';
+  if(questions)questions.hidden=view!=='questions';
+ }
  window.nhCaShowYears=function(){setView('years');};
  window.nhCaShowMonths=function(){setView('months');};
  window.nhCaOpenMonth=function(month){
