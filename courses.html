@@ -73,6 +73,37 @@
 }
 @media(prefers-reduced-motion:reduce){.nh-header-links a{transition:none}}
 </style>
+
+<style id="nh-responsive-header-landscape-fix-v1">
+/* Keep the master header fully visible and adapt navigation to tablet/landscape widths. */
+.nh-site-header{height:auto!important;min-height:70px!important;overflow:visible!important}
+.nh-header-inner{min-height:70px!important;padding-top:6px!important;padding-bottom:6px!important;align-items:center!important}
+.nh-header-brand,.nh-header-brand img{flex-shrink:0!important}
+.nh-header-brand img{max-height:52px!important;object-fit:contain!important}
+@media(max-width:1100px){
+ .nh-header-inner{min-height:64px!important;gap:10px!important}
+ .nh-header-links{display:none!important;position:absolute!important;top:calc(100% + 1px)!important;left:auto!important;right:12px!important;width:min(320px,calc(100vw - 24px))!important;max-height:calc(100dvh - 145px)!important;overflow-y:auto!important;overscroll-behavior:contain!important}
+ .nh-header-links.open{display:flex!important}
+ .nh-header-toggle{display:inline-flex!important;flex:0 0 42px!important;width:42px!important;height:42px!important}
+ .mobile-bottom-nav{display:flex!important;position:fixed!important;left:12px!important;right:12px!important;bottom:calc(8px + env(safe-area-inset-bottom,0px))!important;width:auto!important;min-height:64px!important;height:auto!important;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px))!important;align-items:center!important;justify-content:space-around!important;gap:4px!important;background:rgba(255,255,255,.97)!important;border:1px solid #e4eaf4!important;border-radius:20px!important;box-shadow:0 10px 30px rgba(16,43,89,.17)!important;backdrop-filter:blur(14px)!important;-webkit-backdrop-filter:blur(14px)!important;z-index:1100!important}
+ .mobile-bottom-nav a{display:flex!important;flex:1 1 0!important;min-width:0!important;min-height:50px!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;padding:4px 2px!important;white-space:nowrap!important}
+ body{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))!important}
+}
+@media(max-width:1100px) and (orientation:landscape) and (max-height:520px){
+ .nh-header-inner{min-height:56px!important;padding-top:3px!important;padding-bottom:3px!important}
+ .nh-header-brand img{width:38px!important;height:38px!important}
+ .nh-header-brand strong{font-size:19px!important}
+ .nh-header-brand small{font-size:8px!important}
+ .nh-header-toggle{width:38px!important;height:38px!important;flex-basis:38px!important}
+ .nh-header-links{max-height:calc(100dvh - 120px)!important}
+ .mobile-bottom-nav{left:50%!important;right:auto!important;transform:translateX(-50%)!important;width:min(520px,calc(100% - 24px))!important;min-height:52px!important;padding:3px 8px!important;border-radius:15px!important}
+ .mobile-bottom-nav a{min-height:42px!important;gap:1px!important}
+ .mobile-bottom-nav a span{font-size:19px!important;height:22px!important}
+ .mobile-bottom-nav a small{font-size:9px!important}
+ body{padding-bottom:70px!important}
+}
+@media(min-width:1101px){.mobile-bottom-nav{display:none!important}}
+</style>
 </head><body><header class="nh-site-header"><div class="nh-header-inner">
 <a class="nh-header-brand" href="/" aria-label="Namhohind — All India Exam Preparation Platform"><img src="/02_app_icon_dark.png?v=3" alt="Namhohind logo"><span><strong>Nam<span>hohind</span></strong><small>नमो हिंद · All India Exam Preparation Platform</small></span></a>
 <nav class="nh-header-links" id="nhHeaderLinks" aria-label="Main navigation">
