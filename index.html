@@ -1456,6 +1456,7 @@ function nhStartStateMock(state,setIndex){
 let nhStateMockState='',nhStateMockSet=0;
 function nhSubmitStateMock(){const host=document.getElementById('nhStateMockQuiz');if(!host)return;const cards=[...host.querySelectorAll('.nh-state-mock-q')];let score=0;cards.forEach(c=>{const chosen=c.querySelector('input:checked');if(chosen&&chosen.value===c.dataset.correct)score++;});const result=document.getElementById('nhStateMockResult');if(result)result.innerHTML='<h3>Your Score: '+score+' / 25</h3><p>'+Math.round(score/25*100)+'% · '+(score>=20?'Excellent work!':score>=13?'Good effort. Keep practising.':'Keep practising and try again.')+'</p>';host.querySelectorAll('input').forEach(x=>x.disabled=true);}
 function openStateResource(name,skipHistory=false){
+ if(name==='Current Affairs'&&typeof window.openCurrentAffairs==='function'){window.openCurrentAffairs();return;}
  const state=activeGovernmentState||'Bihar';
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  let body='';
@@ -2587,6 +2588,7 @@ function nhCaReveal(button){
 (function(){
  'use strict';
  var months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+ var selectedYear=2022;
  function byId(id){return document.getElementById(id);}
  function setView(view){
   var root=byId('currentAffairsView');if(root)root.setAttribute('data-ca-view',view);
@@ -2596,26 +2598,28 @@ function nhCaReveal(button){
   if(questions)questions.hidden=view!=='questions';
  }
  window.nhCaShowYears=function(){setView('years');};
- window.nhCaShowMonths=function(){setView('months');};
- window.nhCaOpenMonth=function(month){
+ window.nhCaShowMonths=function(year){if(year)selectedYear=Number(year);renderMonthCards();setView('months');};
+ window.nhCaOpenMonth=function(month,year){
   var archive=window.NH_CURRENT_AFFAIRS_2022,select=byId('nhCaMonth');
-  if(!archive||!archive.months||!archive.months[month]||!select)return;
+  if(Number(year)!==2022||!archive||!archive.months||!archive.months[month]||!select)return;
   select.value=month;byId('nhCaSelectedMonth').textContent=month+' 2022';setView('questions');
   if(typeof window.renderCurrentAffairs==='function')window.renderCurrentAffairs();
  };
  function renderYearCards(){
   var host=byId('nhCaYearGrid');if(!host)return;
   host.innerHTML=[2022,2023,2024,2025,2026].map(function(year){
-   if(year===2022)return '<button class="nh-ca-year-card" type="button" onclick="nhCaShowMonths()"><strong>Current Affairs 2022</strong><span>12 months · 240 questions</span><em>Available →</em></button>';
-   return '<button class="nh-ca-year-card" type="button" disabled aria-disabled="true"><strong>Current Affairs '+year+'</strong><span>Monthly archive</span><em>Coming Soon</em></button>';
+   var status=year===2022?'12 months · 240 questions':'12 months · Monthly archive';
+   return '<button class="nh-ca-year-card" type="button" onclick="nhCaShowMonths('+year+')"><strong>Current Affairs '+year+'</strong><span>'+status+'</span><em>'+(year===2022?'Available →':'View Months →')+'</em></button>';
   }).join('');
  }
  function renderMonthCards(){
-  var archive=window.NH_CURRENT_AFFAIRS_2022,host=byId('nhCaMonthGrid');if(!host||!archive||!archive.months)return;
+  var archive=window.NH_CURRENT_AFFAIRS_2022,host=byId('nhCaMonthGrid');if(!host)return;
+  byId('nhCaSelectedYear').textContent='Current Affairs '+selectedYear;
   host.innerHTML=months.map(function(month){
-   var data=archive.months[month],available=!!(data&&Array.isArray(data.questions)&&data.questions.length);
-   if(!available)return '<button class="nh-ca-month-card" type="button" disabled aria-disabled="true"><strong>'+month+' 2022</strong><span>Monthly practice questions</span><em>Coming Soon</em></button>';
-   return '<button class="nh-ca-month-card" type="button" onclick="nhCaOpenMonth(\''+month+'\')"><strong>'+month+' 2022</strong><span>'+data.questions.length+' questions</span><em>Open Month →</em></button>';
+   var data=selectedYear===2022&&archive&&archive.months?archive.months[month]:null;
+   var available=!!(data&&Array.isArray(data.questions)&&data.questions.length);
+   if(!available)return '<button class="nh-ca-month-card" type="button" disabled aria-disabled="true"><strong>'+month+' '+selectedYear+'</strong><span>Monthly practice questions</span><em>Coming Soon</em></button>';
+   return '<button class="nh-ca-month-card" type="button" onclick="nhCaOpenMonth(\''+month+'\','+selectedYear+')"><strong>'+month+' '+selectedYear+'</strong><span>'+data.questions.length+' questions</span><em>Open Month →</em></button>';
   }).join('');
  }
  window.openCurrentAffairs=function(){
@@ -2625,7 +2629,7 @@ function nhCaReveal(button){
   window.scrollTo({top:0,behavior:'smooth'});
   if(location.hash!=='#current-affairs')history.pushState({page:'current-affairs'},'','#current-affairs');
   if(typeof window.initCurrentAffairs==='function')window.initCurrentAffairs();
-  renderYearCards();renderMonthCards();setView('years');
+  selectedYear=2022;renderYearCards();renderMonthCards();setView('years');
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){renderYearCards();renderMonthCards();});
  else {renderYearCards();renderMonthCards();}
