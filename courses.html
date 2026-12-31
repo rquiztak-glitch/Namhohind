@@ -104,32 +104,21 @@
 }
 @media(min-width:1101px){.mobile-bottom-nav{display:none!important}}
 </style>
-<style id="nh-mobile-seo-guide-disclosure-v1">
-.seo-guide-disclosure{margin:22px 0 12px}
-.seo-guide-disclosure>summary{display:none}
-.seo-guide-disclosure>.seo-guide{margin:0!important}
-@media(max-width:900px), (hover:none) and (pointer:coarse){
- .seo-guide-disclosure{margin:18px 0 12px;border:1px solid #dce5f2;border-radius:13px;background:#fff;overflow:hidden}
- .seo-guide-disclosure>summary{display:block;padding:13px 15px;color:#17345f;font-size:14px;font-weight:750;line-height:1.35;cursor:pointer;list-style:none}
- .seo-guide-disclosure>summary::-webkit-details-marker{display:none}
- .seo-guide-disclosure>summary:after{content:"＋";float:right;color:#f47716;font-size:18px}
- .seo-guide-disclosure[open]>summary:after{content:"−"}
- .seo-guide-disclosure>.seo-guide{margin:0!important;padding:14px!important;border:0!important;border-top:1px solid #e7edf5!important;border-radius:0!important;font-size:14px!important;line-height:1.55!important}
- .seo-guide-disclosure .seo-guide h2{font-size:19px!important;line-height:1.25!important;margin:0 0 10px!important}
- .seo-guide-disclosure .seo-guide h3{font-size:16px!important;line-height:1.3!important;margin:14px 0 7px!important}
- .seo-guide-disclosure .seo-guide p,.seo-guide-disclosure .seo-guide li{font-size:14px!important;line-height:1.55!important}
+<style id="nh-mobile-seo-guide-disclosure-v2">
+/* Keep the long SEO guide out of the normal page flow on every device. */
+.seo-guide-disclosure{margin:20px 0 12px;border:1px solid #dce5f2;border-radius:13px;background:#fff;overflow:hidden}
+.seo-guide-disclosure>summary{display:block;padding:12px 15px;color:#17345f;font-size:14px;font-weight:750;line-height:1.35;cursor:pointer;list-style:none}
+.seo-guide-disclosure>summary::-webkit-details-marker{display:none}
+.seo-guide-disclosure>summary:after{content:"＋";float:right;color:#f47716;font-size:18px}
+.seo-guide-disclosure[open]>summary:after{content:"−"}
+.seo-guide-disclosure>.seo-guide{margin:0!important;padding:14px!important;border:0!important;border-top:1px solid #e7edf5!important;border-radius:0!important;font-size:14px!important;line-height:1.55!important}
+.seo-guide-disclosure .seo-guide h2{font-size:19px!important;line-height:1.25!important;margin:0 0 10px!important}
+.seo-guide-disclosure .seo-guide h3{font-size:16px!important;line-height:1.3!important;margin:14px 0 7px!important}
+.seo-guide-disclosure .seo-guide p,.seo-guide-disclosure .seo-guide li{font-size:14px!important;line-height:1.55!important}
+@media(min-width:901px) and (hover:hover) and (pointer:fine){
+ .seo-guide-disclosure{max-width:100%;margin-top:24px}
 }
 </style>
-<script>
-(function(){
- function setSeoGuideState(){
-  var mobile=window.matchMedia('(max-width:900px), (hover:none) and (pointer:coarse)').matches;
-  document.querySelectorAll('.seo-guide-disclosure').forEach(function(el){el.open=!mobile;});
- }
- setSeoGuideState();
- window.addEventListener('resize',setSeoGuideState,{passive:true});
-})();
-</script>
 </head><body><header class="nh-site-header"><div class="nh-header-inner">
 <a class="nh-header-brand" href="/" aria-label="Namhohind — All India Exam Preparation Platform"><img src="/02_app_icon_dark.png?v=3" alt="Namhohind logo"><span><strong>Nam<span>hohind</span></strong><small>नमो हिंद · All India Exam Preparation Platform</small></span></a>
 <nav class="nh-header-links" id="nhHeaderLinks" aria-label="Main navigation">
@@ -138,7 +127,7 @@
 </div></header>
 <main class="wrap"><section class="intro"><span class="eyebrow">BILINGUAL BATCHES • EN / <span lang="hi">हिन्दी</span></span><h1>Competitive Exam Courses &amp; Study Resources</h1><p>Explore exam-wise syllabus outlines and planned bilingual preparation resources for All India Government Exams.</p></section><div class="search"><input id="q" placeholder="Search SSC, Railway, UPSC, Maths, Reasoning…"></div><div class="chips" id="chips"><button class="chip active" data-cat="All">All Exams</button><button class="chip" data-cat="SSC">SSC</button><button class="chip" data-cat="Railway">Railway</button><button class="chip" data-cat="Banking">Banking</button><button class="chip" data-cat="UPSC">UPSC & PCS</button><button class="chip" data-cat="Defence">Defence & Police</button><button class="chip" data-cat="Teaching">Teaching (TET)</button><button class="chip" data-cat="State">State Exams</button></div>
 <section class="pass"><div><span class="eyebrow">★ NAMHOHIND ALL-ACCESS PASS</span><h2>Coming soon</h2><p>Courses, <span lang="hi">PYQ और PDF notes अभी तैयार हो रहे हैं।</span></p></div><button disabled>Coming soon</button></section><div class="section"><h2>All Courses</h2><span class="muted" id="count">7 courses</span></div><section class="grid" id="grid"></section><div class="empty" id="empty">No courses found. Try another search.</div>
-<details class="seo-guide-disclosure" id="course-seo-details" open>
+<details class="seo-guide-disclosure" id="course-seo-details">
   <summary>Exam categories and syllabus guide</summary>
   <section class="seo-guide">
 <h2 id="course-guide-title">Competitive Exam Preparation in India: Exam Categories and Syllabus</h2>
