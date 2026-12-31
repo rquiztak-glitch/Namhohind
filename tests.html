@@ -146,4 +146,110 @@ async function nhApi(path){const r=await fetch(SB_URL+'/rest/v1/'+path,{headers:
 async function loadPublishedTests(){try{const rows=await nhApi('learning_assessments?is_published=eq.true&select=id,title,assessment_type,examination_id,duration_seconds,question_count,positive_marks,negative_marks,exam_code,pattern_name,stage_name,pattern_year,pattern_details&order=created_at.desc');publishedTests=rows.map(a=>({id:a.id,dynamic:true,type:a.assessment_type==='mock_subject'?'Subject-Wise':a.assessment_type==='pyq'?'PYQ Papers':a.assessment_type==='daily_quiz'?'Daily Quiz':'Full Mock',exam:a.pattern_name||'Government Exam',title:a.title,qs:Number(a.question_count||0),duration:Number(a.duration_seconds||5400),time:Math.round(Number(a.duration_seconds||5400)/60)+' Mins',tag:a.stage_name||a.exam_code||'LIVE MOCK',positive:Number(a.positive_marks??1),negative:Number(a.negative_marks??0),stage:a.stage_name,year:a.pattern_year}));render();}catch(e){console.warn('Namhohind published tests:',e.message);}}
 loadPublishedTests();
 render();
-</script><script id="nh-shared-mobile-nav">(function(){var nav=document.querySelector('.mobile-bottom-nav');if(!nav)return;var p=location.pathname.toLowerCase();var key=p.indexOf('courses')>=0?'courses':p.indexOf('tests')>=0?'tests':'home';nav.querySelectorAll('[data-nav]').forEach(function(a){var active=a.getAttribute('data-nav')===key;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');});})();</script></body></html>
+</script><script id="nh-shared-mobile-nav">(function(){var nav=document.querySelector('.mobile-bottom-nav');if(!nav)return;var p=location.pathname.toLowerCase();var key=p.indexOf('courses')>=0?'courses':p.indexOf('tests')>=0?'tests':'home';nav.querySelectorAll('[data-nav]').forEach(function(a){var active=a.getAttribute('data-nav')===key;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');});})();</script>
+<style id="nh-master-cbt-css">
+#nhMasterCBT{position:fixed;inset:0;z-index:9999;background:#eef2f6;color:#172033;overflow:auto;font-family:Inter,'Noto Sans Devanagari',Arial,sans-serif;display:none}
+#nhMasterCBT.active{display:block}
+#nhMasterCBT .nh-top{background:#0b2559;color:white;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#nhMasterCBT .nh-wrap{max-width:1400px;margin:auto;padding:14px}
+#nhMasterCBT .nh-head{background:#fff;border:1px solid #cbd5e1;border-top:4px solid #1d4ed8;border-radius:12px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#nhMasterCBT .nh-btn{border:1px solid #cbd5e1;border-radius:8px;padding:9px 13px;font-weight:700;font-size:12px;background:white;color:#243247}
+#nhMasterCBT .nh-primary{background:#0b2559;color:white;border-color:#0b2559}
+#nhMasterCBT .nh-green{background:#16a34a;color:white;border-color:#15803d}
+#nhMasterCBT .nh-purple{background:#7e22ce;color:white;border-color:#6b21a8}
+#nhMasterCBT .nh-orange{background:#f97316;color:white;border-color:#ea580c}
+#nhMasterCBT .nh-tabs{display:flex;gap:4px;overflow:auto;background:white;border:1px solid #dbe2ea;border-radius:10px;margin:10px 0;padding:4px}
+#nhMasterCBT .nh-tab{padding:9px 12px;border:0;border-bottom:3px solid transparent;background:white;font-size:12px;font-weight:800;white-space:nowrap}
+#nhMasterCBT .nh-tab.active{color:#0b2559;border-bottom-color:#f97316}
+#nhMasterCBT .nh-layout{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:14px;align-items:start}
+#nhMasterCBT .nh-panel{background:white;border:1px solid #cbd5e1;border-radius:12px;overflow:hidden}
+#nhMasterCBT .nh-qhead{padding:14px 18px;background:#f8fafc;border-bottom:1px solid #dbe2ea;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#nhMasterCBT .nh-qbody{padding:22px;min-height:320px}
+#nhMasterCBT .nh-opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:9px;margin:10px 0;background:white;font-size:14px}
+#nhMasterCBT .nh-opt.sel{border:2px solid #2563eb;background:#eff6ff}
+#nhMasterCBT .nh-foot{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:14px;background:#f8fafc;border-top:1px solid #dbe2ea}
+#nhMasterCBT .nh-palette{padding:14px}
+#nhMasterCBT .nh-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:12px 0;max-height:330px;overflow:auto}
+#nhMasterCBT .nh-num{height:36px;border:1px solid #94a3b8;border-radius:6px;background:#f1f5f9;font-size:12px;font-weight:800}
+#nhMasterCBT .nh-num.answered{background:#16a34a;color:white;border-color:#15803d}
+#nhMasterCBT .nh-num.notanswered{background:#ef4444;color:white;border-color:#b91c1c}
+#nhMasterCBT .nh-num.review{background:#7e22ce;color:white;border-color:#6b21a8}
+#nhMasterCBT .nh-num.ansreview{background:#7e22ce;color:white;border:2px solid #16a34a}
+#nhMasterCBT .nh-legend{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:11px;font-weight:700}
+#nhMasterCBT .nh-legend span{display:flex;align-items:center;gap:6px}
+#nhMasterCBT .nh-dot{width:15px;height:15px;border-radius:4px;display:inline-block}
+#nhMasterCBT .nh-modal{position:fixed;inset:0;background:#0f172a99;z-index:10001;display:none;align-items:center;justify-content:center;padding:16px}
+#nhMasterCBT .nh-modal.show{display:flex}
+#nhMasterCBT .nh-dialog{background:white;border-radius:14px;max-width:540px;width:100%;padding:22px;max-height:85vh;overflow:auto}
+@media(max-width:850px){#nhMasterCBT .nh-layout{grid-template-columns:1fr}#nhMasterCBT .nh-palette{order:2}#nhMasterCBT .nh-qbody{min-height:260px;padding:16px}#nhMasterCBT .nh-wrap{padding:8px}#nhMasterCBT .nh-legend{grid-template-columns:1fr 1fr}}
+</style>
+<section id="nhMasterCBT" aria-label="Namhohind CBT Exam Interface">
+ <div class="nh-top"><div><b>NAMOHOHIND • COMPUTER BASED TEST</b><div style="font-size:11px;opacity:.8">Official Exam Practice Console</div></div><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span id="nhExamBadge" style="font-size:11px;font-weight:800">MOCK TEST</span><span id="nhTimer" style="font-family:monospace;background:#111827;color:#fbbf24;padding:7px 12px;border-radius:7px;font-weight:900">00:00</span><select id="nhLang" class="nh-btn" onchange="nhSetLang(this.value)"><option value="hi">हिन्दी</option><option value="en">English</option></select><button class="nh-btn" onclick="nhPaper()">📄 Question Paper</button><button class="nh-btn" onclick="nhInstructions()">ℹ️ Instructions</button><button class="nh-btn" onclick="nhExit()">Exit</button></div></div>
+ <div class="nh-wrap">
+  <div class="nh-head"><div><div id="nhExamType" style="font-size:10px;font-weight:900;color:#64748b;text-transform:uppercase">NAMOHOHIND CBT</div><h2 id="nhExamTitle" style="font-size:18px;font-weight:900;margin:3px 0">Exam</h2><div id="nhScheme" style="font-size:12px;color:#64748b">Bilingual Computer-Based Test</div></div><div style="font-weight:800;font-size:12px;color:#0b2559">Candidate Test Console</div></div>
+  <div class="nh-tabs" id="nhTabs"></div>
+  <div class="nh-layout">
+   <main class="nh-panel"><div class="nh-qhead"><div><b id="nhQNo">Question 1</b><div id="nhMarks" style="font-size:11px;color:#64748b;margin-top:4px">Marks</div></div><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><label style="font-size:12px;font-weight:800;color:#7e22ce"><input type="checkbox" id="nhReviewCheck" onchange="nhReview(this.checked)"> Mark for Review</label><button class="nh-btn" onclick="nhClear()">Clear Response</button></div></div>
+    <div class="nh-qbody"><div id="nhSectionName" style="font-size:11px;font-weight:900;color:#64748b;text-transform:uppercase;margin-bottom:12px"></div><div id="nhQuestionText" style="font-size:17px;font-weight:750;line-height:1.65;margin-bottom:18px"></div><div id="nhOptions"></div></div>
+    <div class="nh-foot"><div style="display:flex;gap:7px;flex-wrap:wrap"><button class="nh-btn nh-purple" onclick="nhMarkNext()">Mark for Review &amp; Next</button><button class="nh-btn" onclick="nhClear()">Clear Response</button><button class="nh-btn" onclick="nhPrev()">← Prev</button></div><div style="display:flex;gap:7px"><button class="nh-btn nh-green" onclick="nhSaveNext()">Save &amp; Next</button><button class="nh-btn nh-orange" onclick="nhOpenSubmit()">Submit</button></div></div>
+   </main>
+   <aside class="nh-panel nh-palette"><div style="font-weight:900;font-size:14px;border-bottom:1px solid #e2e8f0;padding-bottom:10px">Question Palette <span id="nhQTotal" style="float:right;color:#64748b"></span></div><div class="nh-legend" style="margin-top:12px"><span><i class="nh-dot" style="background:#16a34a"></i><b id="nhAnsweredCount">0 Answered</b></span><span><i class="nh-dot" style="background:#ef4444"></i><b id="nhNotAnsweredCount">0 Not Answered</b></span><span><i class="nh-dot" style="background:#7e22ce"></i><b id="nhReviewCount">0 Review</b></span><span><i class="nh-dot" style="background:#cbd5e1"></i><b id="nhNotVisitedCount">0 Not Visited</b></span><span><i class="nh-dot" style="background:linear-gradient(90deg,#7e22ce 50%,#16a34a 50%)"></i>Answer &amp; Review</span></div><div class="nh-grid" id="nhPalette"></div><button class="nh-btn nh-primary" style="width:100%" onclick="nhOpenSubmit()">Submit Test Summary</button></aside>
+  </div>
+ </div>
+ <div class="nh-modal" id="nhSubmitModal"><div class="nh-dialog"><h2 style="font-size:20px;font-weight:900">Exam Summary</h2><p style="font-size:12px;color:#64748b;margin:5px 0 16px">Review your responses before final submission.</p><div id="nhSummaryCounts" style="line-height:2;font-size:14px"></div><div style="display:flex;justify-content:flex-end;gap:8px;margin-top:18px"><button class="nh-btn" onclick="nhCloseModal('nhSubmitModal')">Resume Exam</button><button class="nh-btn nh-orange" onclick="nhSubmit()">Confirm Submit</button></div></div></div>
+ <div class="nh-modal" id="nhResultModal"><div class="nh-dialog"><h2 style="font-size:20px;font-weight:900">CBT Scorecard</h2><div id="nhResultBody" style="margin-top:14px"></div><button class="nh-btn nh-primary" style="margin-top:18px;width:100%" onclick="nhFinish()">Back to Test Series</button></div></div>
+ <div class="nh-modal" id="nhPaperModal"><div class="nh-dialog"><h2 style="font-size:20px;font-weight:900">Question Paper</h2><div id="nhPaperBody" style="margin-top:12px;line-height:1.7;font-size:13px"></div><button class="nh-btn nh-primary" style="margin-top:16px" onclick="nhCloseModal('nhPaperModal')">Close</button></div></div>
+ <div class="nh-modal" id="nhInfoModal"><div class="nh-dialog"><h2 style="font-size:20px;font-weight:900">Exam Instructions</h2><div id="nhInfoBody" style="margin-top:12px;line-height:1.8;font-size:13px"></div><button class="nh-btn nh-primary" style="margin-top:16px" onclick="nhCloseModal('nhInfoModal')">Close</button></div></div>
+</section>
+<script id="nh-master-cbt-engine">
+(function(){
+ let current=0, ans={}, review={}, visited=new Set(), secLeft=0, timer=null, language='hi', finished=false, activeSection='all';
+ const root=()=>document.getElementById('nhMasterCBT');
+ const safe=(v)=>String(v??'');
+ const esc=(v)=>safe(v).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const sections=()=>[...new Set((window.questions||[]).map(q=>q.s||'General'))];
+ const qlist=()=>window.questions||[];
+ const pos=()=>Number(window.selected?.positive??1);
+ const neg=()=>Number(window.selected?.negative??0);
+ function status(i){if(ans[i]!==undefined&&review[i])return 'ansreview';if(review[i])return 'review';if(ans[i]!==undefined)return 'answered';if(visited.has(i))return 'notanswered';return ''}
+ function render(){
+  const qs=qlist();if(!qs.length)return;
+  const q=qs[current], sec=q.s||'General', total=qs.length;
+  document.getElementById('nhExamBadge').textContent=safe(window.selected?.exam||window.selected?.type||'MOCK TEST').toUpperCase();
+  document.getElementById('nhExamType').textContent=safe(window.selected?.type||'GOVERNMENT EXAM');
+  document.getElementById('nhExamTitle').textContent=safe(window.selected?.title||'Namhohind CBT');
+  document.getElementById('nhScheme').textContent=total+' Questions • '+Math.round(Number(window.selected?.duration||5400)/60)+' Minutes • +'+pos()+' / −'+neg()+' Marks • Bilingual';
+  document.getElementById('nhQNo').textContent=(language==='hi'?'प्रश्न संख्या ':'Question No. ')+(current+1)+' / '+total;
+  document.getElementById('nhMarks').textContent='Marks: +'+pos()+' / −'+neg();
+  document.getElementById('nhSectionName').textContent=sec;
+  document.getElementById('nhQuestionText').textContent=language==='hi'?(q.hi||q.en||''):(q.en||q.hi||'');
+  const opts=language==='hi'?(q.h||q.o||[]):(q.o||q.h||[]);
+  document.getElementById('nhOptions').innerHTML=opts.map((v,i)=>'<button class="nh-opt '+(ans[current]===i?'sel':'')+'" onclick="nhChoose('+i+')"><b>'+String.fromCharCode(65+i)+'.</b><span>'+esc(v)+'</span></button>').join('');
+  document.getElementById('nhReviewCheck').checked=!!review[current];
+  const tabs=['all',...sections()];document.getElementById('nhTabs').innerHTML=tabs.map(s=>'<button class="nh-tab '+(activeSection===s?'active':'')+'" onclick="nhSection(\''+esc(s).replace(/'/g,"\\'")+'\')">'+(s==='all'?'All Sections':esc(s))+(s==='all'?' ('+total+')':' ('+qs.filter(x=>(x.s||'General')===s).length+')')+'</button>').join('');
+  document.getElementById('nhQTotal').textContent='1–'+total;
+  let a=0,na=0,r=0,nv=0;document.getElementById('nhPalette').innerHTML=qs.map((_,i)=>{const st=status(i);if(st==='answered')a++;else if(st==='notanswered')na++;else if(st==='review'||st==='ansreview')r++;else nv++;return '<button class="nh-num '+st+'" onclick="nhJump('+i+')">'+(i+1)+'</button>'}).join('');
+  document.getElementById('nhAnsweredCount').textContent=a+' Answered';document.getElementById('nhNotAnsweredCount').textContent=na+' Not Answered';document.getElementById('nhReviewCount').textContent=r+' Review';document.getElementById('nhNotVisitedCount').textContent=nv+' Not Visited';
+  document.getElementById('nhTimer').textContent=String(Math.floor(secLeft/60)).padStart(2,'0')+':'+String(secLeft%60).padStart(2,'0');
+ }
+ window.nhChoose=i=>{ans[current]=i;render()};
+ window.nhJump=i=>{current=i;visited.add(i);render()};
+ window.nhSection=s=>{activeSection=s;if(s!=='all'){const i=qlist().findIndex(q=>(q.s||'General')===s);if(i>=0){current=i;visited.add(i)}}render()};
+ window.nhReview=v=>{review[current]=!!v;render()};
+ window.nhClear=()=>{delete ans[current];render()};
+ window.nhPrev=()=>{current=Math.max(0,current-1);visited.add(current);render()};
+ window.nhSaveNext=()=>{if(current<qlist().length-1)current++;visited.add(current);render()};
+ window.nhMarkNext=()=>{review[current]=true;if(current<qlist().length-1)current++;visited.add(current);render()};
+ window.nhSetLang=v=>{language=v;render()};
+ window.nhCloseModal=id=>document.getElementById(id).classList.remove('show');
+ window.nhOpenSubmit=()=>{const a=Object.keys(ans).length,r=Object.values(review).filter(Boolean).length;document.getElementById('nhSummaryCounts').innerHTML='<b>Total Questions:</b> '+qlist().length+'<br><b>Answered:</b> '+a+'<br><b>Not Answered:</b> '+(visited.size-a)+'<br><b>Marked for Review:</b> '+r+'<br><b>Not Visited:</b> '+(qlist().length-visited.size);document.getElementById('nhSubmitModal').classList.add('show')};
+ window.nhPaper=()=>{document.getElementById('nhPaperBody').innerHTML=qlist().map((q,i)=>'<p><b>'+(i+1)+'.</b> '+esc(q.hi||q.en)+'</p>').join('');document.getElementById('nhPaperModal').classList.add('show')};
+ window.nhInstructions=()=>{document.getElementById('nhInfoBody').innerHTML='Correct answer: +'+pos()+' marks.<br>Incorrect answer: −'+neg()+' marks.<br>Use Save &amp; Next to save and continue. Mark for Review &amp; Next flags a question for later review.';document.getElementById('nhInfoModal').classList.add('show')};
+ window.nhSubmit=()=>{if(finished)return;finished=true;clearInterval(timer);let c=0,w=0,s=0;qlist().forEach((q,i)=>{if(ans[i]===undefined)s++;else if(Number(ans[i])===Number(q.a))c++;else w++});const penalty=w*neg(),score=c*pos()-penalty,attempted=c+w,accuracy=attempted?Math.round(c/attempted*100):0;document.getElementById('nhResultBody').innerHTML='<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:9px"><div style="padding:12px;background:#eff6ff;border-radius:9px"><b style="font-size:22px">'+score.toFixed(2)+'</b><div>Net Score</div></div><div style="padding:12px;background:#fef3c7;border-radius:9px"><b style="font-size:22px">'+accuracy+'%</b><div>Accuracy</div></div><div style="padding:12px;background:#dcfce7;border-radius:9px"><b style="font-size:22px">'+c+'</b><div>Correct</div></div><div style="padding:12px;background:#fee2e2;border-radius:9px"><b style="font-size:22px">'+w+'</b><div>Wrong</div></div></div><p style="margin-top:12px;line-height:1.8">Skipped: '+s+'<br>Negative marking: −'+penalty.toFixed(2)+'<br>Total questions: '+qlist().length+'</p>';document.getElementById('nhSubmitModal').classList.remove('show');document.getElementById('nhResultModal').classList.add('show')};
+ window.nhFinish=()=>{root().classList.remove('active');clearInterval(timer);if(typeof finish==='function')finish()};
+ window.nhExit=()=>{if(confirm('Exit this test? Your current answers will be lost.'))window.nhFinish()};
+ window.nhStartMaster=()=>{current=0;ans={};review={};visited=new Set([0]);activeSection='all';finished=false;language=document.getElementById('lang')?.value||'hi';secLeft=Number(window.selected?.duration||5400);document.getElementById('nhLang').value=language;root().classList.add('active');render();clearInterval(timer);timer=setInterval(()=>{secLeft=Math.max(0,secLeft-1);document.getElementById('nhTimer').textContent=String(Math.floor(secLeft/60)).padStart(2,'0')+':'+String(secLeft%60).padStart(2,'0');if(secLeft===0)window.nhSubmit()},1000)};
+})();
+</script>
+
+</body></html>
