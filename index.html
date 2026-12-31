@@ -1529,38 +1529,17 @@ function laShowQuestion(){const q=laCurrentQuestions[laQuestionIndex];if(!q)retu
 async function laAnswer(i){const q=laCurrentQuestions[laQuestionIndex];const correct=i===q.correct_option;laSelected[q.id]=i;document.querySelectorAll('#laContent .la-answer').forEach((b,n)=>{b.disabled=true;if(n===q.correct_option)b.classList.add('correct');else if(n===i)b.classList.add('wrong');});document.getElementById('laFeedback').innerHTML='<p><b>'+(correct?'Correct':'Not quite')+'</b> '+laEsc(q.explanation||'')+'</p>';try{await api('question_attempts',{method:'POST',body:JSON.stringify({user_id:currentUser.sub,examination_id:laExam.id,question_id:q.id,selected_option:i,is_correct:correct})});}catch(e){console.warn(e);}}
 function laQuestionMove(n){laQuestionIndex=Math.max(0,Math.min(laCurrentQuestions.length-1,laQuestionIndex+n));laShowQuestion();}
 function laTestsView(){
- const railway=laAssessments.filter(a=>a.exam_code&&String(a.exam_code).startsWith('rrb_'));
- let rh='<section class="la-card" style="margin-bottom:16px;border:1px solid #cbd5e1;background:linear-gradient(135deg,#f8fafc,#eff6ff)"><div style="font-size:11px;font-weight:900;letter-spacing:1.4px;color:#475569">RAILWAY RECRUITMENT BOARD</div><h2 style="margin:5px 0">RRB NTPC Mock Tests</h2><p class="la-muted">Official-style CBT practice · bilingual questions · RRB marking</p>';
- railway.forEach(a=>{rh+='<div class="la-item" style="margin-top:10px"><div><strong>'+laEsc(a.title)+'</strong><small class="la-muted">'+Math.round(a.duration_seconds/60)+' min · '+a.question_count+' questions · +'+Number(a.positive_marks??1)+' / -'+Number(a.negative_marks??0.33)+'</small></div><button onclick="laStartTest(\''+a.id+'\')">Start Test</button></div>';});
- rh+='</section>';
- const meta=[
-  {slug:'history',icon:'🏛️',color:'#fff1df',desc:'Ancient, medieval & modern India'},
-  {slug:'geography',icon:'🌍',color:'#e8f6ed',desc:'India & world geography'},
-  {slug:'indian-polity',icon:'⚖️',color:'#eaf0ff',desc:'Constitution, rights & governance'},
-  {slug:'general-science',icon:'🔬',color:'#f2eaff',desc:'Physics, chemistry & biology'},
-  {slug:'mathematics',icon:'➗',color:'#e6f7fa',desc:'Arithmetic & quantitative aptitude'},
-  {slug:'reasoning',icon:'🧩',color:'#fff0f3',desc:'Verbal & non-verbal reasoning'},
-  {slug:'general-knowledge',icon:'🌟',color:'#fff8df',desc:'Static GK & important facts'}
- ];
- let h='<div style="margin-bottom:18px"><div style="font-size:12px;font-weight:800;letter-spacing:1.5px;color:#f47b20;text-transform:uppercase">NAMHOHIND CBT ARENA</div><h2 style="margin:5px 0">Subject-wise Test Series</h2><p class="la-muted">Choose a subject and prepare with exam-style computer-based tests.</p><div class="la-grid" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px"><div class="la-card"><div class="la-muted">Subjects</div><h2>7</h2></div><div class="la-card"><div class="la-muted">Planned Tests</div><h2>35</h2></div><div class="la-card"><div class="la-muted">Per Test</div><h2>100 Q</h2></div></div></div>';
- h+='<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:14px">';
- meta.forEach((m,index)=>{
-  const subject=laSubjects.find(x=>x.slug===m.slug);
-  const ready=laAssessments.filter(a=>a.subject_id===subject?.id&&a.is_published);
-  h+='<article style="border:1px solid #e7e9ef;border-radius:18px;padding:16px;background:linear-gradient(145deg,#fff 0%,#fbfcff 100%);box-shadow:0 5px 18px rgba(20,35,70,.06)">';
-  h+='<div style="display:flex;align-items:center;gap:12px"><div style="width:48px;height:48px;border-radius:14px;background:'+m.color+';display:grid;place-items:center;font-size:25px">'+m.icon+'</div><div style="min-width:0"><strong style="font-size:16px">'+laEsc(subject?.name||m.slug)+'</strong><div class="la-muted" style="font-size:12px">'+m.desc+'</div></div></div>';
-  h+='<div style="display:flex;justify-content:space-between;gap:8px;margin:15px 0 10px;font-size:12px"><span>5 tests planned</span><span style="color:#e17b21;font-weight:700">'+ready.length+'/5 ready</span></div>';
-  for(let n=1;n<=5;n++){
-   const a=ready[n-1];
-   h+='<div style="display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px solid #edf0f4;gap:8px"><div><b style="font-size:13px">Test '+n+'</b><div class="la-muted" style="font-size:11px">100 Questions · 90 min · 100 Marks</div></div>';
-   h+=a?'<button style="padding:8px 13px" onclick="laStartTest(\''+a.id+'\')">Start</button>':'<span style="font-size:11px;font-weight:700;color:#a16a22;background:#fff4df;padding:6px 9px;border-radius:20px">Coming soon</span>';
-   h+='</div>';
-  }
-  h+='</article>';
+ const tests=laAssessments.filter(a=>a.is_published);
+ let h='<div style="margin-bottom:18px"><div style="font-size:12px;font-weight:800;letter-spacing:1.5px;color:#f47b20;text-transform:uppercase">NAMHOHIND CBT ARENA</div><h2 style="margin:5px 0">All India Exam Mock Tests</h2><p class="la-muted">Every test follows its own configured exam, stage and notification pattern. Time, question count and marking are loaded from the published test.</p></div>';
+ if(!tests.length){h+='<div class="la-notice">No mock tests have been published for this examination yet.</div>';}
+ tests.forEach(a=>{
+  const marks='+ '+Number(a.positive_marks??1)+' / − '+Number(a.negative_marks??0);
+  const sections=Array.isArray(a.pattern_details?.sections)?a.pattern_details.sections:[];
+  const sectionText=sections.length?sections.map(x=>laEsc(x.name||x.section||'Section')+' '+Number(x.questions||0)+'Q').join(' · '):'Section-wise details as configured';
+  const year=a.pattern_year?String(a.pattern_year):'Pattern year not specified';
+  h+='<article class="la-card" style="margin:12px 0;border:1px solid #e5eaf2"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><div style="min-width:0"><div class="la-muted" style="font-size:11px;font-weight:800">'+laEsc(a.pattern_name||laExam.name||'Competitive Exam')+' · '+laEsc(a.stage_name||a.assessment_type.replace(/_/g,' '))+'</div><h3 style="margin:5px 0">'+laEsc(a.title)+'</h3><div class="la-muted" style="font-size:12px">'+year+(a.pattern_source?' · Pattern source recorded':'')+'</div></div><button onclick="laStartTest(\''+a.id+'\')">Start Test</button></div><div class="la-grid" style="grid-template-columns:repeat(auto-fit,minmax(105px,1fr));margin-top:13px"><div><b>'+Math.round(Number(a.duration_seconds||0)/60)+'</b><div class="la-muted">Minutes</div></div><div><b>'+Number(a.question_count||0)+'</b><div class="la-muted">Questions</div></div><div><b>'+Number(a.question_count||0)*Number(a.positive_marks??1)+'</b><div class="la-muted">Maximum marks</div></div><div><b>'+marks+'</b><div class="la-muted">Correct / wrong</div></div></div><div class="la-muted" style="font-size:11px;margin-top:10px">'+sectionText+'</div></article>';
  });
- h+='</div><div class="la-notice" style="margin-top:16px">Tests will become available as soon as each subject has 100 verified questions per test. Your published tests remain available above.</div>';
- laAssessments.filter(a=>!a.subject_id).forEach(a=>{h+='<div class="la-item"><div><strong>'+laEsc(a.title)+'</strong><small class="la-muted">'+laEsc(a.assessment_type)+' · '+Math.round(a.duration_seconds/60)+' min · '+a.question_count+' questions</small></div><button onclick="laStartTest(\''+a.id+'\')">Start</button></div>';});
- document.getElementById('laContent').innerHTML=rh+h;
+ document.getElementById('laContent').innerHTML=h;
 }
 async function laStartTest(id){const a=laAssessments.find(x=>x.id===id);try{const links=await api('assessment_questions?assessment_id=eq.'+id+'&select=question_id,sort_order&order=sort_order');const ids=links.map(x=>x.question_id);laCurrentQuestions=laQuestions.filter(q=>ids.includes(q.id));laCurrentQuestions.sort((x,y)=>ids.indexOf(x.id)-ids.indexOf(y.id));if(!laCurrentQuestions.length)throw new Error('No published questions in this test.');const rows=await api('assessment_attempts',{method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify({user_id:currentUser.sub,assessment_id:id,examination_id:a.examination_id,total_questions:laCurrentQuestions.length})});laAttempt=rows[0];laSelected={};laReviewFlags={};laQuestionIndex=0;laSeconds=a.duration_seconds;laTestQuestion();clearInterval(laTimer);if(laSeconds>0)laTimer=setInterval(()=>{laSeconds--;const el=document.getElementById('laClock');if(el)el.textContent=Math.floor(laSeconds/60)+':'+String(laSeconds%60).padStart(2,'0');if(laSeconds<=0)laSubmitTest(true);},1000);}catch(e){alert(e.message);}}
 let laReviewFlags={};
