@@ -969,7 +969,7 @@ header .logo-name,header .logo .tagline{display:none!important}
 <body>
 <header><div class="container nav">
 <a class="logo" href="#home"><div class="logo-mark"><img class="brand-emblem" src="01_brand_logo.png" alt="Namhohind logo"></div><div><div class="logo-name">Nam<span>hohind</span></div><div class="tagline">All India Exam Preparation Platform</div></div></a>
-<nav class="navlinks" id="navlinks"><a href="#home"><span class="nav-emoji">🏠</span>Home</a><a href="#exams"><span class="nav-emoji">🧭</span>Exams <span class="nav-chevron">⌄</span></a><a href="/courses.html"><span class="nav-emoji">📚</span>Courses</a><a href="/tests.html" onclick="openLearningExam();return false"><span class="nav-emoji">📝</span>Mock Tests</a><a href="#" aria-disabled="true" title="Study Material — coming soon" onclick="return false"><span class="nav-emoji">📖</span>Study Material <small>(Coming soon)</small></a><a href="#" aria-disabled="true" title="Current Affairs — coming soon" onclick="return false"><span class="nav-emoji">📰</span>Current Affairs <small>(Coming soon)</small></a><a href="#know-india" onclick="showKnowIndiaPage();return false"><span class="nav-emoji">🇮🇳</span>Know India</a><a href="#bharvanya-education" onclick="openBharvanyaEducation();return false"><span class="nav-emoji">🎓</span>Online Degrees</a><a id="download-app-nav" class="download-app-nav" href="#download-app"><span aria-hidden="true">📲</span> Download App</a><a href="/faq.html"><span class="nav-emoji">❓</span>FAQs</a><a class="mobile-contact-link" href="mailto:bharvanyaenterprise@gmail.com"><span class="nav-emoji">✉️</span>Contact Us</a></nav>
+<nav class="navlinks" id="navlinks"><a href="#home"><span class="nav-emoji">🏠</span>Home</a><a href="#exams"><span class="nav-emoji">🧭</span>Exams <span class="nav-chevron">⌄</span></a><a href="/courses.html"><span class="nav-emoji">📚</span>Courses</a><a href="/tests.html" onclick="openLearningExam();return false"><span class="nav-emoji">📝</span>Mock Tests</a><a href="#" aria-disabled="true" title="Study Material — coming soon" onclick="return false"><span class="nav-emoji">📖</span>Study Material <small>(Coming soon)</small></a><a href="#current-affairs" onclick="openCurrentAffairs();return false"><span class="nav-emoji">📰</span>Current Affairs</a><a href="#know-india" onclick="showKnowIndiaPage();return false"><span class="nav-emoji">🇮🇳</span>Know India</a><a href="#bharvanya-education" onclick="openBharvanyaEducation();return false"><span class="nav-emoji">🎓</span>Online Degrees</a><a id="download-app-nav" class="download-app-nav" href="#download-app"><span aria-hidden="true">📲</span> Download App</a><a href="/faq.html"><span class="nav-emoji">❓</span>FAQs</a><a class="mobile-contact-link" href="mailto:bharvanyaenterprise@gmail.com"><span class="nav-emoji">✉️</span>Contact Us</a></nav>
 <div class="nav-actions"><button class="iconbtn searchbtn" aria-label="Search" onclick="document.getElementById('searchBox').focus()">⌕</button><button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button></div>
 </div></header>
 <main id="home"><section id="download-app" class="app-download-banner" aria-label="Download Namhohind Android app">
@@ -1028,7 +1028,7 @@ header .logo-name,header .logo .tagline{display:none!important}
     <section class="nh-feature-section" id="dashboard-features"><h2>Explore Features</h2><div class="nh-feature-grid">
       <a href="#courses"><span>▶️</span><b>Live Classes</b><p>Coming soon</p></a>
       <a href="/tests.html" onclick="openLearningExam();return false"><span>📝</span><b>MCQ Practice &amp; Mock Tests</b><p>Practice exam-style questions and improve accuracy.</p></a>
-      <a href="#" aria-disabled="true" title="Current Affairs — coming soon" onclick="return false"><span>📰</span><b>Current Affairs</b><p>Daily national, international &amp; exam-focused updates. Coming soon.</p></a>
+      <a href="#current-affairs" onclick="openCurrentAffairs();return false"><span>📰</span><b>Current Affairs</b><p>Practice bilingual monthly current-affairs MCQs from the 2022 archive.</p></a>
       <a href="#" aria-disabled="true" title="PYQs and Daily Quiz — coming soon" onclick="return false"><span>📚</span><b>PYQs &amp; Daily Quiz</b><p>Coming soon</p></a>
     </div></section>
   </div>
@@ -1150,6 +1150,19 @@ header .logo-name,header .logo .tagline{display:none!important}
  <p class="bh-note" style="margin-top:18px">Bharvanya Education is an independent education-assistance initiative of Bharvanya Enterprise and is not a university campus, franchise or official admission office. Course names and fee information are presented for student guidance only. Fees and programme availability are subject to the university’s latest prospectus and admission terms. All applications, fee payments and admission decisions are handled by the university. Verify the latest UGC-DEB entitlement, eligibility, fee and scholarship conditions before applying.</p>
  <div style="margin-top:20px"><button class="btn outline" type="button" onclick="showHomePage()">← Back to Namhohind</button></div>
 </div>
+</section>
+
+<section id="currentAffairsView" class="nh-ca-page" hidden>
+ <style>
+ .nh-ca-page{padding:34px 0 65px;background:linear-gradient(145deg,#f4f7ff,#fff)}.nh-ca-wrap{width:min(1120px,calc(100% - 30px));margin:auto}.nh-ca-hero{padding:27px 30px;border-radius:22px;color:#fff;background:linear-gradient(110deg,#102b59,#1c5b9a 70%,#f47716);box-shadow:0 14px 32px #153b7820}.nh-ca-hero h1{margin:0 0 8px;font-size:clamp(25px,4vw,36px)}.nh-ca-hero p{margin:0;color:#e2ecfb;font-size:14px}.nh-ca-controls{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.nh-ca-controls select,.nh-ca-controls input{min-height:45px;border:1px solid #d9e2f2;border-radius:11px;background:#fff;padding:0 13px;color:#172d58;font:inherit}.nh-ca-controls select{min-width:220px;font-weight:800}.nh-ca-controls input{flex:1;min-width:200px}.nh-ca-meta{font-size:12px;color:#687791;margin:0 0 14px}.nh-ca-question{background:#fff;border:1px solid #e1e8f5;border-radius:15px;padding:17px 18px;margin:12px 0;box-shadow:0 5px 18px #173b7509}.nh-ca-question h3{font-size:15px;line-height:1.55;margin:0 0 12px;color:#172d58}.nh-ca-options{display:grid;grid-template-columns:1fr 1fr;gap:8px}.nh-ca-option{border:1px solid #e7ecf5;border-radius:10px;padding:10px 12px;font-size:13px;color:#34445e;background:#f9fbff}.nh-ca-option.correct{border-color:#7ac9a0;background:#ecfaf2;color:#12633e;font-weight:800}.nh-ca-answer{margin-top:12px;padding:11px 13px;border-radius:10px;background:#eff6ff;color:#174782;font-size:13px;line-height:1.5}.nh-ca-reveal{margin-top:12px;border:0;border-radius:9px;background:#174782;color:#fff;padding:9px 13px;font-weight:800;cursor:pointer}.nh-ca-empty{padding:25px;background:#fff;border:1px dashed #cbd7e9;border-radius:14px;color:#64748b}.nh-ca-back{margin-top:22px}@media(max-width:650px){.nh-ca-hero{padding:22px 19px}.nh-ca-options{grid-template-columns:1fr}.nh-ca-question{padding:14px}.nh-ca-controls select,.nh-ca-controls input{width:100%}}
+ </style>
+ <div class="nh-ca-wrap">
+  <div class="nh-ca-hero"><h1>📰 Current Affairs Archive</h1><p>Monthly bilingual practice questions · English + हिंदी · 2022</p></div>
+  <div class="nh-ca-controls"><select id="nhCaMonth" aria-label="Select month" onchange="renderCurrentAffairs()"></select><input id="nhCaSearch" type="search" placeholder="Search questions or answers..." oninput="renderCurrentAffairs()" aria-label="Search current affairs"></div>
+  <p class="nh-ca-meta" id="nhCaMeta"></p>
+  <div id="nhCaQuestions"></div>
+  <div class="nh-ca-back"><button class="btn outline" type="button" onclick="showHomePage()">← Back to Namhohind</button></div>
+ </div>
 </section>
 </main>
 <nav class="mobile-bottom-nav" aria-label="Mobile navigation"><a class="active" data-nav="home" href="#home" aria-label="Home"><span>🏠</span><small>Home</small></a><a data-nav="courses" href="/courses.html" aria-label="Courses"><span>📘</span><small>Courses</small></a><a data-nav="tests" href="/tests.html" onclick="openLearningExam();return false" aria-label="Tests"><span>✅</span><small>Tests</small></a><a data-nav="india" href="#know-india" onclick="showKnowIndiaPage();return false" aria-label="Know India"><span>🇮🇳</span><small>Know India</small></a></nav>
@@ -1482,7 +1495,7 @@ function filterBharvanyaCourses(mode,button){
   card.hidden=mode!=='all'&&!modes.includes(mode);
  });
 }
-function showHomePage(skipHistory=false){document.querySelectorAll('main>section').forEach(x=>x.hidden=false);['stateExamsView','biharDashboard','biharCategoryView','biharDetailPage','learningApp','bharvanyaEducationView','know-india'].forEach(id=>{const el=document.getElementById(id);if(el)el.hidden=true;});document.getElementById('navlinks')?.classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});if(!skipHistory&&location.hash!=='#home')history.pushState({page:'home'},'','#home');}
+function showHomePage(skipHistory=false){document.querySelectorAll('main>section').forEach(x=>x.hidden=false);['stateExamsView','biharDashboard','biharCategoryView','biharDetailPage','learningApp','bharvanyaEducationView','know-india','currentAffairsView'].forEach(id=>{const el=document.getElementById(id);if(el)el.hidden=true;});document.getElementById('navlinks')?.classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});if(!skipHistory&&location.hash!=='#home')history.pushState({page:'home'},'','#home');}
 function openStateExam(state){renderStateGovernmentDashboard(state);}
 window.addEventListener('popstate',()=>{if(location.hash==='#state-exams')showStateExams();else restoreNamhohindRoute();});
 if(location.hash==='#state-exams')showStateExams();
@@ -2504,4 +2517,44 @@ body.nh-reader-open{overflow:hidden!important}
 </script>
 <!-- Deployment refresh: mobile navigation hardening 2026-12-30 -->
 
-<script src="/state-gk.js"></script>\n</body></html>
+<script src="/state-gk.js"></script>\n
+<script src="/current-affairs-2022.js"></script>
+<script>
+function openCurrentAffairs(){
+ document.querySelectorAll('main>section').forEach(function(el){el.hidden=true;});
+ document.getElementById('currentAffairsView').hidden=false;
+ document.getElementById('navlinks')?.classList.remove('open');
+ window.scrollTo({top:0,behavior:'smooth'});
+ if(location.hash!=='#current-affairs')history.pushState({page:'current-affairs'},'','#current-affairs');
+ initCurrentAffairs();
+}
+function nhCaEscape(value){return String(value??'').replace(/[&<>"']/g,function(ch){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];});}
+function initCurrentAffairs(){
+ var archive=window.NH_CURRENT_AFFAIRS_2022,select=document.getElementById('nhCaMonth');
+ if(!archive||!archive.months){document.getElementById('nhCaQuestions').innerHTML='<div class="nh-ca-empty">The 2022 question archive could not be loaded. Please refresh and try again.</div>';return;}
+ if(select.options.length===0){
+  Object.keys(archive.months).forEach(function(month){var opt=document.createElement('option');opt.value=month;opt.textContent=month+' 2022';select.appendChild(opt);});
+  select.value=archive.months.December?'December':Object.keys(archive.months)[0];
+ }
+ renderCurrentAffairs();
+}
+function renderCurrentAffairs(){
+ var archive=window.NH_CURRENT_AFFAIRS_2022,select=document.getElementById('nhCaMonth'),host=document.getElementById('nhCaQuestions');
+ if(!archive||!select||!host)return;
+ var month=archive.months[select.value],term=(document.getElementById('nhCaSearch').value||'').trim().toLowerCase();
+ if(!month){host.innerHTML='<div class="nh-ca-empty">No questions are available for this month.</div>';return;}
+ var questions=month.questions.filter(function(q){return !term||[q.question,q.answer].concat(q.options||[]).join(' ').toLowerCase().includes(term);});
+ document.getElementById('nhCaMeta').textContent=month.title+' · '+questions.length+' of '+month.questions.length+' questions';
+ if(!questions.length){host.innerHTML='<div class="nh-ca-empty">No matching questions found.</div>';return;}
+ host.innerHTML=questions.map(function(q){
+  var opts=q.options.map(function(option,i){return '<div class="nh-ca-option" data-option="'+i+'">'+String.fromCharCode(65+i)+') '+nhCaEscape(option)+'</div>';}).join('');
+  return '<article class="nh-ca-question"><h3>Q'+q.number+'. '+nhCaEscape(q.question)+'</h3><div class="nh-ca-options">'+opts+'</div><button class="nh-ca-reveal" type="button" aria-expanded="false" onclick="nhCaReveal(this)">Show Answer</button><div class="nh-ca-answer" hidden><strong>Answer: </strong>'+nhCaEscape(q.answer)+'<br>'+nhCaEscape(q.explanation||'')+'</div></article>';
+ }).join('');
+}
+function nhCaReveal(button){
+ var card=button.closest('.nh-ca-question'),answer=card.querySelector('.nh-ca-answer'),archive=window.NH_CURRENT_AFFAIRS_2022;
+ answer.hidden=!answer.hidden;button.textContent=answer.hidden?'Show Answer':'Hide Answer';button.setAttribute('aria-expanded',String(!answer.hidden));
+ if(!answer.hidden){var qno=Number(card.querySelector('h3').textContent.match(/^Q(\d+)/)[1]);var month=archive.months[document.getElementById('nhCaMonth').value];var q=month.questions.find(function(item){return item.number===qno;});if(q)card.querySelectorAll('.nh-ca-option').forEach(function(el){if(Number(el.dataset.option)===q.correct_option)el.classList.add('correct');});}
+}
+</script>
+</body></html>
