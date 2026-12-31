@@ -22,19 +22,43 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@type":"AboutPage",
-  "name":"About Namhohind",
-  "url":"https://namhohind.in/about.html",
-  "description":"About Namhohind, an All India exam preparation platform.",
-  "isPartOf":{"@type":"WebSite","name":"Namhohind","url":"https://namhohind.in/"},
-  "about":{
-    "@type":"Organization",
-    "name":"Namhohind",
-    "url":"https://namhohind.in/",
-    "description":"An India-focused exam preparation platform offering exam information, bilingual practice and mock tests, current-affairs practice and learning resources.",
-    "parentOrganization":{"@type":"Organization","name":"Bharvanya Enterprise"}
-  }
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://namhohind.in/about.html#webpage",
+      "name": "About Namhohind",
+      "url": "https://namhohind.in/about.html",
+      "description": "Learn about Namhohind, its exam preparation resources and its operating organization.",
+      "isPartOf": { "@id": "https://namhohind.in/#website" },
+      "about": { "@id": "https://namhohind.in/#organization" },
+      "publisher": { "@id": "https://namhohind.in/#organization" },
+      "inLanguage": ["en", "hi"]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://namhohind.in/#organization",
+      "name": "Namhohind",
+      "url": "https://namhohind.in/",
+      "description": "An India-focused exam preparation platform offering exam categories, bilingual practice and mock tests, current-affairs practice and learning resources.",
+      "email": "bharvanyaenterprise@gmail.com",
+      "parentOrganization": { "@id": "https://namhohind.in/#bharvanya-enterprise" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://namhohind.in/#bharvanya-enterprise",
+      "name": "Bharvanya Enterprise",
+      "description": "The organization that owns and operates the Namhohind brand."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://namhohind.in/#website",
+      "url": "https://namhohind.in/",
+      "name": "Namhohind",
+      "publisher": { "@id": "https://namhohind.in/#organization" },
+      "inLanguage": ["en", "hi"]
+    }
+  ]
 }
 </script>
 <style>
