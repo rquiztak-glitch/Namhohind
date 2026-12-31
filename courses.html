@@ -49,7 +49,36 @@
 @media (prefers-reduced-motion:reduce){.mobile-bottom-nav a{transition:none!important}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Government Exam Courses and Study Resources","url":"https://namhohind.in/courses.html","description":"Course categories and planned bilingual study resources for SSC, Railway, Banking, UPSC, Defence, Teaching and State Government exam preparation.","isPartOf":{"@id":"https://namhohind.in/#website"},"about":{"@id":"https://namhohind.in/#organization"},"inLanguage":["en","hi"]}</script>
-</head><body><header><div class="wrap head"><a class="brand" href="/"><img src="/01_brand_logo.png" alt="Namhohind"></a><nav class="nav"><a href="/">Home</a><a class="active" href="/courses.html">Courses</a><a href="/tests.html">Tests</a><a href="/#know-india">Know India</a></nav></div></header>
+<style id="nh-consistent-master-header">
+.nh-site-header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.97);border-bottom:1px solid #dce6f5;box-shadow:0 8px 28px rgba(19,48,91,.09);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.nh-header-inner{width:calc(100% - 34px);max-width:1720px;min-height:82px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.nh-header-brand{display:flex;align-items:center;gap:10px;min-width:175px;flex:0 1 205px;text-decoration:none}
+.nh-header-brand img{width:48px;height:48px;object-fit:contain;border-radius:12px}
+.nh-header-brand strong{display:block;color:#102b59;font-size:23px;line-height:1.05;letter-spacing:-.8px}
+.nh-header-brand strong span{color:#f47716}
+.nh-header-brand small{display:block;margin-top:4px;color:#71809a;font-size:9px;font-weight:750;white-space:nowrap}
+.nh-header-links{display:flex;align-items:center;justify-content:flex-end;gap:clamp(5px,.65vw,12px);margin-left:auto}
+.nh-header-links a{display:inline-flex;align-items:center;padding:9px 10px;border-radius:12px;color:#263b62;font-size:13px;font-weight:800;text-decoration:none;white-space:nowrap;transition:background .2s ease,color .2s ease}
+.nh-header-links a:hover,.nh-header-links a:focus-visible{background:linear-gradient(135deg,#eaf3ff,#fff1df);color:#0755a5;outline:none}
+.nh-header-links a.active{color:#f47716;background:#fff4e9}
+.nh-header-toggle{display:none;width:40px;height:40px;align-items:center;justify-content:center;border:1px solid #d5e3f8;border-radius:11px;background:#eaf2ff;color:#12396e;font-size:21px;font-weight:800}
+@media(max-width:900px){
+ .nh-header-inner{min-height:70px}
+ .nh-header-brand{flex:1 1 auto;min-width:0}
+ .nh-header-brand img{width:44px;height:44px}
+ .nh-header-links{display:none;position:absolute;top:calc(100% + 1px);right:14px;width:min(310px,calc(100vw - 28px));margin:0;padding:10px;flex-direction:column;align-items:stretch;gap:4px;background:rgba(255,255,255,.99);border:1px solid #dce6f5;border-radius:0 0 16px 16px;box-shadow:0 15px 28px rgba(15,42,80,.14)}
+ .nh-header-links.open{display:flex}
+ .nh-header-links a{width:100%;padding:12px 13px;font-size:14px}
+ .nh-header-toggle{display:inline-flex}
+}
+@media(prefers-reduced-motion:reduce){.nh-header-links a{transition:none}}
+</style>
+</head><body><header class="nh-site-header"><div class="nh-header-inner">
+<a class="nh-header-brand" href="/" aria-label="Namhohind — All India Exam Preparation Platform"><img src="/02_app_icon_dark.png?v=3" alt="Namhohind logo"><span><strong>Nam<span>hohind</span></strong><small>नमो हिंद · All India Exam Preparation Platform</small></span></a>
+<nav class="nh-header-links" id="nhHeaderLinks" aria-label="Main navigation">
+<a href="/">Home</a><a href="/courses.html" class="active" aria-current="page">Courses</a><a href="/tests.html" class="" >Tests</a><a href="/#know-india">Know India</a><a href="/faq.html">FAQs</a><a href="/about.html">About</a>
+</nav><button class="nh-header-toggle" type="button" aria-label="Open navigation menu" aria-controls="nhHeaderLinks" aria-expanded="false" onclick="(function(b){var n=document.getElementById('nhHeaderLinks');var o=n.classList.toggle('open');b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Close navigation menu':'Open navigation menu');b.textContent=o?'✕':'☰'})(this)">☰</button>
+</div></header>
 <main class="wrap"><section class="intro"><span class="eyebrow">BILINGUAL BATCHES • EN / <span lang="hi">हिन्दी</span></span><h1>Competitive Exam Courses &amp; Study Resources</h1><p>Explore exam-wise syllabus outlines and planned bilingual preparation resources for All India Government Exams.</p></section><div class="search"><input id="q" placeholder="Search SSC, Railway, UPSC, Maths, Reasoning…"></div><div class="chips" id="chips"><button class="chip active" data-cat="All">All Exams</button><button class="chip" data-cat="SSC">SSC</button><button class="chip" data-cat="Railway">Railway</button><button class="chip" data-cat="Banking">Banking</button><button class="chip" data-cat="UPSC">UPSC & PCS</button><button class="chip" data-cat="Defence">Defence & Police</button><button class="chip" data-cat="Teaching">Teaching (TET)</button><button class="chip" data-cat="State">State Exams</button></div>
 <section class="pass"><div><span class="eyebrow">★ NAMHOHIND ALL-ACCESS PASS</span><h2>Coming soon</h2><p>Courses, <span lang="hi">PYQ और PDF notes अभी तैयार हो रहे हैं।</span></p></div><button disabled>Coming soon</button></section><div class="section"><h2>All Courses</h2><span class="muted" id="count">7 courses</span></div><section class="grid" id="grid"></section><div class="empty" id="empty">No courses found. Try another search.</div>
 <section class="seo-guide" aria-labelledby="course-guide-title" style="margin:28px 0 12px;padding:22px;background:#fff;border:1px solid #e0e8f2;border-radius:16px;line-height:1.75">
