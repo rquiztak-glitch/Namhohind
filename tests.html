@@ -178,6 +178,22 @@ const SB_URL='https://qrgbwqujgbkknhhvohvs.supabase.co',SB_KEY='sb_publishable_L
 let publishedTests=[];
 async function nhApi(path){const r=await fetch(SB_URL+'/rest/v1/'+path,{headers:{apikey:SB_KEY,Accept:'application/json'}});if(!r.ok)throw new Error('Published mock tests could not be loaded.');return r.json();}
 async function loadPublishedTests(){try{const rows=await nhApi('learning_assessments?is_published=eq.true&select=id,title,assessment_type,examination_id,duration_seconds,question_count,positive_marks,negative_marks,exam_code,pattern_name,stage_name,pattern_year,pattern_details&order=created_at.desc');publishedTests=rows.map(a=>({id:a.id,dynamic:true,type:a.assessment_type==='mock_subject'?'Subject-Wise':a.assessment_type==='pyq'?'PYQ Papers':a.assessment_type==='daily_quiz'?'Daily Quiz':'Full Mock',exam:a.pattern_name||'Government Exam',title:a.title,qs:Number(a.question_count||0),duration:Number(a.duration_seconds||5400),time:Math.round(Number(a.duration_seconds||5400)/60)+' Mins',tag:a.stage_name||a.exam_code||'LIVE MOCK',positive:Number(a.positive_marks??1),negative:Number(a.negative_marks??0),stage:a.stage_name,year:a.pattern_year}));render();}catch(e){console.warn('Namhohind published tests:',e.message);}}
+async function loadPublishedTests(){
+ try{
+  const rows=await nhApi('learning_assessments?is_published=eq.true&select=id,title,assessment_type,examination_id,duration_seconds,question_count,positive_marks,negative_marks,exam_code,pattern_name,stage_name,pattern_year,pattern_details&order=created_at.desc');
+  publishedTests=rows.map(a=>({
+   id:a.id,dynamic:true,
+   type:a.assessment_type==='mock_subject'?'Subject-Wise':a.assessment_type==='pyq'?'PYQ Papers':a.assessment_type==='daily_quiz'?'Daily Quiz':'Full Mock',
+   exam:a.exam_code==='current_affairs_test_02'?'Current Affairs':(a.pattern_name||'Government Exam'),
+   title:a.title,qs:Number(a.question_count||0),duration:Number(a.duration_seconds||5400),
+   time:Math.round(Number(a.duration_seconds||5400)/60)+' Mins',
+   tag:a.stage_name||a.exam_code||'LIVE MOCK',
+   positive:Number(a.positive_marks??1),negative:Number(a.negative_marks??0),
+   stage:a.stage_name,year:a.pattern_year
+  }));
+  render();
+ }catch(e){console.warn('Namhohind published tests:',e.message);}
+}
 loadPublishedTests();
 render();
 </script><script id="nh-shared-mobile-nav">(function(){var nav=document.querySelector('.mobile-bottom-nav');if(!nav)return;var p=location.pathname.toLowerCase();var key=p.indexOf('courses')>=0?'courses':p.indexOf('tests')>=0?'tests':'home';nav.querySelectorAll('[data-nav]').forEach(function(a){var active=a.getAttribute('data-nav')===key;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');});})();</script>
