@@ -16,6 +16,9 @@ import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.webkit.WebChromeClient;
+import android.webkit.ConsoleMessage;
+import android.webkit.JsResult;
 import android.webkit.JavascriptInterface;
 import android.widget.TextView;
 import android.widget.Button;
@@ -467,6 +470,36 @@ public class MainActivity extends FragmentActivity {
             settings.setSafeBrowsingEnabled(true);
         }
         settings.setSupportZoom(false);
+
+        // Handle JavaScript dialogs and surface WebView console errors. Without a
+        // WebChromeClient, JS alerts used by the test launcher can fail silently.
+        webView.setWebChromeClient(new WebChromeClient() {
+            @Override public boolean onJsAlert(WebView view, String url, String message, JsResult result) {
+                new android.app.AlertDialog.Builder(MainActivity.this)
+                    .setMessage(message)
+                    .setCancelable(false)
+                    .setPositiveButton("OK", (dialog, which) -> result.confirm())
+                    .setOnCancelListener(dialog -> result.cancel())
+                    .show();
+                return true;
+            }
+
+            @Override public boolean onJsConfirm(WebView view, String url, String message, JsResult result) {
+                new android.app.AlertDialog.Builder(MainActivity.this)
+                    .setMessage(message)
+                    .setPositiveButton("OK", (dialog, which) -> result.confirm())
+                    .setNegativeButton("Cancel", (dialog, which) -> result.cancel())
+                    .setOnCancelListener(dialog -> result.cancel())
+                    .show();
+                return true;
+            }
+
+            @Override public boolean onConsoleMessage(ConsoleMessage message) {
+                android.util.Log.d("NamhohindWebView",
+                    message.message() + " -- " + message.sourceId() + ":" + message.lineNumber());
+                return true;
+            }
+        });
 
         webView.setWebViewClient(new WebViewClient() {
             private boolean openExternal(Uri uri) {
