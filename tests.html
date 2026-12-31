@@ -271,7 +271,26 @@ render();
 <style id="nh-master-cbt-css">
 #nhMasterCBT{position:fixed;inset:0;z-index:9999;background:#eef2f6;color:#172033;overflow:auto;font-family:Inter,'Noto Sans Devanagari',Arial,sans-serif;display:none}
 #nhMasterCBT.active{display:block}
-#nhMasterCBT .nh-top{background:#0b2559;color:white;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#nhMasterCBT .nh-top{position:sticky;top:0;z-index:10000;background:linear-gradient(110deg,#081d49 0%,#123b7a 58%,#17528b 100%);color:white;padding:9px 16px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;border-bottom:3px solid #f97316;box-shadow:0 5px 18px rgba(7,25,61,.22)}
+#nhMasterCBT .nh-brand-lockup{display:flex;align-items:center;gap:10px;min-width:190px}
+#nhMasterCBT .nh-brand-logo{display:block;width:142px;height:43px;object-fit:contain;object-position:left center;background:#fff;border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:3px 7px;box-shadow:0 3px 10px rgba(0,0,0,.14)}
+#nhMasterCBT .nh-brand-caption{font-size:10px;line-height:1.35;font-weight:750;color:#dceaff;letter-spacing:.15px}
+#nhMasterCBT .nh-top-controls{display:flex;gap:8px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+#nhMasterCBT #nhExamBadge{padding:7px 10px;border-radius:999px;background:linear-gradient(135deg,#ffedd5,#fed7aa);color:#9a3412;box-shadow:0 2px 7px rgba(0,0,0,.12)}
+#nhMasterCBT #nhTimer{font-family:monospace;background:#07152f;color:#fbbf24;padding:8px 12px;border:1px solid rgba(255,255,255,.22);border-radius:9px;font-weight:900;box-shadow:inset 0 0 0 1px rgba(255,255,255,.04)}
+#nhMasterCBT .nh-top .nh-btn{border:1px solid rgba(255,255,255,.55);border-radius:9px;padding:9px 12px;font-weight:800;font-size:12px;background:rgba(255,255,255,.97);color:#123467;box-shadow:0 2px 7px rgba(0,0,0,.12)}
+#nhMasterCBT .nh-top .nh-btn:hover{background:#fff1df;border-color:#fb923c;color:#9a3412}
+#nhMasterCBT .nh-top .nh-btn:last-child{background:linear-gradient(135deg,#f97316,#ea580c);border-color:#fdba74;color:white}
+@media(max-width:760px){
+ #nhMasterCBT .nh-top{padding:8px 10px;gap:8px}
+ #nhMasterCBT .nh-brand-lockup{min-width:0;flex:1 1 100%;gap:8px}
+ #nhMasterCBT .nh-brand-logo{width:126px;height:39px}
+ #nhMasterCBT .nh-brand-caption{font-size:9px}
+ #nhMasterCBT .nh-top-controls{width:100%;justify-content:flex-start;gap:6px}
+ #nhMasterCBT .nh-top-controls .nh-btn{padding:8px 9px;font-size:11px}
+ #nhMasterCBT #nhExamBadge{font-size:10px!important}
+ #nhMasterCBT #nhTimer{padding:7px 9px}
+}
 #nhMasterCBT .nh-wrap{max-width:1400px;margin:auto;padding:14px}
 #nhMasterCBT .nh-head{background:#fff;border:1px solid #cbd5e1;border-top:4px solid #1d4ed8;border-radius:12px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 #nhMasterCBT .nh-btn{border:1px solid #cbd5e1;border-radius:8px;padding:9px 13px;font-weight:700;font-size:12px;background:white;color:#243247}
@@ -305,7 +324,7 @@ render();
 @media(max-width:850px){#nhMasterCBT .nh-layout{grid-template-columns:1fr}#nhMasterCBT .nh-palette{order:2}#nhMasterCBT .nh-qbody{min-height:260px;padding:16px}#nhMasterCBT .nh-wrap{padding:8px}#nhMasterCBT .nh-legend{grid-template-columns:1fr 1fr}}
 </style>
 <section id="nhMasterCBT" aria-label="Namhohind CBT Exam Interface">
- <div class="nh-top"><div><b>NAMHOHIND • COMPUTER BASED TEST</b><div style="font-size:11px;opacity:.8">Official Exam Practice Console</div></div><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span id="nhExamBadge" style="font-size:11px;font-weight:800">MOCK TEST</span><span id="nhTimer" style="font-family:monospace;background:#111827;color:#fbbf24;padding:7px 12px;border-radius:7px;font-weight:900">00:00</span><select id="nhLang" class="nh-btn" onchange="nhSetLang(this.value)"><option value="hi">हिन्दी</option><option value="en">English</option></select><button class="nh-btn" onclick="nhPaper()">📄 Question Paper</button><button class="nh-btn" onclick="nhInstructions()">ℹ️ Instructions</button><button class="nh-btn" onclick="nhExit()">Exit</button></div></div>
+ <div class="nh-top"><div class="nh-brand-lockup"><img class="nh-brand-logo" src="/01_brand_logo.png" alt="Namhohind official logo"><div class="nh-brand-caption">All India Exam Preparation Platform<br>Official Computer Based Test</div></div><div class="nh-top-controls"><span id="nhExamBadge" style="font-size:11px;font-weight:800">MOCK TEST</span><span id="nhTimer" style="font-family:monospace;background:#111827;color:#fbbf24;padding:7px 12px;border-radius:7px;font-weight:900">00:00</span><select id="nhLang" class="nh-btn" onchange="nhSetLang(this.value)"><option value="hi">हिन्दी</option><option value="en">English</option></select><button class="nh-btn" onclick="nhPaper()">📄 Question Paper</button><button class="nh-btn" onclick="nhInstructions()">ℹ️ Instructions</button><button class="nh-btn" onclick="nhExit()">Exit</button></div></div>
  <div class="nh-wrap">
   <div class="nh-head"><div><div id="nhExamType" style="font-size:10px;font-weight:900;color:#64748b;text-transform:uppercase">NAMHOHIND CBT</div><h2 id="nhExamTitle" style="font-size:18px;font-weight:900;margin:3px 0">Exam</h2><div id="nhScheme" style="font-size:12px;color:#64748b">Bilingual Computer-Based Test</div></div><div style="font-weight:800;font-size:12px;color:#0b2559">Candidate Test Console</div></div>
   <div class="nh-tabs" id="nhTabs"></div>
