@@ -208,17 +208,17 @@ render();
  const safe=(v)=>String(v??'');
  const esc=(v)=>safe(v).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  const sections=()=>[...new Set((window.questions||[]).map(q=>q.s||'General'))];
- const qlist=()=>window.questions||[];
- const pos=()=>Number(window.selected?.positive??1);
- const neg=()=>Number(window.selected?.negative??0);
+ const qlist=()=>typeof questions!=='undefined'?questions:[];
+ const pos=()=>Number((typeof selected!=='undefined'?selected.positive:undefined)??1);
+ const neg=()=>Number((typeof selected!=='undefined'?selected.negative:undefined)??0);
  function status(i){if(ans[i]!==undefined&&review[i])return 'ansreview';if(review[i])return 'review';if(ans[i]!==undefined)return 'answered';if(visited.has(i))return 'notanswered';return ''}
  function render(){
   const qs=qlist();if(!qs.length)return;
   const q=qs[current], sec=q.s||'General', total=qs.length;
-  document.getElementById('nhExamBadge').textContent=safe(window.selected?.exam||window.selected?.type||'MOCK TEST').toUpperCase();
-  document.getElementById('nhExamType').textContent=safe(window.selected?.type||'GOVERNMENT EXAM');
-  document.getElementById('nhExamTitle').textContent=safe(window.selected?.title||'Namhohind CBT');
-  document.getElementById('nhScheme').textContent=total+' Questions • '+Math.round(Number(window.selected?.duration||5400)/60)+' Minutes • +'+pos()+' / −'+neg()+' Marks • Bilingual';
+  document.getElementById('nhExamBadge').textContent=safe((typeof selected!=='undefined'?(selected.exam||selected.type):'MOCK TEST')).toUpperCase();
+  document.getElementById('nhExamType').textContent=safe((typeof selected!=='undefined'?(selected.type||'GOVERNMENT EXAM'):'GOVERNMENT EXAM'));
+  document.getElementById('nhExamTitle').textContent=safe((typeof selected!=='undefined'?(selected.title||'Namhohind CBT'):'Namhohind CBT'));
+  document.getElementById('nhScheme').textContent=total+' Questions • '+Math.round(Number((typeof selected!=='undefined'?(selected.duration||5400):5400))/60)+' Minutes • +'+pos()+' / −'+neg()+' Marks • Bilingual';
   document.getElementById('nhQNo').textContent=(language==='hi'?'प्रश्न संख्या ':'Question No. ')+(current+1)+' / '+total;
   document.getElementById('nhMarks').textContent='Marks: +'+pos()+' / −'+neg();
   document.getElementById('nhSectionName').textContent=sec;
@@ -248,7 +248,7 @@ render();
  window.nhSubmit=()=>{if(finished)return;finished=true;clearInterval(timer);let c=0,w=0,s=0;qlist().forEach((q,i)=>{if(ans[i]===undefined)s++;else if(Number(ans[i])===Number(q.a))c++;else w++});const penalty=w*neg(),score=c*pos()-penalty,attempted=c+w,accuracy=attempted?Math.round(c/attempted*100):0;document.getElementById('nhResultBody').innerHTML='<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:9px"><div style="padding:12px;background:#eff6ff;border-radius:9px"><b style="font-size:22px">'+score.toFixed(2)+'</b><div>Net Score</div></div><div style="padding:12px;background:#fef3c7;border-radius:9px"><b style="font-size:22px">'+accuracy+'%</b><div>Accuracy</div></div><div style="padding:12px;background:#dcfce7;border-radius:9px"><b style="font-size:22px">'+c+'</b><div>Correct</div></div><div style="padding:12px;background:#fee2e2;border-radius:9px"><b style="font-size:22px">'+w+'</b><div>Wrong</div></div></div><p style="margin-top:12px;line-height:1.8">Skipped: '+s+'<br>Negative marking: −'+penalty.toFixed(2)+'<br>Total questions: '+qlist().length+'</p>';document.getElementById('nhSubmitModal').classList.remove('show');document.getElementById('nhResultModal').classList.add('show')};
  window.nhFinish=()=>{root().classList.remove('active');clearInterval(timer);if(typeof finish==='function')finish()};
  window.nhExit=()=>{if(confirm('Exit this test? Your current answers will be lost.'))window.nhFinish()};
- window.nhStartMaster=()=>{current=0;ans={};review={};visited=new Set([0]);activeSection='all';finished=false;language=document.getElementById('lang')?.value||'hi';secLeft=Number(window.selected?.duration||5400);document.getElementById('nhLang').value=language;root().classList.add('active');render();clearInterval(timer);timer=setInterval(()=>{secLeft=Math.max(0,secLeft-1);document.getElementById('nhTimer').textContent=String(Math.floor(secLeft/60)).padStart(2,'0')+':'+String(secLeft%60).padStart(2,'0');if(secLeft===0)window.nhSubmit()},1000)};
+ window.nhStartMaster=()=>{current=0;ans={};review={};visited=new Set([0]);activeSection='all';finished=false;language=document.getElementById('lang')?.value||'hi';secLeft=Number((typeof selected!=='undefined'?(selected.duration||5400):5400));document.getElementById('nhLang').value=language;root().classList.add('active');render();clearInterval(timer);timer=setInterval(()=>{secLeft=Math.max(0,secLeft-1);document.getElementById('nhTimer').textContent=String(Math.floor(secLeft/60)).padStart(2,'0')+':'+String(secLeft%60).padStart(2,'0');if(secLeft===0)window.nhSubmit()},1000)};
 })();
 </script>
 
