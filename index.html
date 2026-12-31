@@ -1095,6 +1095,15 @@ footer.site-footer .footer-brand .footer-owner{margin:0!important}
  header .navlinks.open{display:flex!important;position:absolute!important;top:100%!important;left:0!important;right:0!important;width:100%!important;max-height:calc(100dvh - 118px)!important;overflow-y:auto!important;z-index:1200!important;flex-direction:column!important;align-items:stretch!important;background:#fff!important;padding:10px 16px 16px!important;box-sizing:border-box!important}
 }
 </style>
+<style id="nh-footer-landscape-gap-fix-v6">
+/* Keep the footer brand copy equally close in phone landscape as it is in portrait. */
+@media (orientation:landscape) and (max-height:600px){
+ footer.site-footer .footer-brand{gap:0!important}
+ footer.site-footer .footer-brand .logo{margin:0!important}
+ footer.site-footer .footer-brand>p{margin:0!important;padding:0!important}
+ footer.site-footer .footer-brand .footer-owner{margin:0!important;padding:0!important}
+}
+</style>
 </head>
 <body>
 <header><div class="container nav">
