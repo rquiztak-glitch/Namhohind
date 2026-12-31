@@ -329,4 +329,39 @@ render();
 </script>
 
 <script id="nh-master-cbt-launcher">(function(){window.startTest=function(){try{if(window.NamhohindTestSecurity)window.NamhohindTestSecurity.setTestProtection(true);if(typeof questions==='undefined'||!questions.length){alert('इस टेस्ट में प्रश्न उपलब्ध नहीं हैं। कृपया टेस्ट कार्ड से दोबारा खोलें।');return;}if(typeof window.nhStartMaster!=='function')throw new Error('CBT engine load नहीं हुआ। पेज refresh करें।');document.getElementById('instructions')?.classList.remove('show');document.getElementById('mainHeader').style.display='none';document.querySelector('.mobile-bottom-nav')?.style.setProperty('display','none');window.nhStartMaster();}catch(e){console.error('CBT launch failed:',e);alert('Test शुरू नहीं हो पाया: '+(e.message||e));}};document.getElementById('startCbtBtn')?.addEventListener('click',function(e){e.preventDefault();window.startTest();});})();</script>
+
+<style id="nh-browser-test-protection">
+/* Browser CBT deterrents: these cannot prevent OS-level screenshots. */
+#nhMasterCBT.active,#nhMasterCBT.active *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important}
+#nhMasterCBT.active{-webkit-tap-highlight-color:transparent}
+#nhMasterCBT.active input,#nhMasterCBT.active textarea{user-select:none!important}
+#nhMasterCBT .nh-security-watermark{position:fixed;inset:0;z-index:10000;pointer-events:none;overflow:hidden;display:none;opacity:.12}
+#nhMasterCBT.active .nh-security-watermark{display:block}
+#nhMasterCBT .nh-security-watermark span{position:absolute;left:-20%;top:42%;width:140%;transform:rotate(-24deg);text-align:center;font-size:clamp(16px,2.4vw,28px);font-weight:900;letter-spacing:5px;color:#0b2559;white-space:pre-wrap;line-height:8}
+#nhMasterCBT .nh-security-blur{position:fixed;inset:0;z-index:10002;display:none;align-items:center;justify-content:center;background:rgba(8,20,42,.96);color:#fff;text-align:center;padding:24px;font-size:18px;font-weight:800}
+#nhMasterCBT .nh-security-blur.show{display:flex}
+@media print{#nhMasterCBT{display:none!important}}
+</style>
+<script id="nh-browser-test-protection">
+(function(){
+ const root=document.getElementById('nhMasterCBT'); if(!root)return;
+ const active=()=>root.classList.contains('active');
+ const block=e=>{if(active()){e.preventDefault();e.stopPropagation();return false;}};
+ ['copy','cut','contextmenu','selectstart','dragstart'].forEach(t=>document.addEventListener(t,block,true));
+ document.addEventListener('keydown',function(e){
+  if(!active())return;
+  const k=(e.key||'').toLowerCase(), mod=e.ctrlKey||e.metaKey;
+  if((mod&&['c','x','a','s','p','u'].includes(k))||e.key==='PrintScreen'||e.key==='F12'){e.preventDefault();e.stopPropagation();}
+ },true);
+ let veil=root.querySelector('.nh-security-blur');
+ if(!veil){veil=document.createElement('div');veil.className='nh-security-blur';veil.textContent='Test paused while this tab is not active. Return to continue.';root.appendChild(veil);}
+ let watermark=root.querySelector('.nh-security-watermark');
+ if(!watermark){watermark=document.createElement('div');watermark.className='nh-security-watermark';const s=document.createElement('span');s.textContent='NAMHOHIND • OFFICIAL PRACTICE TEST     NAMHOHIND • OFFICIAL PRACTICE TEST\n\nNAMHOHIND • OFFICIAL PRACTICE TEST     NAMHOHIND • OFFICIAL PRACTICE TEST\n\nNAMHOHIND • OFFICIAL PRACTICE TEST     NAMHOHIND • OFFICIAL PRACTICE TEST';watermark.appendChild(s);root.appendChild(watermark);}
+ document.addEventListener('visibilitychange',()=>{if(active())veil.classList.toggle('show',document.hidden);});
+ window.addEventListener('blur',()=>{if(active())veil.classList.add('show');});
+ window.addEventListener('focus',()=>{veil.classList.remove('show');});
+ window.addEventListener('beforeprint',e=>{if(active()){e.preventDefault();}});
+})();
+</script>
+
 </body></html>
