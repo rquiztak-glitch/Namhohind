@@ -1037,6 +1037,30 @@ header .logo-mark,header .logo-mark img.brand-emblem{max-height:58px!important;o
  .site-footer .footer-copyright{margin-top:2px}
 }
 </style>
+<style id="nh-footer-tight-layout-v2">
+/* Final footer layout correction: remove the large vertical gaps between brand, copy and links. */
+footer.site-footer{padding:12px 0 9px!important;min-height:0!important}
+footer.site-footer .footerrow{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:5px!important;width:min(calc(100% - 32px),1200px)!important;margin:0 auto!important}
+footer.site-footer .footer-brand{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;margin:0!important;padding:0!important;min-height:0!important;text-align:center!important}
+footer.site-footer .footer-brand .logo{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;margin:0!important;padding:0!important;min-height:0!important}
+footer.site-footer .footer-brand .logo-mark{width:40px!important;height:40px!important;flex:0 0 40px!important}
+footer.site-footer .footer-brand .brand-emblem{width:100%!important;height:100%!important;max-width:40px!important;max-height:40px!important;object-fit:contain!important}
+footer.site-footer .footer-brand .logo-name{font-size:19px!important;line-height:1.05!important}
+footer.site-footer .footer-brand .tagline{font-size:9px!important;line-height:1.15!important;margin:2px 0 0!important}
+footer.site-footer .footer-brand>p{display:block!important;margin:2px 0 0!important;padding:0!important;font-size:11px!important;line-height:1.25!important}
+footer.site-footer .footer-brand .footer-owner{margin-top:0!important;font-size:11px!important;line-height:1.2!important}
+footer.site-footer .footerlinks{display:flex!important;justify-content:center!important;align-items:center!important;gap:5px 13px!important;margin:3px 0 0!important;padding:0!important;width:100%!important}
+footer.site-footer .footerlinks a{padding:3px 4px!important;font-size:11px!important;line-height:1.2!important;background:transparent!important}
+footer.site-footer .footer-copyright{width:100%!important;grid-column:auto!important;margin:3px 0 0!important;padding:5px 0 0!important;text-align:center!important;font-size:10px!important;line-height:1.25!important}
+footer.site-footer .footer-copyright span{font-size:10px!important}
+@media(max-width:700px){
+ footer.site-footer{padding:10px 0 8px!important}
+ footer.site-footer .footerrow{gap:5px!important}
+ footer.site-footer .footerlinks{gap:4px 10px!important;flex-wrap:wrap!important}
+ footer.site-footer .footerlinks a{font-size:10px!important}
+ footer.site-footer .footer-copyright{margin-top:2px!important;padding-top:5px!important}
+}
+</style>
 </head>
 <body>
 <header><div class="container nav">
