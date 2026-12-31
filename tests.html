@@ -134,28 +134,37 @@ let navGroup=null;
 function nhEsc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function nhOpenGroup(key){navGroup=key;render();window.scrollTo({top:0,behavior:'smooth'});}
 function nhBackGroups(){navGroup=null;render();window.scrollTo({top:0,behavior:'smooth'});}
+function nhGroupItems(group){
+ const real=group.items.slice();
+ const out=real.map((t,i)=>({...t,displayTitle:t.title,slot:i+1}));
+ for(let i=real.length;i<50;i++)out.push({id:null,type:group.type,exam:group.name,title:group.name+' — Test '+String(i+1).padStart(2,'0'),displayTitle:group.name+' — Test '+String(i+1).padStart(2,'0'),qs:0,time:'To be announced',tag:'TEST '+String(i+1).padStart(2,'0'),placeholder:true,slot:i+1});
+ return out;
+}
 function render(){
  const q=document.getElementById('search').value.toLowerCase().trim();
  const all=[...tests,...publishedTests];
  const eligible=all.filter(t=>(filter==='All'||t.type===filter)&&[t.title,t.exam,t.type,t.tag].join(' ').toLowerCase().includes(q));
  const host=document.getElementById('grid'),empty=document.getElementById('empty');
  const heading=document.querySelector('main>div[style*="justify-content:space-between"]');
+ const groups=new Map();
+ eligible.forEach(t=>{const name=(t.exam||t.type||'Other').trim();const key=t.type+'::'+name;if(!groups.has(key))groups.set(key,{key,name,type:t.type,items:[]});groups.get(key).items.push(t);});
  if(navGroup===null){
-  const groups=new Map();
-  eligible.forEach(t=>{const name=(t.exam||t.type||'Other').trim();const key=t.type+'::'+name;if(!groups.has(key))groups.set(key,{key,name,type:t.type,items:[]});groups.get(key).items.push(t);});
   const rows=[...groups.values()].sort((x,y)=>x.type.localeCompare(y.type)||x.name.localeCompare(y.name));
   document.getElementById('count').textContent='Showing '+rows.length+' categories';
   if(heading)heading.querySelector('h2').textContent=filter==='Subject-Wise'?'Choose a Subject':filter==='All'?'Available Test Categories':filter+' Categories';
-  host.innerHTML=rows.map(g=>'<article class="test"><div><div class="testhead"><span class="tag">'+nhEsc(g.type.toUpperCase())+'</span><span class="type">'+g.items.length+' '+(g.items.length===1?'test':'tests')+'</span></div><h3>'+nhEsc(g.name)+'</h3><p>Open this category to view all available tests.</p></div><button class="start" onclick="nhOpenGroup('+JSON.stringify(g.key).replace(/</g,'\\u003c')+')">View Tests →</button></article>').join('');
+  host.innerHTML=rows.map(g=>'<article class="test"><div><div class="testhead"><span class="tag">'+nhEsc(g.type.toUpperCase())+'</span><span class="type">50 tests</span></div><h3>'+nhEsc(g.name)+'</h3><p>50 test slots available in this category.</p></div><button class="start" type="button" data-nh-group="'+nhEsc(g.key)+'">View Tests →</button></article>').join('');
+  empty.style.display=rows.length?'none':'block';
  }else{
-  const split=navGroup.indexOf('::'),type=navGroup.slice(0,split),name=navGroup.slice(split+2);
-  const list=eligible.filter(t=>t.type===type&&(t.exam||t.type||'Other').trim()===name);
+  const group=groups.get(navGroup);
+  if(!group){navGroup=null;render();return;}
+  const list=nhGroupItems(group);
   document.getElementById('count').textContent='Showing '+list.length+' tests';
-  if(heading)heading.querySelector('h2').textContent=name+' — Tests';
-  host.innerHTML='<div style="grid-column:1/-1"><button class="chip" onclick="nhBackGroups()">← Back to Categories</button></div>'+list.map(t=>'<article class="test"><div><div class="testhead"><span class="tag">'+nhEsc(t.tag)+'</span><span class="type">'+nhEsc(t.type)+'</span></div><h3>'+nhEsc(t.title)+'</h3><p>'+nhEsc(t.qs)+' Questions · '+nhEsc(t.time)+' · Bilingual'+(t.dynamic?' · +'+nhEsc(t.positive)+' / −'+nhEsc(t.negative)+' marks':'')+'</p></div>'+(t.dynamic||questionBank[t.id]?'<button class="start" onclick="instructions('+JSON.stringify(t.id)+')">Start Test →</button>':'<button class="start" disabled style="opacity:.5;cursor:default">Coming soon</button>')+'</article>').join('');
+  if(heading)heading.querySelector('h2').textContent=group.name+' — Tests';
+  host.innerHTML='<div style="grid-column:1/-1"><button class="chip" type="button" onclick="nhBackGroups()">← Back to Categories</button></div>'+list.map(t=>'<article class="test"><div><div class="testhead"><span class="tag">'+nhEsc(t.tag)+'</span><span class="type">'+nhEsc(t.type)+'</span></div><h3>'+nhEsc(t.displayTitle||t.title)+'</h3><p>'+(t.placeholder?'Questions and duration will appear when this test is published.':nhEsc(t.qs)+' Questions · '+nhEsc(t.time)+' · Bilingual'+(t.dynamic?' · +'+nhEsc(t.positive)+' / −'+nhEsc(t.negative)+' marks':''))+'</p></div>'+(t.placeholder?'<button class="start" disabled style="opacity:.5;cursor:default">Coming soon</button>':(t.dynamic||questionBank[t.id]?'<button class="start" onclick="instructions('+JSON.stringify(t.id)+')">Start Test →</button>':'<button class="start" disabled style="opacity:.5;cursor:default">Coming soon</button>'))+'</article>').join('');
+  empty.style.display='none';
  }
- empty.style.display=eligible.length?'none':'block';
 }
+document.getElementById('grid').addEventListener('click',function(e){const btn=e.target.closest('[data-nh-group]');if(btn)nhOpenGroup(btn.getAttribute('data-nh-group'));});
 document.getElementById('search').oninput=render;document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{filter=b.dataset.type;navGroup=null;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x===b));render()});
 async function instructions(id){selected=[...tests,...publishedTests].find(t=>t.id===id)||tests[0];if(selected.dynamic){try{const links=await nhApi('assessment_questions?assessment_id=eq.'+encodeURIComponent(id)+'&select=question_id,sort_order&order=sort_order');const ids=links.map(x=>x.question_id);if(!ids.length)throw new Error('इस टेस्ट में अभी प्रश्न जोड़े नहीं गए हैं।');const rows=await nhApi('learning_questions?id=in.('+ids.join(',')+')&is_published=eq.true&select=*');questions=ids.map(id=>rows.find(q=>q.id===id)).filter(Boolean).map(q=>({s:q.section_name||selected.exam,en:q.question_text_en||q.question_text,hi:q.question_text_hi||q.question_text,o:q.options_en||q.options,h:q.options_hi||q.options,a:Number(q.correct_option),ee:q.explanation||'',eh:q.explanation||''}));if(!questions.length)throw new Error('इस टेस्ट के प्रकाशित प्रश्न उपलब्ध नहीं हैं।');}catch(e){alert(e.message);return;}}else{if(!questionBank[selected.id])return;questions=questionBank[selected.id];}document.getElementById('kind').textContent=selected.type;document.getElementById('testTitle').textContent=selected.title;document.getElementById('testMeta').textContent=questions.length+' Questions • '+selected.time+' • +'+(selected.positive??2)+' / -'+(selected.negative??0.5);const marking=document.querySelector('#instructions ul li:nth-child(2)');if(marking)marking.textContent='Correct answer: +'+(selected.positive??2)+' marks. Wrong answer: -'+(selected.negative??0.5)+' marks.';document.getElementById('instructions').classList.add('show')}
 function closeInstructions(){document.getElementById('instructions').classList.remove('show')}
