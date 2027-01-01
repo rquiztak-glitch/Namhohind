@@ -448,7 +448,7 @@ render();
 <script id="nh-cbt-attempt-persistence">
 (function(){
  const NH_SB_URL="https://qrgbwqujgbkknhhvohvs.supabase.co";
- const NH_SB_KEY="sb_publishable_L1CxKyGYEFZe7Fri5TTSSQ_A4sTUNki";
+ const NH_SB_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFyZ2J3cXVqZ2Jra25oaHZvaHZzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2ODMwMTcsImV4cCI6MjExMzI1OTAxN30.j6h8VzN_cLyPqRKHHyZPtVoncZ-4EH5VVWtSiz9tBrY";
  const LOCAL_KEY="nh-cbt-attempt-history-v1";
  let client=null,activeUser=null,activeAttemptId=null,attemptStartError="",attemptStartPromise=Promise.resolve(null);
  const esc=v=>String(v??"").replace(/[&<>"\']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","\'":"&#39;"}[c]));
