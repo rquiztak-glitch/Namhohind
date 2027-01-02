@@ -254,9 +254,9 @@ function nhExamCategory(t){
  if(/^SSC/.test(code)||/\\bSSC\\b/i.test(exam))return 'SSC Exams';
  if(/RAILWAY|RRB/.test(code)||/RAILWAY|RRB/i.test(exam))return 'Railway Exams';
  if(/general_knowledge_test|indian_polity_test/i.test(code))return 'Police & Defence';
- if(/current affairs/i.test(exam))return 'Current Affairs';
  return exam||'Other Exams';
 }
+function nhIsCurrentAffairs(t){return Boolean(t.caMonthKey)||/current affairs/i.test(String(t.exam||''))||/current_affairs/i.test(String(t.examCode||t.tag||''));}
 function nhSectionName(t){
  if(t.type==='Full Mock')return 'Full Mock Tests';
  if(t.type==='PYQ Papers')return 'PYQ';
@@ -277,10 +277,11 @@ function render(){
   {key:'exam_types',name:'Exam Types',desc:'Choose an examination such as SSC or Railway.'},
   {key:'subject_wise',name:'Subject-Wise Practice',desc:'Practise individual subjects and topics.'},
   {key:'pyq',name:'PYQ',desc:'Previous Year Question Papers.'},
-  {key:'full_mock',name:'Full Mock Tests',desc:'Complete exam-pattern CBT mock tests.'}
+  {key:'full_mock',name:'Full Mock Tests',desc:'Complete exam-pattern CBT mock tests.'},
+  {key:'current_affairs',name:'Current Affairs',desc:'Monthly current-affairs practice, separate from exam types.'}
  ];
  if(navGroup===null){
-  count.textContent='4 test types';
+  count.textContent='5 practice options';
   if(heading)heading.querySelector('h2').textContent='Choose Test Type';
   host.innerHTML=topTypes.map(g=>'<article class="test"><div><div class="testhead"><span class="tag">TEST TYPE</span></div><h3>'+g.name+'</h3><p>'+g.desc+'</p></div><button class="start" type="button" data-nh-group="'+g.key+'">Explore →</button></article>').join('');
   empty.style.display='none';
@@ -289,7 +290,7 @@ function render(){
  let selectedRows=[];
  if(navGroup==='exam_types'){
   const groups=new Map();
-  eligible.filter(t=>t.type!=='Subject-Wise'&&t.type!=='PYQ Papers').forEach(t=>{const k=t.examCategory;if(!groups.has(k))groups.set(k,[]);groups.get(k).push(t);});
+  eligible.filter(t=>!nhIsCurrentAffairs(t)&&t.type!=='Subject-Wise'&&t.type!=='PYQ Papers').forEach(t=>{const k=t.examCategory;if(!groups.has(k))groups.set(k,[]);groups.get(k).push(t);});
   if(navSection===null){
    const rows=[...groups.entries()].sort((a,b)=>a[0].localeCompare(b[0]));
    count.textContent=rows.length+' exam types';
