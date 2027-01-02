@@ -246,7 +246,7 @@ questionBank.computer=[
 {s:'Computer',en:'Which memory is volatile?',hi:'कौन-सी मेमोरी अस्थायी होती है?',o:['ROM','Hard disk','RAM','DVD'],h:['ROM','हार्ड डिस्क','RAM','DVD'],a:2}];
 let questions=questionBank.history;
 let filter='All',selected=tests[0],idx=0,answers={},lang='en',seconds=600,interval=null;
-let navGroup=null;
+let navGroup=null,navSection=null;
 function nhEsc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function nhExamCategory(t){
  const code=String(t.examCode||t.tag||'').toUpperCase();
