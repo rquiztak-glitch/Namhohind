@@ -17056,6 +17056,1728 @@ window.NH_CURRENT_AFFAIRS_2022 = {
           "explanation": "AIFF (अखिल भारतीय फुटबॉल महासंघ) is the correct answer. (यही सही उत्तर है।)"
         }
       ]
+    },
+    "January_2025": {
+      "month_number": 1,
+      "title": "January 2025 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 1,
+          "type": "mcq",
+          "question": "On 20 January 2025, who was sworn in as the 47th President of the United States? (20 जनवरी 2025 को संयुक्त राज्य अमेरिका के 47वें राष्ट्रपति के रूप में किसने शपथ ली?)",
+          "options": [
+            "Joe Biden (जो बाइडेन)",
+            "Donald Trump (डोनाल्ड ट्रंप)",
+            "Kamala Harris (कमला हैरिस)",
+            "Ron DeSantis (रॉन डेसेंटिस)"
+          ],
+          "correct_option": 1,
+          "answer": "Donald Trump (डोनाल्ड ट्रंप)",
+          "explanation": "Donald Trump (डोनाल्ड ट्रंप) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 2,
+          "type": "mcq",
+          "question": "Under which mission did ISRO announce in January 2025 that India achieved space docking? (जनवरी 2025 में किस मिशन के तहत ISRO ने स्पेस डॉकिंग हासिल करने की घोषणा की?)",
+          "options": [
+            "Gaganyaan (गगनयान)",
+            "SpaDeX (स्पेडेक्स)",
+            "Aditya-L1",
+            "Chandrayaan-4"
+          ],
+          "correct_option": 1,
+          "answer": "SpaDeX (स्पेडेक्स)",
+          "explanation": "SpaDeX (स्पेडेक्स) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 3,
+          "type": "mcq",
+          "question": "Which satellite was launched on 29 January 2025 aboard GSLV-F15? (29 जनवरी 2025 को GSLV-F15 से कौन सा उपग्रह प्रक्षेपित हुआ?)",
+          "options": [
+            "Cartosat-3",
+            "NVS-02",
+            "NISAR",
+            "Oceansat-3"
+          ],
+          "correct_option": 1,
+          "answer": "NVS-02",
+          "explanation": "NVS-02 is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 4,
+          "type": "mcq",
+          "question": "What was the theme of India’s 76th Republic Day celebrations? (भारत के 76वें गणतंत्र दिवस समारोह की थीम क्या थी?)",
+          "options": [
+            "Viksit Bharat @2047",
+            "Swarnim Bharat: Heritage and Development (स्वर्णिम भारत: विरासत और विकास)",
+            "Nari Shakti & Samriddhi",
+            "Ek Bharat Shreshtha Bharat"
+          ],
+          "correct_option": 1,
+          "answer": "Swarnim Bharat: Heritage and Development (स्वर्णिम भारत: विरासत और विकास)",
+          "explanation": "Swarnim Bharat: Heritage and Development (स्वर्णिम भारत: विरासत और विकास) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 5,
+          "type": "mcq",
+          "question": "Which state’s Mahakumbh 2025 tableau won the best tableau award? (महाकुंभ 2025 की झांकी के लिए सर्वश्रेष्ठ झांकी पुरस्कार किस राज्य को मिला?)",
+          "options": [
+            "Bihar (बिहार)",
+            "Uttar Pradesh (उत्तर प्रदेश)",
+            "Uttarakhand (उत्तराखंड)",
+            "Gujarat (गुजरात)"
+          ],
+          "correct_option": 1,
+          "answer": "Uttar Pradesh (उत्तर प्रदेश)",
+          "explanation": "Uttar Pradesh (उत्तर प्रदेश) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 6,
+          "type": "mcq",
+          "question": "Where was the 2nd Bharat Mobility Global Expo 2025 inaugurated? (दूसरे भारत मोबिलिटी ग्लोबल एक्सपो 2025 का उद्घाटन कहाँ हुआ?)",
+          "options": [
+            "Mumbai (मुंबई)",
+            "Bharat Mandapam, New Delhi (भारत मंडपम, नई दिल्ली)",
+            "Bengaluru (बेंगलुरु)",
+            "Chennai (चेन्नई)"
+          ],
+          "correct_option": 1,
+          "answer": "Bharat Mandapam, New Delhi (भारत मंडपम, नई दिल्ली)",
+          "explanation": "Bharat Mandapam, New Delhi (भारत मंडपम, नई दिल्ली) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 7,
+          "type": "mcq",
+          "question": "Which Bengaluru startup launched its Firefly satellite constellation? (फायरफ्लाई उपग्रह समूह किस बेंगलुरु स्थित स्टार्टअप ने लॉन्च किया?)",
+          "options": [
+            "Agnikul Cosmos",
+            "Pixxel Space (पिक्सेल स्पेस)",
+            "Skyroot Aerospace",
+            "Bellatrix Aerospace"
+          ],
+          "correct_option": 1,
+          "answer": "Pixxel Space (पिक्सेल स्पेस)",
+          "explanation": "Pixxel Space (पिक्सेल स्पेस) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 8,
+          "type": "mcq",
+          "question": "What is the name of the Battlefield Surveillance System flagged off by Rajnath Singh? (राजनाथ सिंह द्वारा हरी झंडी दिखाए गए बैटलफील्ड सर्विलांस सिस्टम का नाम क्या है?)",
+          "options": [
+            "NETRA",
+            "SANJAY (संजय)",
+            "SURAKSHA",
+            "PARAKRAM"
+          ],
+          "correct_option": 1,
+          "answer": "SANJAY (संजय)",
+          "explanation": "SANJAY (संजय) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 9,
+          "type": "mcq",
+          "question": "Who was elected Prime Minister of Ireland for the second time in January 2025? (जनवरी 2025 में दूसरी बार आयरलैंड के प्रधानमंत्री कौन चुने गए?)",
+          "options": [
+            "Leo Varadkar",
+            "Micheál Martin (माइकल मार्टिन)",
+            "Simon Harris",
+            "Enda Kenny"
+          ],
+          "correct_option": 1,
+          "answer": "Micheál Martin (माइकल मार्टिन)",
+          "explanation": "Micheál Martin (माइकल मार्टिन) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 10,
+          "type": "mcq",
+          "question": "Who was appointed Acting Director General of CRPF? (CRPF के कार्यवाहक महानिदेशक के रूप में किसे नियुक्त किया गया?)",
+          "options": [
+            "Anish Dayal Singh",
+            "Vitul Kumar (वितुल कुमार)",
+            "Daljit Singh Chaudhary",
+            "S.L. Thaosen"
+          ],
+          "correct_option": 1,
+          "answer": "Vitul Kumar (वितुल कुमार)",
+          "explanation": "Vitul Kumar (वितुल कुमार) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 11,
+          "type": "mcq",
+          "question": "Which state dissolved nine districts and three divisions created in 2023? (2023 में बने नौ जिलों और तीन संभागों को किस राज्य ने समाप्त किया?)",
+          "options": [
+            "Madhya Pradesh (मध्य प्रदेश)",
+            "Rajasthan (राजस्थान)",
+            "Chhattisgarh (छत्तीसगढ़)",
+            "Gujarat (गुजरात)"
+          ],
+          "correct_option": 1,
+          "answer": "Rajasthan (राजस्थान)",
+          "explanation": "Rajasthan (राजस्थान) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 12,
+          "type": "mcq",
+          "question": "Which organization launched the Business Ready (B-READY) report? (बिजनेस रेडी रिपोर्ट किस संस्था ने शुरू की?)",
+          "options": [
+            "IMF",
+            "World Bank (विश्व बैंक)",
+            "WEF",
+            "WTO"
+          ],
+          "correct_option": 1,
+          "answer": "World Bank (विश्व बैंक)",
+          "explanation": "World Bank (विश्व बैंक) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 13,
+          "type": "mcq",
+          "question": "Which team won the Senior National Men’s Handball Championship 2024? (सीनियर नेशनल पुरुष हैंडबॉल चैंपियनशिप 2024 किसने जीती?)",
+          "options": [
+            "Chandigarh (चंडीगढ़)",
+            "Kerala (केरल)",
+            "Services",
+            "Railways"
+          ],
+          "correct_option": 1,
+          "answer": "Kerala (केरल)",
+          "explanation": "Kerala (केरल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 14,
+          "type": "mcq",
+          "question": "Which country was certified malaria-free by WHO in January 2025? (जनवरी 2025 में WHO ने किस देश को मलेरिया-मुक्त प्रमाणित किया?)",
+          "options": [
+            "Kenya (केन्या)",
+            "Georgia (जॉर्जिया)",
+            "Nepal (नेपाल)",
+            "Cambodia (कंबोडिया)"
+          ],
+          "correct_option": 1,
+          "answer": "Georgia (जॉर्जिया)",
+          "explanation": "Georgia (जॉर्जिया) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 15,
+          "type": "mcq",
+          "question": "Where did IWAI establish a new regional office in January 2025? (IWAI ने जनवरी 2025 में नया क्षेत्रीय कार्यालय कहाँ स्थापित किया?)",
+          "options": [
+            "Patna (पटना)",
+            "Varanasi (वाराणसी)",
+            "Guwahati (गुवाहाटी)",
+            "Haldia (हल्दिया)"
+          ],
+          "correct_option": 1,
+          "answer": "Varanasi (वाराणसी)",
+          "explanation": "Varanasi (वाराणसी) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 16,
+          "type": "mcq",
+          "question": "Which Indian short film was nominated for the 2025 Oscars Best Live Action Short Film? (2025 ऑस्कर में बेस्ट लाइव एक्शन शॉर्ट फिल्म के लिए किस भारतीय फिल्म को नामांकन मिला?)",
+          "options": [
+            "Period. End of Sentence.",
+            "Anuja (अनुजा)",
+            "The Elephant Whisperers",
+            "Writing With Fire"
+          ],
+          "correct_option": 1,
+          "answer": "Anuja (अनुजा)",
+          "explanation": "Anuja (अनुजा) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 17,
+          "type": "mcq",
+          "question": "Who was named ICC Women’s ODI Cricketer of the Year 2024? (ICC महिला वनडे क्रिकेटर ऑफ द ईयर 2024 किसे चुना गया?)",
+          "options": [
+            "Harmanpreet Kaur (हरमनप्रीत कौर)",
+            "Smriti Mandhana (स्मृति मंधाना)",
+            "Shafali Verma (शेफाली वर्मा)",
+            "Deepti Sharma (दीप्ति शर्मा)"
+          ],
+          "correct_option": 1,
+          "answer": "Smriti Mandhana (स्मृति मंधाना)",
+          "explanation": "Smriti Mandhana (स्मृति मंधाना) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 18,
+          "type": "mcq",
+          "question": "Which state first linked its forest ecosystem to Green GDP? (वन पारिस्थितिकी तंत्र को ग्रीन GDP से जोड़ने वाला पहला राज्य कौन सा बना?)",
+          "options": [
+            "Uttarakhand (उत्तराखंड)",
+            "Chhattisgarh (छत्तीसगढ़)",
+            "Himachal Pradesh (हिमाचल प्रदेश)",
+            "Assam (असम)"
+          ],
+          "correct_option": 1,
+          "answer": "Chhattisgarh (छत्तीसगढ़)",
+          "explanation": "Chhattisgarh (छत्तीसगढ़) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 19,
+          "type": "mcq",
+          "question": "Which scheme provides guaranteed retirement benefits to central government employees alongside NPS? (NPS के साथ केंद्र सरकार के कर्मचारियों के लिए गारंटीकृत सेवानिवृत्ति लाभ किस योजना से जुड़े हैं?)",
+          "options": [
+            "Atal Pension Yojana",
+            "Unified Pension Scheme (यूनिफाइड पेंशन स्कीम)",
+            "Pradhan Mantri Shram Yogi",
+            "Swavalamban Yojana"
+          ],
+          "correct_option": 1,
+          "answer": "Unified Pension Scheme (यूनिफाइड पेंशन स्कीम)",
+          "explanation": "Unified Pension Scheme (यूनिफाइड पेंशन स्कीम) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 20,
+          "type": "mcq",
+          "question": "When is Martyrs’ Day observed in India to mark Mahatma Gandhi’s assassination? (महात्मा गांधी की पुण्यतिथि पर भारत में शहीद दिवस कब मनाया जाता है?)",
+          "options": [
+            "23 January (23 जनवरी)",
+            "30 January (30 जनवरी)",
+            "26 January (26 जनवरी)",
+            "15 January (15 जनवरी)"
+          ],
+          "correct_option": 1,
+          "answer": "30 January (30 जनवरी)",
+          "explanation": "30 January (30 जनवरी) is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
+    },
+    "February_2025": {
+      "month_number": 2,
+      "title": "February 2025 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 21,
+          "type": "mcq",
+          "question": "What is India’s target share for natural gas in its energy mix by 2030? (2030 तक भारत के ऊर्जा मिश्रण में प्राकृतिक गैस की लक्षित हिस्सेदारी क्या है?)",
+          "options": [
+            "10%",
+            "12%",
+            "15%",
+            "20%"
+          ],
+          "correct_option": 2,
+          "answer": "15%",
+          "explanation": "15% is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 22,
+          "type": "mcq",
+          "question": "Which company developed the Majorana 1 quantum chip? (माजोराना 1 क्वांटम चिप किस कंपनी ने विकसित की?)",
+          "options": [
+            "Google (गूगल)",
+            "IBM",
+            "Microsoft (माइक्रोसॉफ्ट)",
+            "Intel (इंटेल)"
+          ],
+          "correct_option": 2,
+          "answer": "Microsoft (माइक्रोसॉफ्ट)",
+          "explanation": "Microsoft (माइक्रोसॉफ्ट) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 23,
+          "type": "mcq",
+          "question": "Which subatomic particle is the Majorana 1 chip based on? (माजोराना 1 चिप किस उप-परमाणु कण पर आधारित है?)",
+          "options": [
+            "Higgs boson",
+            "Majorana fermion (मेजराना फ़र्मियन)",
+            "Neutrino",
+            "Positron"
+          ],
+          "correct_option": 1,
+          "answer": "Majorana fermion (मेजराना फ़र्मियन)",
+          "explanation": "Majorana fermion (मेजराना फ़र्मियन) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 24,
+          "type": "mcq",
+          "question": "In which state is V.O. Chidambaranar Port located? (वी. ओ. चिदंबरनार पोर्ट किस राज्य में स्थित है?)",
+          "options": [
+            "Maharashtra (महाराष्ट्र)",
+            "Tamil Nadu (तमिलनाडु)",
+            "Kerala (केरल)",
+            "Andhra Pradesh (आंध्र प्रदेश)"
+          ],
+          "correct_option": 1,
+          "answer": "Tamil Nadu (तमिलनाडु)",
+          "explanation": "Tamil Nadu (तमिलनाडु) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 25,
+          "type": "mcq",
+          "question": "Where was an Inland Waterways Terminal inaugurated in February 2025? (फ़रवरी 2025 में अंतर्देशीय जलमार्ग टर्मिनल का उद्घाटन कहाँ हुआ?)",
+          "options": [
+            "Haldia, West Bengal",
+            "Jogighopa, Assam (जोगीघोपा, असम)",
+            "Patna, Bihar",
+            "Visakhapatnam, Andhra Pradesh"
+          ],
+          "correct_option": 1,
+          "answer": "Jogighopa, Assam (जोगीघोपा, असम)",
+          "explanation": "Jogighopa, Assam (जोगीघोपा, असम) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 26,
+          "type": "mcq",
+          "question": "Which tribe celebrates Ali Ai Ligang festival? (अली आई लिगांग त्योहार किस जनजाति द्वारा मनाया जाता है?)",
+          "options": [
+            "Gond (गोंड)",
+            "Bhil (भील)",
+            "Mising (मिसिंग)",
+            "Santhal (संथाल)"
+          ],
+          "correct_option": 2,
+          "answer": "Mising (मिसिंग)",
+          "explanation": "Mising (मिसिंग) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 27,
+          "type": "mcq",
+          "question": "Between which countries is the Gulf of Tonkin located? (टोंकिन की खाड़ी किन देशों के बीच स्थित है?)",
+          "options": [
+            "India and Sri Lanka",
+            "China and Vietnam (चीन और वियतनाम)",
+            "Malaysia and Indonesia",
+            "Myanmar and Thailand"
+          ],
+          "correct_option": 1,
+          "answer": "China and Vietnam (चीन और वियतनाम)",
+          "explanation": "China and Vietnam (चीन और वियतनाम) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 28,
+          "type": "mcq",
+          "question": "What is Vijaydurg Fort commonly known as? (विजयदुर्ग किले को किस नाम से जाना जाता है?)",
+          "options": [
+            "Gateway of Konkan",
+            "Gibraltar of the East (पूर्व का जिब्राल्टर)",
+            "Iron Citadel",
+            "Pearl Fort"
+          ],
+          "correct_option": 1,
+          "answer": "Gibraltar of the East (पूर्व का जिब्राल्टर)",
+          "explanation": "Gibraltar of the East (पूर्व का जिब्राल्टर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 29,
+          "type": "mcq",
+          "question": "Which state declared Guneri’s inland mangrove its first Biodiversity Heritage Site? (गुनेरी के अंतर्देशीय मैंग्रोव को पहला जैव विविधता विरासत स्थल किस राज्य ने घोषित किया?)",
+          "options": [
+            "Rajasthan (राजस्थान)",
+            "Odisha (ओडिशा)",
+            "Gujarat (गुजरात)",
+            "West Bengal (पश्चिम बंगाल)"
+          ],
+          "correct_option": 2,
+          "answer": "Gujarat (गुजरात)",
+          "explanation": "Gujarat (गुजरात) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 30,
+          "type": "mcq",
+          "question": "Which country launched the Michibiki 6 navigation satellite? (मिचिबिकी 6 नेविगेशन उपग्रह किस देश ने लॉन्च किया?)",
+          "options": [
+            "India (भारत)",
+            "Japan (जापान)",
+            "South Korea (दक्षिण कोरिया)",
+            "Australia (ऑस्ट्रेलिया)"
+          ],
+          "correct_option": 1,
+          "answer": "Japan (जापान)",
+          "explanation": "Japan (जापान) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 31,
+          "type": "mcq",
+          "question": "Which scheme aims to provide digital textbooks in Indian languages? (भारतीय भाषाओं में डिजिटल पाठ्यपुस्तकें उपलब्ध कराने वाली योजना कौन सी है?)",
+          "options": [
+            "PM Vidya Digital",
+            "Bharatiya Bhasha Pustak Scheme (भारतीय भाषा पुस्तक योजना)",
+            "E-Pathshala Bharat",
+            "Gyan Setu Mission"
+          ],
+          "correct_option": 1,
+          "answer": "Bharatiya Bhasha Pustak Scheme (भारतीय भाषा पुस्तक योजना)",
+          "explanation": "Bharatiya Bhasha Pustak Scheme (भारतीय भाषा पुस्तक योजना) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 32,
+          "type": "mcq",
+          "question": "Where is the School of Ultimate Leadership (SOUL) located? (SOUL कहाँ स्थित है?)",
+          "options": [
+            "Mumbai (मुंबई)",
+            "New Delhi (नई दिल्ली)",
+            "Gandhinagar (गांधीनगर)",
+            "Bengaluru (बेंगलुरु)"
+          ],
+          "correct_option": 2,
+          "answer": "Gandhinagar (गांधीनगर)",
+          "explanation": "Gandhinagar (गांधीनगर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 33,
+          "type": "mcq",
+          "question": "What was the theme of the 8th Indian Ocean Conference 2025? (8वें हिंद महासागर सम्मेलन 2025 की थीम क्या थी?)",
+          "options": [
+            "Blue Economy and Maritime Security",
+            "Voyages to New Horizons of Maritime Partnership",
+            "Indo-Pacific Cooperation",
+            "Safe Seas for All"
+          ],
+          "correct_option": 1,
+          "answer": "Voyages to New Horizons of Maritime Partnership",
+          "explanation": "Voyages to New Horizons of Maritime Partnership is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 34,
+          "type": "mcq",
+          "question": "What was the main purpose of the Dinesh Khara Committee? (दिनेश खारा समिति का मुख्य उद्देश्य क्या था?)",
+          "options": [
+            "Regulate cooperative banks",
+            "Review and amend the Insurance Act, 1938 (बीमा अधिनियम, 1938 की समीक्षा और संशोधन)",
+            "Oversee pension funds",
+            "Reform GST slabs"
+          ],
+          "correct_option": 1,
+          "answer": "Review and amend the Insurance Act, 1938 (बीमा अधिनियम, 1938 की समीक्षा और संशोधन)",
+          "explanation": "Review and amend the Insurance Act, 1938 (बीमा अधिनियम, 1938 की समीक्षा और संशोधन) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 35,
+          "type": "mcq",
+          "question": "Which organizations were designated to manage the Cali Fund? (कैली फंड के प्रबंधन के लिए किन संगठनों को नामित किया गया?)",
+          "options": [
+            "World Bank and IMF",
+            "UNDP and UNEP",
+            "FAO and WHO",
+            "ADB and AIIB"
+          ],
+          "correct_option": 1,
+          "answer": "UNDP and UNEP",
+          "explanation": "UNDP and UNEP is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 36,
+          "type": "mcq",
+          "question": "Which state hosts most of India’s gharial population? (भारत की अधिकांश घड़ियाल आबादी किस राज्य में पाई जाती है?)",
+          "options": [
+            "Rajasthan (राजस्थान)",
+            "Madhya Pradesh (मध्य प्रदेश)",
+            "Odisha (ओडिशा)",
+            "Uttar Pradesh (उत्तर प्रदेश)"
+          ],
+          "correct_option": 1,
+          "answer": "Madhya Pradesh (मध्य प्रदेश)",
+          "explanation": "Madhya Pradesh (मध्य प्रदेश) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 37,
+          "type": "mcq",
+          "question": "Article 101(4) pertains to what? (अनुच्छेद 101(4) किस विषय से संबंधित है?)",
+          "options": [
+            "Presidential elections",
+            "Disqualification of MPs due to prolonged absence (लंबी अनुपस्थिति के कारण सांसदों की अयोग्यता)",
+            "Money bills",
+            "Speaker’s casting vote"
+          ],
+          "correct_option": 1,
+          "answer": "Disqualification of MPs due to prolonged absence (लंबी अनुपस्थिति के कारण सांसदों की अयोग्यता)",
+          "explanation": "Disqualification of MPs due to prolonged absence (लंबी अनुपस्थिति के कारण सांसदों की अयोग्यता) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 38,
+          "type": "mcq",
+          "question": "Under Article 72, what power is vested in the President? (अनुच्छेद 72 के तहत राष्ट्रपति को कौन सी शक्ति प्राप्त है?)",
+          "options": [
+            "Ordinance making",
+            "Granting pardons / mercy petitions (क्षमादान / दया याचिका)",
+            "Dissolving Rajya Sabha",
+            "Appointing Chief Justice"
+          ],
+          "correct_option": 1,
+          "answer": "Granting pardons / mercy petitions (क्षमादान / दया याचिका)",
+          "explanation": "Granting pardons / mercy petitions (क्षमादान / दया याचिका) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 39,
+          "type": "mcq",
+          "question": "What is the primary focus of the Bharat Tech Triumph Program? (भारत टेक ट्रायम्फ प्रोग्राम का मुख्य उद्देश्य क्या है?)",
+          "options": [
+            "AI chip subsidies",
+            "Showcasing India’s gaming talent internationally (भारत की गेमिंग प्रतिभा को अंतरराष्ट्रीय स्तर पर प्रदर्शित करना)",
+            "Rural broadband",
+            "Solar grid storage"
+          ],
+          "correct_option": 1,
+          "answer": "Showcasing India’s gaming talent internationally (भारत की गेमिंग प्रतिभा को अंतरराष्ट्रीय स्तर पर प्रदर्शित करना)",
+          "explanation": "Showcasing India’s gaming talent internationally (भारत की गेमिंग प्रतिभा को अंतरराष्ट्रीय स्तर पर प्रदर्शित करना) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 40,
+          "type": "mcq",
+          "question": "Which two rulers fought the Battle of Karnal on 24 February 1739? (24 फ़रवरी 1739 को करनाल का युद्ध किन शासकों के बीच हुआ?)",
+          "options": [
+            "Aurangzeb and Shivaji",
+            "Nadir Shah and Muhammad Shah (नादिर शाह और मुहम्मद शाह)",
+            "Ahmad Shah Abdali and Marathas",
+            "Akbar and Hemu"
+          ],
+          "correct_option": 1,
+          "answer": "Nadir Shah and Muhammad Shah (नादिर शाह और मुहम्मद शाह)",
+          "explanation": "Nadir Shah and Muhammad Shah (नादिर शाह और मुहम्मद शाह) is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
+    },
+    "March_2025": {
+      "month_number": 3,
+      "title": "March 2025 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 41,
+          "type": "mcq",
+          "question": "Which operation did India launch for disaster relief after the Myanmar earthquake? (म्यांमार भूकंप के बाद राहत सहायता के लिए भारत ने कौन सा ऑपरेशन शुरू किया?)",
+          "options": [
+            "Operation Maitri",
+            "Operation Brahma (ऑपरेशन ब्रह्मा)",
+            "Operation Dost",
+            "Operation Karuna"
+          ],
+          "correct_option": 1,
+          "answer": "Operation Brahma (ऑपरेशन ब्रह्मा)",
+          "explanation": "Operation Brahma (ऑपरेशन ब्रह्मा) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 42,
+          "type": "mcq",
+          "question": "Which film won five Oscars including Best Picture at the 97th Academy Awards? (97वें अकादमी पुरस्कारों में सर्वश्रेष्ठ फिल्म सहित पांच ऑस्कर किस फिल्म ने जीते?)",
+          "options": [
+            "Oppenheimer (ओपेनहाइमर)",
+            "Anora (अनोरा)",
+            "Dune: Part Two",
+            "The Brutalist"
+          ],
+          "correct_option": 1,
+          "answer": "Anora (अनोरा)",
+          "explanation": "Anora (अनोरा) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 43,
+          "type": "mcq",
+          "question": "What was India’s rank in the World Happiness Report 2025? (वर्ल्ड हैप्पीनेस रिपोर्ट 2025 में भारत की रैंक क्या थी?)",
+          "options": [
+            "126th",
+            "118th",
+            "112th",
+            "134th"
+          ],
+          "correct_option": 1,
+          "answer": "118th",
+          "explanation": "118th is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 44,
+          "type": "mcq",
+          "question": "Which colonial-era statute was targeted for modernization by the Carriage of Goods by Sea Bill? (समुद्र द्वारा माल परिवहन विधेयक से किस औपनिवेशिक अधिनियम के आधुनिकीकरण का लक्ष्य था?)",
+          "options": [
+            "Indian Ports Act, 1908",
+            "Carriage of Goods by Sea Act, 1925",
+            "Merchant Shipping Act, 1958",
+            "Major Port Trusts Act, 1963"
+          ],
+          "correct_option": 1,
+          "answer": "Carriage of Goods by Sea Act, 1925",
+          "explanation": "Carriage of Goods by Sea Act, 1925 is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 45,
+          "type": "mcq",
+          "question": "Which ancient university was founded by Pala ruler Dharmapala? (पाल शासक धर्मपाल ने किस प्राचीन विश्वविद्यालय की स्थापना की?)",
+          "options": [
+            "Nalanda University (नालंदा)",
+            "Vikramshila University (विक्रमशिला)",
+            "Valabhi University (वल्लभी)",
+            "Odantapuri University (ओदंतपुरी)"
+          ],
+          "correct_option": 1,
+          "answer": "Vikramshila University (विक्रमशिला)",
+          "explanation": "Vikramshila University (विक्रमशिला) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 46,
+          "type": "mcq",
+          "question": "Which wildlife sanctuary hosted the Indian Bison Fest? (इंडियन बाइसन फेस्ट की मेजबानी किस अभयारण्य ने की?)",
+          "options": [
+            "Kaziranga National Park",
+            "Debrigarh Wildlife Sanctuary, Odisha (देबरीगढ़, ओडिशा)",
+            "Bandipur Tiger Reserve",
+            "Kanha National Park"
+          ],
+          "correct_option": 1,
+          "answer": "Debrigarh Wildlife Sanctuary, Odisha (देबरीगढ़, ओडिशा)",
+          "explanation": "Debrigarh Wildlife Sanctuary, Odisha (देबरीगढ़, ओडिशा) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 47,
+          "type": "mcq",
+          "question": "Which river was the focus of Maharashtra’s water-hyacinth removal drive? (महाराष्ट्र के जलकुंभी हटाने के अभियान में किस नदी का उल्लेख था?)",
+          "options": [
+            "Mithi River",
+            "Ulhas River (उल्हास नदी)",
+            "Godavari River",
+            "Tapi River"
+          ],
+          "correct_option": 1,
+          "answer": "Ulhas River (उल्हास नदी)",
+          "explanation": "Ulhas River (उल्हास नदी) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 48,
+          "type": "mcq",
+          "question": "Under which act are Biodiversity Heritage Sites notified? (जैव विविधता विरासत स्थल किस अधिनियम के तहत अधिसूचित होते हैं?)",
+          "options": [
+            "Wildlife Protection Act, 1972",
+            "Biological Diversity Act, 2002",
+            "Forest Conservation Act, 1980",
+            "Environment Protection Act, 1986"
+          ],
+          "correct_option": 1,
+          "answer": "Biological Diversity Act, 2002",
+          "explanation": "Biological Diversity Act, 2002 is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 49,
+          "type": "mcq",
+          "question": "Where is Scarborough Shoal located? (स्कारबोरो शोल कहाँ स्थित है?)",
+          "options": [
+            "Indian Ocean",
+            "South China Sea (दक्षिण चीन सागर)",
+            "Bay of Bengal",
+            "Red Sea"
+          ],
+          "correct_option": 1,
+          "answer": "South China Sea (दक्षिण चीन सागर)",
+          "explanation": "South China Sea (दक्षिण चीन सागर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 50,
+          "type": "mcq",
+          "question": "What key capability is highlighted for the Nag Anti-Tank Missile System? (नाग एंटी-टैंक मिसाइल सिस्टम की प्रमुख विशेषता क्या है?)",
+          "options": [
+            "Semi-active laser only",
+            "Fire-and-forget with Imaging Infrared seeker (IIR)",
+            "Wire-guided manual tracking",
+            "Radar-homing anti-ship mode"
+          ],
+          "correct_option": 1,
+          "answer": "Fire-and-forget with Imaging Infrared seeker (IIR)",
+          "explanation": "Fire-and-forget with Imaging Infrared seeker (IIR) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 51,
+          "type": "mcq",
+          "question": "Which state led mangrove plantation under MISHTI with 19,020 hectares? (MISHTI के तहत 19,020 हेक्टेयर मैंग्रोव रोपण में कौन सा राज्य आगे रहा?)",
+          "options": [
+            "West Bengal (पश्चिम बंगाल)",
+            "Gujarat (गुजरात)",
+            "Odisha (ओडिशा)",
+            "Andhra Pradesh (आंध्र प्रदेश)"
+          ],
+          "correct_option": 1,
+          "answer": "Gujarat (गुजरात)",
+          "explanation": "Gujarat (गुजरात) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 52,
+          "type": "mcq",
+          "question": "Which organization introduced the Specialized Investment Funds regulatory framework? (स्पेशलाइज्ड इन्वेस्टमेंट फंड्स का नियामकीय ढाँचा किस संस्था ने पेश किया?)",
+          "options": [
+            "RBI",
+            "SEBI (सेबी)",
+            "IRDAI",
+            "PFRDA"
+          ],
+          "correct_option": 1,
+          "answer": "SEBI (सेबी)",
+          "explanation": "SEBI (सेबी) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 53,
+          "type": "mcq",
+          "question": "Which city hosted the International Spice Conference 2025? (अंतर्राष्ट्रीय मसाला सम्मेलन 2025 किस शहर में हुआ?)",
+          "options": [
+            "Kochi (कोच्चि)",
+            "Bengaluru, Karnataka (बेंगलुरु)",
+            "Guwahati (गुवाहाटी)",
+            "Jaipur (जयपुर)"
+          ],
+          "correct_option": 1,
+          "answer": "Bengaluru, Karnataka (बेंगलुरु)",
+          "explanation": "Bengaluru, Karnataka (बेंगलुरु) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 54,
+          "type": "mcq",
+          "question": "Where was IAF Exercise Desert Hunt 2025 conducted? (वायुसेना अभ्यास डेजर्ट हंट 2025 कहाँ हुआ?)",
+          "options": [
+            "Jaisalmer (जैसलमेर)",
+            "Jodhpur (जोधपुर)",
+            "Udaipur (उदयपुर)",
+            "Jaipur (जयपुर)"
+          ],
+          "correct_option": 1,
+          "answer": "Jodhpur (जोधपुर)",
+          "explanation": "Jodhpur (जोधपुर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 55,
+          "type": "mcq",
+          "question": "Who was appointed CMD of HPCL for a five-year term? (HPCL के पाँच वर्षीय कार्यकाल के लिए CMD किसे नियुक्त किया गया?)",
+          "options": [
+            "Pushp Kumar Joshi",
+            "Vikas Kaushal (विकास कौशल)",
+            "Rajneesh Narang",
+            "Shyam Sundar"
+          ],
+          "correct_option": 1,
+          "answer": "Vikas Kaushal (विकास कौशल)",
+          "explanation": "Vikas Kaushal (विकास कौशल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 56,
+          "type": "mcq",
+          "question": "Which country topped SIPRI arms-import rankings for 2020–2024? (2020–2024 के SIPRI हथियार आयात आँकड़ों में कौन सा देश शीर्ष पर रहा?)",
+          "options": [
+            "Saudi Arabia",
+            "India (भारत)",
+            "Ukraine",
+            "Qatar"
+          ],
+          "correct_option": 1,
+          "answer": "India (भारत)",
+          "explanation": "India (भारत) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 57,
+          "type": "mcq",
+          "question": "Which country was the most polluted in IQAir World Air Quality Report 2024? (IQAir रिपोर्ट 2024 के अनुसार सबसे प्रदूषित देश कौन था?)",
+          "options": [
+            "Pakistan",
+            "Chad (चाड)",
+            "Bangladesh",
+            "India"
+          ],
+          "correct_option": 1,
+          "answer": "Chad (चाड)",
+          "explanation": "Chad (चाड) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 58,
+          "type": "mcq",
+          "question": "What was proposed regarding the 6% Equalisation Levy on online advertising? (ऑनलाइन विज्ञापन पर 6% इक्वलाइजेशन लेवी के बारे में क्या प्रस्ताव था?)",
+          "options": [
+            "Raise it to 12%",
+            "Abolish the 6% Equalisation Levy (6% लेवी समाप्त करना)",
+            "Extend only to print media",
+            "Convert into customs duty"
+          ],
+          "correct_option": 1,
+          "answer": "Abolish the 6% Equalisation Levy (6% लेवी समाप्त करना)",
+          "explanation": "Abolish the 6% Equalisation Levy (6% लेवी समाप्त करना) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 59,
+          "type": "mcq",
+          "question": "Which state saw a rare Indian Long-Billed Vulture sighting at Ramadevara Betta? (रामादेवर बेट्टा में लंबे चोंच वाले गिद्ध का दुर्लभ दृश्य किस राज्य में देखा गया?)",
+          "options": [
+            "Tamil Nadu (तमिलनाडु)",
+            "Karnataka (कर्नाटक)",
+            "Kerala (केरल)",
+            "Telangana (तेलंगाना)"
+          ],
+          "correct_option": 1,
+          "answer": "Karnataka (कर्नाटक)",
+          "explanation": "Karnataka (कर्नाटक) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 60,
+          "type": "mcq",
+          "question": "For which corridor did NHSRCL advertise HSR Pilot vacancies? (NHSRCL ने HSR पायलट रिक्तियों के लिए किस कॉरिडोर का विज्ञापन दिया?)",
+          "options": [
+            "Delhi–Varanasi HSR",
+            "Mumbai–Ahmedabad High-Speed Rail Corridor (मुंबई–अहमदाबाद)",
+            "Chennai–Bengaluru HSR",
+            "Delhi–Amritsar HSR"
+          ],
+          "correct_option": 1,
+          "answer": "Mumbai–Ahmedabad High-Speed Rail Corridor (मुंबई–अहमदाबाद)",
+          "explanation": "Mumbai–Ahmedabad High-Speed Rail Corridor (मुंबई–अहमदाबाद) is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
+    },
+    "April_2025": {
+      "month_number": 4,
+      "title": "April 2025 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 61,
+          "type": "mcq",
+          "question": "What is the unique engineering feature of the New Pamban Bridge? (नए पंबन ब्रिज की प्रमुख इंजीनियरिंग विशेषता क्या है?)",
+          "options": [
+            "Suspension bridge",
+            "Vertical-lift sea bridge (वर्टिकल-लिफ्ट समुद्री पुल)",
+            "Double-decker road bridge",
+            "Underwater rail tunnel"
+          ],
+          "correct_option": 1,
+          "answer": "Vertical-lift sea bridge (वर्टिकल-लिफ्ट समुद्री पुल)",
+          "explanation": "Vertical-lift sea bridge (वर्टिकल-लिफ्ट समुद्री पुल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 62,
+          "type": "mcq",
+          "question": "Which highest civilian award did Sri Lanka confer on PM Narendra Modi? (श्रीलंका ने पीएम नरेंद्र मोदी को किस सर्वोच्च नागरिक सम्मान से सम्मानित किया?)",
+          "options": [
+            "Order of the Nile",
+            "Sri Lanka Mitra Vibhushana (श्रीलंका मित्र विभूषण)",
+            "Grand Cross of the Legion",
+            "Order of Zayed"
+          ],
+          "correct_option": 1,
+          "answer": "Sri Lanka Mitra Vibhushana (श्रीलंका मित्र विभूषण)",
+          "explanation": "Sri Lanka Mitra Vibhushana (श्रीलंका मित्र विभूषण) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 63,
+          "type": "mcq",
+          "question": "What was the theme of World Health Day 2025? (विश्व स्वास्थ्य दिवस 2025 की थीम क्या थी?)",
+          "options": [
+            "My Health, My Right",
+            "Healthy Beginnings, Hopeful Futures",
+            "Health for All",
+            "Universal Care 2025"
+          ],
+          "correct_option": 1,
+          "answer": "Healthy Beginnings, Hopeful Futures",
+          "explanation": "Healthy Beginnings, Hopeful Futures is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 64,
+          "type": "mcq",
+          "question": "What was veteran actor-director Manoj Kumar’s real name? (मनोज कुमार का वास्तविक नाम क्या था?)",
+          "options": [
+            "Harish Goswami",
+            "Harikrishna Giri Goswami (हरिकृष्ण गिरी गोस्वामी)",
+            "Hariom Sharma",
+            "Manoj Verma"
+          ],
+          "correct_option": 1,
+          "answer": "Harikrishna Giri Goswami (हरिकृष्ण गिरी गोस्वामी)",
+          "explanation": "Harikrishna Giri Goswami (हरिकृष्ण गिरी गोस्वामी) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 65,
+          "type": "mcq",
+          "question": "Which state designated Similipal as a national park? (सिमिलिपाल को राष्ट्रीय उद्यान किस राज्य ने घोषित किया?)",
+          "options": [
+            "West Bengal (पश्चिम बंगाल)",
+            "Odisha (ओडिशा)",
+            "Jharkhand (झारखंड)",
+            "Chhattisgarh (छत्तीसगढ़)"
+          ],
+          "correct_option": 1,
+          "answer": "Odisha (ओडिशा)",
+          "explanation": "Odisha (ओडिशा) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 66,
+          "type": "mcq",
+          "question": "Which water-sharing treaty did India hold in abeyance after the Pahalgam attack? (पहलगाम हमले के बाद भारत ने किस जल-बंटवारा संधि को स्थगित रखा?)",
+          "options": [
+            "Mahakali Treaty",
+            "Indus Waters Treaty (सिंधु जल संधि)",
+            "Teesta Pact",
+            "Farakka Agreement"
+          ],
+          "correct_option": 1,
+          "answer": "Indus Waters Treaty (सिंधु जल संधि)",
+          "explanation": "Indus Waters Treaty (सिंधु जल संधि) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 67,
+          "type": "mcq",
+          "question": "Who became the first Indian to receive the Fred Darrington Sand Master Award? (फ्रेड डैरिंगटन सैंड मास्टर अवार्ड पाने वाले पहले भारतीय कौन बने?)",
+          "options": [
+            "Subodh Gupta",
+            "Sudarsan Pattnaik (सुदर्शन पटनायक)",
+            "Nitish Bharti",
+            "Rahul Arya"
+          ],
+          "correct_option": 1,
+          "answer": "Sudarsan Pattnaik (सुदर्शन पटनायक)",
+          "explanation": "Sudarsan Pattnaik (सुदर्शन पटनायक) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 68,
+          "type": "mcq",
+          "question": "Which club won the ISL 2024–25 title? (ISL 2024–25 का खिताब किस क्लब ने जीता?)",
+          "options": [
+            "Bengaluru FC",
+            "Mohun Bagan Super Giant (मोहन बागान सुपर जायंट)",
+            "Mumbai City FC",
+            "Goa FC"
+          ],
+          "correct_option": 1,
+          "answer": "Mohun Bagan Super Giant (मोहन बागान सुपर जायंट)",
+          "explanation": "Mohun Bagan Super Giant (मोहन बागान सुपर जायंट) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 69,
+          "type": "mcq",
+          "question": "Which NDMA app provides real-time disaster alerts? (रीयल-टाइम आपदा चेतावनी के लिए NDMA का कौन सा ऐप है?)",
+          "options": [
+            "Meghdoot",
+            "Sachet (सचेत)",
+            "Mausam",
+            "Damini"
+          ],
+          "correct_option": 1,
+          "answer": "Sachet (सचेत)",
+          "explanation": "Sachet (सचेत) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 70,
+          "type": "mcq",
+          "question": "Which major Indian port topped cargo handling in FY 2024–25? (FY 2024–25 में कार्गो हैंडलिंग में कौन सा प्रमुख बंदरगाह शीर्ष पर रहा?)",
+          "options": [
+            "Mumbai Port",
+            "Paradip Port (पारादीप पोर्ट)",
+            "Kandla Port",
+            "Chennai Port"
+          ],
+          "correct_option": 1,
+          "answer": "Paradip Port (पारादीप पोर्ट)",
+          "explanation": "Paradip Port (पारादीप पोर्ट) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 71,
+          "type": "mcq",
+          "question": "Which company launched a 5.4 GW solar cell manufacturing facility in Chikhli, Gujarat? (गुजरात के चिखली में 5.4 GW सौर सेल सुविधा किस कंपनी ने शुरू की?)",
+          "options": [
+            "Tata Power Solar",
+            "Waaree Energies Limited (वारी एनर्जीज)",
+            "Adani Solar",
+            "ReNew Power"
+          ],
+          "correct_option": 1,
+          "answer": "Waaree Energies Limited (वारी एनर्जीज)",
+          "explanation": "Waaree Energies Limited (वारी एनर्जीज) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 72,
+          "type": "mcq",
+          "question": "Which two states jointly conducted the Nilgiri Tahr census? (नीलगिरि तहर जनगणना किन दो राज्यों ने संयुक्त रूप से की?)",
+          "options": [
+            "Karnataka and Goa",
+            "Kerala and Tamil Nadu (केरल और तमिलनाडु)",
+            "Andhra Pradesh and Odisha",
+            "Maharashtra and Gujarat"
+          ],
+          "correct_option": 1,
+          "answer": "Kerala and Tamil Nadu (केरल और तमिलनाडु)",
+          "explanation": "Kerala and Tamil Nadu (केरल और तमिलनाडु) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 73,
+          "type": "mcq",
+          "question": "Which Central Sector Scheme was approved for border villages as VVP-II? (सीमावर्ती गाँवों के लिए VVP-II के रूप में कौन सी योजना मंजूर हुई?)",
+          "options": [
+            "Border Area Grid",
+            "Vibrant Villages Programme-II (VVP-II)",
+            "Frontier Mission",
+            "Gram Suraksha"
+          ],
+          "correct_option": 1,
+          "answer": "Vibrant Villages Programme-II (VVP-II)",
+          "explanation": "Vibrant Villages Programme-II (VVP-II) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 74,
+          "type": "mcq",
+          "question": "Which ISRO satellite captured post-earthquake imagery of Myanmar? (म्यांमार भूकंप के बाद चित्र किस ISRO उपग्रह ने लिए?)",
+          "options": [
+            "Oceansat-3",
+            "CARTOSAT-3 (कार्टोसैट-3)",
+            "Resourcesat-2A",
+            "Risat-2B"
+          ],
+          "correct_option": 1,
+          "answer": "CARTOSAT-3 (कार्टोसैट-3)",
+          "explanation": "CARTOSAT-3 (कार्टोसैट-3) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 75,
+          "type": "mcq",
+          "question": "When is World Autism Awareness Day observed? (विश्व ऑटिज़्म जागरूकता दिवस कब मनाया जाता है?)",
+          "options": [
+            "1 April (1 अप्रैल)",
+            "2 April (2 अप्रैल)",
+            "5 April (5 अप्रैल)",
+            "8 April (8 अप्रैल)"
+          ],
+          "correct_option": 1,
+          "answer": "2 April (2 अप्रैल)",
+          "explanation": "2 April (2 अप्रैल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 76,
+          "type": "mcq",
+          "question": "KVIC is associated with which ministry? (KVIC किस मंत्रालय से संबद्ध है?)",
+          "options": [
+            "Ministry of Textiles",
+            "Ministry of Micro, Small and Medium Enterprises (MSME) (सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय)",
+            "Ministry of Rural Development",
+            "Ministry of Commerce"
+          ],
+          "correct_option": 1,
+          "answer": "Ministry of Micro, Small and Medium Enterprises (MSME) (सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय)",
+          "explanation": "Ministry of Micro, Small and Medium Enterprises (MSME) (सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 77,
+          "type": "mcq",
+          "question": "Who became the first Indian boxer to win gold at World Boxing Cup Brazil 2025 in men’s 70 kg? (पुरुष 70 किग्रा में वर्ल्ड बॉक्सिंग कप ब्राज़ील 2025 का स्वर्ण जीतने वाले पहले भारतीय कौन बने?)",
+          "options": [
+            "Shiva Thapa",
+            "Hitesh Gulia (हितेश गुलिया)",
+            "Nishant Dev",
+            "Amit Panghal"
+          ],
+          "correct_option": 1,
+          "answer": "Hitesh Gulia (हितेश गुलिया)",
+          "explanation": "Hitesh Gulia (हितेश गुलिया) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 78,
+          "type": "mcq",
+          "question": "In which ocean is Tonga located? (टोंगा किस महासागर में स्थित है?)",
+          "options": [
+            "Indian Ocean",
+            "South Pacific Ocean (दक्षिण प्रशांत महासागर)",
+            "Atlantic Ocean",
+            "Arctic Ocean"
+          ],
+          "correct_option": 1,
+          "answer": "South Pacific Ocean (दक्षिण प्रशांत महासागर)",
+          "explanation": "South Pacific Ocean (दक्षिण प्रशांत महासागर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 79,
+          "type": "mcq",
+          "question": "Which state won the 47th National Junior Girls’ Handball Championship in Lucknow? (लखनऊ में 47वीं राष्ट्रीय जूनियर बालिका हैंडबॉल चैंपियनशिप किस राज्य ने जीती?)",
+          "options": [
+            "Rajasthan (राजस्थान)",
+            "Uttar Pradesh (उत्तर प्रदेश)",
+            "Madhya Pradesh (मध्य प्रदेश)",
+            "Gujarat (गुजरात)"
+          ],
+          "correct_option": 1,
+          "answer": "Uttar Pradesh (उत्तर प्रदेश)",
+          "explanation": "Uttar Pradesh (उत्तर प्रदेश) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 80,
+          "type": "mcq",
+          "question": "The 70th anniversary of the Bandung Summit refers to which event? (बांडुंग सम्मेलन की 70वीं वर्षगांठ किस ऐतिहासिक आयोजन से जुड़ी है?)",
+          "options": [
+            "G7 Summit",
+            "First Asia-Africa Summit (प्रथम एशिया-अफ्रीका सम्मेलन)",
+            "SAARC Charter",
+            "BRICS Founding"
+          ],
+          "correct_option": 1,
+          "answer": "First Asia-Africa Summit (प्रथम एशिया-अफ्रीका सम्मेलन)",
+          "explanation": "First Asia-Africa Summit (प्रथम एशिया-अफ्रीका सम्मेलन) is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
+    },
+    "May_2025": {
+      "month_number": 5,
+      "title": "May 2025 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 81,
+          "type": "mcq",
+          "question": "Which city issued India’s first Certified Green Municipal Bond under SBM-Urban? (स्वच्छ भारत मिशन-शहरी के तहत भारत का पहला प्रमाणित ग्रीन म्युनिसिपल बॉन्ड किस शहर ने जारी किया?)",
+          "options": [
+            "Indore (इंदौर)",
+            "Ghaziabad (गाज़ियाबाद)",
+            "Surat (सूरत)",
+            "Pune (पुणे)"
+          ],
+          "correct_option": 1,
+          "answer": "Ghaziabad (गाज़ियाबाद)",
+          "explanation": "Ghaziabad (गाज़ियाबाद) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 82,
+          "type": "mcq",
+          "question": "What operation did CBI launch against online child sexual exploitation networks? (ऑनलाइन बाल यौन शोषण नेटवर्क के विरुद्ध CBI ने कौन सा ऑपरेशन चलाया?)",
+          "options": [
+            "Operation Chakra",
+            "Operation Hawk",
+            "Operation Garud",
+            "Operation Trishul"
+          ],
+          "correct_option": 1,
+          "answer": "Operation Hawk",
+          "explanation": "Operation Hawk is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 83,
+          "type": "mcq",
+          "question": "What does cosmological parameter S8 primarily measure? (ब्रह्मांड विज्ञान में S8 मुख्य रूप से क्या मापता है?)",
+          "options": [
+            "Surface temperature of stars",
+            "Clustering or clumpiness of matter in the universe",
+            "Age of black holes",
+            "CMB polarization"
+          ],
+          "correct_option": 1,
+          "answer": "Clustering or clumpiness of matter in the universe",
+          "explanation": "Clustering or clumpiness of matter in the universe is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 84,
+          "type": "mcq",
+          "question": "Which military operation was launched in May 2025 targeting terror infrastructure? (मई 2025 में आतंकी ठिकानों को निशाना बनाने वाला सैन्य अभियान कौन सा था?)",
+          "options": [
+            "Operation Balakot",
+            "Operation Sindoor",
+            "Operation Vijay",
+            "Operation Meghdoot"
+          ],
+          "correct_option": 1,
+          "answer": "Operation Sindoor",
+          "explanation": "Operation Sindoor is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 85,
+          "type": "mcq",
+          "question": "Which ISRO launch mission faced a setback in May 2025? (मई 2025 में किस ISRO प्रक्षेपण मिशन को झटका लगा?)",
+          "options": [
+            "PSLV-C60",
+            "PSLV-C61",
+            "LVM3-M5",
+            "SSLV-D3"
+          ],
+          "correct_option": 1,
+          "answer": "PSLV-C61",
+          "explanation": "PSLV-C61 is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 86,
+          "type": "mcq",
+          "question": "Which global health body adopted the first pandemic treaty in May 2025? (पहली महामारी संधि किस वैश्विक स्वास्थ्य संस्था ने अपनाई?)",
+          "options": [
+            "UNICEF",
+            "World Health Organization (WHO)",
+            "FAO",
+            "Red Cross"
+          ],
+          "correct_option": 1,
+          "answer": "World Health Organization (WHO)",
+          "explanation": "World Health Organization (WHO) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 87,
+          "type": "mcq",
+          "question": "Which Odisha initiative connects urban poor households with social-sector schemes? (शहरी गरीब परिवारों को सरकारी सामाजिक योजनाओं से जोड़ने वाली ओडिशा पहल कौन सी है?)",
+          "options": [
+            "SAMBHAV",
+            "SAHAJOG",
+            "POSHAN SETU",
+            "JAN MITRA"
+          ],
+          "correct_option": 1,
+          "answer": "SAHAJOG",
+          "explanation": "SAHAJOG is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 88,
+          "type": "mcq",
+          "question": "Kendu leaf is called the Green Gold of which state? (केंदू पत्ते को किस राज्य का हरा सोना कहा जाता है?)",
+          "options": [
+            "Gujarat (गुजरात)",
+            "Odisha (ओडिशा)",
+            "Punjab (पंजाब)",
+            "Haryana (हरियाणा)"
+          ],
+          "correct_option": 1,
+          "answer": "Odisha (ओडिशा)",
+          "explanation": "Odisha (ओडिशा) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 89,
+          "type": "mcq",
+          "question": "Which country won the 2025 BWF Sudirman Cup? (2025 BWF सुदीरमन कप किस देश ने जीता?)",
+          "options": [
+            "Japan (जापान)",
+            "China (चीन)",
+            "South Korea (दक्षिण कोरिया)",
+            "Indonesia (इंडोनेशिया)"
+          ],
+          "correct_option": 1,
+          "answer": "China (चीन)",
+          "explanation": "China (चीन) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 90,
+          "type": "mcq",
+          "question": "Operation Olivia is associated with conservation near which river mouth? (ऑपरेशन ओलिविया किस नदी मुहाने के पास संरक्षण से जुड़ा है?)",
+          "options": [
+            "Hooghly",
+            "Rushikulya (ऋषिकुल्या)",
+            "Krishna",
+            "Narmada"
+          ],
+          "correct_option": 1,
+          "answer": "Rushikulya (ऋषिकुल्या)",
+          "explanation": "Rushikulya (ऋषिकुल्या) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 91,
+          "type": "mcq",
+          "question": "MASH is a serious form of disease affecting which organ? (MASH किस अंग से जुड़ी गंभीर बीमारी है?)",
+          "options": [
+            "Kidney",
+            "Fatty liver disease (फैटी लिवर रोग)",
+            "Thyroid",
+            "Retina"
+          ],
+          "correct_option": 1,
+          "answer": "Fatty liver disease (फैटी लिवर रोग)",
+          "explanation": "Fatty liver disease (फैटी लिवर रोग) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 92,
+          "type": "mcq",
+          "question": "Which region topped snow leopard population references in May 2025? (हिम तेंदुओं की संख्या के संदर्भ में कौन सा क्षेत्र शीर्ष पर रहा?)",
+          "options": [
+            "Sikkim (सिक्किम)",
+            "Ladakh (लद्दाख)",
+            "Arunachal Pradesh",
+            "Himachal Pradesh"
+          ],
+          "correct_option": 1,
+          "answer": "Ladakh (लद्दाख)",
+          "explanation": "Ladakh (लद्दाख) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 93,
+          "type": "mcq",
+          "question": "Which 16th-century Delhi stepwell restoration was noted in May 2025? (दिल्ली की किस 16वीं सदी की बावड़ी के जीर्णोद्धार का उल्लेख हुआ?)",
+          "options": [
+            "Agrasen ki Baoli",
+            "Rajon Ki Baoli",
+            "Rani ki Vav",
+            "Chand Baori"
+          ],
+          "correct_option": 1,
+          "answer": "Rajon Ki Baoli",
+          "explanation": "Rajon Ki Baoli is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 94,
+          "type": "mcq",
+          "question": "Kaleshwaram Lift Irrigation Project is associated with which state? (कलेश्वरम लिफ्ट सिंचाई परियोजना किस राज्य से संबंधित है?)",
+          "options": [
+            "Maharashtra (महाराष्ट्र)",
+            "Telangana (तेलंगाना)",
+            "Karnataka (कर्नाटक)",
+            "Andhra Pradesh (आंध्र प्रदेश)"
+          ],
+          "correct_option": 1,
+          "answer": "Telangana (तेलंगाना)",
+          "explanation": "Telangana (तेलंगाना) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 95,
+          "type": "mcq",
+          "question": "Bhakra Dam is built on which river? (भाखड़ा बांध किस नदी पर बना है?)",
+          "options": [
+            "Ravi (रावी)",
+            "Sutlej (सतलुज)",
+            "Chenab (चिनाब)",
+            "Beas (ब्यास)"
+          ],
+          "correct_option": 1,
+          "answer": "Sutlej (सतलुज)",
+          "explanation": "Sutlej (सतलुज) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 96,
+          "type": "mcq",
+          "question": "BRO functions under which ministry? (BRO किस मंत्रालय के अधीन कार्य करता है?)",
+          "options": [
+            "Ministry of Home Affairs",
+            "Ministry of Defence (रक्षा मंत्रालय)",
+            "Ministry of Road Transport",
+            "Ministry of External Affairs"
+          ],
+          "correct_option": 1,
+          "answer": "Ministry of Defence (रक्षा मंत्रालय)",
+          "explanation": "Ministry of Defence (रक्षा मंत्रालय) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 97,
+          "type": "mcq",
+          "question": "Songar armed UAV belongs to which country? (सोनगर सशस्त्र UAV किस देश से संबंधित है?)",
+          "options": [
+            "Israel (इज़राइल)",
+            "Turkey (तुर्की)",
+            "Iran (ईरान)",
+            "Brazil (ब्राज़ील)"
+          ],
+          "correct_option": 1,
+          "answer": "Turkey (तुर्की)",
+          "explanation": "Turkey (तुर्की) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 98,
+          "type": "mcq",
+          "question": "What was India’s rank in HDI 2025? (HDI 2025 में भारत की रैंक क्या थी?)",
+          "options": [
+            "128th",
+            "130th",
+            "134th",
+            "139th"
+          ],
+          "correct_option": 1,
+          "answer": "130th",
+          "explanation": "130th is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 99,
+          "type": "mcq",
+          "question": "Sanchari Cauvery tanker delivery scheme is associated with which state? (संचारी कावेरी टैंकर वितरण योजना किस राज्य से जुड़ी है?)",
+          "options": [
+            "Tamil Nadu (तमिलनाडु)",
+            "Karnataka (कर्नाटक)",
+            "Kerala (केरल)",
+            "Goa (गोवा)"
+          ],
+          "correct_option": 1,
+          "answer": "Karnataka (कर्नाटक)",
+          "explanation": "Karnataka (कर्नाटक) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 100,
+          "type": "mcq",
+          "question": "Which city hosted the 4th RIMES conference on disaster preparedness? (आपदा तैयारी पर चौथा RIMES सम्मेलन किस शहर में हुआ?)",
+          "options": [
+            "Bangkok (बैंकॉक)",
+            "Colombo (कोलंबो)",
+            "Dhaka (ढाका)",
+            "Kathmandu (काठमांडू)"
+          ],
+          "correct_option": 1,
+          "answer": "Colombo (कोलंबो)",
+          "explanation": "Colombo (कोलंबो) is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
+    },
+    "June_2025": {
+      "month_number": 6,
+      "title": "June 2025 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 101,
+          "type": "mcq",
+          "question": "Which two Indian wetlands were added to the Ramsar list in June 2025? (जून 2025 में रामसर सूची में शामिल दो भारतीय आर्द्रभूमियाँ कौन सी हैं?)",
+          "options": [
+            "Keoladeo and Chilika",
+            "Khichan and Menar (खिचन और मेनार)",
+            "Sundarbans and Loktak",
+            "Bhitarkanika and Pong Dam"
+          ],
+          "correct_option": 1,
+          "answer": "Khichan and Menar (खिचन और मेनार)",
+          "explanation": "Khichan and Menar (खिचन और मेनार) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 102,
+          "type": "mcq",
+          "question": "What was India’s evacuation mission amid Iran tensions in June 2025? (ईरान तनाव के बीच भारत का निकासी मिशन कौन सा था?)",
+          "options": [
+            "Operation Ajay",
+            "Operation Sindhu",
+            "Operation Kaveri",
+            "Operation Maitri"
+          ],
+          "correct_option": 1,
+          "answer": "Operation Sindhu",
+          "explanation": "Operation Sindhu is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 103,
+          "type": "mcq",
+          "question": "Who was appointed R&AW chief effective 1 July 2025? (1 जुलाई 2025 से R&AW प्रमुख किसे नियुक्त किया गया?)",
+          "options": [
+            "Samant Goel (सामन्त गोयल)",
+            "Parag Jain (पराग जैन)",
+            "Tapan Deka (तपन डेका)",
+            "Arvind Kumar (अरविंद कुमार)"
+          ],
+          "correct_option": 1,
+          "answer": "Parag Jain (पराग जैन)",
+          "explanation": "Parag Jain (पराग जैन) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 104,
+          "type": "mcq",
+          "question": "Which digital postal addressing infrastructure uses a 10-digit alphanumeric code? (10-अंकीय अल्फ़ान्यूमेरिक कोड वाली डिजिटल डाक पता प्रणाली कौन सी है?)",
+          "options": [
+            "Digipin (डिजिपिन)",
+            "Bhashini (भाषिणी)",
+            "Naksha (नक्शा)",
+            "Fastag Pass"
+          ],
+          "correct_option": 0,
+          "answer": "Digipin (डिजिपिन)",
+          "explanation": "Digipin (डिजिपिन) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 105,
+          "type": "mcq",
+          "question": "What does DHRUVA stand for? (DHRUVA का पूर्ण रूप क्या है?)",
+          "options": [
+            "Digital Hub of Urban Voter Addresses",
+            "Digital Address Public Infrastructure",
+            "Data Harmonization Utility for Villages",
+            "Direct Housing Registry Agency"
+          ],
+          "correct_option": 1,
+          "answer": "Digital Address Public Infrastructure",
+          "explanation": "Digital Address Public Infrastructure is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 106,
+          "type": "mcq",
+          "question": "Which postal service was launched by India Post for book delivery? (पुस्तक वितरण के लिए इंडिया पोस्ट ने कौन सी सेवा शुरू की?)",
+          "options": [
+            "Pustak Express",
+            "Gyan Post (ज्ञान पोस्ट)",
+            "Vidya Dak",
+            "Pathshala Parcel"
+          ],
+          "correct_option": 1,
+          "answer": "Gyan Post (ज्ञान पोस्ट)",
+          "explanation": "Gyan Post (ज्ञान पोस्ट) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 107,
+          "type": "mcq",
+          "question": "What was the first Anti-Submarine Warfare Shallow Water Craft commissioned by the Navy? (नौसेना में शामिल पहला एंटी-सबमरीन वॉरफेयर शैलो वाटर क्राफ्ट कौन सा था?)",
+          "options": [
+            "INS Mahe",
+            "INS Arnala (INS अर्नाला)",
+            "INS Tamal",
+            "INS Androth"
+          ],
+          "correct_option": 1,
+          "answer": "INS Arnala (INS अर्नाला)",
+          "explanation": "INS Arnala (INS अर्नाला) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 108,
+          "type": "mcq",
+          "question": "Which stealth frigate was slated for commissioning in Kaliningrad in early July 2025? (जुलाई 2025 की शुरुआत में कलिनिनग्राद में किस स्टील्थ फ्रिगेट के कमीशन होने का उल्लेख था?)",
+          "options": [
+            "INS Tushil",
+            "INS Tamal (INS तमाल)",
+            "INS Triput",
+            "INS Teg"
+          ],
+          "correct_option": 1,
+          "answer": "INS Tamal (INS तमाल)",
+          "explanation": "INS Tamal (INS तमाल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 109,
+          "type": "mcq",
+          "question": "Which country ranked first in the Global Gender Gap Report 2025? (ग्लोबल जेंडर गैप रिपोर्ट 2025 में कौन सा देश पहले स्थान पर रहा?)",
+          "options": [
+            "Finland (फ़िनलैंड)",
+            "Iceland (आइसलैंड)",
+            "Norway (नॉर्वे)",
+            "Sweden (स्वीडन)"
+          ],
+          "correct_option": 1,
+          "answer": "Iceland (आइसलैंड)",
+          "explanation": "Iceland (आइसलैंड) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 110,
+          "type": "mcq",
+          "question": "Where was the 2025 G7 Leaders’ Summit held? (2025 G7 शिखर सम्मेलन कहाँ आयोजित हुआ?)",
+          "options": [
+            "Apulia, Italy",
+            "Kananaskis, Canada (कनानास्किस, कनाडा)",
+            "Hiroshima, Japan",
+            "Munich, Germany"
+          ],
+          "correct_option": 1,
+          "answer": "Kananaskis, Canada (कनानास्किस, कनाडा)",
+          "explanation": "Kananaskis, Canada (कनानास्किस, कनाडा) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 111,
+          "type": "mcq",
+          "question": "Which organization publishes the Global Liveability Index? (ग्लोबल लिवेबिलिटी इंडेक्स कौन जारी करता है?)",
+          "options": [
+            "World Bank",
+            "Economist Intelligence Unit (EIU)",
+            "Transparency International",
+            "UN-Habitat"
+          ],
+          "correct_option": 1,
+          "answer": "Economist Intelligence Unit (EIU)",
+          "explanation": "Economist Intelligence Unit (EIU) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 112,
+          "type": "mcq",
+          "question": "What was India’s rank in the 2025 SDG Index? (2025 SDG सूचकांक में भारत की रैंक क्या थी?)",
+          "options": [
+            "109th",
+            "99th",
+            "112th",
+            "88th"
+          ],
+          "correct_option": 1,
+          "answer": "99th",
+          "explanation": "99th is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 113,
+          "type": "mcq",
+          "question": "Under which provision can ECI order special revision of electoral rolls? (चुनाव आयोग मतदाता सूची का विशेष पुनरीक्षण किस प्रावधान के तहत करा सकता है?)",
+          "options": [
+            "Article 326",
+            "Section 21(3), Representation of the People Act, 1950",
+            "Article 356",
+            "Section 12, RPA 1951"
+          ],
+          "correct_option": 1,
+          "answer": "Section 21(3), Representation of the People Act, 1950",
+          "explanation": "Section 21(3), Representation of the People Act, 1950 is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 114,
+          "type": "mcq",
+          "question": "Which cyber security exercise was launched by the Defence Cyber Agency? (डिफेंस साइबर एजेंसी ने कौन सा साइबर सुरक्षा अभ्यास शुरू किया?)",
+          "options": [
+            "Cyber Kavach",
+            "Cyber Suraksha (साइबर सुरक्षा)",
+            "Netra Shield",
+            "Astra Cyber"
+          ],
+          "correct_option": 1,
+          "answer": "Cyber Suraksha (साइबर सुरक्षा)",
+          "explanation": "Cyber Suraksha (साइबर सुरक्षा) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 115,
+          "type": "mcq",
+          "question": "Which campaign was relaunched by the Agriculture Ministry for 2025? (कृषि मंत्रालय ने 2025 के लिए कौन सा अभियान फिर शुरू किया?)",
+          "options": [
+            "PM Dhan-Dhaanya",
+            "Viksit Krishi Sankalp Abhiyan",
+            "Krishi Unnati 2.0",
+            "Bharat Krishi Grid"
+          ],
+          "correct_option": 1,
+          "answer": "Viksit Krishi Sankalp Abhiyan",
+          "explanation": "Viksit Krishi Sankalp Abhiyan is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 116,
+          "type": "mcq",
+          "question": "Which campaign was launched by the Ministry of Tribal Affairs? (जनजातीय कार्य मंत्रालय ने कौन सा अभियान शुरू किया?)",
+          "options": [
+            "Van Dhan Vikas",
+            "Dharti Aaba Janbhagidari Abhiyan",
+            "Eklavya Setu",
+            "Adi Karmayogi"
+          ],
+          "correct_option": 1,
+          "answer": "Dharti Aaba Janbhagidari Abhiyan",
+          "explanation": "Dharti Aaba Janbhagidari Abhiyan is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 117,
+          "type": "mcq",
+          "question": "Which foundation is associated with identifying the next Dalai Lama? (अगले दलाई लामा की पहचान प्रक्रिया से कौन सा फाउंडेशन जुड़ा है?)",
+          "options": [
+            "Namgyal Trust",
+            "Gaden Phodrang",
+            "Sera Foundation",
+            "Tashi Lhunpo"
+          ],
+          "correct_option": 1,
+          "answer": "Gaden Phodrang",
+          "explanation": "Gaden Phodrang is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 118,
+          "type": "mcq",
+          "question": "What is the maximum number of trips under the FASTag annual toll pass? (FASTag वार्षिक टोल पास में अधिकतम कितनी यात्राएँ अनुमत हैं?)",
+          "options": [
+            "100",
+            "200",
+            "300",
+            "500"
+          ],
+          "correct_option": 1,
+          "answer": "200",
+          "explanation": "200 is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 119,
+          "type": "mcq",
+          "question": "Which state was linked to the 24-million-year-old Nothopegia fossil discovery? (24 मिलियन वर्ष पुराने नोटोपेजिया जीवाश्म की खोज किस राज्य से जुड़ी थी?)",
+          "options": [
+            "Meghalaya (मेघालय)",
+            "Assam (असम)",
+            "Nagaland (नगालैंड)",
+            "Tripura (त्रिपुरा)"
+          ],
+          "correct_option": 1,
+          "answer": "Assam (असम)",
+          "explanation": "Assam (असम) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 120,
+          "type": "mcq",
+          "question": "Who was appointed Chairperson of PFRDA in 2025? (2025 में PFRDA का अध्यक्ष किसे नियुक्त किया गया?)",
+          "options": [
+            "Deepak Mohanty",
+            "Sivasubramanian Ramann",
+            "Supratim Bandyopadhyay",
+            "Atanu Chakraborty"
+          ],
+          "correct_option": 1,
+          "answer": "Sivasubramanian Ramann",
+          "explanation": "Sivasubramanian Ramann is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
     }
   }
 };
