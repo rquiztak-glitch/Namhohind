@@ -251,7 +251,7 @@ function nhEsc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'
 function nhExamCategory(t){
  const code=String(t.examCode||t.tag||'').toUpperCase();
  const exam=String(t.exam||'');
- if(/^SSC/.test(code)||/\\bSSC\\b/i.test(exam))return 'SSC Exams';
+ if(/^SSC/.test(code)||/\bSSC\b/i.test(exam))return 'SSC Exams';
  if(/RAILWAY|RRB/.test(code)||/RAILWAY|RRB/i.test(exam))return 'Railway Exams';
 
  return exam||'Other Exams';
