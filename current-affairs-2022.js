@@ -15355,6 +15355,573 @@ window.NH_CURRENT_AFFAIRS_2022 = {
           "explanation": "FY 2024–25 to 2028–29 is the correct answer. (यही सही उत्तर है।)"
         }
       ]
+    },
+    "October_2024": {
+      "month_number": 10,
+      "title": "October 2024 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 181,
+          "type": "mcq",
+          "question": "In October 2024, the Union Cabinet approved Classical Language status for five more languages, bringing the total to how many? (अक्टूबर 2024 में पांच और भाषाओं को शास्त्रीय भाषा का दर्जा मिलने के बाद कुल संख्या कितनी हो गई?)",
+          "question_en": "In October 2024, the Union Cabinet approved Classical Language status for five more languages, bringing the total to how many?",
+          "question_hi": "अक्टूबर 2024 में पांच और भाषाओं को शास्त्रीय भाषा का दर्जा मिलने के बाद कुल संख्या कितनी हो गई?",
+          "options": [
+            "A) 8",
+            "B) 11 (मराठी, पाली, प्राकृत, असमिया और बंगाली जुड़ने के बाद)",
+            "C) 9",
+            "D) 12"
+          ],
+          "options_en": [
+            "8",
+            "11",
+            "9",
+            "12"
+          ],
+          "options_hi": [
+            "8",
+            "मराठी, पाली, प्राकृत, असमिया और बंगाली जुड़ने के बाद",
+            "9",
+            "12"
+          ],
+          "correct_option": 1,
+          "answer": "11 (मराठी, पाली, प्राकृत, असमिया और बंगाली जुड़ने के बाद)",
+          "explanation": "11 (मराठी, पाली, प्राकृत, असमिया और बंगाली जुड़ने के बाद) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 182,
+          "type": "mcq",
+          "question": "Which language was NOT among the five granted Classical Language status on 3 October 2024? (3 अक्टूबर 2024 को शास्त्रीय भाषा का दर्जा पाने वाली पांच भाषाओं में कौन सी शामिल नहीं थी?)",
+          "question_en": "Which language was NOT among the five granted Classical Language status on 3 October 2024?",
+          "question_hi": "3 अक्टूबर 2024 को शास्त्रीय भाषा का दर्जा पाने वाली पांच भाषाओं में कौन सी शामिल नहीं थी?",
+          "options": [
+            "A) Marathi (मराठी)",
+            "B) Pali (पाली)",
+            "C) Bhojpuri (भोजपुरी)",
+            "D) Assamese (असमिया)"
+          ],
+          "options_en": [
+            "Marathi",
+            "Pali",
+            "Bhojpuri",
+            "Assamese"
+          ],
+          "options_hi": [
+            "मराठी",
+            "पाली",
+            "भोजपुरी",
+            "असमिया"
+          ],
+          "correct_option": 2,
+          "answer": "Bhojpuri (भोजपुरी)",
+          "explanation": "Bhojpuri (भोजपुरी) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 183,
+          "type": "mcq",
+          "question": "Which was the first Indian language to be conferred Classical Language status in October 2004? (अक्टूबर 2004 में शास्त्रीय भाषा का दर्जा पाने वाली पहली भारतीय भाषा कौन सी थी?)",
+          "question_en": "Which was the first Indian language to be conferred Classical Language status in October 2004?",
+          "question_hi": "अक्टूबर 2004 में शास्त्रीय भाषा का दर्जा पाने वाली पहली भारतीय भाषा कौन सी थी?",
+          "options": [
+            "A) Sanskrit (संस्कृत)",
+            "B) Tamil (तमिल)",
+            "C) Kannada (कन्नड़)",
+            "D) Telugu (तेलुगु)"
+          ],
+          "options_en": [
+            "Sanskrit",
+            "Tamil",
+            "Kannada",
+            "Telugu"
+          ],
+          "options_hi": [
+            "संस्कृत",
+            "तमिल",
+            "कन्नड़",
+            "तेलुगु"
+          ],
+          "correct_option": 1,
+          "answer": "Tamil (तमिल)",
+          "explanation": "Tamil (तमिल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 184,
+          "type": "mcq",
+          "question": "What threshold took effect on 1 October 2024 under the Black Money Act for foreign assets other than immovable property? (1 अक्टूबर 2024 से अचल संपत्ति के अलावा विदेशी संपत्तियों के लिए BMA के तहत सीमा कितनी की गई?)",
+          "question_en": "What threshold took effect on 1 October 2024 under the Black Money Act for foreign assets other than immovable property?",
+          "question_hi": "1 अक्टूबर 2024 से अचल संपत्ति के अलावा विदेशी संपत्तियों के लिए BMA के तहत सीमा कितनी की गई?",
+          "options": [
+            "A) ₹10 lakh",
+            "B) ₹20 lakh (₹5 लाख से बढ़ाकर)",
+            "C) ₹15 lakh",
+            "D) ₹25 lakh"
+          ],
+          "options_en": [
+            "₹10 lakh",
+            "₹20 lakh",
+            "₹15 lakh",
+            "₹25 lakh"
+          ],
+          "options_hi": [
+            "₹10 lakh",
+            "₹5 लाख से बढ़ाकर",
+            "₹15 lakh",
+            "₹25 lakh"
+          ],
+          "correct_option": 1,
+          "answer": "₹20 lakh (₹5 लाख से बढ़ाकर)",
+          "explanation": "₹20 lakh (₹5 लाख से बढ़ाकर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 185,
+          "type": "mcq",
+          "question": "Which region is historically associated with Magadhi Prakrit? (मागधी प्राकृत की ऐतिहासिक विरासत किस क्षेत्र से जुड़ी है?)",
+          "question_en": "Which region is historically associated with Magadhi Prakrit?",
+          "question_hi": "मागधी प्राकृत की ऐतिहासिक विरासत किस क्षेत्र से जुड़ी है?",
+          "options": [
+            "A) Rajasthan (राजस्थान)",
+            "B) Magadha / Bihar and eastern India (मगध / बिहार व पूर्वी भारत)",
+            "C) Gujarat (गुजरात)",
+            "D) Punjab (पंजाब)"
+          ],
+          "options_en": [
+            "Rajasthan",
+            "Magadha / Bihar and eastern India",
+            "Gujarat",
+            "Punjab"
+          ],
+          "options_hi": [
+            "राजस्थान",
+            "मगध / बिहार व पूर्वी भारत",
+            "गुजरात",
+            "पंजाब"
+          ],
+          "correct_option": 1,
+          "answer": "Magadha / Bihar and eastern India (मगध / बिहार व पूर्वी भारत)",
+          "explanation": "Magadha / Bihar and eastern India (मगध / बिहार व पूर्वी भारत) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 186,
+          "type": "mcq",
+          "question": "Which language was added to India’s Classical Language list in 2013? (2013 में किस भाषा को शास्त्रीय भाषा का दर्जा मिला?)",
+          "question_en": "Which language was added to India’s Classical Language list in 2013?",
+          "question_hi": "2013 में किस भाषा को शास्त्रीय भाषा का दर्जा मिला?",
+          "options": [
+            "A) Odia (ओडिया)",
+            "B) Malayalam (मलयालम)",
+            "C) Bengali (बंगाली)",
+            "D) Prakrit (प्राकृत)"
+          ],
+          "options_en": [
+            "Odia",
+            "Malayalam",
+            "Bengali",
+            "Prakrit"
+          ],
+          "options_hi": [
+            "ओडिया",
+            "मलयालम",
+            "बंगाली",
+            "प्राकृत"
+          ],
+          "correct_option": 1,
+          "answer": "Malayalam (मलयालम)",
+          "explanation": "Malayalam (मलयालम) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 187,
+          "type": "mcq",
+          "question": "Which language became the sixth Indian language to achieve Classical Language status in 2014? (2014 में शास्त्रीय भाषा का दर्जा पाने वाली छठी भारतीय भाषा कौन सी बनी?)",
+          "question_en": "Which language became the sixth Indian language to achieve Classical Language status in 2014?",
+          "question_hi": "2014 में शास्त्रीय भाषा का दर्जा पाने वाली छठी भारतीय भाषा कौन सी बनी?",
+          "options": [
+            "A) Assamese (असमिया)",
+            "B) Odia (ओडिया)",
+            "C) Pali (पाली)",
+            "D) Marathi (मराठी)"
+          ],
+          "options_en": [
+            "Assamese",
+            "Odia",
+            "Pali",
+            "Marathi"
+          ],
+          "options_hi": [
+            "असमिया",
+            "ओडिया",
+            "पाली",
+            "मराठी"
+          ],
+          "correct_option": 1,
+          "answer": "Odia (ओडिया)",
+          "explanation": "Odia (ओडिया) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 188,
+          "type": "mcq",
+          "question": "Which language received Classical Language status on 31 October 2008? (31 अक्टूबर 2008 को किस भाषा को शास्त्रीय भाषा का दर्जा दिया गया था?)",
+          "question_en": "Which language received Classical Language status on 31 October 2008?",
+          "question_hi": "31 अक्टूबर 2008 को किस भाषा को शास्त्रीय भाषा का दर्जा दिया गया था?",
+          "options": [
+            "A) Kannada (कन्नड़)",
+            "B) Telugu (तेलुगु)",
+            "C) Malayalam (मलयालम)",
+            "D) Tamil (तमिल)"
+          ],
+          "options_en": [
+            "Kannada",
+            "Telugu",
+            "Malayalam",
+            "Tamil"
+          ],
+          "options_hi": [
+            "कन्नड़",
+            "तेलुगु",
+            "मलयालम",
+            "तमिल"
+          ],
+          "correct_option": 1,
+          "answer": "Telugu (तेलुगु)",
+          "explanation": "Telugu (तेलुगु) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 189,
+          "type": "mcq",
+          "question": "Under the Classical Language criteria, what antiquity span of early texts is generally cited? (शास्त्रीय भाषा के मानदंडों में प्रारंभिक ग्रंथों की कितनी प्राचीनता का उल्लेख किया जाता है?)",
+          "question_en": "Under the Classical Language criteria, what antiquity span of early texts is generally cited?",
+          "question_hi": "शास्त्रीय भाषा के मानदंडों में प्रारंभिक ग्रंथों की कितनी प्राचीनता का उल्लेख किया जाता है?",
+          "options": [
+            "A) 500–800 years",
+            "B) 1,500–2,000 years",
+            "C) 300–500 years",
+            "D) 800–1,000 years"
+          ],
+          "options_en": [
+            "500–800 years",
+            "1,500–2,000 years",
+            "300–500 years",
+            "800–1,000 years"
+          ],
+          "options_hi": [
+            "500–800 years",
+            "1,500–2,000 years",
+            "300–500 years",
+            "800–1,000 years"
+          ],
+          "correct_option": 1,
+          "answer": "1,500–2,000 years",
+          "explanation": "1,500–2,000 years is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 190,
+          "type": "mcq",
+          "question": "Which is an Indo-Aryan language added to the Classical Language list in October 2024? (अक्टूबर 2024 में शास्त्रीय भाषा सूची में जोड़ी गई इंडो-आर्यन भाषा कौन सी है?)",
+          "question_en": "Which is an Indo-Aryan language added to the Classical Language list in October 2024?",
+          "question_hi": "अक्टूबर 2024 में शास्त्रीय भाषा सूची में जोड़ी गई इंडो-आर्यन भाषा कौन सी है?",
+          "options": [
+            "A) Tamil (तमिल)",
+            "B) Prakrit (प्राकृत)",
+            "C) Kannada (कन्नड़)",
+            "D) Telugu (तेलुगु)"
+          ],
+          "options_en": [
+            "Tamil",
+            "Prakrit",
+            "Kannada",
+            "Telugu"
+          ],
+          "options_hi": [
+            "तमिल",
+            "प्राकृत",
+            "कन्नड़",
+            "तेलुगु"
+          ],
+          "correct_option": 1,
+          "answer": "Prakrit (प्राकृत)",
+          "explanation": "Prakrit (प्राकृत) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 191,
+          "type": "mcq",
+          "question": "Which states sought Classical Language recognition for Bengali and Assamese respectively before October 2024? (अक्टूबर 2024 से पहले बंगाली और असमिया के लिए शास्त्रीय भाषा के दर्जे की मांग किन राज्यों ने की?)",
+          "question_en": "Which states sought Classical Language recognition for Bengali and Assamese respectively before October 2024?",
+          "question_hi": "अक्टूबर 2024 से पहले बंगाली और असमिया के लिए शास्त्रीय भाषा के दर्जे की मांग किन राज्यों ने की?",
+          "options": [
+            "A) Bihar and Jharkhand",
+            "B) West Bengal and Assam",
+            "C) Odisha and Chhattisgarh",
+            "D) Goa and Maharashtra"
+          ],
+          "options_en": [
+            "Bihar and Jharkhand",
+            "West Bengal and Assam",
+            "Odisha and Chhattisgarh",
+            "Goa and Maharashtra"
+          ],
+          "options_hi": [
+            "Bihar and Jharkhand",
+            "West Bengal and Assam",
+            "Odisha and Chhattisgarh",
+            "Goa and Maharashtra"
+          ],
+          "correct_option": 1,
+          "answer": "West Bengal and Assam",
+          "explanation": "West Bengal and Assam is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 192,
+          "type": "mcq",
+          "question": "Which Indian language has primary official status in more than one Indian state alongside Hindi and Bengali? (हिंदी और बंगाली के अलावा किस भाषा को एक से अधिक भारतीय राज्यों में प्राथमिक राजभाषा का दर्जा प्राप्त है?)",
+          "question_en": "Which Indian language has primary official status in more than one Indian state alongside Hindi and Bengali?",
+          "question_hi": "हिंदी और बंगाली के अलावा किस भाषा को एक से अधिक भारतीय राज्यों में प्राथमिक राजभाषा का दर्जा प्राप्त है?",
+          "options": [
+            "A) Odia (ओडिया)",
+            "B) Marathi (मराठी)",
+            "C) Assamese (असमिया)",
+            "D) Pali (पाली)"
+          ],
+          "options_en": [
+            "Odia",
+            "Marathi",
+            "Assamese",
+            "Pali"
+          ],
+          "options_hi": [
+            "ओडिया",
+            "मराठी",
+            "असमिया",
+            "पाली"
+          ],
+          "correct_option": 1,
+          "answer": "Marathi (मराठी)",
+          "explanation": "Marathi (मराठी) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 193,
+          "type": "mcq",
+          "question": "Which ancient Buddhist canonical language received Classical status in October 2024? (अक्टूबर 2024 के कैबिनेट निर्णय के तहत किस प्राचीन बौद्ध भाषा को शास्त्रीय दर्जा मिला?)",
+          "question_en": "Which ancient Buddhist canonical language received Classical status in October 2024?",
+          "question_hi": "अक्टूबर 2024 के कैबिनेट निर्णय के तहत किस प्राचीन बौद्ध भाषा को शास्त्रीय दर्जा मिला?",
+          "options": [
+            "A) Ardhamagadhi",
+            "B) Pali (पाली)",
+            "C) Apabhramsa",
+            "D) Sauraseni"
+          ],
+          "options_en": [
+            "Ardhamagadhi",
+            "Pali",
+            "Apabhramsa",
+            "Sauraseni"
+          ],
+          "options_hi": [
+            "Ardhamagadhi",
+            "पाली",
+            "Apabhramsa",
+            "Sauraseni"
+          ],
+          "correct_option": 1,
+          "answer": "Pali (पाली)",
+          "explanation": "Pali (पाली) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 194,
+          "type": "mcq",
+          "question": "Which language was NOT in the original six Classical Languages before October 2024? (अक्टूबर 2024 से पहले मूल छह शास्त्रीय भाषाओं में कौन सी शामिल नहीं थी?)",
+          "question_en": "Which language was NOT in the original six Classical Languages before October 2024?",
+          "question_hi": "अक्टूबर 2024 से पहले मूल छह शास्त्रीय भाषाओं में कौन सी शामिल नहीं थी?",
+          "options": [
+            "A) Sanskrit (संस्कृत)",
+            "B) Bengali (बंगाली)",
+            "C) Kannada (कन्नड़)",
+            "D) Odia (ओडिया)"
+          ],
+          "options_en": [
+            "Sanskrit",
+            "Bengali",
+            "Kannada",
+            "Odia"
+          ],
+          "options_hi": [
+            "संस्कृत",
+            "बंगाली",
+            "कन्नड़",
+            "ओडिया"
+          ],
+          "correct_option": 1,
+          "answer": "Bengali (बंगाली)",
+          "explanation": "Bengali (बंगाली) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 195,
+          "type": "mcq",
+          "question": "Why are monthly bilingual MCQ capsules useful for SSC, BPSC, and Railway mains preparation? (SSC, BPSC और रेलवे मुख्य परीक्षा की तैयारी के लिए मासिक बायलिन्गुअल MCQ कैप्सूल क्यों उपयोगी होते हैं?)",
+          "question_en": "Why are monthly bilingual MCQ capsules useful for SSC, BPSC, and Railway mains preparation?",
+          "question_hi": "SSC, BPSC और रेलवे मुख्य परीक्षा की तैयारी के लिए मासिक बायलिन्गुअल MCQ कैप्सूल क्यों उपयोगी होते हैं?",
+          "options": [
+            "A) They replace static polity completely",
+            "B) They consolidate facts, dates, and terminology in Hindi and English",
+            "C) They remove negative marking rules",
+            "D) They only cover sports trivia"
+          ],
+          "options_en": [
+            "They replace static polity completely",
+            "They consolidate facts, dates, and terminology in Hindi and English",
+            "They remove negative marking rules",
+            "They only cover sports trivia"
+          ],
+          "options_hi": [
+            "They replace static polity completely",
+            "They consolidate facts, dates, and terminology in Hindi and English",
+            "They remove negative marking rules",
+            "They only cover sports trivia"
+          ],
+          "correct_option": 1,
+          "answer": "They consolidate facts, dates, and terminology in Hindi and English",
+          "explanation": "They consolidate facts, dates, and terminology in Hindi and English is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 196,
+          "type": "mcq",
+          "question": "Which of these is a Dravidian Classical Language of India? (इनमें से कौन सी भारत की द्रविड़ शास्त्रीय भाषा है?)",
+          "question_en": "Which of these is a Dravidian Classical Language of India?",
+          "question_hi": "इनमें से कौन सी भारत की द्रविड़ शास्त्रीय भाषा है?",
+          "options": [
+            "A) Marathi (मराठी)",
+            "B) Tamil (तमिल)",
+            "C) Prakrit (प्राकृत)",
+            "D) Assamese (असमिया)"
+          ],
+          "options_en": [
+            "Marathi",
+            "Tamil",
+            "Prakrit",
+            "Assamese"
+          ],
+          "options_hi": [
+            "मराठी",
+            "तमिल",
+            "प्राकृत",
+            "असमिया"
+          ],
+          "correct_option": 1,
+          "answer": "Tamil (तमिल)",
+          "explanation": "Tamil (तमिल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 197,
+          "type": "mcq",
+          "question": "Which Union Cabinet decision in October 2024 expanded recognition of India’s cultural and linguistic heritage? (अक्टूबर 2024 के किस केंद्रीय मंत्रिमंडल निर्णय ने भारत की सांस्कृतिक और भाषाई विरासत की मान्यता का विस्तार किया?)",
+          "question_en": "Which Union Cabinet decision in October 2024 expanded recognition of India’s cultural and linguistic heritage?",
+          "question_hi": "अक्टूबर 2024 के किस केंद्रीय मंत्रिमंडल निर्णय ने भारत की सांस्कृतिक और भाषाई विरासत की मान्यता का विस्तार किया?",
+          "options": [
+            "A) Abolishing state boards",
+            "B) Conferring Classical Language status on five languages",
+            "C) Merging all UPSC papers",
+            "D) Replacing Hindi in courts"
+          ],
+          "options_en": [
+            "Abolishing state boards",
+            "Conferring Classical Language status on five languages",
+            "Merging all UPSC papers",
+            "Replacing Hindi in courts"
+          ],
+          "options_hi": [
+            "Abolishing state boards",
+            "Conferring Classical Language status on five languages",
+            "Merging all UPSC papers",
+            "Replacing Hindi in courts"
+          ],
+          "correct_option": 1,
+          "answer": "Conferring Classical Language status on five languages",
+          "explanation": "Conferring Classical Language status on five languages is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 198,
+          "type": "mcq",
+          "question": "What is a key quality check before publishing bilingual monthly question sets? (बायलिन्गुअल प्रश्न बैंक प्रकाशित करने से पहले एक प्रमुख गुणवत्ता जांच क्या है?)",
+          "question_en": "What is a key quality check before publishing bilingual monthly question sets?",
+          "question_hi": "बायलिन्गुअल प्रश्न बैंक प्रकाशित करने से पहले एक प्रमुख गुणवत्ता जांच क्या है?",
+          "options": [
+            "A) Keeping all answers on Option A",
+            "B) Matching Hindi/English terms and verifying dates and answer keys",
+            "C) Removing option labels",
+            "D) Using single-language headings only"
+          ],
+          "options_en": [
+            "Keeping all answers on Option A",
+            "Matching Hindi/English terms and verifying dates and answer keys",
+            "Removing option labels",
+            "Using single-language headings only"
+          ],
+          "options_hi": [
+            "Keeping all answers on Option A",
+            "Matching Hindi/English terms and verifying dates and answer keys",
+            "Removing option labels",
+            "Using single-language headings only"
+          ],
+          "correct_option": 1,
+          "answer": "Matching Hindi/English terms and verifying dates and answer keys",
+          "explanation": "Matching Hindi/English terms and verifying dates and answer keys is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 199,
+          "type": "mcq",
+          "question": "Which disclosure context was cited on 30 December 2026 referencing the 1 October 2024 threshold revision? (1 अक्टूबर 2024 की सीमा संशोधन का संदर्भ देते हुए 30 दिसंबर 2026 को किस योजना का उल्लेख आया?)",
+          "question_en": "Which disclosure context was cited on 30 December 2026 referencing the 1 October 2024 threshold revision?",
+          "question_hi": "1 अक्टूबर 2024 की सीमा संशोधन का संदर्भ देते हुए 30 दिसंबर 2026 को किस योजना का उल्लेख आया?",
+          "options": [
+            "A) PM-KISAN",
+            "B) FAST-DS foreign assets disclosure context",
+            "C) GST Council 50th meeting",
+            "D) Udan 5.0"
+          ],
+          "options_en": [
+            "PM-KISAN",
+            "FAST-DS foreign assets disclosure context",
+            "GST Council 50th meeting",
+            "Udan 5.0"
+          ],
+          "options_hi": [
+            "PM-KISAN",
+            "FAST-DS foreign assets disclosure context",
+            "GST Council 50th meeting",
+            "Udan 5.0"
+          ],
+          "correct_option": 1,
+          "answer": "FAST-DS foreign assets disclosure context",
+          "explanation": "FAST-DS foreign assets disclosure context is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 200,
+          "type": "mcq",
+          "question": "How many total questions complete the 2024 monthly archive at 20 MCQs per month? (प्रति माह 20 MCQ के हिसाब से 2024 के मासिक आर्काइव में कुल कितने प्रश्न होते हैं?)",
+          "question_en": "How many total questions complete the 2024 monthly archive at 20 MCQs per month?",
+          "question_hi": "प्रति माह 20 MCQ के हिसाब से 2024 के मासिक आर्काइव में कुल कितने प्रश्न होते हैं?",
+          "options": [
+            "A) 180",
+            "B) 240",
+            "C) 200",
+            "D) 300"
+          ],
+          "options_en": [
+            "180",
+            "240",
+            "200",
+            "300"
+          ],
+          "options_hi": [
+            "180",
+            "240",
+            "200",
+            "300"
+          ],
+          "correct_option": 1,
+          "answer": "240",
+          "explanation": "240 is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
     }
   }
 };
