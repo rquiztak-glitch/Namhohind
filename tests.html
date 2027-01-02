@@ -255,11 +255,11 @@ function nhExamCategory(t){
  if(/RAILWAY|RRB/.test(code)||/RAILWAY|RRB/i.test(exam))return 'Railway Exams';
  if(/general_knowledge_test|indian_polity_test/i.test(code))return 'Police & Defence';
  if(/current affairs/i.test(exam))return 'Current Affairs';
- return 'Subject Practice';
+ return exam||'Other Exams';
 }
 function nhSectionName(t){
  if(t.type==='Full Mock')return 'Full Mock Tests';
- if(t.type==='PYQ Papers')return 'Previous Year Papers';
+ if(t.type==='PYQ Papers')return 'PYQ';
  if(t.type==='Subject-Wise')return 'Subject-Wise Practice';
  return 'Daily Quiz';
 }
@@ -273,33 +273,39 @@ function render(){
  const host=document.getElementById('grid'),empty=document.getElementById('empty');
  const heading=document.querySelector('main>div[style*="justify-content:space-between"]');
  const count=document.getElementById('count');
- const groups=new Map();
- eligible.forEach(t=>{const key=t.examCategory;if(!groups.has(key))groups.set(key,{key,name:key,items:[]});groups.get(key).items.push(t);});
+ const topTypes=[
+  {key:'exam_types',name:'Exam Types',desc:'Choose an examination such as SSC or Railway.'},
+  {key:'subject_wise',name:'Subject-Wise Practice',desc:'Practise individual subjects and topics.'},
+  {key:'pyq',name:'PYQ',desc:'Previous Year Question Papers.'},
+  {key:'full_mock',name:'Full Mock Tests',desc:'Complete exam-pattern CBT mock tests.'}
+ ];
  if(navGroup===null){
-  const rows=[...groups.values()].sort((a,b)=>a.name.localeCompare(b.name));
-  count.textContent='Showing '+rows.length+' exam categories';
-  if(heading)heading.querySelector('h2').textContent=filter==='All'?'Choose an Exam Category':filter+' — Exam Categories';
-  host.innerHTML=rows.map(g=>'<article class="test"><div><div class="testhead"><span class="tag">EXAM CATEGORY</span><span class="type">'+g.items.length+' tests</span></div><h3>'+nhEsc(g.name)+'</h3><p>Choose this category to view available practice sections.</p></div><button class="start" type="button" data-nh-group="'+nhEsc(g.key)+'">Explore Category →</button></article>').join('');
-  empty.style.display=rows.length?'none':'block';
+  count.textContent='4 test types';
+  if(heading)heading.querySelector('h2').textContent='Choose Test Type';
+  host.innerHTML=topTypes.map(g=>'<article class="test"><div><div class="testhead"><span class="tag">TEST TYPE</span></div><h3>'+g.name+'</h3><p>'+g.desc+'</p></div><button class="start" type="button" data-nh-group="'+g.key+'">Explore →</button></article>').join('');
+  empty.style.display='none';
   return;
  }
- const group=groups.get(navGroup);
- if(!group){navGroup=null;navSection=null;render();return;}
- if(navSection===null){
-  const sections=new Map();
-  group.items.forEach(t=>{if(!sections.has(t.type))sections.set(t.type,{key:t.type,name:t.sectionName,items:[]});sections.get(t.type).items.push(t);});
-  const rows=[...sections.values()].sort((a,b)=>a.name.localeCompare(b.name));
-  count.textContent='Showing '+rows.length+' practice sections';
-  if(heading)heading.querySelector('h2').textContent=group.name+' — Practice';
-  host.innerHTML='<div style="grid-column:1/-1"><button class="chip" type="button" data-nh-back>← All Exam Categories</button></div>'+rows.map(g=>'<article class="test"><div><div class="testhead"><span class="tag">PRACTICE SECTION</span><span class="type">'+g.items.length+' tests</span></div><h3>'+nhEsc(g.name)+'</h3><p>Only published and available tests are shown.</p></div><button class="start" type="button" data-nh-section="'+nhEsc(g.key)+'">View Tests →</button></article>').join('');
-  empty.style.display=rows.length?'none':'block';
-  return;
- }
- const section=group.items.filter(t=>t.type===navSection);
- count.textContent='Showing '+section.length+' tests';
- if(heading)heading.querySelector('h2').textContent=group.name+' — '+(section[0]?.sectionName||navSection);
- host.innerHTML='<div style="grid-column:1/-1"><button class="chip" type="button" data-nh-back>← Back to Practice Sections</button></div>'+section.map(t=>'<article class="test"><div><div class="testhead"><span class="tag">'+nhEsc(t.tag)+'</span><span class="type">'+nhEsc(t.sectionName)+'</span></div><h3>'+nhEsc(t.title)+'</h3><p>'+nhEsc(t.qs)+' Questions · '+nhEsc(t.time)+' · Bilingual'+(t.dynamic?' · +'+nhEsc(t.positive)+' / −'+nhEsc(t.negative)+' marks':'')+'</p></div>'+(t.dynamic||t.caMonthKey||questionBank[t.id]?'<button class="start" type="button" data-nh-assessment="'+nhEsc(t.id)+'">Start Test →</button>':'<button class="start" disabled style="opacity:.5;cursor:default">Unavailable</button>')+'</article>').join('');
- empty.style.display=section.length?'none':'block';
+ let selectedRows=[];
+ if(navGroup==='exam_types'){
+  const groups=new Map();
+  eligible.filter(t=>t.type!=='Subject-Wise'&&t.type!=='PYQ Papers').forEach(t=>{const k=t.examCategory;if(!groups.has(k))groups.set(k,[]);groups.get(k).push(t);});
+  if(navSection===null){
+   const rows=[...groups.entries()].sort((a,b)=>a[0].localeCompare(b[0]));
+   count.textContent=rows.length+' exam types';
+   if(heading)heading.querySelector('h2').textContent='Exam Types';
+   host.innerHTML='<div style="grid-column:1/-1"><button class="chip" type="button" data-nh-back>← All Test Types</button></div>'+rows.map(([name,items])=>'<article class="test"><div><div class="testhead"><span class="tag">EXAM TYPE</span><span class="type">'+items.length+' tests</span></div><h3>'+nhEsc(name)+'</h3><p>Available examination tests.</p></div><button class="start" type="button" data-nh-section="'+nhEsc(name)+'">View Tests →</button></article>').join('');
+   empty.style.display=rows.length?'none':'block';return;
+  }
+  selectedRows=groups.get(navSection)||[];
+ }else if(navGroup==='subject_wise')selectedRows=eligible.filter(t=>t.type==='Subject-Wise');
+ else if(navGroup==='pyq')selectedRows=eligible.filter(t=>t.type==='PYQ Papers');
+ else if(navGroup==='full_mock')selectedRows=eligible.filter(t=>t.type==='Full Mock');
+ count.textContent='Showing '+selectedRows.length+' tests';
+ const title=topTypes.find(x=>x.key===navGroup)?.name||'Available Tests';
+ if(heading)heading.querySelector('h2').textContent=title+(navSection?' — '+navSection:'');
+ host.innerHTML='<div style="grid-column:1/-1"><button class="chip" type="button" data-nh-back>← '+(navGroup==='exam_types'?'Back to Exam Types':'All Test Types')+'</button></div>'+selectedRows.map(t=>'<article class="test"><div><div class="testhead"><span class="tag">'+nhEsc(t.tag)+'</span><span class="type">'+nhEsc(t.sectionName)+'</span></div><h3>'+nhEsc(t.title)+'</h3><p>'+nhEsc(t.qs)+' Questions · '+nhEsc(t.time)+' · Bilingual'+(t.dynamic?' · +'+nhEsc(t.positive)+' / −'+nhEsc(t.negative)+' marks':'')+'</p></div>'+(t.dynamic||t.caMonthKey||questionBank[t.id]?'<button class="start" type="button" data-nh-assessment="'+nhEsc(t.id)+'">Start Test →</button>':'<button class="start" disabled style="opacity:.5;cursor:default">Unavailable</button>')+'</article>').join('');
+ empty.style.display=selectedRows.length?'none':'block';
 }
 document.getElementById('grid').addEventListener('click',function(e){
  const start=e.target.closest('[data-nh-assessment]');
