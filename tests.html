@@ -164,7 +164,7 @@
 const caMonthNames=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const caArchive=window.NH_CURRENT_AFFAIRS_2022;
 const currentAffairsTests=caArchive&&caArchive.months?Object.keys(caArchive.months).map(function(key){
- const match=key.match(/^([A-Za-z]+)(?:_(\\d{4}))?$/);
+ const match=key.match(/^([A-Za-z]+)(?:_(\d{4}))?$/);
  if(!match)return null;
  const month=match[1],year=Number(match[2]||2022),monthNo=caMonthNames.indexOf(month)+1,data=caArchive.months[key];
  if(!monthNo||!Array.isArray(data.questions)||data.questions.length!==20)return null;
