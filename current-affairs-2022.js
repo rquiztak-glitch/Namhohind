@@ -13654,6 +13654,573 @@ window.NH_CURRENT_AFFAIRS_2022 = {
           "explanation": "Made in 3D – Seed the Future Entrepreneurs is the correct answer. (यही सही उत्तर है।)"
         }
       ]
+    },
+    "July_2024": {
+      "month_number": 7,
+      "title": "July 2024 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 121,
+          "type": "mcq",
+          "question": "Who was appointed as the next Chief of the Naval Staff of India in 2024? (2024 में भारत के अगले नौसेना अध्यक्ष के रूप में किसे नियुक्त किया गया?)",
+          "question_en": "Who was appointed as the next Chief of the Naval Staff of India in 2024?",
+          "question_hi": "2024 में भारत के अगले नौसेना अध्यक्ष के रूप में किसे नियुक्त किया गया?",
+          "options": [
+            "A) Admiral R. Hari Kumar (एडमिरल आर. हरि कुमार)",
+            "B) Admiral Dinesh Kumar Tripathi (एडमिरल दिनेश कुमार त्रिपाठी)",
+            "C) Air Chief Marshal V.R. Chaudhari",
+            "D) General Anil Chauhan"
+          ],
+          "options_en": [
+            "Admiral R. Hari Kumar",
+            "Admiral Dinesh Kumar Tripathi",
+            "Air Chief Marshal V.R. Chaudhari",
+            "General Anil Chauhan"
+          ],
+          "options_hi": [
+            "एडमिरल आर. हरि कुमार",
+            "एडमिरल दिनेश कुमार त्रिपाठी",
+            "Air Chief Marshal V.R. Chaudhari",
+            "General Anil Chauhan"
+          ],
+          "correct_option": 1,
+          "answer": "Admiral Dinesh Kumar Tripathi (एडमिरल दिनेश कुमार त्रिपाठी)",
+          "explanation": "Admiral Dinesh Kumar Tripathi (एडमिरल दिनेश कुमार त्रिपाठी) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 122,
+          "type": "mcq",
+          "question": "Which country received delivery of the BrahMos missile system from India in 2024? (2024 में भारत से ब्रह्मोस मिसाइल सिस्टम की डिलीवरी किस देश को की गई?)",
+          "question_en": "Which country received delivery of the BrahMos missile system from India in 2024?",
+          "question_hi": "2024 में भारत से ब्रह्मोस मिसाइल सिस्टम की डिलीवरी किस देश को की गई?",
+          "options": [
+            "A) Indonesia (इंडोनेशिया)",
+            "B) Malaysia (मलेशिया)",
+            "C) Philippines (फ़िलीपींस)",
+            "D) Vietnam (वियतनाम)"
+          ],
+          "options_en": [
+            "Indonesia",
+            "Malaysia",
+            "Philippines",
+            "Vietnam"
+          ],
+          "options_hi": [
+            "इंडोनेशिया",
+            "मलेशिया",
+            "फ़िलीपींस",
+            "वियतनाम"
+          ],
+          "correct_option": 2,
+          "answer": "Philippines (फ़िलीपींस)",
+          "explanation": "Philippines (फ़िलीपींस) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 123,
+          "type": "mcq",
+          "question": "Which country partnered with India to launch a Maritime Rescue Coordination Centre in July 2024? (जुलाई 2024 में भारत के साथ समुद्री बचाव समन्वय केंद्र की शुरुआत किस देश ने की?)",
+          "question_en": "Which country partnered with India to launch a Maritime Rescue Coordination Centre in July 2024?",
+          "question_hi": "जुलाई 2024 में भारत के साथ समुद्री बचाव समन्वय केंद्र की शुरुआत किस देश ने की?",
+          "options": [
+            "A) USA (अमेरिका)",
+            "B) China (चीन)",
+            "C) Sri Lanka (श्रीलंका)",
+            "D) Maldives (मालदीव)"
+          ],
+          "options_en": [
+            "USA",
+            "China",
+            "Sri Lanka",
+            "Maldives"
+          ],
+          "options_hi": [
+            "अमेरिका",
+            "चीन",
+            "श्रीलंका",
+            "मालदीव"
+          ],
+          "correct_option": 2,
+          "answer": "Sri Lanka (श्रीलंका)",
+          "explanation": "Sri Lanka (श्रीलंका) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 124,
+          "type": "mcq",
+          "question": "Over which river is the world’s highest railway bridge located? (दुनिया का सबसे ऊंचा रेलवे ब्रिज किस नदी पर बना है?)",
+          "question_en": "Over which river is the world’s highest railway bridge located?",
+          "question_hi": "दुनिया का सबसे ऊंचा रेलवे ब्रिज किस नदी पर बना है?",
+          "options": [
+            "A) Chenab (चिनाब)",
+            "B) Mahananda (महानंदा)",
+            "C) Ghaghara (घाघरा)",
+            "D) Teesta (तीस्ता)"
+          ],
+          "options_en": [
+            "Chenab",
+            "Mahananda",
+            "Ghaghara",
+            "Teesta"
+          ],
+          "options_hi": [
+            "चिनाब",
+            "महानंदा",
+            "घाघरा",
+            "तीस्ता"
+          ],
+          "correct_option": 0,
+          "answer": "Chenab (चिनाब)",
+          "explanation": "Chenab (चिनाब) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 125,
+          "type": "mcq",
+          "question": "Which state’s decision to raise reservation from 50% to 65% was struck down by the High Court in 2024? (किस राज्य में आरक्षण को 50% से 65% करने का फैसला हाई कोर्ट ने रद्द किया?)",
+          "question_en": "Which state’s decision to raise reservation from 50% to 65% was struck down by the High Court in 2024?",
+          "question_hi": "किस राज्य में आरक्षण को 50% से 65% करने का फैसला हाई कोर्ट ने रद्द किया?",
+          "options": [
+            "A) Jharkhand (झारखंड)",
+            "B) Bihar (बिहार)",
+            "C) Delhi (दिल्ली)",
+            "D) Rajasthan (राजस्थान)"
+          ],
+          "options_en": [
+            "Jharkhand",
+            "Bihar",
+            "Delhi",
+            "Rajasthan"
+          ],
+          "options_hi": [
+            "झारखंड",
+            "बिहार",
+            "दिल्ली",
+            "राजस्थान"
+          ],
+          "correct_option": 1,
+          "answer": "Bihar (बिहार)",
+          "explanation": "Bihar (बिहार) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 126,
+          "type": "mcq",
+          "question": "Avani Prashanth / Anvitha Narendra gained attention in July 2024 for which sport? (जुलाई 2024 में अंविता नरेंद्र किस खेल के लिए चर्चा में रहीं?)",
+          "question_en": "Avani Prashanth / Anvitha Narendra gained attention in July 2024 for which sport?",
+          "question_hi": "जुलाई 2024 में अंविता नरेंद्र किस खेल के लिए चर्चा में रहीं?",
+          "options": [
+            "A) Golf (गोल्फ)",
+            "B) Chess (शतरंज)",
+            "C) Tennis (टेनिस)",
+            "D) Badminton (बैडमिंटन)"
+          ],
+          "options_en": [
+            "Golf",
+            "Chess",
+            "Tennis",
+            "Badminton"
+          ],
+          "options_hi": [
+            "गोल्फ",
+            "शतरंज",
+            "टेनिस",
+            "बैडमिंटन"
+          ],
+          "correct_option": 0,
+          "answer": "Golf (गोल्फ)",
+          "explanation": "Golf (गोल्फ) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 127,
+          "type": "mcq",
+          "question": "Which edition of International Day of Yoga was observed in 2024? (2024 में अंतर्राष्ट्रीय योग दिवस का कौन सा संस्करण मनाया गया?)",
+          "question_en": "Which edition of International Day of Yoga was observed in 2024?",
+          "question_hi": "2024 में अंतर्राष्ट्रीय योग दिवस का कौन सा संस्करण मनाया गया?",
+          "options": [
+            "A) 8th (8वां)",
+            "B) 9th (9वां)",
+            "C) 10th (10वां)",
+            "D) 11th (11वां)"
+          ],
+          "options_en": [
+            "8th",
+            "9th",
+            "10th",
+            "11th"
+          ],
+          "options_hi": [
+            "8वां",
+            "9वां",
+            "10वां",
+            "11वां"
+          ],
+          "correct_option": 2,
+          "answer": "10th (10वां)",
+          "explanation": "10th (10वां) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 128,
+          "type": "mcq",
+          "question": "Which city in Iran featured in mid-2024 reports about drone interceptions? (2024 के क्षेत्रीय सुरक्षा समाचारों में चर्चित ईरान का शहर कौन सा था?)",
+          "question_en": "Which city in Iran featured in mid-2024 reports about drone interceptions?",
+          "question_hi": "2024 के क्षेत्रीय सुरक्षा समाचारों में चर्चित ईरान का शहर कौन सा था?",
+          "options": [
+            "A) Isfahan (इस्फहान)",
+            "B) Tehran (तेहरान)",
+            "C) Shiraz (शिराज)",
+            "D) Tabriz (तबरीज़)"
+          ],
+          "options_en": [
+            "Isfahan",
+            "Tehran",
+            "Shiraz",
+            "Tabriz"
+          ],
+          "options_hi": [
+            "इस्फहान",
+            "तेहरान",
+            "शिराज",
+            "तबरीज़"
+          ],
+          "correct_option": 0,
+          "answer": "Isfahan (इस्फहान)",
+          "explanation": "Isfahan (इस्फहान) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 129,
+          "type": "mcq",
+          "question": "Which Indian state had six districts where low/zero voting was reported in a phase of the 2024 elections? (2024 के चुनावों के संदर्भ में किस राज्य के 6 जिलों में मतदान बहिष्कार की घटना चर्चित रही?)",
+          "question_en": "Which Indian state had six districts where low/zero voting was reported in a phase of the 2024 elections?",
+          "question_hi": "2024 के चुनावों के संदर्भ में किस राज्य के 6 जिलों में मतदान बहिष्कार की घटना चर्चित रही?",
+          "options": [
+            "A) Tamil Nadu (तमिलनाडु)",
+            "B) Nagaland (नगालैंड)",
+            "C) Manipur (मणिपुर)",
+            "D) Tripura (त्रिपुरा)"
+          ],
+          "options_en": [
+            "Tamil Nadu",
+            "Nagaland",
+            "Manipur",
+            "Tripura"
+          ],
+          "options_hi": [
+            "तमिलनाडु",
+            "नगालैंड",
+            "मणिपुर",
+            "त्रिपुरा"
+          ],
+          "correct_option": 1,
+          "answer": "Nagaland (नगालैंड)",
+          "explanation": "Nagaland (नगालैंड) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 130,
+          "type": "mcq",
+          "question": "Which country recalled an Indian brand’s fish curry masala in 2024 food-safety updates? (2024 के खाद्य सुरक्षा अपडेट में किस देश ने एक भारतीय कंपनी के फिश करी मसाले को वापस मंगाया?)",
+          "question_en": "Which country recalled an Indian brand’s fish curry masala in 2024 food-safety updates?",
+          "question_hi": "2024 के खाद्य सुरक्षा अपडेट में किस देश ने एक भारतीय कंपनी के फिश करी मसाले को वापस मंगाया?",
+          "options": [
+            "A) Singapore (सिंगापुर)",
+            "B) Canada (कनाडा)",
+            "C) United Kingdom (ब्रिटेन)",
+            "D) UAE (यूएई)"
+          ],
+          "options_en": [
+            "Singapore",
+            "Canada",
+            "United Kingdom",
+            "UAE"
+          ],
+          "options_hi": [
+            "सिंगापुर",
+            "कनाडा",
+            "ब्रिटेन",
+            "यूएई"
+          ],
+          "correct_option": 0,
+          "answer": "Singapore (सिंगापुर)",
+          "explanation": "Singapore (सिंगापुर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 131,
+          "type": "mcq",
+          "question": "Which portal was launched by Union Education Minister Dharmendra Pradhan in 2024 for apprenticeships? (केंद्रीय शिक्षा मंत्री धर्मेंद्र प्रधान ने अप्रेंटिसशिप के लिए कौन सा पोर्टल लॉन्च किया?)",
+          "question_en": "Which portal was launched by Union Education Minister Dharmendra Pradhan in 2024 for apprenticeships?",
+          "question_hi": "केंद्रीय शिक्षा मंत्री धर्मेंद्र प्रधान ने अप्रेंटिसशिप के लिए कौन सा पोर्टल लॉन्च किया?",
+          "options": [
+            "A) PM Kaushal Portal",
+            "B) National Apprenticeship and Training Scheme 2.0 Portal",
+            "C) Skill India Digital Hub",
+            "D) Yuva Sangam Portal"
+          ],
+          "options_en": [
+            "PM Kaushal Portal",
+            "National Apprenticeship and Training Scheme 2.0 Portal",
+            "Skill India Digital Hub",
+            "Yuva Sangam Portal"
+          ],
+          "options_hi": [
+            "PM Kaushal Portal",
+            "National Apprenticeship and Training Scheme 2.0 Portal",
+            "Skill India Digital Hub",
+            "Yuva Sangam Portal"
+          ],
+          "correct_option": 1,
+          "answer": "National Apprenticeship and Training Scheme 2.0 Portal",
+          "explanation": "National Apprenticeship and Training Scheme 2.0 Portal is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 132,
+          "type": "mcq",
+          "question": "Which institution supported the Ministry of Education in developing NATS 2.0? (NATS 2.0 पोर्टल के विकास में शिक्षा मंत्रालय को किस संस्था का सहयोग मिला?)",
+          "question_en": "Which institution supported the Ministry of Education in developing NATS 2.0?",
+          "question_hi": "NATS 2.0 पोर्टल के विकास में शिक्षा मंत्रालय को किस संस्था का सहयोग मिला?",
+          "options": [
+            "A) UGC",
+            "B) AICTE",
+            "C) NCERT",
+            "D) CSIR"
+          ],
+          "options_en": [
+            "UGC",
+            "AICTE",
+            "NCERT",
+            "CSIR"
+          ],
+          "options_hi": [
+            "UGC",
+            "AICTE",
+            "NCERT",
+            "CSIR"
+          ],
+          "correct_option": 1,
+          "answer": "AICTE",
+          "explanation": "AICTE is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 133,
+          "type": "mcq",
+          "question": "Which bill did Civil Aviation Minister K. Ram Mohan Naidu introduce to replace the Aircraft Act, 1934? (एयरक्राफ्ट एक्ट, 1934 के स्थान पर कौन सा विधेयक पेश किया गया?)",
+          "question_en": "Which bill did Civil Aviation Minister K. Ram Mohan Naidu introduce to replace the Aircraft Act, 1934?",
+          "question_hi": "एयरक्राफ्ट एक्ट, 1934 के स्थान पर कौन सा विधेयक पेश किया गया?",
+          "options": [
+            "A) Bharatiya Nagarik Bill",
+            "B) Bharatiya Vayuyan Vidheyak 2024",
+            "C) Bharat Aviation Act",
+            "D) Sky Safety Bill 2024"
+          ],
+          "options_en": [
+            "Bharatiya Nagarik Bill",
+            "Bharatiya Vayuyan Vidheyak 2024",
+            "Bharat Aviation Act",
+            "Sky Safety Bill 2024"
+          ],
+          "options_hi": [
+            "Bharatiya Nagarik Bill",
+            "Bharatiya Vayuyan Vidheyak 2024",
+            "Bharat Aviation Act",
+            "Sky Safety Bill 2024"
+          ],
+          "correct_option": 1,
+          "answer": "Bharatiya Vayuyan Vidheyak 2024",
+          "explanation": "Bharatiya Vayuyan Vidheyak 2024 is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 134,
+          "type": "mcq",
+          "question": "In which states was India’s multinational air exercise Tarang Shakti 2024 scheduled? (भारत के बहुराष्ट्रीय वायु अभ्यास तरंग शक्ति 2024 का आयोजन किन राज्यों में हुआ?)",
+          "question_en": "In which states was India’s multinational air exercise Tarang Shakti 2024 scheduled?",
+          "question_hi": "भारत के बहुराष्ट्रीय वायु अभ्यास तरंग शक्ति 2024 का आयोजन किन राज्यों में हुआ?",
+          "options": [
+            "A) Ladakh and Rajasthan",
+            "B) Tamil Nadu and Rajasthan",
+            "C) Uttarakhand and Kerala",
+            "D) Gujarat and Maharashtra"
+          ],
+          "options_en": [
+            "Ladakh and Rajasthan",
+            "Tamil Nadu and Rajasthan",
+            "Uttarakhand and Kerala",
+            "Gujarat and Maharashtra"
+          ],
+          "options_hi": [
+            "Ladakh and Rajasthan",
+            "Tamil Nadu and Rajasthan",
+            "Uttarakhand and Kerala",
+            "Gujarat and Maharashtra"
+          ],
+          "correct_option": 1,
+          "answer": "Tamil Nadu and Rajasthan",
+          "explanation": "Tamil Nadu and Rajasthan is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 135,
+          "type": "mcq",
+          "question": "Who became the first woman Director General Medical Services (Army)? (सेना की महानिदेशक चिकित्सा सेवा का पद संभालने वाली पहली महिला कौन बनीं?)",
+          "question_en": "Who became the first woman Director General Medical Services (Army)?",
+          "question_hi": "सेना की महानिदेशक चिकित्सा सेवा का पद संभालने वाली पहली महिला कौन बनीं?",
+          "options": [
+            "A) Lt Gen Kavita Sahai",
+            "B) Lt Gen Sadhna Saxena Nair",
+            "C) Maj Gen Neeta Verma",
+            "D) Air Marshal Punita Arora"
+          ],
+          "options_en": [
+            "Lt Gen Kavita Sahai",
+            "Lt Gen Sadhna Saxena Nair",
+            "Maj Gen Neeta Verma",
+            "Air Marshal Punita Arora"
+          ],
+          "options_hi": [
+            "Lt Gen Kavita Sahai",
+            "Lt Gen Sadhna Saxena Nair",
+            "Maj Gen Neeta Verma",
+            "Air Marshal Punita Arora"
+          ],
+          "correct_option": 1,
+          "answer": "Lt Gen Sadhna Saxena Nair",
+          "explanation": "Lt Gen Sadhna Saxena Nair is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 136,
+          "type": "mcq",
+          "question": "Who became the world’s youngest and fastest female para swimmer to swim solo across the English Channel? (इंग्लिश चैनल को अकेले पार करने वाली दुनिया की सबसे युवा और तेज़ महिला पैरा तैराक कौन बनीं?)",
+          "question_en": "Who became the world’s youngest and fastest female para swimmer to swim solo across the English Channel?",
+          "question_hi": "इंग्लिश चैनल को अकेले पार करने वाली दुनिया की सबसे युवा और तेज़ महिला पैरा तैराक कौन बनीं?",
+          "options": [
+            "A) Shivani Kataria",
+            "B) Jiya Rai",
+            "C) Poorva Shetye",
+            "D) Bhakti Sharma"
+          ],
+          "options_en": [
+            "Shivani Kataria",
+            "Jiya Rai",
+            "Poorva Shetye",
+            "Bhakti Sharma"
+          ],
+          "options_hi": [
+            "Shivani Kataria",
+            "Jiya Rai",
+            "Poorva Shetye",
+            "Bhakti Sharma"
+          ],
+          "correct_option": 1,
+          "answer": "Jiya Rai",
+          "explanation": "Jiya Rai is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 137,
+          "type": "mcq",
+          "question": "Which organization signed an MoU with GBPUAT to develop India’s first Standardized Agriculture Demonstration Farm? (भारत के पहले स्टैंडर्डाइज्ड एग्रीकल्चर डेमोंस्ट्रेशन फार्म के लिए GBPUAT के साथ किसने समझौता किया?)",
+          "question_en": "Which organization signed an MoU with GBPUAT to develop India’s first Standardized Agriculture Demonstration Farm?",
+          "question_hi": "भारत के पहले स्टैंडर्डाइज्ड एग्रीकल्चर डेमोंस्ट्रेशन फार्म के लिए GBPUAT के साथ किसने समझौता किया?",
+          "options": [
+            "A) Bureau of Indian Standards (BIS)",
+            "B) NABARD",
+            "C) ICAR",
+            "D) FSSAI"
+          ],
+          "options_en": [
+            "Bureau of Indian Standards",
+            "NABARD",
+            "ICAR",
+            "FSSAI"
+          ],
+          "options_hi": [
+            "BIS",
+            "NABARD",
+            "ICAR",
+            "FSSAI"
+          ],
+          "correct_option": 0,
+          "answer": "Bureau of Indian Standards (BIS)",
+          "explanation": "Bureau of Indian Standards (BIS) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 138,
+          "type": "mcq",
+          "question": "Which state launched the Mukhyamantri Maiyaan Samman Yojana offering ₹1,000 per month to eligible women? (पात्र महिलाओं को ₹1,000 प्रति माह देने वाली मुख्यमंत्री मंईयां सम्मान योजना किस राज्य ने शुरू की?)",
+          "question_en": "Which state launched the Mukhyamantri Maiyaan Samman Yojana offering ₹1,000 per month to eligible women?",
+          "question_hi": "पात्र महिलाओं को ₹1,000 प्रति माह देने वाली मुख्यमंत्री मंईयां सम्मान योजना किस राज्य ने शुरू की?",
+          "options": [
+            "A) Odisha",
+            "B) Uttar Pradesh",
+            "C) Jharkhand",
+            "D) Bihar"
+          ],
+          "options_en": [
+            "Odisha",
+            "Uttar Pradesh",
+            "Jharkhand",
+            "Bihar"
+          ],
+          "options_hi": [
+            "Odisha",
+            "Uttar Pradesh",
+            "Jharkhand",
+            "Bihar"
+          ],
+          "correct_option": 2,
+          "answer": "Jharkhand",
+          "explanation": "Jharkhand is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 139,
+          "type": "mcq",
+          "question": "Which multilateral bank committed $200 million for solid waste management and sanitation across 100 cities in eight states? (8 राज्यों के 100 शहरों में ठोस अपशिष्ट प्रबंधन और स्वच्छता के लिए 200 मिलियन डॉलर किसने दिए?)",
+          "question_en": "Which multilateral bank committed $200 million for solid waste management and sanitation across 100 cities in eight states?",
+          "question_hi": "8 राज्यों के 100 शहरों में ठोस अपशिष्ट प्रबंधन और स्वच्छता के लिए 200 मिलियन डॉलर किसने दिए?",
+          "options": [
+            "A) World Bank",
+            "B) Asian Development Bank (ADB)",
+            "C) IMF",
+            "D) AIIB"
+          ],
+          "options_en": [
+            "World Bank",
+            "Asian Development Bank",
+            "IMF",
+            "AIIB"
+          ],
+          "options_hi": [
+            "World Bank",
+            "ADB",
+            "IMF",
+            "AIIB"
+          ],
+          "correct_option": 1,
+          "answer": "Asian Development Bank (ADB)",
+          "explanation": "Asian Development Bank (ADB) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 140,
+          "type": "mcq",
+          "question": "Which Indian institute conferred an honorary Doctor of Science on Sundar Pichai in 2024 updates? (2024 के अपडेट में सुंदर पिचाई को मानद डॉक्टर ऑफ साइंस किस संस्थान से जुड़ा संदर्भ मिला?)",
+          "question_en": "Which Indian institute conferred an honorary Doctor of Science on Sundar Pichai in 2024 updates?",
+          "question_hi": "2024 के अपडेट में सुंदर पिचाई को मानद डॉक्टर ऑफ साइंस किस संस्थान से जुड़ा संदर्भ मिला?",
+          "options": [
+            "A) IIT Bombay",
+            "B) IIT Kharagpur",
+            "C) IISc Bengaluru",
+            "D) IIT Madras"
+          ],
+          "options_en": [
+            "IIT Bombay",
+            "IIT Kharagpur",
+            "IISc Bengaluru",
+            "IIT Madras"
+          ],
+          "options_hi": [
+            "IIT Bombay",
+            "IIT Kharagpur",
+            "IISc Bengaluru",
+            "IIT Madras"
+          ],
+          "correct_option": 0,
+          "answer": "IIT Bombay",
+          "explanation": "IIT Bombay is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
     }
   }
 };
