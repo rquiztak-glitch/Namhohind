@@ -2658,7 +2658,7 @@ body.nh-reader-open{overflow:hidden!important}
 
 <script src="/state-gk.js"></script>
 
-<script src="/current-affairs-2022.js?v=20270102-240"></script>
+<script src="/current-affairs-2022.js?v=20270102-2024-80"></script>
 <script>
 function openCurrentAffairs(){
  document.querySelectorAll('main>section').forEach(function(el){el.hidden=true;});
@@ -2673,9 +2673,11 @@ function initCurrentAffairs(){
  var archive=window.NH_CURRENT_AFFAIRS_2022,select=document.getElementById('nhCaMonth');
  if(!archive||!archive.months){document.getElementById('nhCaQuestions').innerHTML='<div class="nh-ca-empty">The 2022 question archive could not be loaded. Please refresh and try again.</div>';return;}
  if(select.options.length===0){
-  Object.keys(archive.months).forEach(function(month){if(month==='January_2023')return;var opt=document.createElement('option');opt.value=month;opt.textContent=month+' 2022';select.appendChild(opt);});
-  var jan23=document.createElement('option');jan23.value='January_2023';jan23.textContent='January 2023';select.appendChild(jan23);
-  select.value=archive.months.January_2023?'January_2023':Object.keys(archive.months)[0];
+  Object.keys(archive.months).forEach(function(key){
+   var match=key.match(/^(.+?)_(2023|2024)$/),label=match?match[1]+' '+match[2]:key+' 2022';
+   var opt=document.createElement('option');opt.value=key;opt.textContent=label;select.appendChild(opt);
+  });
+  select.value=archive.months.January_2024?'January_2024':(archive.months.January_2023?'January_2023':Object.keys(archive.months)[0]);
  }
  renderCurrentAffairs();
 }
@@ -2733,16 +2735,16 @@ function nhCaReveal(button){
  window.nhCaShowMonths=function(year){if(year)selectedYear=Number(year);renderMonthCards();setView('months');};
  window.nhCaOpenMonth=function(month,year){
   var archive=window.NH_CURRENT_AFFAIRS_2022,select=byId('nhCaMonth');
-  var monthKey=(Number(year)===2023)?month+'_2023':month;
-  if(![2022,2023].includes(Number(year))||!archive||!archive.months||!archive.months[monthKey]||!select)return;
+  var monthKey=(Number(year)===2022)?month:month+'_'+year;
+  if(![2022,2023,2024].includes(Number(year))||!archive||!archive.months||!archive.months[monthKey]||!select)return;
   select.value=monthKey;byId('nhCaSelectedMonth').textContent=month+' '+year;setView('questions');
   if(typeof window.renderCurrentAffairs==='function')window.renderCurrentAffairs();
  };
  function renderYearCards(){
   var host=byId('nhCaYearGrid');if(!host)return;
   host.innerHTML=[2022,2023,2024,2025,2026].map(function(year){
-   var status=year===2022?'12 months · 240 questions':(year===2023?'12 months · 240 questions':'12 months · Content coming soon');
-   return '<button class="nh-ca-year-card" type="button" onclick="nhCaShowMonths('+year+')"><strong>Current Affairs '+year+'</strong><span>'+status+'</span><em>'+((year===2022||year===2023)?'Available →':'View Months →')+'</em></button>';
+   var status=year===2022?'12 months · 240 questions':(year===2023?'5 months · 100 questions':(year===2024?'4 months · 80 questions':'12 months · Content coming soon'));
+   return '<button class="nh-ca-year-card" type="button" onclick="nhCaShowMonths('+year+')"><strong>Current Affairs '+year+'</strong><span>'+status+'</span><em>'+((year===2022||year===2023||year===2024)?'Available →':'View Months →')+'</em></button>';
   }).join('');
  }
  function renderMonthCards(){
@@ -2750,7 +2752,7 @@ function nhCaReveal(button){
   byId('nhCaSelectedYear').textContent='Current Affairs '+selectedYear;
   host.innerHTML=months.map(function(month){
    var data=selectedYear===2022&&archive&&archive.months?archive.months[month]:null;
-   if(selectedYear===2023&&archive&&archive.months)data=archive.months[month+'_2023']||null;
+   if(selectedYear!==2022&&archive&&archive.months)data=archive.months[month+'_'+selectedYear]||null;
    var available=!!(data&&Array.isArray(data.questions)&&data.questions.length);
    if(!available)return '<button class="nh-ca-month-card" type="button" disabled aria-disabled="true"><strong>'+month+' '+selectedYear+'</strong><span>Monthly practice questions</span><em>Coming Soon</em></button>';
    return '<button class="nh-ca-month-card" type="button" onclick="nhCaOpenMonth(\''+month+'\','+selectedYear+')"><strong>'+month+' '+selectedYear+'</strong><span>'+data.questions.length+' questions</span><em>Open Month →</em></button>';
@@ -2763,7 +2765,7 @@ function nhCaReveal(button){
   window.scrollTo({top:0,behavior:'smooth'});
   if(location.hash!=='#current-affairs')history.pushState({page:'current-affairs'},'','#current-affairs');
   if(typeof window.initCurrentAffairs==='function')window.initCurrentAffairs();
-  selectedYear=2023;renderYearCards();renderMonthCards();setView('years');
+  selectedYear=2024;renderYearCards();renderMonthCards();setView('years');
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){renderYearCards();renderMonthCards();});
  else {renderYearCards();renderMonthCards();}
