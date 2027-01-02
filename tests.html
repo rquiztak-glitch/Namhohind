@@ -453,7 +453,7 @@ render();
  window.nhCloseModal=id=>document.getElementById(id).classList.remove('show');
  window.nhOpenSubmit=()=>{const a=Object.keys(ans).length,r=Object.values(review).filter(Boolean).length;document.getElementById('nhSummaryCounts').innerHTML='<b>Total Questions:</b> '+qlist().length+'<br><b>Answered:</b> '+a+'<br><b>Not Answered:</b> '+(visited.size-a)+'<br><b>Marked for Review:</b> '+r+'<br><b>Not Visited:</b> '+(qlist().length-visited.size);document.getElementById('nhSubmitModal').classList.add('show')};
  window.nhPaper=()=>{document.getElementById('nhPaperBody').innerHTML=qlist().map((q,i)=>'<p><b>'+(i+1)+'.</b> '+esc(q.hi||q.en)+'</p>').join('');document.getElementById('nhPaperModal').classList.add('show')};
- window.nhInstructions=()=>{document.getElementById('nhInfoBody').innerHTML='Correct answer: +'+pos()+' marks.<br>Incorrect answer: −'+neg()+' marks.<br>Use Save &amp; Next to save and continue. Mark for Review &amp; Next flags a question for later review.';document.getElementById('nhInfoModal').classList.add('show')};
+ window.nhInstructions=()=>{document.getElementById('nhInfoBody').innerHTML='Your exam data is saved only on this device. If you clear your browser history, this data will be deleted.<br><br>Correct answer: +'+pos()+' marks.<br>Incorrect answer: −'+neg()+' marks.<br>Use Save &amp; Next to save and continue. Mark for Review &amp; Next flags a question for later review.';document.getElementById('nhInfoModal').classList.add('show')};
   window.nhSubmit=async(autoSubmitted=false)=>{if(finished)return;if(typeof gtag==="function")gtag("event","test_complete",{test_title:(typeof selected!=="undefined"?selected.title:"Namhohind CBT"),question_count:qlist().length,completion_type:autoSubmitted?"auto_submitted":"submitted"});finished=true;clearInterval(timer);let c=0,w=0,s=0;const qs=qlist(),wrong=[];qs.forEach((q,i)=>{if(ans[i]===undefined)s++;else if(Number(ans[i])===Number(q.a))c++;else{w++;wrong.push({q,i,chosen:Number(ans[i])})}});const penalty=w*neg(),score=c*pos()-penalty,attempted=c+w,accuracy=attempted?Math.round(c/attempted*100):0;let saveResult=null;try{if(typeof window.nhCompleteAttempt==='function')saveResult=await window.nhCompleteAttempt({questions:qs,answers:{...ans},review:{...review},correct:c,attempted:attempted,score,totalQuestions:qs.length,status:autoSubmitted?'auto_submitted':'submitted',title:(typeof selected!=='undefined'?selected.title:'Namhohind CBT')});}catch(saveError){console.warn('Attempt save failed:',saveError)}const reviewHtml=wrong.length?wrong.map(({q,i,chosen})=>{const qtext=language==='hi'?(q.hi||q.en||''):(q.en||q.hi||''),opts=language==='hi'?(q.h||q.o||[]):(q.o||q.h||[]),chosenText=opts[chosen]??'—',correctText=opts[Number(q.a)]??'—',explanation=language==='hi'?(q.eh||q.ee||''):(q.ee||q.eh||'');return '<article style="text-align:left;border:1px solid #fecaca;background:#fffafa;border-radius:10px;padding:12px;margin:10px 0"><b style="color:#b91c1c">Q'+(i+1)+' · गलत उत्तर</b><p style="font-weight:750;color:#172b4d;margin:7px 0">'+esc(qtext)+'</p><p style="margin:5px 0;color:#b91c1c"><b>आपका उत्तर:</b> '+String.fromCharCode(65+chosen)+'. '+esc(chosenText)+'</p><p style="margin:5px 0;color:#15803d"><b>सही उत्तर:</b> '+String.fromCharCode(65+Number(q.a))+'. '+esc(correctText)+'</p>'+(explanation?'<p style="margin:7px 0;color:#475569"><b>Explanation:</b> '+esc(explanation)+'</p>':'')+'</article>'}).join(''):'<p style="padding:12px;background:#ecfdf5;border-radius:9px;color:#166534;text-align:left">बहुत बढ़िया! कोई गलत उत्तर नहीं है।</p>';document.getElementById('nhResultBody').innerHTML='<p id="nhSaveStatus" style="font-size:12px;color:#64748b;margin:0 0 12px">'+(saveResult?.message||'Result calculated.')+'</p><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:9px"><div style="padding:12px;background:#eff6ff;border-radius:9px"><b style="font-size:22px">'+score.toFixed(2)+'</b><div>Net Score</div></div><div style="padding:12px;background:#fef3c7;border-radius:9px"><b style="font-size:22px">'+accuracy+'%</b><div>Accuracy</div></div><div style="padding:12px;background:#dcfce7;border-radius:9px"><b style="font-size:22px">'+c+'</b><div>Correct / सही</div></div><div style="padding:12px;background:#fee2e2;border-radius:9px"><b style="font-size:22px">'+w+'</b><div>Wrong / गलत</div></div></div><p style="margin-top:12px;line-height:1.8;text-align:left">Skipped / छोड़े: <b>'+s+'</b><br>Attempted / हल किए: <b>'+attempted+'</b><br>Negative marking: −'+penalty.toFixed(2)+'<br>Total questions: '+qs.length+'</p><h3 style="text-align:left;margin:18px 0 8px">गलत किए गए प्रश्न और सही उत्तर</h3>'+reviewHtml;document.getElementById('nhSubmitModal').classList.remove('show');document.getElementById('nhResultModal').classList.add('show')};
  window.nhFinish=()=>{root().classList.remove('active');clearInterval(timer);if(window.NamhohindTestSecurity)window.NamhohindTestSecurity.setTestProtection(false);if(typeof finish==='function')finish()};
  window.nhExit=()=>{if(confirm('Exit this test? Your current answers will be lost.'))window.nhFinish()};
@@ -471,19 +471,36 @@ render();
  function localRows(){try{const rows=JSON.parse(localStorage.getItem(LOCAL_KEY)||"[]");return Array.isArray(rows)?rows:[]}catch(_){return []}}
  function saveLocal(row){const rows=localRows();rows.unshift(row);localStorage.setItem(LOCAL_KEY,JSON.stringify(rows.slice(0,30)));}
  async function refreshHistory(){
-  const box=document.getElementById("nhHistoryList"),status=document.getElementById("nhHistorySync");
+  const box=document.getElementById("nhHistoryList");
   if(!box)return;
   const rows=localRows().filter(x=>x.status!=="in_progress");
-  if(status)status.textContent=rows.length?"Saved on this device":"History is saved on this device";
-  if(!rows.length){box.textContent="अभी कोई completed test नहीं है। आपका अगला test यहाँ दिखाई देगा।";}
-  else{box.innerHTML=rows.slice(0,10).map(x=>{const pct=x.total?Math.round(x.correct/x.total*100):0;return '<article style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 0;border-top:1px solid #edf1f6"><div style="min-width:0;flex:1"><b style="display:block;color:#17345f;font-size:13px">'+esc(x.title)+'</b><small style="color:#71819a">'+esc(x.date?new Date(x.date).toLocaleString():"")+' · '+Number(x.correct||0)+'/'+Number(x.total||0)+' correct</small></div><div style="text-align:right"><b style="color:#0b2559">'+Number(x.score||0).toFixed(2)+' marks</b><small style="display:block;color:#71819a">'+pct+'% correct</small></div></article>'}).join("");}
-  const avg=rows.length?rows.reduce((a,x)=>a+Number(x.score||0),0)/rows.length:0;
+  if(!rows.length){box.textContent="No completed tests yet. Your submitted test history will appear here.";}
+  else{
+   box.innerHTML=rows.map((x,index)=>{
+    const attempted=Number(x.attempted||0),correct=Number(x.correct||0),wrong=Math.max(0,attempted-correct),skipped=Math.max(0,Number(x.total||0)-attempted);
+    const pct=attempted?Math.round(correct/attempted*100):0;
+    const details=Array.isArray(x.questions)?x.questions.map((q,i)=>{
+     const chosen=x.answers&&x.answers[i]!==undefined?Number(x.answers[i]):null;
+     const opts=Array.isArray(q.o)?q.o:(Array.isArray(q.h)?q.h:[]);
+     const correctIndex=Number(q.a);
+     const question=q.en||q.hi||"Question "+(i+1);
+     const chosenText=chosen===null?"Not answered":(opts[chosen]??"Option "+(chosen+1));
+     const correctText=opts[correctIndex]??"Option "+(correctIndex+1);
+     const result=chosen===null?"Not attempted":(chosen===correctIndex?"Correct":"Incorrect");
+     return '<div style="padding:10px 0;border-top:1px solid #edf1f6"><b>Q'+(i+1)+'. '+esc(question)+'</b><small style="display:block;color:#71819a;margin-top:5px">Your answer: '+esc(chosenText)+' · Correct answer: '+esc(correctText)+' · '+result+'</small></div>';
+    }).join(""):'<p style="color:#71819a">Question-level details are not available for this older attempt.</p>';
+    return '<article style="padding:14px 0;border-top:1px solid #e8edf5"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><div style="min-width:0;flex:1"><b style="display:block;color:#17345f;font-size:14px">'+esc(x.title)+'</b><small style="color:#71819a">'+esc(x.date?new Date(x.date).toLocaleString():"")+'</small></div><div style="text-align:right"><b style="color:#0b2559">'+Number(x.score||0).toFixed(2)+' marks</b><small style="display:block;color:#71819a">'+pct+'% accuracy</small></div></div><div style="display:flex;gap:14px;flex-wrap:wrap;margin:10px 0;color:#52627b;font-size:12px"><span>Correct: '+correct+'</span><span>Wrong: '+wrong+'</span><span>Skipped: '+skipped+'</span><span>Attempted: '+attempted+'/'+Number(x.total||0)+'</span></div><details><summary style="cursor:pointer;color:#174782;font-size:12px;font-weight:800">View attempted questions and answers</summary><div style="margin-top:10px">'+details+'</div></details></article>';
+   }).join("");
+  }
+  const measurable=rows.filter(x=>Number(x.attempted)>0);
+  const correct=measurable.reduce((a,x)=>a+Number(x.correct||0),0),attempted=measurable.reduce((a,x)=>a+Number(x.attempted||0),0);
+  const avg=attempted?Math.round(correct/attempted*100):null;
   const set=(id,val)=>{const el=document.getElementById(id);if(el)el.textContent=val;};
-  set("nhTestsCompleted",String(rows.length));set("nhAverageScore",rows.length?avg.toFixed(2):"—");set("nhLastAttempt",rows[0]?.date?new Date(rows[0].date).toLocaleDateString():"—");set("nhHistoryCount",String(rows.length));
+  set("nhTestsCompleted",String(rows.length));set("nhAverageScore",avg===null?"—":avg+"%");set("nhLastAttempt",rows[0]?.date?new Date(rows[0].date).toLocaleDateString():"—");set("nhHistoryCount",String(rows.length));
  }
  window.nhBeginAttempt=function(){return Promise.resolve(null);};
  window.nhCompleteAttempt=async function(payload){
-  const row={id:"local-"+Date.now(),title:payload.title,date:new Date().toISOString(),correct:Number(payload.correct||0),attempted:Number(payload.attempted||0),total:Number(payload.totalQuestions||0),score:Number(payload.score||0),status:payload.status||"submitted",source:"local"};
+  const row={id:"local-"+Date.now(),title:payload.title,date:new Date().toISOString(),correct:Number(payload.correct||0),attempted:Number(payload.attempted||0),total:Number(payload.totalQuestions||0),score:Number(payload.score||0),questions:Array.isArray(payload.questions)?payload.questions:[],answers:payload.answers&&typeof payload.answers==="object"?payload.answers:{},status:payload.status||"submitted",source:"local"};
   try{saveLocal(row);await refreshHistory();return {message:"✓ Result saved on this device. No login or account is required.",cloud:false};}
   catch(e){console.error("Local attempt history save failed:",e);return {message:"Result calculated, but this device could not save the history.",cloud:false};}
  };
@@ -526,4 +543,8 @@ render();
 </script>
 
 
+
+<script id="nh-attempt-history-anchor">
+(function(){function go(){if(location.hash==="#nhAttemptHistory"){const el=document.getElementById("nhAttemptHistory");if(el)el.scrollIntoView({behavior:"auto",block:"start"});}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go,{once:true});else go();window.addEventListener("pageshow",go);})();
+</script>
 </body></html>
