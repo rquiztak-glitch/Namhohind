@@ -257,6 +257,20 @@ function nhExamCategory(t){
  return exam||'Other Exams';
 }
 function nhIsGeneralKnowledge(t){return /^general_knowledge_test_/i.test(String(t.examCode||t.tag||''));}
+function nhSubjectName(t){
+ const code=String(t.examCode||t.tag||'').toLowerCase().replace(/-/g,'_');
+ const exam=String(t.exam||'').toLowerCase();
+ if(/^general_knowledge_test_/.test(code)||/general knowledge/.test(exam))return 'General Knowledge';
+ if(/indian_polity_test|polity/.test(code)||/polity|constitution/.test(exam))return 'Polity';
+ if(/modern/.test(code)||/modern/.test(exam))return 'Modern History';
+ if(/ancient|history/.test(code)||/history/.test(exam))return 'History';
+ if(/econom/.test(code)||/econom/.test(exam))return 'Economy';
+ if(/math|quant/.test(code)||/math|quant/.test(exam))return 'Math';
+ if(/geograph/.test(code)||/geograph/.test(exam))return 'Geography';
+ if(/reason/.test(code)||/reason/.test(exam))return 'Reasoning';
+ if(/science/.test(code)||/science/.test(exam))return 'Science';
+ return null;
+}
 function nhIsCurrentAffairs(t){return Boolean(t.caMonthKey)||/current affairs/i.test(String(t.exam||''))||/current_affairs/i.test(String(t.examCode||t.tag||''));}
 function nhSectionName(t){
  if(t.type==='Full Mock')return 'Full Mock Tests';
@@ -301,18 +315,16 @@ function render(){
   }
   selectedRows=groups.get(navSection)||[];
  }else if(navGroup==='subject_wise'){
-  const subjectRows=eligible.filter(t=>t.type==='Subject-Wise'||nhIsGeneralKnowledge(t));
-  const groups=new Map();
-  subjectRows.forEach(t=>{const k=nhIsGeneralKnowledge(t)?'General Knowledge':(t.subjectName||t.subject||t.tag||'Other Subjects');if(!groups.has(k))groups.set(k,[]);groups.get(k).push(t);});
+  const subjectNames=['General Knowledge','History','Economy','Math','Geography','Modern History','Polity','Reasoning','Science'];
+  const groups=new Map(subjectNames.map(name=>[name,[]]));
+  eligible.filter(t=>t.type==='Subject-Wise'||nhIsGeneralKnowledge(t)).forEach(t=>{const name=nhSubjectName(t);if(name&&groups.has(name))groups.get(name).push(t);});
   if(navSection===null){
-   const rows=[...groups.entries()].sort((a,b)=>a[0].localeCompare(b[0]));
-   count.textContent=rows.length+' subjects';
+   count.textContent=subjectNames.length+' subjects';
    if(heading)heading.querySelector('h2').textContent='Subject-Wise Practice';
-   host.innerHTML='<div style="grid-column:1/-1"><button class="chip" type="button" data-nh-back>← All Test Types</button></div>'+rows.map(([name,items])=>'<article class="test"><div><div class="testhead"><span class="tag">SUBJECT</span><span class="type">'+items.length+' tests</span></div><h3>'+nhEsc(name)+'</h3><p>Subject-wise practice tests.</p></div><button class="start" type="button" data-nh-section="'+nhEsc(name)+'">View Tests →</button></article>').join('');
-   empty.style.display=rows.length?'none':'block';return;
+   host.innerHTML='<div style="grid-column:1/-1"><button class="chip" type="button" data-nh-back>← All Test Types</button></div>'+subjectNames.map(name=>{const items=groups.get(name)||[];return '<article class="test"><div><div class="testhead"><span class="tag">SUBJECT</span><span class="type">'+items.length+' tests</span></div><h3>'+nhEsc(name)+'</h3><p>All available '+nhEsc(name)+' practice questions and tests.</p></div><button class="start" type="button" data-nh-section="'+nhEsc(name)+'">View Questions →</button></article>';}).join('');
+   empty.style.display='none';return;
   }
   selectedRows=groups.get(navSection)||[];
- }
  else if(navGroup==='pyq')selectedRows=eligible.filter(t=>t.type==='PYQ Papers');
  else if(navGroup==='full_mock')selectedRows=eligible.filter(t=>t.type==='Full Mock');
  else if(navGroup==='current_affairs')selectedRows=eligible.filter(t=>nhIsCurrentAffairs(t));
