@@ -13087,6 +13087,573 @@ window.NH_CURRENT_AFFAIRS_2022 = {
           "explanation": "Japan (जापान) is the correct answer. (यही सही उत्तर है।)"
         }
       ]
+    },
+    "June_2024": {
+      "month_number": 6,
+      "title": "June 2024 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 101,
+          "type": "mcq",
+          "question": "Which campaign was launched for World Environment Day 2024 with a focus on land restoration and plantation? (विश्व पर्यावरण दिवस 2024 पर वृक्षारोपण और भूमि पुनर्स्थापन के लिए कौन सा अभियान शुरू किया गया?)",
+          "question_en": "Which campaign was launched for World Environment Day 2024 with a focus on land restoration and plantation?",
+          "question_hi": "विश्व पर्यावरण दिवस 2024 पर वृक्षारोपण और भूमि पुनर्स्थापन के लिए कौन सा अभियान शुरू किया गया?",
+          "options": [
+            "A) Ek Ped Desh Ke Naam",
+            "B) Ek Ped Maa Ke Naam (एक पेड़ माँ के नाम)",
+            "C) Harit Bharat Abhiyan",
+            "D) Van Mahotsav 2024"
+          ],
+          "options_en": [
+            "Ek Ped Desh Ke Naam",
+            "Ek Ped Maa Ke Naam",
+            "Harit Bharat Abhiyan",
+            "Van Mahotsav 2024"
+          ],
+          "options_hi": [
+            "Ek Ped Desh Ke Naam",
+            "एक पेड़ माँ के नाम",
+            "Harit Bharat Abhiyan",
+            "Van Mahotsav 2024"
+          ],
+          "correct_option": 1,
+          "answer": "Ek Ped Maa Ke Naam (एक पेड़ माँ के नाम)",
+          "explanation": "Ek Ped Maa Ke Naam (एक पेड़ माँ के नाम) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 102,
+          "type": "mcq",
+          "question": "Who was elected President of the 79th session of the UN General Assembly in June 2024? (जून 2024 में संयुक्त राष्ट्र महासभा के 79वें सत्र के अध्यक्ष के रूप में किसे चुना गया?)",
+          "question_en": "Who was elected President of the 79th session of the UN General Assembly in June 2024?",
+          "question_hi": "जून 2024 में संयुक्त राष्ट्र महासभा के 79वें सत्र के अध्यक्ष के रूप में किसे चुना गया?",
+          "options": [
+            "A) Dennis Francis (डेनिस फ्रांसिस)",
+            "B) Philemon Yang (फिलेमोन यांग)",
+            "C) Abdulla Shahid",
+            "D) Csaba Kőrösi"
+          ],
+          "options_en": [
+            "Dennis Francis",
+            "Philemon Yang",
+            "Abdulla Shahid",
+            "Csaba Kőrösi"
+          ],
+          "options_hi": [
+            "डेनिस फ्रांसिस",
+            "फिलेमोन यांग",
+            "Abdulla Shahid",
+            "Csaba Kőrösi"
+          ],
+          "correct_option": 1,
+          "answer": "Philemon Yang (फिलेमोन यांग)",
+          "explanation": "Philemon Yang (फिलेमोन यांग) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 103,
+          "type": "mcq",
+          "question": "With which space agency did ISRO collaborate on the TRISHNA satellite mission? (TRISHNA उपग्रह मिशन पर ISRO ने किस अंतरिक्ष एजेंसी के साथ सहयोग किया?)",
+          "question_en": "With which space agency did ISRO collaborate on the TRISHNA satellite mission?",
+          "question_hi": "TRISHNA उपग्रह मिशन पर ISRO ने किस अंतरिक्ष एजेंसी के साथ सहयोग किया?",
+          "options": [
+            "A) JAXA",
+            "B) CNES (फ़्रांसीसी अंतरिक्ष एजेंसी)",
+            "C) ESA",
+            "D) Roscosmos"
+          ],
+          "options_en": [
+            "JAXA",
+            "CNES",
+            "ESA",
+            "Roscosmos"
+          ],
+          "options_hi": [
+            "JAXA",
+            "फ़्रांसीसी अंतरिक्ष एजेंसी",
+            "ESA",
+            "Roscosmos"
+          ],
+          "correct_option": 1,
+          "answer": "CNES (फ़्रांसीसी अंतरिक्ष एजेंसी)",
+          "explanation": "CNES (फ़्रांसीसी अंतरिक्ष एजेंसी) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 104,
+          "type": "mcq",
+          "question": "Which country topped FDI inflows into India in FY 2023–24? (वित्त वर्ष 2023–24 में भारत में FDI का शीर्ष स्रोत कौन सा देश रहा?)",
+          "question_en": "Which country topped FDI inflows into India in FY 2023–24?",
+          "question_hi": "वित्त वर्ष 2023–24 में भारत में FDI का शीर्ष स्रोत कौन सा देश रहा?",
+          "options": [
+            "A) Mauritius (मॉरीशस)",
+            "B) Singapore (सिंगापुर — $11.77 बिलियन)",
+            "C) USA (अमेरिका)",
+            "D) UAE (यूएई)"
+          ],
+          "options_en": [
+            "Mauritius",
+            "Singapore",
+            "USA",
+            "UAE"
+          ],
+          "options_hi": [
+            "मॉरीशस",
+            "सिंगापुर — $11.77 बिलियन",
+            "अमेरिका",
+            "यूएई"
+          ],
+          "correct_option": 1,
+          "answer": "Singapore (सिंगापुर — $11.77 बिलियन)",
+          "explanation": "Singapore (सिंगापुर — $11.77 बिलियन) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 105,
+          "type": "mcq",
+          "question": "Which organization launched the Pre-Incubation Entrepreneurship (PIE) Development Programme for early-stage space startups? (प्रारंभिक चरण के स्पेस स्टार्टअप्स के लिए PIE विकास कार्यक्रम किस संस्था ने शुरू किया?)",
+          "question_en": "Which organization launched the Pre-Incubation Entrepreneurship (PIE) Development Programme for early-stage space startups?",
+          "question_hi": "प्रारंभिक चरण के स्पेस स्टार्टअप्स के लिए PIE विकास कार्यक्रम किस संस्था ने शुरू किया?",
+          "options": [
+            "A) DRDO",
+            "B) IN-SPACe",
+            "C) NSIL",
+            "D) CSIR"
+          ],
+          "options_en": [
+            "DRDO",
+            "IN-SPACe",
+            "NSIL",
+            "CSIR"
+          ],
+          "options_hi": [
+            "DRDO",
+            "IN-SPACe",
+            "NSIL",
+            "CSIR"
+          ],
+          "correct_option": 1,
+          "answer": "IN-SPACe",
+          "explanation": "IN-SPACe is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 106,
+          "type": "mcq",
+          "question": "Which state’s Chief Minister Prem Singh Tamang took oath for a second consecutive term in June 2024? (जून 2024 में प्रेम सिंह तमांग ने लगातार दूसरे कार्यकाल के लिए किस राज्य के मुख्यमंत्री पद की शपथ ली?)",
+          "question_en": "Which state’s Chief Minister Prem Singh Tamang took oath for a second consecutive term in June 2024?",
+          "question_hi": "जून 2024 में प्रेम सिंह तमांग ने लगातार दूसरे कार्यकाल के लिए किस राज्य के मुख्यमंत्री पद की शपथ ली?",
+          "options": [
+            "A) Arunachal Pradesh (अरुणाचल प्रदेश)",
+            "B) Sikkim (सिक्किम)",
+            "C) Meghalaya (मेघालय)",
+            "D) Tripura (त्रिपुरा)"
+          ],
+          "options_en": [
+            "Arunachal Pradesh",
+            "Sikkim",
+            "Meghalaya",
+            "Tripura"
+          ],
+          "options_hi": [
+            "अरुणाचल प्रदेश",
+            "सिक्किम",
+            "मेघालय",
+            "त्रिपुरा"
+          ],
+          "correct_option": 1,
+          "answer": "Sikkim (सिक्किम)",
+          "explanation": "Sikkim (सिक्किम) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 107,
+          "type": "mcq",
+          "question": "What was India’s rank in the 2024 Environment Performance Index out of 180 countries? (2024 EPI में 180 देशों में भारत की रैंक क्या थी?)",
+          "question_en": "What was India’s rank in the 2024 Environment Performance Index out of 180 countries?",
+          "question_hi": "2024 EPI में 180 देशों में भारत की रैंक क्या थी?",
+          "options": [
+            "A) 168th",
+            "B) 176th",
+            "C) 172nd",
+            "D) 180th"
+          ],
+          "options_en": [
+            "168th",
+            "176th",
+            "172nd",
+            "180th"
+          ],
+          "options_hi": [
+            "168th",
+            "176th",
+            "172nd",
+            "180th"
+          ],
+          "correct_option": 1,
+          "answer": "176th",
+          "explanation": "176th is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 108,
+          "type": "mcq",
+          "question": "What was India’s ranking in the 2024 Global Peace Index out of 163 countries? (2024 ग्लोबल पीस इंडेक्स में 163 देशों में भारत का स्थान क्या था?)",
+          "question_en": "What was India’s ranking in the 2024 Global Peace Index out of 163 countries?",
+          "question_hi": "2024 ग्लोबल पीस इंडेक्स में 163 देशों में भारत का स्थान क्या था?",
+          "options": [
+            "A) 109th",
+            "B) 116th",
+            "C) 126th",
+            "D) 135th"
+          ],
+          "options_en": [
+            "109th",
+            "116th",
+            "126th",
+            "135th"
+          ],
+          "options_hi": [
+            "109th",
+            "116th",
+            "126th",
+            "135th"
+          ],
+          "correct_option": 1,
+          "answer": "116th",
+          "explanation": "116th is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 109,
+          "type": "mcq",
+          "question": "Scientists from which university developed LignoSat, the world’s first wooden satellite? (दुनिया के पहले लकड़ी के उपग्रह LignoSat का विकास किस विश्वविद्यालय के वैज्ञानिकों ने किया?)",
+          "question_en": "Scientists from which university developed LignoSat, the world’s first wooden satellite?",
+          "question_hi": "दुनिया के पहले लकड़ी के उपग्रह LignoSat का विकास किस विश्वविद्यालय के वैज्ञानिकों ने किया?",
+          "options": [
+            "A) University of Tokyo",
+            "B) Kyoto University (क्योटो विश्वविद्यालय, जापान)",
+            "C) ETH Zurich",
+            "D) Caltech"
+          ],
+          "options_en": [
+            "University of Tokyo",
+            "Kyoto University",
+            "ETH Zurich",
+            "Caltech"
+          ],
+          "options_hi": [
+            "University of Tokyo",
+            "क्योटो विश्वविद्यालय, जापान",
+            "ETH Zurich",
+            "Caltech"
+          ],
+          "correct_option": 1,
+          "answer": "Kyoto University (क्योटो विश्वविद्यालय, जापान)",
+          "explanation": "Kyoto University (क्योटो विश्वविद्यालय, जापान) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 110,
+          "type": "mcq",
+          "question": "Which Indian shooter won gold in the men’s 10m air pistol event at the ISSF World Cup 2024 in Munich? (म्यूनिख ISSF वर्ल्ड कप 2024 की पुरुष 10 मीटर एयर पिस्टल स्पर्धा में स्वर्ण किस भारतीय निशानेबाज ने जीता?)",
+          "question_en": "Which Indian shooter won gold in the men’s 10m air pistol event at the ISSF World Cup 2024 in Munich?",
+          "question_hi": "म्यूनिख ISSF वर्ल्ड कप 2024 की पुरुष 10 मीटर एयर पिस्टल स्पर्धा में स्वर्ण किस भारतीय निशानेबाज ने जीता?",
+          "options": [
+            "A) Saurabh Chaudhary",
+            "B) Sarabjot Singh (सरबजोत सिंह)",
+            "C) Shiva Narwal",
+            "D) Arjun Cheema"
+          ],
+          "options_en": [
+            "Saurabh Chaudhary",
+            "Sarabjot Singh",
+            "Shiva Narwal",
+            "Arjun Cheema"
+          ],
+          "options_hi": [
+            "Saurabh Chaudhary",
+            "सरबजोत सिंह",
+            "Shiva Narwal",
+            "Arjun Cheema"
+          ],
+          "correct_option": 1,
+          "answer": "Sarabjot Singh (सरबजोत सिंह)",
+          "explanation": "Sarabjot Singh (सरबजोत सिंह) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 111,
+          "type": "mcq",
+          "question": "Which country launched the PAKSAT MM1 communication satellite in June 2024? (जून 2024 में PAKSAT MM1 संचार उपग्रह किस देश ने लॉन्च किया?)",
+          "question_en": "Which country launched the PAKSAT MM1 communication satellite in June 2024?",
+          "question_hi": "जून 2024 में PAKSAT MM1 संचार उपग्रह किस देश ने लॉन्च किया?",
+          "options": [
+            "A) Turkey (तुर्की)",
+            "B) Pakistan (पाकिस्तान)",
+            "C) UAE (यूएई)",
+            "D) Egypt (मिस्र)"
+          ],
+          "options_en": [
+            "Turkey",
+            "Pakistan",
+            "UAE",
+            "Egypt"
+          ],
+          "options_hi": [
+            "तुर्की",
+            "पाकिस्तान",
+            "यूएई",
+            "मिस्र"
+          ],
+          "correct_option": 1,
+          "answer": "Pakistan (पाकिस्तान)",
+          "explanation": "Pakistan (पाकिस्तान) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 112,
+          "type": "mcq",
+          "question": "Which IIT established a DRDO-Industry-Academia Centre of Excellence with DRDO in June 2024? (जून 2024 में DRDO के सहयोग से DRDO-Industry-Academia Centre of Excellence किस IIT ने स्थापित किया?)",
+          "question_en": "Which IIT established a DRDO-Industry-Academia Centre of Excellence with DRDO in June 2024?",
+          "question_hi": "जून 2024 में DRDO के सहयोग से DRDO-Industry-Academia Centre of Excellence किस IIT ने स्थापित किया?",
+          "options": [
+            "A) IIT Bombay",
+            "B) IIT Kanpur (IIT कानपुर)",
+            "C) IIT Madras",
+            "D) IIT Delhi"
+          ],
+          "options_en": [
+            "IIT Bombay",
+            "IIT Kanpur",
+            "IIT Madras",
+            "IIT Delhi"
+          ],
+          "options_hi": [
+            "IIT Bombay",
+            "IIT कानपुर",
+            "IIT Madras",
+            "IIT Delhi"
+          ],
+          "correct_option": 1,
+          "answer": "IIT Kanpur (IIT कानपुर)",
+          "explanation": "IIT Kanpur (IIT कानपुर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 113,
+          "type": "mcq",
+          "question": "Which organization released the Global Food Policy Report 2024? (Global Food Policy Report 2024 किस संस्था ने जारी की?)",
+          "question_en": "Which organization released the Global Food Policy Report 2024?",
+          "question_hi": "Global Food Policy Report 2024 किस संस्था ने जारी की?",
+          "options": [
+            "A) FAO",
+            "B) IFPRI",
+            "C) WFP",
+            "D) OECD"
+          ],
+          "options_en": [
+            "FAO",
+            "IFPRI",
+            "WFP",
+            "OECD"
+          ],
+          "options_hi": [
+            "FAO",
+            "IFPRI",
+            "WFP",
+            "OECD"
+          ],
+          "correct_option": 1,
+          "answer": "IFPRI",
+          "explanation": "IFPRI is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 114,
+          "type": "mcq",
+          "question": "Which glacier is the source of Nepal’s Sunkoshi River? (नेपाल की सुनकोशी नदी का उद्गम ग्लेशियर कौन सा है?)",
+          "question_en": "Which glacier is the source of Nepal’s Sunkoshi River?",
+          "question_hi": "नेपाल की सुनकोशी नदी का उद्गम ग्लेशियर कौन सा है?",
+          "options": [
+            "A) Gangotri Glacier",
+            "B) Zhangzangbo Glacier",
+            "C) Khumbu Glacier",
+            "D) Zemu Glacier"
+          ],
+          "options_en": [
+            "Gangotri Glacier",
+            "Zhangzangbo Glacier",
+            "Khumbu Glacier",
+            "Zemu Glacier"
+          ],
+          "options_hi": [
+            "Gangotri Glacier",
+            "Zhangzangbo Glacier",
+            "Khumbu Glacier",
+            "Zemu Glacier"
+          ],
+          "correct_option": 1,
+          "answer": "Zhangzangbo Glacier",
+          "explanation": "Zhangzangbo Glacier is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 115,
+          "type": "mcq",
+          "question": "Which Italian tennis player became the first Italian to reach ATP World No. 1 in June 2024? (जून 2024 में ATP रैंकिंग में विश्व नंबर-1 बनने वाले पहले इतालवी खिलाड़ी कौन बने?)",
+          "question_en": "Which Italian tennis player became the first Italian to reach ATP World No. 1 in June 2024?",
+          "question_hi": "जून 2024 में ATP रैंकिंग में विश्व नंबर-1 बनने वाले पहले इतालवी खिलाड़ी कौन बने?",
+          "options": [
+            "A) Lorenzo Musetti",
+            "B) Jannik Sinner (जेनिक सिनर)",
+            "C) Matteo Berrettini",
+            "D) Fabio Fognini"
+          ],
+          "options_en": [
+            "Lorenzo Musetti",
+            "Jannik Sinner",
+            "Matteo Berrettini",
+            "Fabio Fognini"
+          ],
+          "options_hi": [
+            "Lorenzo Musetti",
+            "जेनिक सिनर",
+            "Matteo Berrettini",
+            "Fabio Fognini"
+          ],
+          "correct_option": 1,
+          "answer": "Jannik Sinner (जेनिक सिनर)",
+          "explanation": "Jannik Sinner (जेनिक सिनर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 116,
+          "type": "mcq",
+          "question": "Which Indian wrestler was described as the first Indian male wrestler to join MMA? (MMA से जुड़ने वाले पहले भारतीय पुरुष पहलवान के रूप में किसका उल्लेख हुआ?)",
+          "question_en": "Which Indian wrestler was described as the first Indian male wrestler to join MMA?",
+          "question_hi": "MMA से जुड़ने वाले पहले भारतीय पुरुष पहलवान के रूप में किसका उल्लेख हुआ?",
+          "options": [
+            "A) Yogeshwar Dutt",
+            "B) Sangram Singh (संग्राम सिंह)",
+            "C) Narsingh Yadav",
+            "D) Bajrang Punia"
+          ],
+          "options_en": [
+            "Yogeshwar Dutt",
+            "Sangram Singh",
+            "Narsingh Yadav",
+            "Bajrang Punia"
+          ],
+          "options_hi": [
+            "Yogeshwar Dutt",
+            "संग्राम सिंह",
+            "Narsingh Yadav",
+            "Bajrang Punia"
+          ],
+          "correct_option": 1,
+          "answer": "Sangram Singh (संग्राम सिंह)",
+          "explanation": "Sangram Singh (संग्राम सिंह) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 117,
+          "type": "mcq",
+          "question": "Which two countries signed the Artemis Accords in June 2024? (जून 2024 में आर्टेमिस समझौते पर किन दो देशों ने हस्ताक्षर किए?)",
+          "question_en": "Which two countries signed the Artemis Accords in June 2024?",
+          "question_hi": "जून 2024 में आर्टेमिस समझौते पर किन दो देशों ने हस्ताक्षर किए?",
+          "options": [
+            "A) India and Brazil",
+            "B) Peru and Slovakia (पेरू और स्लोवाकिया)",
+            "C) Chile and Poland",
+            "D) Kenya and Greece"
+          ],
+          "options_en": [
+            "India and Brazil",
+            "Peru and Slovakia",
+            "Chile and Poland",
+            "Kenya and Greece"
+          ],
+          "options_hi": [
+            "India and Brazil",
+            "पेरू और स्लोवाकिया",
+            "Chile and Poland",
+            "Kenya and Greece"
+          ],
+          "correct_option": 1,
+          "answer": "Peru and Slovakia (पेरू और स्लोवाकिया)",
+          "explanation": "Peru and Slovakia (पेरू और स्लोवाकिया) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 118,
+          "type": "mcq",
+          "question": "Which city hosted the IPEF ministerial meeting in June 2024? (जून 2024 में IPEF मंत्रिस्तरीय बैठक किस शहर में आयोजित हुई?)",
+          "question_en": "Which city hosted the IPEF ministerial meeting in June 2024?",
+          "question_hi": "जून 2024 में IPEF मंत्रिस्तरीय बैठक किस शहर में आयोजित हुई?",
+          "options": [
+            "A) Tokyo (टोक्यो)",
+            "B) Singapore (सिंगापुर)",
+            "C) Bangkok (बैंकॉक)",
+            "D) Manila (मनीला)"
+          ],
+          "options_en": [
+            "Tokyo",
+            "Singapore",
+            "Bangkok",
+            "Manila"
+          ],
+          "options_hi": [
+            "टोक्यो",
+            "सिंगापुर",
+            "बैंकॉक",
+            "मनीला"
+          ],
+          "correct_option": 1,
+          "answer": "Singapore (सिंगापुर)",
+          "explanation": "Singapore (सिंगापुर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 119,
+          "type": "mcq",
+          "question": "Who took charge of the Ministry of Civil Aviation in the June 2024 cabinet formation? (जून 2024 के मंत्रिमंडल गठन में नागरिक उड्डयन मंत्रालय का कार्यभार किसने संभाला?)",
+          "question_en": "Who took charge of the Ministry of Civil Aviation in the June 2024 cabinet formation?",
+          "question_hi": "जून 2024 के मंत्रिमंडल गठन में नागरिक उड्डयन मंत्रालय का कार्यभार किसने संभाला?",
+          "options": [
+            "A) Jyotiraditya Scindia",
+            "B) K. Ram Mohan Naidu (के. राम मोहन नायडू)",
+            "C) Hardeep Singh Puri",
+            "D) Ashwini Vaishnaw"
+          ],
+          "options_en": [
+            "Jyotiraditya Scindia",
+            "K. Ram Mohan Naidu",
+            "Hardeep Singh Puri",
+            "Ashwini Vaishnaw"
+          ],
+          "options_hi": [
+            "Jyotiraditya Scindia",
+            "के. राम मोहन नायडू",
+            "Hardeep Singh Puri",
+            "Ashwini Vaishnaw"
+          ],
+          "correct_option": 1,
+          "answer": "K. Ram Mohan Naidu (के. राम मोहन नायडू)",
+          "explanation": "K. Ram Mohan Naidu (के. राम मोहन नायडू) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 120,
+          "type": "mcq",
+          "question": "Which programme was highlighted to promote innovation and entrepreneurship among school students? (स्कूली छात्रों में नवाचार और उद्यमिता को बढ़ावा देने के लिए कौन सा कार्यक्रम चर्चित रहा?)",
+          "question_en": "Which programme was highlighted to promote innovation and entrepreneurship among school students?",
+          "question_hi": "स्कूली छात्रों में नवाचार और उद्यमिता को बढ़ावा देने के लिए कौन सा कार्यक्रम चर्चित रहा?",
+          "options": [
+            "A) Atal Tinkering 2.0",
+            "B) Made in 3D – Seed the Future Entrepreneurs",
+            "C) Skill India Kids",
+            "D) Bharat Startup Junior"
+          ],
+          "options_en": [
+            "Atal Tinkering 2.0",
+            "Made in 3D – Seed the Future Entrepreneurs",
+            "Skill India Kids",
+            "Bharat Startup Junior"
+          ],
+          "options_hi": [
+            "Atal Tinkering 2.0",
+            "Made in 3D – Seed the Future Entrepreneurs",
+            "Skill India Kids",
+            "Bharat Startup Junior"
+          ],
+          "correct_option": 1,
+          "answer": "Made in 3D – Seed the Future Entrepreneurs",
+          "explanation": "Made in 3D – Seed the Future Entrepreneurs is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
     }
   }
 };
