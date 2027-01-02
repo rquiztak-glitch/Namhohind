@@ -2658,7 +2658,7 @@ body.nh-reader-open{overflow:hidden!important}
 
 <script src="/state-gk.js"></script>
 
-<script src="/current-affairs-2022.js?v=20270102-2024-sep-archive"></script>
+<script src="/current-affairs-2022.js?v=20270102-2024-full-archive"></script>
 <script>
 function openCurrentAffairs(){
  document.querySelectorAll('main>section').forEach(function(el){el.hidden=true;});
@@ -2747,7 +2747,7 @@ function nhCaReveal(button){
  function renderYearCards(){
   var host=byId('nhCaYearGrid');if(!host)return;
   host.innerHTML=[2022,2023,2024,2025,2026].map(function(year){
-   var status=year===2022?'12 months · 240 questions':(year===2023?'12 months · 240 questions':(year===2024?'9 months · 180 questions':'12 months · Content coming soon'));
+   var status=year===2022?'12 months · 240 questions':(year===2023?'12 months · 240 questions':(year===2024?'12 months · 240 questions':'12 months · Content coming soon'));
    return '<button class="nh-ca-year-card" type="button" onclick="nhCaShowMonths('+year+')"><strong>Current Affairs '+year+'</strong><span>'+status+'</span><em>'+((year===2022||year===2023||year===2024)?'Available →':'View Months →')+'</em></button>';
   }).join('');
  }
