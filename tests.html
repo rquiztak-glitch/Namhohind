@@ -308,7 +308,7 @@ async function loadPublishedTests(){
   publishedTests=rows.map(a=>({
    id:a.id,dynamic:true,
    type:a.assessment_type==='mock_subject'?'Subject-Wise':a.assessment_type==='pyq'?'PYQ Papers':a.assessment_type==='daily_quiz'?'Daily Quiz':'Full Mock',
-   examination_id:a.examination_id,exam:a.exam_code==='current_affairs_test_02'?'Current Affairs':(a.pattern_name||'Government Exam'),
+   examination_id:a.examination_id,exam:(/^SSC(?:-|_)/i.test(String(a.exam_code||''))?'SSC':/^RRB|^RAILWAY/i.test(String(a.exam_code||''))?'Railway':a.exam_code==='current_affairs_test_02'?'Current Affairs':(a.pattern_name||'Government Exam')),
    title:a.title,qs:Number(a.question_count||0),duration:Number(a.duration_seconds||5400),
    time:Math.round(Number(a.duration_seconds||5400)/60)+' Mins',
    tag:a.stage_name||a.exam_code||'LIVE MOCK',
