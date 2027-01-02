@@ -275,6 +275,7 @@ function nhSubjectName(t){
  const code=String(t.examCode||t.tag||'').toLowerCase().replace(/-/g,'_');
  const exam=String(t.exam||'').toLowerCase();
  if(/^general_knowledge_test_/.test(code)||/general knowledge/.test(exam))return 'General Knowledge';
+ if(/^history_test_\\d{2}$/.test(code)||/indian history/.test(String(t.title||'').toLowerCase()))return 'History';
  if(/indian_polity_test|polity/.test(code)||/polity|constitution/.test(exam))return 'Polity';
  if(/modern/.test(code)||/modern/.test(exam))return 'Modern History';
  if(/ancient|history/.test(code)||/history/.test(exam))return 'History';
@@ -405,8 +406,8 @@ async function loadPublishedTests(){
   const rows=await nhApi('learning_assessments?is_published=eq.true&select=id,title,assessment_type,examination_id,duration_seconds,question_count,positive_marks,negative_marks,exam_code,pattern_name,stage_name,pattern_year,pattern_details&order=created_at.desc');
   publishedTests=rows.filter(a=>a.exam_code!=='current_affairs_test_02').map(a=>({
    id:a.id,dynamic:true,
-   type:/^general_knowledge_test_/i.test(String(a.exam_code||''))?'Subject-Wise':a.assessment_type==='mock_subject'?'Subject-Wise':a.assessment_type==='pyq'?'PYQ Papers':a.assessment_type==='daily_quiz'?'Daily Quiz':'Full Mock',
-   examination_id:a.examination_id,exam:/^general_knowledge_test_/i.test(String(a.exam_code||''))?'General Knowledge':(/^SSC(?:-|_)/i.test(String(a.exam_code||''))?'SSC':/^RRB|^RAILWAY/i.test(String(a.exam_code||''))?'Railway':(a.pattern_name||'Government Exam')),examCode:a.exam_code,
+   type:/^history_test_\\d{2}$/i.test(String(a.exam_code||''))?'Subject-Wise':/^general_knowledge_test_/i.test(String(a.exam_code||''))?'Subject-Wise':a.assessment_type==='mock_subject'?'Subject-Wise':a.assessment_type==='pyq'?'PYQ Papers':a.assessment_type==='daily_quiz'?'Daily Quiz':'Full Mock',
+   examination_id:a.examination_id,exam:/^history_test_\\d{2}$/i.test(String(a.exam_code||''))?'History':/^general_knowledge_test_/i.test(String(a.exam_code||''))?'General Knowledge':(/^SSC(?:-|_)/i.test(String(a.exam_code||''))?'SSC':/^RRB|^RAILWAY/i.test(String(a.exam_code||''))?'Railway':(a.pattern_name||'Government Exam')),examCode:a.exam_code,
    title:a.title,qs:Number(a.question_count||0),duration:Number(a.duration_seconds||5400),
    time:Math.round(Number(a.duration_seconds||5400)/60)+' Mins',
    tag:a.stage_name||a.exam_code||'LIVE MOCK',
