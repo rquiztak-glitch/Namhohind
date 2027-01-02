@@ -14221,6 +14221,573 @@ window.NH_CURRENT_AFFAIRS_2022 = {
           "explanation": "IIT Bombay is the correct answer. (यही सही उत्तर है।)"
         }
       ]
+    },
+    "August_2024": {
+      "month_number": 8,
+      "title": "August 2024 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 141,
+          "type": "mcq",
+          "question": "Who was appointed Chief Advisor of Bangladesh’s interim government in August 2024? (अगस्त 2024 में बांग्लादेश की अंतरिम सरकार के मुख्य सलाहकार के रूप में किसे नियुक्त किया गया?)",
+          "question_en": "Who was appointed Chief Advisor of Bangladesh’s interim government in August 2024?",
+          "question_hi": "अगस्त 2024 में बांग्लादेश की अंतरिम सरकार के मुख्य सलाहकार के रूप में किसे नियुक्त किया गया?",
+          "options": [
+            "A) Sheikh Hasina (शेख हसीना)",
+            "B) Muhammad Yunus (मुहम्मद यूनुस)",
+            "C) Mirza Fakhrul Islam Alamgir",
+            "D) Tarique Rahman"
+          ],
+          "options_en": [
+            "Sheikh Hasina",
+            "Muhammad Yunus",
+            "Mirza Fakhrul Islam Alamgir",
+            "Tarique Rahman"
+          ],
+          "options_hi": [
+            "शेख हसीना",
+            "मुहम्मद यूनुस",
+            "Mirza Fakhrul Islam Alamgir",
+            "Tarique Rahman"
+          ],
+          "correct_option": 1,
+          "answer": "Muhammad Yunus (मुहम्मद यूनुस)",
+          "explanation": "Muhammad Yunus (मुहम्मद यूनुस) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 142,
+          "type": "mcq",
+          "question": "Which famous classical dancer and exponent of Bharatanatyam, Kuchipudi and Odissi passed away in August 2024? (अगस्त 2024 में भरतनाट्यम, कुचिपुड़ी और ओडिसी की किस प्रसिद्ध शास्त्रीय नृत्यांगना का निधन हुआ?)",
+          "question_en": "Which famous classical dancer and exponent of Bharatanatyam, Kuchipudi and Odissi passed away in August 2024?",
+          "question_hi": "अगस्त 2024 में भरतनाट्यम, कुचिपुड़ी और ओडिसी की किस प्रसिद्ध शास्त्रीय नृत्यांगना का निधन हुआ?",
+          "options": [
+            "A) Sonal Mansingh (सोनल मानसिंह)",
+            "B) Yamini Krishnamurthy (यामिनी कृष्णमूर्ति)",
+            "C) Mallika Sarabhai (मल्लिका साराभाई)",
+            "D) Alarmel Valli (अलार्मेल वल्ली)"
+          ],
+          "options_en": [
+            "Sonal Mansingh",
+            "Yamini Krishnamurthy",
+            "Mallika Sarabhai",
+            "Alarmel Valli"
+          ],
+          "options_hi": [
+            "सोनल मानसिंह",
+            "यामिनी कृष्णमूर्ति",
+            "मल्लिका साराभाई",
+            "अलार्मेल वल्ली"
+          ],
+          "correct_option": 1,
+          "answer": "Yamini Krishnamurthy (यामिनी कृष्णमूर्ति)",
+          "explanation": "Yamini Krishnamurthy (यामिनी कृष्णमूर्ति) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 143,
+          "type": "mcq",
+          "question": "Former Indian cricketer and coach Anshuman Gaekwad passed away in August 2024. Which sport was he associated with? (अगस्त 2024 में निधन हुए अंशुमान गायकवाड़ किस खेल से जुड़े थे?)",
+          "question_en": "Former Indian cricketer and coach Anshuman Gaekwad passed away in August 2024. Which sport was he associated with?",
+          "question_hi": "अगस्त 2024 में निधन हुए अंशुमान गायकवाड़ किस खेल से जुड़े थे?",
+          "options": [
+            "A) Hockey (हॉकी)",
+            "B) Cricket (क्रिकेट)",
+            "C) Football (फ़ुटबॉल)",
+            "D) Badminton (बैडमिंटन)"
+          ],
+          "options_en": [
+            "Hockey",
+            "Cricket",
+            "Football",
+            "Badminton"
+          ],
+          "options_hi": [
+            "हॉकी",
+            "क्रिकेट",
+            "फ़ुटबॉल",
+            "बैडमिंटन"
+          ],
+          "correct_option": 1,
+          "answer": "Cricket (क्रिकेट)",
+          "explanation": "Cricket (क्रिकेट) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 144,
+          "type": "mcq",
+          "question": "Which country joined India in plans to develop the National Maritime Heritage Complex at Lothal, Gujarat? (लोथल, गुजरात में नेशनल मैरीटाइम हेरिटेज कॉम्प्लेक्स के विकास से जुड़ी चर्चाओं में भारत के साथ कौन सा देश शामिल था?)",
+          "question_en": "Which country joined India in plans to develop the National Maritime Heritage Complex at Lothal, Gujarat?",
+          "question_hi": "लोथल, गुजरात में नेशनल मैरीटाइम हेरिटेज कॉम्प्लेक्स के विकास से जुड़ी चर्चाओं में भारत के साथ कौन सा देश शामिल था?",
+          "options": [
+            "A) Indonesia (इंडोनेशिया)",
+            "B) Vietnam (वियतनाम)",
+            "C) Egypt (मिस्र)",
+            "D) France (फ़्रांस)"
+          ],
+          "options_en": [
+            "Indonesia",
+            "Vietnam",
+            "Egypt",
+            "France"
+          ],
+          "options_hi": [
+            "इंडोनेशिया",
+            "वियतनाम",
+            "मिस्र",
+            "फ़्रांस"
+          ],
+          "correct_option": 1,
+          "answer": "Vietnam (वियतनाम)",
+          "explanation": "Vietnam (वियतनाम) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 145,
+          "type": "mcq",
+          "question": "What is Thanatourism? (थेनाटूरिज़्म (Thanatourism) क्या है?)",
+          "question_en": "What is Thanatourism?",
+          "question_hi": "थेनाटूरिज़्म (Thanatourism) क्या है?",
+          "options": [
+            "A) Eco-friendly forest treks",
+            "B) Visiting locations associated with death, suffering, or tragedy",
+            "C) Temple circuit pilgrimage",
+            "D) Underwater coral diving"
+          ],
+          "options_en": [
+            "Eco-friendly forest treks",
+            "Visiting locations associated with death, suffering, or tragedy",
+            "Temple circuit pilgrimage",
+            "Underwater coral diving"
+          ],
+          "options_hi": [
+            "Eco-friendly forest treks",
+            "Visiting locations associated with death, suffering, or tragedy",
+            "Temple circuit pilgrimage",
+            "Underwater coral diving"
+          ],
+          "correct_option": 1,
+          "answer": "Visiting locations associated with death, suffering, or tragedy",
+          "explanation": "Visiting locations associated with death, suffering, or tragedy is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 146,
+          "type": "mcq",
+          "question": "Which existing act did the Disaster Management (Amendment) Bill 2024 propose to amend? (आपदा प्रबंधन (संशोधन) विधेयक 2024 के माध्यम से किस अधिनियम में संशोधन प्रस्तावित किया गया?)",
+          "question_en": "Which existing act did the Disaster Management (Amendment) Bill 2024 propose to amend?",
+          "question_hi": "आपदा प्रबंधन (संशोधन) विधेयक 2024 के माध्यम से किस अधिनियम में संशोधन प्रस्तावित किया गया?",
+          "options": [
+            "A) Environment Protection Act, 1986",
+            "B) Disaster Management Act, 2005",
+            "C) Forest Rights Act, 2006",
+            "D) Civil Defence Act, 1968"
+          ],
+          "options_en": [
+            "Environment Protection Act, 1986",
+            "Disaster Management Act, 2005",
+            "Forest Rights Act, 2006",
+            "Civil Defence Act, 1968"
+          ],
+          "options_hi": [
+            "Environment Protection Act, 1986",
+            "Disaster Management Act, 2005",
+            "Forest Rights Act, 2006",
+            "Civil Defence Act, 1968"
+          ],
+          "correct_option": 1,
+          "answer": "Disaster Management Act, 2005",
+          "explanation": "Disaster Management Act, 2005 is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 147,
+          "type": "mcq",
+          "question": "Which two sanctuaries were declared Peacock Sanctuaries in August 2024 updates? (अगस्त 2024 के अपडेट में किन दो अभयारण्यों को मयूर अभयारण्य घोषित किया गया?)",
+          "question_en": "Which two sanctuaries were declared Peacock Sanctuaries in August 2024 updates?",
+          "question_hi": "अगस्त 2024 के अपडेट में किन दो अभयारण्यों को मयूर अभयारण्य घोषित किया गया?",
+          "options": [
+            "A) Gir and Sundarbans",
+            "B) Adichunchanagiri and Choolannuar",
+            "C) Chilika and Keoladeo",
+            "D) Manas and Kaziranga"
+          ],
+          "options_en": [
+            "Gir and Sundarbans",
+            "Adichunchanagiri and Choolannuar",
+            "Chilika and Keoladeo",
+            "Manas and Kaziranga"
+          ],
+          "options_hi": [
+            "Gir and Sundarbans",
+            "Adichunchanagiri and Choolannuar",
+            "Chilika and Keoladeo",
+            "Manas and Kaziranga"
+          ],
+          "correct_option": 1,
+          "answer": "Adichunchanagiri and Choolannuar",
+          "explanation": "Adichunchanagiri and Choolannuar is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 148,
+          "type": "mcq",
+          "question": "What was India’s total number of Ramsar sites after three new additions on the eve of Independence Day 2024? (स्वतंत्रता दिवस 2024 की पूर्व संध्या पर तीन नए स्थलों के जुड़ने के बाद भारत में रामसर स्थलों की कुल संख्या कितनी हो गई?)",
+          "question_en": "What was India’s total number of Ramsar sites after three new additions on the eve of Independence Day 2024?",
+          "question_hi": "स्वतंत्रता दिवस 2024 की पूर्व संध्या पर तीन नए स्थलों के जुड़ने के बाद भारत में रामसर स्थलों की कुल संख्या कितनी हो गई?",
+          "options": [
+            "A) 80",
+            "B) 85",
+            "C) 88",
+            "D) 91"
+          ],
+          "options_en": [
+            "80",
+            "85",
+            "88",
+            "91"
+          ],
+          "options_hi": [
+            "80",
+            "85",
+            "88",
+            "91"
+          ],
+          "correct_option": 1,
+          "answer": "85",
+          "explanation": "85 is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 149,
+          "type": "mcq",
+          "question": "Which organization released the World Development Report 2024 titled The Middle-Income Trap? (The Middle-Income Trap शीर्षक से वर्ल्ड डेवलपमेंट रिपोर्ट 2024 किस संस्था ने जारी की?)",
+          "question_en": "Which organization released the World Development Report 2024 titled The Middle-Income Trap?",
+          "question_hi": "The Middle-Income Trap शीर्षक से वर्ल्ड डेवलपमेंट रिपोर्ट 2024 किस संस्था ने जारी की?",
+          "options": [
+            "A) IMF",
+            "B) World Bank (विश्व बैंक)",
+            "C) ADB",
+            "D) WTO"
+          ],
+          "options_en": [
+            "IMF",
+            "World Bank",
+            "ADB",
+            "WTO"
+          ],
+          "options_hi": [
+            "IMF",
+            "विश्व बैंक",
+            "ADB",
+            "WTO"
+          ],
+          "correct_option": 1,
+          "answer": "World Bank (विश्व बैंक)",
+          "explanation": "World Bank (विश्व बैंक) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 150,
+          "type": "mcq",
+          "question": "What was the theme of India’s first National Space Day celebrated on 23 August 2024? (23 अगस्त 2024 को मनाए गए भारत के पहले राष्ट्रीय अंतरिक्ष दिवस की थीम क्या थी?)",
+          "question_en": "What was the theme of India’s first National Space Day celebrated on 23 August 2024?",
+          "question_hi": "23 अगस्त 2024 को मनाए गए भारत के पहले राष्ट्रीय अंतरिक्ष दिवस की थीम क्या थी?",
+          "options": [
+            "A) Moon to Mars",
+            "B) Touching Lives while Touching the Moon",
+            "C) Space for Viksit Bharat",
+            "D) Aditya to Gaganyaan"
+          ],
+          "options_en": [
+            "Moon to Mars",
+            "Touching Lives while Touching the Moon",
+            "Space for Viksit Bharat",
+            "Aditya to Gaganyaan"
+          ],
+          "options_hi": [
+            "Moon to Mars",
+            "Touching Lives while Touching the Moon",
+            "Space for Viksit Bharat",
+            "Aditya to Gaganyaan"
+          ],
+          "correct_option": 1,
+          "answer": "Touching Lives while Touching the Moon",
+          "explanation": "Touching Lives while Touching the Moon is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 151,
+          "type": "mcq",
+          "question": "Which Indian Coast Guard vessel was highlighted as the first indigenously built Pollution Control Vessel? (भारत का पहला स्वदेशी प्रदूषण नियंत्रण पोत कौन सा है?)",
+          "question_en": "Which Indian Coast Guard vessel was highlighted as the first indigenously built Pollution Control Vessel?",
+          "question_hi": "भारत का पहला स्वदेशी प्रदूषण नियंत्रण पोत कौन सा है?",
+          "options": [
+            "A) Samudra Prahari",
+            "B) Samudra Pratap (समुद्र प्रताप)",
+            "C) Vikram",
+            "D) Vishwast"
+          ],
+          "options_en": [
+            "Samudra Prahari",
+            "Samudra Pratap",
+            "Vikram",
+            "Vishwast"
+          ],
+          "options_hi": [
+            "Samudra Prahari",
+            "समुद्र प्रताप",
+            "Vikram",
+            "Vishwast"
+          ],
+          "correct_option": 1,
+          "answer": "Samudra Pratap (समुद्र प्रताप)",
+          "explanation": "Samudra Pratap (समुद्र प्रताप) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 152,
+          "type": "mcq",
+          "question": "What is the main purpose of the SHe-Box portal? (SHe-Box पोर्टल का मुख्य उद्देश्य क्या है?)",
+          "question_en": "What is the main purpose of the SHe-Box portal?",
+          "question_hi": "SHe-Box पोर्टल का मुख्य उद्देश्य क्या है?",
+          "options": [
+            "A) Women startup grants",
+            "B) Manage sexual harassment complaints",
+            "C) Hostel seat allotment",
+            "D) Maternity pension tracking"
+          ],
+          "options_en": [
+            "Women startup grants",
+            "Manage sexual harassment complaints",
+            "Hostel seat allotment",
+            "Maternity pension tracking"
+          ],
+          "options_hi": [
+            "Women startup grants",
+            "Manage sexual harassment complaints",
+            "Hostel seat allotment",
+            "Maternity pension tracking"
+          ],
+          "correct_option": 1,
+          "answer": "Manage sexual harassment complaints",
+          "explanation": "Manage sexual harassment complaints is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 153,
+          "type": "mcq",
+          "question": "Which initiative was launched by the Ministry of Environment, Forest and Climate Change at IIT Delhi in August 2024? (अगस्त 2024 में IIT दिल्ली में पर्यावरण मंत्रालय ने कौन सी पहल शुरू की?)",
+          "question_en": "Which initiative was launched by the Ministry of Environment, Forest and Climate Change at IIT Delhi in August 2024?",
+          "question_hi": "अगस्त 2024 में IIT दिल्ली में पर्यावरण मंत्रालय ने कौन सी पहल शुरू की?",
+          "options": [
+            "A) Mission LiFE 2.0",
+            "B) Ideas4LiFE",
+            "C) Green Credit Hub",
+            "D) Prakriti Mitra"
+          ],
+          "options_en": [
+            "Mission LiFE 2.0",
+            "Ideas4LiFE",
+            "Green Credit Hub",
+            "Prakriti Mitra"
+          ],
+          "options_hi": [
+            "Mission LiFE 2.0",
+            "Ideas4LiFE",
+            "Green Credit Hub",
+            "Prakriti Mitra"
+          ],
+          "correct_option": 1,
+          "answer": "Ideas4LiFE",
+          "explanation": "Ideas4LiFE is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 154,
+          "type": "mcq",
+          "question": "Which research-access initiative was launched by the Department of Atomic Energy in August 2024? (अगस्त 2024 में परमाणु ऊर्जा विभाग ने शोध पत्रों की पहुंच के लिए कौन सी पहल शुरू की?)",
+          "question_en": "Which research-access initiative was launched by the Department of Atomic Energy in August 2024?",
+          "question_hi": "अगस्त 2024 में परमाणु ऊर्जा विभाग ने शोध पत्रों की पहुंच के लिए कौन सी पहल शुरू की?",
+          "options": [
+            "A) Vigyan Dhara",
+            "B) One DAE One Subscription (ODOS)",
+            "C) Anusandhan Setu",
+            "D) Bharat Journal Grid"
+          ],
+          "options_en": [
+            "Vigyan Dhara",
+            "One DAE One Subscription",
+            "Anusandhan Setu",
+            "Bharat Journal Grid"
+          ],
+          "options_hi": [
+            "Vigyan Dhara",
+            "ODOS",
+            "Anusandhan Setu",
+            "Bharat Journal Grid"
+          ],
+          "correct_option": 1,
+          "answer": "One DAE One Subscription (ODOS)",
+          "explanation": "One DAE One Subscription (ODOS) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 155,
+          "type": "mcq",
+          "question": "Which country was elected Vice-Chair of the Supply Chain Council under the IPEF Agreement? (IPEF सप्लाई चेन काउंसिल के उपाध्यक्ष के रूप में किस देश का उल्लेख हुआ?)",
+          "question_en": "Which country was elected Vice-Chair of the Supply Chain Council under the IPEF Agreement?",
+          "question_hi": "IPEF सप्लाई चेन काउंसिल के उपाध्यक्ष के रूप में किस देश का उल्लेख हुआ?",
+          "options": [
+            "A) Japan (जापान)",
+            "B) India (भारत)",
+            "C) Singapore (सिंगापुर)",
+            "D) Australia (ऑस्ट्रेलिया)"
+          ],
+          "options_en": [
+            "Japan",
+            "India",
+            "Singapore",
+            "Australia"
+          ],
+          "options_hi": [
+            "जापान",
+            "भारत",
+            "सिंगापुर",
+            "ऑस्ट्रेलिया"
+          ],
+          "correct_option": 1,
+          "answer": "India (भारत)",
+          "explanation": "India (भारत) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 156,
+          "type": "mcq",
+          "question": "Which city hosted the 32nd International Conference of Agricultural Economists from 2 to 7 August 2024? (2 से 7 अगस्त 2024 तक 32वें अंतर्राष्ट्रीय कृषि अर्थशास्त्री सम्मेलन की मेजबानी किस शहर ने की?)",
+          "question_en": "Which city hosted the 32nd International Conference of Agricultural Economists from 2 to 7 August 2024?",
+          "question_hi": "2 से 7 अगस्त 2024 तक 32वें अंतर्राष्ट्रीय कृषि अर्थशास्त्री सम्मेलन की मेजबानी किस शहर ने की?",
+          "options": [
+            "A) Hyderabad (हैदराबाद)",
+            "B) New Delhi (नई दिल्ली — पूसा संस्थान)",
+            "C) Bengaluru (बेंगलुरु)",
+            "D) Pune (पुणे)"
+          ],
+          "options_en": [
+            "Hyderabad",
+            "New Delhi",
+            "Bengaluru",
+            "Pune"
+          ],
+          "options_hi": [
+            "हैदराबाद",
+            "नई दिल्ली — पूसा संस्थान",
+            "बेंगलुरु",
+            "पुणे"
+          ],
+          "correct_option": 1,
+          "answer": "New Delhi (नई दिल्ली — पूसा संस्थान)",
+          "explanation": "New Delhi (नई दिल्ली — पूसा संस्थान) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 157,
+          "type": "mcq",
+          "question": "Which country was the first to roll out the R21/Matrix-M malaria vaccine in West Africa? (पश्चिम अफ्रीका में R21/Matrix-M मलेरिया वैक्सीन शुरू करने वाले संदर्भ में किस देश का उल्लेख हुआ?)",
+          "question_en": "Which country was the first to roll out the R21/Matrix-M malaria vaccine in West Africa?",
+          "question_hi": "पश्चिम अफ्रीका में R21/Matrix-M मलेरिया वैक्सीन शुरू करने वाले संदर्भ में किस देश का उल्लेख हुआ?",
+          "options": [
+            "A) Ghana (घाना)",
+            "B) Côte d'Ivoire / Ivory Coast (कोत द आइवर)",
+            "C) Nigeria (नाइजीरिया)",
+            "D) Senegal (सेनेगल)"
+          ],
+          "options_en": [
+            "Ghana",
+            "Côte d'Ivoire / Ivory Coast",
+            "Nigeria",
+            "Senegal"
+          ],
+          "options_hi": [
+            "घाना",
+            "कोत द आइवर",
+            "नाइजीरिया",
+            "सेनेगल"
+          ],
+          "correct_option": 1,
+          "answer": "Côte d'Ivoire / Ivory Coast (कोत द आइवर)",
+          "explanation": "Côte d'Ivoire / Ivory Coast (कोत द आइवर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 158,
+          "type": "mcq",
+          "question": "Which Indian state’s ₹4,000 crore agriculture business and entrepreneurship project was linked to multilateral funding discussions? (₹4,000 करोड़ की कृषि व्यवसाय एवं उद्यमिता परियोजना किस राज्य से संबंधित थी?)",
+          "question_en": "Which Indian state’s ₹4,000 crore agriculture business and entrepreneurship project was linked to multilateral funding discussions?",
+          "question_hi": "₹4,000 करोड़ की कृषि व्यवसाय एवं उद्यमिता परियोजना किस राज्य से संबंधित थी?",
+          "options": [
+            "A) Madhya Pradesh (मध्य प्रदेश)",
+            "B) Uttar Pradesh (उत्तर प्रदेश)",
+            "C) Bihar (बिहार)",
+            "D) Rajasthan (राजस्थान)"
+          ],
+          "options_en": [
+            "Madhya Pradesh",
+            "Uttar Pradesh",
+            "Bihar",
+            "Rajasthan"
+          ],
+          "options_hi": [
+            "मध्य प्रदेश",
+            "उत्तर प्रदेश",
+            "बिहार",
+            "राजस्थान"
+          ],
+          "correct_option": 1,
+          "answer": "Uttar Pradesh (उत्तर प्रदेश)",
+          "explanation": "Uttar Pradesh (उत्तर प्रदेश) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 159,
+          "type": "mcq",
+          "question": "What was the financial outlay notified for Model Solar Village guidelines under PM-Surya Ghar? (पीएम सूर्य घर योजना के तहत मॉडल सोलर विलेज दिशानिर्देशों के लिए कितना परिव्यय अधिसूचित किया गया?)",
+          "question_en": "What was the financial outlay notified for Model Solar Village guidelines under PM-Surya Ghar?",
+          "question_hi": "पीएम सूर्य घर योजना के तहत मॉडल सोलर विलेज दिशानिर्देशों के लिए कितना परिव्यय अधिसूचित किया गया?",
+          "options": [
+            "A) ₹250 crore",
+            "B) ₹450 crore",
+            "C) ₹800 crore",
+            "D) ₹1,000 crore"
+          ],
+          "options_en": [
+            "₹250 crore",
+            "₹450 crore",
+            "₹800 crore",
+            "₹1,000 crore"
+          ],
+          "options_hi": [
+            "₹250 crore",
+            "₹450 crore",
+            "₹800 crore",
+            "₹1,000 crore"
+          ],
+          "correct_option": 1,
+          "answer": "₹450 crore",
+          "explanation": "₹450 crore is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 160,
+          "type": "mcq",
+          "question": "Which forest-department operation name appeared in August 2024 Uttar Pradesh wildlife updates? (अगस्त 2024 के उत्तर प्रदेश वन्यजीव अपडेट में किस अभियान का उल्लेख हुआ?)",
+          "question_en": "Which forest-department operation name appeared in August 2024 Uttar Pradesh wildlife updates?",
+          "question_hi": "अगस्त 2024 के उत्तर प्रदेश वन्यजीव अपडेट में किस अभियान का उल्लेख हुआ?",
+          "options": [
+            "A) Operation Tiger",
+            "B) Operation Bhediya (ऑपरेशन भेड़िया)",
+            "C) Operation Cheetah",
+            "D) Operation Van"
+          ],
+          "options_en": [
+            "Operation Tiger",
+            "Operation Bhediya",
+            "Operation Cheetah",
+            "Operation Van"
+          ],
+          "options_hi": [
+            "Operation Tiger",
+            "ऑपरेशन भेड़िया",
+            "Operation Cheetah",
+            "Operation Van"
+          ],
+          "correct_option": 1,
+          "answer": "Operation Bhediya (ऑपरेशन भेड़िया)",
+          "explanation": "Operation Bhediya (ऑपरेशन भेड़िया) is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
     }
   }
 };
