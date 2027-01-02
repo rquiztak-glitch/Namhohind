@@ -2658,7 +2658,7 @@ body.nh-reader-open{overflow:hidden!important}
 
 <script src="/state-gk.js"></script>
 
-<script src="/current-affairs-2022.js?v=20270102-2024-80"></script>
+<script src="/current-affairs-2022.js?v=20270102-fix-2023-navigation"></script>
 <script>
 function openCurrentAffairs(){
  document.querySelectorAll('main>section').forEach(function(el){el.hidden=true;});
@@ -2735,15 +2735,19 @@ function nhCaReveal(button){
  window.nhCaShowMonths=function(year){if(year)selectedYear=Number(year);renderMonthCards();setView('months');};
  window.nhCaOpenMonth=function(month,year){
   var archive=window.NH_CURRENT_AFFAIRS_2022,select=byId('nhCaMonth');
-  var monthKey=(Number(year)===2022)?month:month+'_'+year;
-  if(![2022,2023,2024].includes(Number(year))||!archive||!archive.months||!archive.months[monthKey]||!select)return;
-  select.value=monthKey;byId('nhCaSelectedMonth').textContent=month+' '+year;setView('questions');
+  var selected=Number(year),monthKey=selected===2022?month:month+'_'+selected;
+  if(![2022,2023,2024].includes(selected)||!archive||!archive.months||!archive.months[monthKey]||!select)return;
+  selectedYear=selected;
+  select.value=monthKey;
+  byId('nhCaSelectedMonth').textContent=month+' '+selected;
+  setView('questions');
   if(typeof window.renderCurrentAffairs==='function')window.renderCurrentAffairs();
+  else if(typeof renderCurrentAffairs==='function')renderCurrentAffairs();
  };
  function renderYearCards(){
   var host=byId('nhCaYearGrid');if(!host)return;
   host.innerHTML=[2022,2023,2024,2025,2026].map(function(year){
-   var status=year===2022?'12 months · 240 questions':(year===2023?'5 months · 100 questions':(year===2024?'4 months · 80 questions':'12 months · Content coming soon'));
+   var status=year===2022?'12 months · 240 questions':(year===2023?'12 months · 240 questions':(year===2024?'4 months · 80 questions':'12 months · Content coming soon'));
    return '<button class="nh-ca-year-card" type="button" onclick="nhCaShowMonths('+year+')"><strong>Current Affairs '+year+'</strong><span>'+status+'</span><em>'+((year===2022||year===2023||year===2024)?'Available →':'View Months →')+'</em></button>';
   }).join('');
  }
