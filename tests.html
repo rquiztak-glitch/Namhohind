@@ -342,7 +342,8 @@ function render(){
  }else if(navGroup==='pyq')selectedRows=eligible.filter(t=>t.type==='PYQ Papers');
  else if(navGroup==='full_mock')selectedRows=eligible.filter(t=>t.type==='Full Mock');
  else if(navGroup==='current_affairs')selectedRows=eligible.filter(t=>nhIsCurrentAffairs(t));
- selectedRows=nhSortTests(selectedRows);\n count.textContent='Showing '+selectedRows.length+' tests';
+ selectedRows=nhSortTests(selectedRows);
+ count.textContent='Showing '+selectedRows.length+' tests';
  const title=topTypes.find(x=>x.key===navGroup)?.name||'Available Tests';
  if(heading)heading.querySelector('h2').textContent=title+(navSection?' — '+navSection:'');
  host.innerHTML='<div style="grid-column:1/-1"><button class="chip" type="button" data-nh-back>← '+(navGroup==='exam_types'?'Back to Exam Types':'All Test Types')+'</button></div>'+selectedRows.map(t=>'<article class="test"><div><div class="testhead"><span class="tag">'+nhEsc(t.tag)+'</span><span class="type">'+nhEsc(t.sectionName)+'</span></div><h3>'+nhEsc(t.title)+'</h3><p>'+nhEsc(t.qs)+' Questions · '+nhEsc(t.time)+' · Bilingual'+(t.dynamic?' · +'+nhEsc(t.positive)+' / −'+nhEsc(t.negative)+' marks':'')+'</p></div>'+(t.dynamic||t.caMonthKey||questionBank[t.id]?'<button class="start" type="button" data-nh-assessment="'+nhEsc(t.id)+'">Start Test →</button>':'<button class="start" disabled style="opacity:.5;cursor:default">Unavailable</button>')+'</article>').join('');
