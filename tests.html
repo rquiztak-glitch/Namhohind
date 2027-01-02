@@ -253,9 +253,10 @@ function nhExamCategory(t){
  const exam=String(t.exam||'');
  if(/^SSC/.test(code)||/\\bSSC\\b/i.test(exam))return 'SSC Exams';
  if(/RAILWAY|RRB/.test(code)||/RAILWAY|RRB/i.test(exam))return 'Railway Exams';
- if(/general_knowledge_test|indian_polity_test/i.test(code))return 'Police & Defence';
+
  return exam||'Other Exams';
 }
+function nhIsGeneralKnowledge(t){return /^general_knowledge_test_/i.test(String(t.examCode||t.tag||''));}
 function nhIsCurrentAffairs(t){return Boolean(t.caMonthKey)||/current affairs/i.test(String(t.exam||''))||/current_affairs/i.test(String(t.examCode||t.tag||''));}
 function nhSectionName(t){
  if(t.type==='Full Mock')return 'Full Mock Tests';
@@ -299,7 +300,19 @@ function render(){
    empty.style.display=rows.length?'none':'block';return;
   }
   selectedRows=groups.get(navSection)||[];
- }else if(navGroup==='subject_wise')selectedRows=eligible.filter(t=>t.type==='Subject-Wise');
+ }else if(navGroup==='subject_wise'){
+  const subjectRows=eligible.filter(t=>t.type==='Subject-Wise'||nhIsGeneralKnowledge(t));
+  const groups=new Map();
+  subjectRows.forEach(t=>{const k=nhIsGeneralKnowledge(t)?'General Knowledge':(t.subjectName||t.subject||t.tag||'Other Subjects');if(!groups.has(k))groups.set(k,[]);groups.get(k).push(t);});
+  if(navSection===null){
+   const rows=[...groups.entries()].sort((a,b)=>a[0].localeCompare(b[0]));
+   count.textContent=rows.length+' subjects';
+   if(heading)heading.querySelector('h2').textContent='Subject-Wise Practice';
+   host.innerHTML='<div style="grid-column:1/-1"><button class="chip" type="button" data-nh-back>← All Test Types</button></div>'+rows.map(([name,items])=>'<article class="test"><div><div class="testhead"><span class="tag">SUBJECT</span><span class="type">'+items.length+' tests</span></div><h3>'+nhEsc(name)+'</h3><p>Subject-wise practice tests.</p></div><button class="start" type="button" data-nh-section="'+nhEsc(name)+'">View Tests →</button></article>').join('');
+   empty.style.display=rows.length?'none':'block';return;
+  }
+  selectedRows=groups.get(navSection)||[];
+ }
  else if(navGroup==='pyq')selectedRows=eligible.filter(t=>t.type==='PYQ Papers');
  else if(navGroup==='full_mock')selectedRows=eligible.filter(t=>t.type==='Full Mock');
  else if(navGroup==='current_affairs')selectedRows=eligible.filter(t=>nhIsCurrentAffairs(t));
@@ -365,8 +378,8 @@ async function loadPublishedTests(){
   const rows=await nhApi('learning_assessments?is_published=eq.true&select=id,title,assessment_type,examination_id,duration_seconds,question_count,positive_marks,negative_marks,exam_code,pattern_name,stage_name,pattern_year,pattern_details&order=created_at.desc');
   publishedTests=rows.filter(a=>a.exam_code!=='current_affairs_test_02').map(a=>({
    id:a.id,dynamic:true,
-   type:a.assessment_type==='mock_subject'?'Subject-Wise':a.assessment_type==='pyq'?'PYQ Papers':a.assessment_type==='daily_quiz'?'Daily Quiz':'Full Mock',
-   examination_id:a.examination_id,exam:(/^SSC(?:-|_)/i.test(String(a.exam_code||''))?'SSC':/^RRB|^RAILWAY/i.test(String(a.exam_code||''))?'Railway':(a.pattern_name||'Government Exam')),examCode:a.exam_code,
+   type:/^general_knowledge_test_/i.test(String(a.exam_code||''))?'Subject-Wise':a.assessment_type==='mock_subject'?'Subject-Wise':a.assessment_type==='pyq'?'PYQ Papers':a.assessment_type==='daily_quiz'?'Daily Quiz':'Full Mock',
+   examination_id:a.examination_id,exam:/^general_knowledge_test_/i.test(String(a.exam_code||''))?'General Knowledge':(/^SSC(?:-|_)/i.test(String(a.exam_code||''))?'SSC':/^RRB|^RAILWAY/i.test(String(a.exam_code||''))?'Railway':(a.pattern_name||'Government Exam')),examCode:a.exam_code,
    title:a.title,qs:Number(a.question_count||0),duration:Number(a.duration_seconds||5400),
    time:Math.round(Number(a.duration_seconds||5400)/60)+' Mins',
    tag:a.stage_name||a.exam_code||'LIVE MOCK',
