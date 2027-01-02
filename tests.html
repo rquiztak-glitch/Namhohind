@@ -257,6 +257,19 @@ function nhExamCategory(t){
  return exam||'Other Exams';
 }
 function nhIsGeneralKnowledge(t){return /^general_knowledge_test_/i.test(String(t.examCode||t.tag||''));}
+function nhTestSequence(t){
+ const values=[t.title,t.tag,t.examCode,t.id].filter(Boolean).join(' ');
+ const patterns=[/\\btest\\s*[-_#:]?\\s*0*(\\d+)\\b/i,/\\b(\\d{1,3})\\b/];
+ for(const pattern of patterns){const match=values.match(pattern);if(match)return Number(match[1]);}
+ return Number.MAX_SAFE_INTEGER;
+}
+function nhSortTests(rows){
+ return rows.slice().sort((a,b)=>{
+  const an=nhTestSequence(a),bn=nhTestSequence(b);
+  if(an!==bn)return an-bn;
+  return String(a.title||'').localeCompare(String(b.title||''),undefined,{numeric:true,sensitivity:'base'});
+ });
+}
 function nhSubjectName(t){
  const code=String(t.examCode||t.tag||'').toLowerCase().replace(/-/g,'_');
  const exam=String(t.exam||'').toLowerCase();
@@ -328,7 +341,7 @@ function render(){
  }else if(navGroup==='pyq')selectedRows=eligible.filter(t=>t.type==='PYQ Papers');
  else if(navGroup==='full_mock')selectedRows=eligible.filter(t=>t.type==='Full Mock');
  else if(navGroup==='current_affairs')selectedRows=eligible.filter(t=>nhIsCurrentAffairs(t));
- count.textContent='Showing '+selectedRows.length+' tests';
+ selectedRows=nhSortTests(selectedRows);\n count.textContent='Showing '+selectedRows.length+' tests';
  const title=topTypes.find(x=>x.key===navGroup)?.name||'Available Tests';
  if(heading)heading.querySelector('h2').textContent=title+(navSection?' — '+navSection:'');
  host.innerHTML='<div style="grid-column:1/-1"><button class="chip" type="button" data-nh-back>← '+(navGroup==='exam_types'?'Back to Exam Types':'All Test Types')+'</button></div>'+selectedRows.map(t=>'<article class="test"><div><div class="testhead"><span class="tag">'+nhEsc(t.tag)+'</span><span class="type">'+nhEsc(t.sectionName)+'</span></div><h3>'+nhEsc(t.title)+'</h3><p>'+nhEsc(t.qs)+' Questions · '+nhEsc(t.time)+' · Bilingual'+(t.dynamic?' · +'+nhEsc(t.positive)+' / −'+nhEsc(t.negative)+' marks':'')+'</p></div>'+(t.dynamic||t.caMonthKey||questionBank[t.id]?'<button class="start" type="button" data-nh-assessment="'+nhEsc(t.id)+'">Start Test →</button>':'<button class="start" disabled style="opacity:.5;cursor:default">Unavailable</button>')+'</article>').join('');
