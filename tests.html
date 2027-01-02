@@ -123,6 +123,12 @@
 }
 </style>
 
+
+<style id="nh-history-only-view">
+body.nh-history-only main.wrap> :not(#nhAttemptHistory){display:none!important}
+body.nh-history-only #nhAttemptHistory{display:block!important;margin-top:24px!important;min-height:55vh}
+body.nh-history-only #nhHistorySync{display:none!important}
+</style>
 </head><body>
 <header class="nh-site-header"><div class="nh-header-inner">
 <a class="nh-header-brand" href="/" aria-label="Namhohind — All India Exam Preparation Platform"><img src="/02_app_icon_dark.png?v=3" alt="Namhohind logo"><span><strong>Nam<span>hohind</span></strong><small>नमो हिंद · All India Exam Preparation Platform</small></span></a>
@@ -545,6 +551,15 @@ render();
 
 
 <script id="nh-attempt-history-anchor">
-(function(){function go(){if(location.hash==="#nhAttemptHistory"){const el=document.getElementById("nhAttemptHistory");if(el)el.scrollIntoView({behavior:"auto",block:"start"});}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go,{once:true});else go();window.addEventListener("pageshow",go);})();
+(function(){
+ function go(){
+  const historyOnly=location.hash==="#nhAttemptHistory";
+  document.body.classList.toggle("nh-history-only",historyOnly);
+  if(historyOnly){const el=document.getElementById("nhAttemptHistory");if(el)window.scrollTo(0,0);}
+ }
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go,{once:true});else go();
+ window.addEventListener("pageshow",go);
+ window.addEventListener("hashchange",go);
+})();
 </script>
 </body></html>
