@@ -14788,6 +14788,573 @@ window.NH_CURRENT_AFFAIRS_2022 = {
           "explanation": "Operation Bhediya (ऑपरेशन भेड़िया) is the correct answer. (यही सही उत्तर है।)"
         }
       ]
+    },
+    "September_2024": {
+      "month_number": 9,
+      "title": "September 2024 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 161,
+          "type": "mcq",
+          "question": "When did India Post Payments Bank celebrate its 7th Foundation Day in September 2024? (सितंबर 2024 में इंडिया पोस्ट पेमेंट्स बैंक ने अपना 7वां स्थापना दिवस कब मनाया?)",
+          "question_en": "When did India Post Payments Bank celebrate its 7th Foundation Day in September 2024?",
+          "question_hi": "सितंबर 2024 में इंडिया पोस्ट पेमेंट्स बैंक ने अपना 7वां स्थापना दिवस कब मनाया?",
+          "options": [
+            "A) 1 September 2024 (1 सितंबर 2024)",
+            "B) 2 September 2024 (2 सितंबर 2024)",
+            "C) 5 September 2024 (5 सितंबर 2024)",
+            "D) 10 September 2024 (10 सितंबर 2024)"
+          ],
+          "options_en": [
+            "1 September 2024",
+            "2 September 2024",
+            "5 September 2024",
+            "10 September 2024"
+          ],
+          "options_hi": [
+            "1 सितंबर 2024",
+            "2 सितंबर 2024",
+            "5 सितंबर 2024",
+            "10 सितंबर 2024"
+          ],
+          "correct_option": 1,
+          "answer": "2 September 2024 (2 सितंबर 2024)",
+          "explanation": "2 September 2024 (2 सितंबर 2024) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 162,
+          "type": "mcq",
+          "question": "Which country did PM Narendra Modi become the first Indian Prime Minister to visit on 3 September 2024? (3 सितंबर 2024 को किस देश की यात्रा करने वाले नरेंद्र मोदी भारत के पहले प्रधानमंत्री बने?)",
+          "question_en": "Which country did PM Narendra Modi become the first Indian Prime Minister to visit on 3 September 2024?",
+          "question_hi": "3 सितंबर 2024 को किस देश की यात्रा करने वाले नरेंद्र मोदी भारत के पहले प्रधानमंत्री बने?",
+          "options": [
+            "A) Fiji (फ़िजी)",
+            "B) Brunei (ब्रुनेई)",
+            "C) Papua New Guinea (पापुआ न्यू गिनी)",
+            "D) Suriname (सूरीनाम)"
+          ],
+          "options_en": [
+            "Fiji",
+            "Brunei",
+            "Papua New Guinea",
+            "Suriname"
+          ],
+          "options_hi": [
+            "फ़िजी",
+            "ब्रुनेई",
+            "पापुआ न्यू गिनी",
+            "सूरीनाम"
+          ],
+          "correct_option": 1,
+          "answer": "Brunei (ब्रुनेई)",
+          "explanation": "Brunei (ब्रुनेई) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 163,
+          "type": "mcq",
+          "question": "Where was the 7th Rashtriya Poshan Maah 2024 launched? (7वें राष्ट्रीय पोषण माह 2024 का शुभारंभ कहाँ किया गया?)",
+          "question_en": "Where was the 7th Rashtriya Poshan Maah 2024 launched?",
+          "question_hi": "7वें राष्ट्रीय पोषण माह 2024 का शुभारंभ कहाँ किया गया?",
+          "options": [
+            "A) New Delhi (नई दिल्ली)",
+            "B) Gandhinagar, Gujarat (गांधीनगर, गुजरात)",
+            "C) Bhopal, Madhya Pradesh (भोपाल, मध्य प्रदेश)",
+            "D) Jaipur, Rajasthan (जयपुर, राजस्थान)"
+          ],
+          "options_en": [
+            "New Delhi",
+            "Gandhinagar, Gujarat",
+            "Bhopal, Madhya Pradesh",
+            "Jaipur, Rajasthan"
+          ],
+          "options_hi": [
+            "नई दिल्ली",
+            "गांधीनगर, गुजरात",
+            "भोपाल, मध्य प्रदेश",
+            "जयपुर, राजस्थान"
+          ],
+          "correct_option": 1,
+          "answer": "Gandhinagar, Gujarat (गांधीनगर, गुजरात)",
+          "explanation": "Gandhinagar, Gujarat (गांधीनगर, गुजरात) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 164,
+          "type": "mcq",
+          "question": "Who was approved as the Chairman of the 23rd Law Commission of India starting September 2024? (सितंबर 2024 से शुरू होने वाले 23वें भारतीय विधि आयोग के अध्यक्ष के रूप में किसे मंजूरी मिली?)",
+          "question_en": "Who was approved as the Chairman of the 23rd Law Commission of India starting September 2024?",
+          "question_hi": "सितंबर 2024 से शुरू होने वाले 23वें भारतीय विधि आयोग के अध्यक्ष के रूप में किसे मंजूरी मिली?",
+          "options": [
+            "A) Justice Ritu Raj Awasthi (जस्टिस रितु राज अवस्थी)",
+            "B) 23rd Law Commission approved for a three-year term (तीन वर्ष के कार्यकाल के लिए अनुमोदित)",
+            "C) Justice B.S. Chauhan (जस्टिस बी.एस. चौहान)",
+            "D) Justice A.P. Shah (जस्टिस ए.पी. शाह)"
+          ],
+          "options_en": [
+            "Justice Ritu Raj Awasthi",
+            "23rd Law Commission approved for a three-year term",
+            "Justice B.S. Chauhan",
+            "Justice A.P. Shah"
+          ],
+          "options_hi": [
+            "जस्टिस रितु राज अवस्थी",
+            "तीन वर्ष के कार्यकाल के लिए अनुमोदित",
+            "जस्टिस बी.एस. चौहान",
+            "जस्टिस ए.पी. शाह"
+          ],
+          "correct_option": 1,
+          "answer": "23rd Law Commission approved for a three-year term (तीन वर्ष के कार्यकाल के लिए अनुमोदित)",
+          "explanation": "23rd Law Commission approved for a three-year term (तीन वर्ष के कार्यकाल के लिए अनुमोदित) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 165,
+          "type": "mcq",
+          "question": "With which organization did India co-host the 2024 Chief Science Advisers’ Roundtable in Paris on 6 September 2024? (6 सितंबर 2024 को पेरिस में चीफ साइंस एडवाइजर्स राउंडटेबल की सह-मेजबानी भारत ने किस संस्था के साथ की?)",
+          "question_en": "With which organization did India co-host the 2024 Chief Science Advisers’ Roundtable in Paris on 6 September 2024?",
+          "question_hi": "6 सितंबर 2024 को पेरिस में चीफ साइंस एडवाइजर्स राउंडटेबल की सह-मेजबानी भारत ने किस संस्था के साथ की?",
+          "options": [
+            "A) OECD",
+            "B) UNESCO (यूनेस्को)",
+            "C) WHO",
+            "D) CERN"
+          ],
+          "options_en": [
+            "OECD",
+            "UNESCO",
+            "WHO",
+            "CERN"
+          ],
+          "options_hi": [
+            "OECD",
+            "यूनेस्को",
+            "WHO",
+            "CERN"
+          ],
+          "correct_option": 1,
+          "answer": "UNESCO (यूनेस्को)",
+          "explanation": "UNESCO (यूनेस्को) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 166,
+          "type": "mcq",
+          "question": "Where was the Global Fintech Fest 2024 held? (ग्लोबल फिनटेक फेस्ट 2024 का आयोजन कहाँ हुआ?)",
+          "question_en": "Where was the Global Fintech Fest 2024 held?",
+          "question_hi": "ग्लोबल फिनटेक फेस्ट 2024 का आयोजन कहाँ हुआ?",
+          "options": [
+            "A) New Delhi (नई दिल्ली)",
+            "B) Mumbai (मुंबई)",
+            "C) Bengaluru (बेंगलुरु)",
+            "D) Chennai (चेन्नई)"
+          ],
+          "options_en": [
+            "New Delhi",
+            "Mumbai",
+            "Bengaluru",
+            "Chennai"
+          ],
+          "options_hi": [
+            "नई दिल्ली",
+            "मुंबई",
+            "बेंगलुरु",
+            "चेन्नई"
+          ],
+          "correct_option": 1,
+          "answer": "Mumbai (मुंबई)",
+          "explanation": "Mumbai (मुंबई) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 167,
+          "type": "mcq",
+          "question": "Which armed force launched Project Naman to support defence pensioners, veterans, and their families? (रक्षा पेंशनभोगियों, पूर्व सैनिकों और उनके परिवारों की सहायता के लिए प्रोजेक्ट नमन किस बल ने शुरू किया?)",
+          "question_en": "Which armed force launched Project Naman to support defence pensioners, veterans, and their families?",
+          "question_hi": "रक्षा पेंशनभोगियों, पूर्व सैनिकों और उनके परिवारों की सहायता के लिए प्रोजेक्ट नमन किस बल ने शुरू किया?",
+          "options": [
+            "A) Indian Navy (भारतीय नौसेना)",
+            "B) Indian Army (भारतीय सेना)",
+            "C) Indian Air Force (भारतीय वायु सेना)",
+            "D) Coast Guard (तटरक्षक बल)"
+          ],
+          "options_en": [
+            "Indian Navy",
+            "Indian Army",
+            "Indian Air Force",
+            "Coast Guard"
+          ],
+          "options_hi": [
+            "भारतीय नौसेना",
+            "भारतीय सेना",
+            "भारतीय वायु सेना",
+            "तटरक्षक बल"
+          ],
+          "correct_option": 1,
+          "answer": "Indian Army (भारतीय सेना)",
+          "explanation": "Indian Army (भारतीय सेना) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 168,
+          "type": "mcq",
+          "question": "Which Indian Naval Ship conducted a Maritime Partnership Exercise with Spanish Navy Ship Atalaya in September 2024? (सितंबर 2024 में स्पेनिश जहाज अतालाया के साथ किस भारतीय नौसेना जहाज ने अभ्यास किया?)",
+          "question_en": "Which Indian Naval Ship conducted a Maritime Partnership Exercise with Spanish Navy Ship Atalaya in September 2024?",
+          "question_hi": "सितंबर 2024 में स्पेनिश जहाज अतालाया के साथ किस भारतीय नौसेना जहाज ने अभ्यास किया?",
+          "options": [
+            "A) INS Vikrant (INS विक्रांत)",
+            "B) INS Tabar (INS तबर)",
+            "C) INS Kolkata (INS कोलकाता)",
+            "D) INS Mumbai (INS मुंबई)"
+          ],
+          "options_en": [
+            "INS Vikrant",
+            "INS Tabar",
+            "INS Kolkata",
+            "INS Mumbai"
+          ],
+          "options_hi": [
+            "INS विक्रांत",
+            "INS तबर",
+            "INS कोलकाता",
+            "INS मुंबई"
+          ],
+          "correct_option": 1,
+          "answer": "INS Tabar (INS तबर)",
+          "explanation": "INS Tabar (INS तबर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 169,
+          "type": "mcq",
+          "question": "Which state’s tourism won the PATA Gold Award 2024 for its Holiday Heist digital campaign? (हॉलिडे हाइस्ट अभियान के लिए PATA गोल्ड अवार्ड 2024 किस राज्य के पर्यटन विभाग ने जीता?)",
+          "question_en": "Which state’s tourism won the PATA Gold Award 2024 for its Holiday Heist digital campaign?",
+          "question_hi": "हॉलिडे हाइस्ट अभियान के लिए PATA गोल्ड अवार्ड 2024 किस राज्य के पर्यटन विभाग ने जीता?",
+          "options": [
+            "A) Rajasthan (राजस्थान)",
+            "B) Kerala (केरल)",
+            "C) Gujarat (गुजरात)",
+            "D) Goa (गोवा)"
+          ],
+          "options_en": [
+            "Rajasthan",
+            "Kerala",
+            "Gujarat",
+            "Goa"
+          ],
+          "options_hi": [
+            "राजस्थान",
+            "केरल",
+            "गुजरात",
+            "गोवा"
+          ],
+          "correct_option": 1,
+          "answer": "Kerala (केरल)",
+          "explanation": "Kerala (केरल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 170,
+          "type": "mcq",
+          "question": "In which state is Satkosia Tiger Reserve located? (सतकोसिया टाइगर रिजर्व किस राज्य में स्थित है?)",
+          "question_en": "In which state is Satkosia Tiger Reserve located?",
+          "question_hi": "सतकोसिया टाइगर रिजर्व किस राज्य में स्थित है?",
+          "options": [
+            "A) Chhattisgarh (छत्तीसगढ़)",
+            "B) Odisha (ओडिशा)",
+            "C) Jharkhand (झारखंड)",
+            "D) Madhya Pradesh (मध्य प्रदेश)"
+          ],
+          "options_en": [
+            "Chhattisgarh",
+            "Odisha",
+            "Jharkhand",
+            "Madhya Pradesh"
+          ],
+          "options_hi": [
+            "छत्तीसगढ़",
+            "ओडिशा",
+            "झारखंड",
+            "मध्य प्रदेश"
+          ],
+          "correct_option": 1,
+          "answer": "Odisha (ओडिशा)",
+          "explanation": "Odisha (ओडिशा) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 171,
+          "type": "mcq",
+          "question": "Which country was the partner in the 22nd edition of bilateral naval Exercise Varuna in September 2024? (सितंबर 2024 में द्विपक्षीय नौसैनिक अभ्यास वरुण के 22वें संस्करण में भारत के साथ कौन सा देश था?)",
+          "question_en": "Which country was the partner in the 22nd edition of bilateral naval Exercise Varuna in September 2024?",
+          "question_hi": "सितंबर 2024 में द्विपक्षीय नौसैनिक अभ्यास वरुण के 22वें संस्करण में भारत के साथ कौन सा देश था?",
+          "options": [
+            "A) UK (यूके)",
+            "B) France (फ़्रांस)",
+            "C) Japan (जापान)",
+            "D) Australia (ऑस्ट्रेलिया)"
+          ],
+          "options_en": [
+            "UK",
+            "France",
+            "Japan",
+            "Australia"
+          ],
+          "options_hi": [
+            "यूके",
+            "फ़्रांस",
+            "जापान",
+            "ऑस्ट्रेलिया"
+          ],
+          "correct_option": 1,
+          "answer": "France (फ़्रांस)",
+          "explanation": "France (फ़्रांस) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 172,
+          "type": "mcq",
+          "question": "Where did Uttar Pradesh Chief Minister Yogi Adityanath inaugurate the three-day Armed Forces Festival in September 2024? (सितंबर 2024 में उत्तर प्रदेश के मुख्यमंत्री ने तीन दिवसीय सशस्त्र बल महोत्सव का उद्घाटन किस शहर में किया?)",
+          "question_en": "Where did Uttar Pradesh Chief Minister Yogi Adityanath inaugurate the three-day Armed Forces Festival in September 2024?",
+          "question_hi": "सितंबर 2024 में उत्तर प्रदेश के मुख्यमंत्री ने तीन दिवसीय सशस्त्र बल महोत्सव का उद्घाटन किस शहर में किया?",
+          "options": [
+            "A) Varanasi (वाराणसी)",
+            "B) Lucknow (लखनऊ)",
+            "C) Kanpur (कन्नौज/कानपुर)",
+            "D) Agra (आगरा)"
+          ],
+          "options_en": [
+            "Varanasi",
+            "Lucknow",
+            "Kanpur",
+            "Agra"
+          ],
+          "options_hi": [
+            "वाराणसी",
+            "लखनऊ",
+            "कन्नौज/कानपुर",
+            "आगरा"
+          ],
+          "correct_option": 1,
+          "answer": "Lucknow (लखनऊ)",
+          "explanation": "Lucknow (लखनऊ) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 173,
+          "type": "mcq",
+          "question": "What total budget did the Union Cabinet approve for the Digital Agriculture Mission in September 2024? (सितंबर 2024 में डिजिटल एग्रीकल्चर मिशन के लिए कुल कितना बजट स्वीकृत किया गया?)",
+          "question_en": "What total budget did the Union Cabinet approve for the Digital Agriculture Mission in September 2024?",
+          "question_hi": "सितंबर 2024 में डिजिटल एग्रीकल्चर मिशन के लिए कुल कितना बजट स्वीकृत किया गया?",
+          "options": [
+            "A) ₹1,500 crore",
+            "B) ₹2,817 crore",
+            "C) ₹3,500 crore",
+            "D) ₹5,000 crore"
+          ],
+          "options_en": [
+            "₹1,500 crore",
+            "₹2,817 crore",
+            "₹3,500 crore",
+            "₹5,000 crore"
+          ],
+          "options_hi": [
+            "₹1,500 crore",
+            "₹2,817 crore",
+            "₹3,500 crore",
+            "₹5,000 crore"
+          ],
+          "correct_option": 1,
+          "answer": "₹2,817 crore",
+          "explanation": "₹2,817 crore is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 174,
+          "type": "mcq",
+          "question": "Where was SEMICON India 2024 inaugurated by PM Modi? (पीएम मोदी ने SEMICON India 2024 का उद्घाटन कहाँ किया?)",
+          "question_en": "Where was SEMICON India 2024 inaugurated by PM Modi?",
+          "question_hi": "पीएम मोदी ने SEMICON India 2024 का उद्घाटन कहाँ किया?",
+          "options": [
+            "A) Bengaluru (बेंगलुरु)",
+            "B) Greater Noida (ग्रेटर नोएडा)",
+            "C) Hyderabad (हैदराबाद)",
+            "D) Ahmedabad (अहमदाबाद)"
+          ],
+          "options_en": [
+            "Bengaluru",
+            "Greater Noida",
+            "Hyderabad",
+            "Ahmedabad"
+          ],
+          "options_hi": [
+            "बेंगलुरु",
+            "ग्रेटर नोएडा",
+            "हैदराबाद",
+            "अहमदाबाद"
+          ],
+          "correct_option": 1,
+          "answer": "Greater Noida (ग्रेटर नोएडा)",
+          "explanation": "Greater Noida (ग्रेटर नोएडा) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 175,
+          "type": "mcq",
+          "question": "Which tier did India achieve in the Global Cybersecurity Index 2024? (ग्लोबल साइबरसिक्योरिटी इंडेक्स 2024 में भारत को कौन सा टियर मिला?)",
+          "question_en": "Which tier did India achieve in the Global Cybersecurity Index 2024?",
+          "question_hi": "ग्लोबल साइबरसिक्योरिटी इंडेक्स 2024 में भारत को कौन सा टियर मिला?",
+          "options": [
+            "A) Tier 2",
+            "B) Tier 1",
+            "C) Tier 3",
+            "D) Tier 4"
+          ],
+          "options_en": [
+            "Tier 2",
+            "Tier 1",
+            "Tier 3",
+            "Tier 4"
+          ],
+          "options_hi": [
+            "Tier 2",
+            "Tier 1",
+            "Tier 3",
+            "Tier 4"
+          ],
+          "correct_option": 1,
+          "answer": "Tier 1",
+          "explanation": "Tier 1 is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 176,
+          "type": "mcq",
+          "question": "Which UNESCO World Heritage Site was named Asia’s most photogenic site in 2024 digests? (एशिया का सबसे फोटोजेनिक यूनेस्को विश्व धरोहर स्थल किसे बताया गया?)",
+          "question_en": "Which UNESCO World Heritage Site was named Asia’s most photogenic site in 2024 digests?",
+          "question_hi": "एशिया का सबसे फोटोजेनिक यूनेस्को विश्व धरोहर स्थल किसे बताया गया?",
+          "options": [
+            "A) Borobudur (बोरोबुदुर)",
+            "B) Angkor Wat, Cambodia (अंकोरवाट, कंबोडिया)",
+            "C) Bagan (बागान)",
+            "D) Sukhothai (सुखोथाई)"
+          ],
+          "options_en": [
+            "Borobudur",
+            "Angkor Wat, Cambodia",
+            "Bagan",
+            "Sukhothai"
+          ],
+          "options_hi": [
+            "बोरोबुदुर",
+            "अंकोरवाट, कंबोडिया",
+            "बागान",
+            "सुखोथाई"
+          ],
+          "correct_option": 1,
+          "answer": "Angkor Wat, Cambodia (अंकोरवाट, कंबोडिया)",
+          "explanation": "Angkor Wat, Cambodia (अंकोरवाट, कंबोडिया) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 177,
+          "type": "mcq",
+          "question": "Which Indian archer won India’s first-ever Paralympic gold medal in archery at Paris 2024? (पेरिस 2024 पैरालंपिक में तीरंदाजी में भारत का पहला स्वर्ण पदक किसने जीता?)",
+          "question_en": "Which Indian archer won India’s first-ever Paralympic gold medal in archery at Paris 2024?",
+          "question_hi": "पेरिस 2024 पैरालंपिक में तीरंदाजी में भारत का पहला स्वर्ण पदक किसने जीता?",
+          "options": [
+            "A) Rakesh Kumar (राकेश कुमार)",
+            "B) Harvinder Singh (हरविंदर सिंह)",
+            "C) Pooja Jatyan (पूजा जात्यान)",
+            "D) Shyam Sundar Swami"
+          ],
+          "options_en": [
+            "Rakesh Kumar",
+            "Harvinder Singh",
+            "Pooja Jatyan",
+            "Shyam Sundar Swami"
+          ],
+          "options_hi": [
+            "राकेश कुमार",
+            "हरविंदर सिंह",
+            "पूजा जात्यान",
+            "Shyam Sundar Swami"
+          ],
+          "correct_option": 1,
+          "answer": "Harvinder Singh (हरविंदर सिंह)",
+          "explanation": "Harvinder Singh (हरविंदर सिंह) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 178,
+          "type": "mcq",
+          "question": "Which athlete won gold in the men’s F51 club throw event at the Paris 2024 Paralympics? (पेरिस 2024 पैरालंपिक की पुरुष F51 क्लब थ्रो स्पर्धा में स्वर्ण पदक किसने जीता?)",
+          "question_en": "Which athlete won gold in the men’s F51 club throw event at the Paris 2024 Paralympics?",
+          "question_hi": "पेरिस 2024 पैरालंपिक की पुरुष F51 क्लब थ्रो स्पर्धा में स्वर्ण पदक किसने जीता?",
+          "options": [
+            "A) Pranav Soorma (प्रणव सूरमा)",
+            "B) Dharambir (धर्मबीर)",
+            "C) Amit Kumar Saroha",
+            "D) Tek Chand"
+          ],
+          "options_en": [
+            "Pranav Soorma",
+            "Dharambir",
+            "Amit Kumar Saroha",
+            "Tek Chand"
+          ],
+          "options_hi": [
+            "प्रणव सूरमा",
+            "धर्मबीर",
+            "Amit Kumar Saroha",
+            "Tek Chand"
+          ],
+          "correct_option": 1,
+          "answer": "Dharambir (धर्मबीर)",
+          "explanation": "Dharambir (धर्मबीर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 179,
+          "type": "mcq",
+          "question": "Which Russian city hosted the BRICS Literature Forum 2024? (ब्रिक्स लिटरेचर फोरम 2024 की मेजबानी किस रूसी शहर ने की?)",
+          "question_en": "Which Russian city hosted the BRICS Literature Forum 2024?",
+          "question_hi": "ब्रिक्स लिटरेचर फोरम 2024 की मेजबानी किस रूसी शहर ने की?",
+          "options": [
+            "A) Moscow (मॉस्को)",
+            "B) Kazan (कज़ान)",
+            "C) Sochi (सोची)",
+            "D) Saint Petersburg"
+          ],
+          "options_en": [
+            "Moscow",
+            "Kazan",
+            "Sochi",
+            "Saint Petersburg"
+          ],
+          "options_hi": [
+            "मॉस्को",
+            "कज़ान",
+            "सोची",
+            "Saint Petersburg"
+          ],
+          "correct_option": 1,
+          "answer": "Kazan (कज़ान)",
+          "explanation": "Kazan (कज़ान) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 180,
+          "type": "mcq",
+          "question": "Which time period covers the road construction target under PMGSY-IV? (PMGSY-IV के तहत सड़क निर्माण लक्ष्य की समय-सीमा क्या है?)",
+          "question_en": "Which time period covers the road construction target under PMGSY-IV?",
+          "question_hi": "PMGSY-IV के तहत सड़क निर्माण लक्ष्य की समय-सीमा क्या है?",
+          "options": [
+            "A) FY 2023–24 to 2027–28",
+            "B) FY 2024–25 to 2028–29",
+            "C) FY 2025–26 to 2030–31",
+            "D) FY 2022–23 to 2026–27"
+          ],
+          "options_en": [
+            "FY 2023–24 to 2027–28",
+            "FY 2024–25 to 2028–29",
+            "FY 2025–26 to 2030–31",
+            "FY 2022–23 to 2026–27"
+          ],
+          "options_hi": [
+            "FY 2023–24 to 2027–28",
+            "FY 2024–25 to 2028–29",
+            "FY 2025–26 to 2030–31",
+            "FY 2022–23 to 2026–27"
+          ],
+          "correct_option": 1,
+          "answer": "FY 2024–25 to 2028–29",
+          "explanation": "FY 2024–25 to 2028–29 is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
     }
   }
 };
