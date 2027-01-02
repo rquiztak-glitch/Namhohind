@@ -18778,3452 +18778,5244 @@ window.NH_CURRENT_AFFAIRS_2022 = {
           "explanation": "Sivasubramanian Ramann is the correct answer. (यही सही उत्तर है।)"
         }
       ]
+    },
+    "July_2025": {
+      "month_number": 7,
+      "title": "जुलाई 2025 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 121,
+          "type": "mcq",
+          "question": "Which indigenous stealth frigate was delivered under Project 17A on 1 July 2025? (1 जुलाई 2025 को प्रोजेक्ट 17A के तहत कौन सा स्वदेशी स्टील्थ फ्रिगेट सौंपा गया?)",
+          "options": [
+            "INS Nilgiri (INS नीलगिरि)",
+            "INS Udaygiri (INS उदयगिरि)",
+            "INS Himgiri (INS हिमगिरि)",
+            "INS Taragiri (INS तारागिरि)"
+          ],
+          "correct_option": 1,
+          "answer": "INS Udaygiri (INS उदयगिरि)",
+          "explanation": "Correct answer: INS Udaygiri (INS उदयगिरि). (सही उत्तर: INS Udaygiri (INS उदयगिरि)।)"
+        },
+        {
+          "number": 122,
+          "type": "mcq",
+          "question": "With which space agency did ISRO jointly develop the NISAR satellite? (NISAR उपग्रह को ISRO ने किस अंतरिक्ष एजेंसी के साथ विकसित किया?)",
+          "options": [
+            "ESA (ईएसए)",
+            "NASA (नासा)",
+            "JAXA (जाक्सा)",
+            "CNES (सीएनईएस)"
+          ],
+          "correct_option": 1,
+          "answer": "NASA (नासा)",
+          "explanation": "Correct answer: NASA (नासा). (सही उत्तर: NASA (नासा)।)"
+        },
+        {
+          "number": 123,
+          "type": "mcq",
+          "question": "Where was the Sigandur cable-stayed bridge inaugurated? (सिगंदूर केबल-स्टे पुल का उद्घाटन कहाँ हुआ?)",
+          "options": [
+            "Gujarat (गुजरात)",
+            "Karnataka (कर्नाटक)",
+            "Madhya Pradesh (मध्य प्रदेश)",
+            "Odisha (ओडिशा)"
+          ],
+          "correct_option": 1,
+          "answer": "Karnataka (कर्नाटक)",
+          "explanation": "Correct answer: Karnataka (कर्नाटक). (सही उत्तर: Karnataka (कर्नाटक)।)"
+        },
+        {
+          "number": 124,
+          "type": "mcq",
+          "question": "What type of missile is Pralay? (प्रलय किस प्रकार की मिसाइल है?)",
+          "options": [
+            "Surface-to-air missile",
+            "Surface-to-surface quasi-ballistic missile (सतह से सतह क्वासी-बैलिस्टिक मिसाइल)",
+            "Air-to-air missile",
+            "Submarine-launched cruise missile"
+          ],
+          "correct_option": 1,
+          "answer": "Surface-to-surface quasi-ballistic missile (सतह से सतह क्वासी-बैलिस्टिक मिसाइल)",
+          "explanation": "Correct answer: Surface-to-surface quasi-ballistic missile (सतह से सतह क्वासी-बैलिस्टिक मिसाइल). (सही उत्तर: Surface-to-surface quasi-ballistic missile (सतह से सतह क्वासी-बैलिस्टिक मिसाइल)।)"
+        },
+        {
+          "number": 125,
+          "type": "mcq",
+          "question": "Which organization released the SDG Report 2025? (SDG रिपोर्ट 2025 किस संगठन ने जारी की?)",
+          "options": [
+            "European Union (यूरोपीय संघ)",
+            "United Nations (संयुक्त राष्ट्र)",
+            "WHO (विश्व स्वास्थ्य संगठन)",
+            "World Bank (विश्व बैंक)"
+          ],
+          "correct_option": 1,
+          "answer": "United Nations (संयुक्त राष्ट्र)",
+          "explanation": "Correct answer: United Nations (संयुक्त राष्ट्र). (सही उत्तर: United Nations (संयुक्त राष्ट्र)।)"
+        },
+        {
+          "number": 126,
+          "type": "mcq",
+          "question": "Which country topped the 2025 Henley Passport Index? (2025 हेनले पासपोर्ट इंडेक्स में कौन सा देश शीर्ष पर रहा?)",
+          "options": [
+            "Japan (जापान)",
+            "Singapore (सिंगापुर)",
+            "Germany (जर्मनी)",
+            "South Korea (दक्षिण कोरिया)"
+          ],
+          "correct_option": 1,
+          "answer": "Singapore (सिंगापुर)",
+          "explanation": "Correct answer: Singapore (सिंगापुर). (सही उत्तर: Singapore (सिंगापुर)।)"
+        },
+        {
+          "number": 127,
+          "type": "mcq",
+          "question": "What ethanol blending milestone did India achieve in petrol? (भारत ने पेट्रोल में एथेनॉल मिश्रण का कौन सा स्तर हासिल किया?)",
+          "options": [
+            "15%",
+            "20%",
+            "25%",
+            "18%"
+          ],
+          "correct_option": 1,
+          "answer": "20%",
+          "explanation": "Correct answer: 20%. (सही उत्तर: 20%।)"
+        },
+        {
+          "number": 128,
+          "type": "mcq",
+          "question": "Which Chola emperor led the naval expedition to Southeast Asia around 1025 CE? (लगभग 1025 ईस्वी में दक्षिण-पूर्व एशिया नौसैनिक अभियान किस चोल सम्राट ने किया?)",
+          "options": [
+            "Rajendra Chola I (राजेंद्र चोल प्रथम)",
+            "Rajaraja Chola I (राजराजा चोल प्रथम)",
+            "Karikala Chola",
+            "Kulottunga Chola I"
+          ],
+          "correct_option": 0,
+          "answer": "Rajendra Chola I (राजेंद्र चोल प्रथम)",
+          "explanation": "Correct answer: Rajendra Chola I (राजेंद्र चोल प्रथम). (सही उत्तर: Rajendra Chola I (राजेंद्र चोल प्रथम)।)"
+        },
+        {
+          "number": 129,
+          "type": "mcq",
+          "question": "What was the Indian Army operation for Amarnath Yatra security in 2025? (2025 में अमरनाथ यात्रा सुरक्षा के लिए भारतीय सेना का ऑपरेशन कौन सा था?)",
+          "options": [
+            "Operation Rakshak",
+            "Operation SHIVA 2025",
+            "Operation Trinetra",
+            "Operation Amarnath"
+          ],
+          "correct_option": 1,
+          "answer": "Operation SHIVA 2025",
+          "explanation": "Correct answer: Operation SHIVA 2025. (सही उत्तर: Operation SHIVA 2025।)"
+        },
+        {
+          "number": 130,
+          "type": "mcq",
+          "question": "Which city hosted the first National Conference of ULB Chairpersons? (ULB अध्यक्षों के पहले राष्ट्रीय सम्मेलन की मेजबानी किस शहर ने की?)",
+          "options": [
+            "Bhopal (भोपाल)",
+            "Gurugram/Manesar (गुरुग्राम/मानेसर)",
+            "Pune (पुणे)",
+            "Gandhinagar (गांधीनगर)"
+          ],
+          "correct_option": 1,
+          "answer": "Gurugram/Manesar (गुरुग्राम/मानेसर)",
+          "explanation": "Correct answer: Gurugram/Manesar (गुरुग्राम/मानेसर). (सही उत्तर: Gurugram/Manesar (गुरुग्राम/मानेसर)।)"
+        },
+        {
+          "number": 131,
+          "type": "mcq",
+          "question": "Which Mumbai bridge was renamed Sindoor Bridge? (मुंबई के किस पुल का नाम बदलकर सिंदूर ब्रिज रखा गया?)",
+          "options": [
+            "Elphinstone Bridge",
+            "Carnac Bridge (कार्नैक ब्रिज)",
+            "Hancock Bridge",
+            "Sion Bridge"
+          ],
+          "correct_option": 1,
+          "answer": "Carnac Bridge (कार्नैक ब्रिज)",
+          "explanation": "Correct answer: Carnac Bridge (कार्नैक ब्रिज). (सही उत्तर: Carnac Bridge (कार्नैक ब्रिज)।)"
+        },
+        {
+          "number": 132,
+          "type": "mcq",
+          "question": "Which state was associated with India's first Aqua Tech Park? (भारत के पहले एक्वा टेक पार्क से कौन सा राज्य जुड़ा था?)",
+          "options": [
+            "Odisha (ओडिशा)",
+            "Assam (असम)",
+            "Kerala (केरल)",
+            "West Bengal (पश्चिम बंगाल)"
+          ],
+          "correct_option": 1,
+          "answer": "Assam (असम)",
+          "explanation": "Correct answer: Assam (असम). (सही उत्तर: Assam (असम)।)"
+        },
+        {
+          "number": 133,
+          "type": "mcq",
+          "question": "Shinkansen is the high-speed rail system of which country? (शिंकानसेन किस देश की हाई-स्पीड रेल प्रणाली है?)",
+          "options": [
+            "China (चीन)",
+            "Germany (जर्मनी)",
+            "Japan (जापान)",
+            "France (फ़्रांस)"
+          ],
+          "correct_option": 2,
+          "answer": "Japan (जापान)",
+          "explanation": "Correct answer: Japan (जापान). (सही उत्तर: Japan (जापान)।)"
+        },
+        {
+          "number": 134,
+          "type": "mcq",
+          "question": "When is World Youth Skills Day observed? (विश्व युवा कौशल दिवस कब मनाया जाता है?)",
+          "options": [
+            "14 July (14 जुलाई)",
+            "15 July (15 जुलाई)",
+            "16 July (16 जुलाई)",
+            "17 July (17 जुलाई)"
+          ],
+          "correct_option": 1,
+          "answer": "15 July (15 जुलाई)",
+          "explanation": "Correct answer: 15 July (15 जुलाई). (सही उत्तर: 15 July (15 जुलाई)।)"
+        },
+        {
+          "number": 135,
+          "type": "mcq",
+          "question": "Which state was cited as the top producer of processed potatoes in 2024–25? (2024–25 में प्रसंस्कृत आलू का शीर्ष उत्पादक राज्य कौन बताया गया?)",
+          "options": [
+            "Uttar Pradesh (उत्तर प्रदेश)",
+            "Gujarat (गुजरात)",
+            "Punjab (पंजाब)",
+            "West Bengal (पश्चिम बंगाल)"
+          ],
+          "correct_option": 1,
+          "answer": "Gujarat (गुजरात)",
+          "explanation": "Correct answer: Gujarat (गुजरात). (सही उत्तर: Gujarat (गुजरात)।)"
+        },
+        {
+          "number": 136,
+          "type": "mcq",
+          "question": "Where did the Indian Army conduct Prachand Shakti exercise? (भारतीय सेना ने प्रचंड शक्ति अभ्यास कहाँ किया?)",
+          "options": [
+            "Agra (आगरा)",
+            "Meerut (मेरठ)",
+            "Varanasi (वाराणसी)",
+            "Lucknow (लखनऊ)"
+          ],
+          "correct_option": 1,
+          "answer": "Meerut (मेरठ)",
+          "explanation": "Correct answer: Meerut (मेरठ). (सही उत्तर: Meerut (मेरठ)।)"
+        },
+        {
+          "number": 137,
+          "type": "mcq",
+          "question": "Which state introduced the Prevention of Offences Against Holy Scriptures Bill, 2025? (पवित्र ग्रंथों के विरुद्ध अपराध निवारण विधेयक 2025 किस राज्य ने पेश किया?)",
+          "options": [
+            "Haryana (हरियाणा)",
+            "Punjab (पंजाब)",
+            "Gujarat (गुजरात)",
+            "Uttarakhand (उत्तराखंड)"
+          ],
+          "correct_option": 1,
+          "answer": "Punjab (पंजाब)",
+          "explanation": "Correct answer: Punjab (पंजाब). (सही उत्तर: Punjab (पंजाब)।)"
+        },
+        {
+          "number": 138,
+          "type": "mcq",
+          "question": "Which Indian astronaut returned to Earth in July 2025? (जुलाई 2025 में पृथ्वी पर लौटने वाले भारतीय अंतरिक्ष यात्री कौन थे?)",
+          "options": [
+            "Rakesh Sharma (राकेश शर्मा)",
+            "Shubhanshu Shukla (शुभांशु शुक्ला)",
+            "Prashanth Nair",
+            "Ajit Krishnan"
+          ],
+          "correct_option": 1,
+          "answer": "Shubhanshu Shukla (शुभांशु शुक्ला)",
+          "explanation": "Correct answer: Shubhanshu Shukla (शुभांशु शुक्ला). (सही उत्तर: Shubhanshu Shukla (शुभांशु शुक्ला)।)"
+        },
+        {
+          "number": 139,
+          "type": "mcq",
+          "question": "Which trade agreement did India sign with the UK in July 2025? (जुलाई 2025 में भारत और ब्रिटेन ने कौन सा व्यापार समझौता किया?)",
+          "options": [
+            "India–UK Digital Pact",
+            "Comprehensive Economic and Trade Agreement (CETA)",
+            "Indo-UK Defence Charter",
+            "London Services Accord"
+          ],
+          "correct_option": 1,
+          "answer": "Comprehensive Economic and Trade Agreement (CETA)",
+          "explanation": "Correct answer: Comprehensive Economic and Trade Agreement (CETA). (सही उत्तर: Comprehensive Economic and Trade Agreement (CETA)।)"
+        },
+        {
+          "number": 140,
+          "type": "mcq",
+          "question": "Which indigenous diving support vessel was inducted by the Indian Navy? (भारतीय नौसेना में कौन सा स्वदेशी डाइविंग सपोर्ट पोत शामिल किया गया?)",
+          "options": [
+            "INS Sandhayak",
+            "INS Nistar (INS निस्तार)",
+            "INS Dhruv",
+            "INS Sarvekshak"
+          ],
+          "correct_option": 1,
+          "answer": "INS Nistar (INS निस्तार)",
+          "explanation": "Correct answer: INS Nistar (INS निस्तार). (सही उत्तर: INS Nistar (INS निस्तार)।)"
+        }
+      ]
+    },
+    "August_2025": {
+      "month_number": 8,
+      "title": "अगस्त 2025 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 141,
+          "type": "mcq",
+          "question": "Which two Project 17A stealth warships were commissioned together? (प्रोजेक्ट 17A के कौन से दो स्टील्थ युद्धपोत एक साथ कमीशन किए गए?)",
+          "options": [
+            "INS Vikrant and INS Vikrama",
+            "INS Udaygiri and INS Himgiri (INS उदयगिरि और INS हिमगिरि)",
+            "INS Kolkata and INS Kochi",
+            "INS Talwar and INS Trishul"
+          ],
+          "correct_option": 1,
+          "answer": "INS Udaygiri and INS Himgiri (INS उदयगिरि और INS हिमगिरि)",
+          "explanation": "Correct answer: INS Udaygiri and INS Himgiri (INS उदयगिरि और INS हिमगिरि). (सही उत्तर: INS Udaygiri and INS Himgiri (INS उदयगिरि और INS हिमगिरि)।)"
+        },
+        {
+          "number": 142,
+          "type": "mcq",
+          "question": "Which mission focuses on critical minerals? (महत्वपूर्ण खनिजों पर केंद्रित मिशन कौन सा है?)",
+          "options": [
+            "National Mineral Exploration Mission",
+            "National Critical Mineral Mission (राष्ट्रीय महत्वपूर्ण खनिज मिशन)",
+            "Bharat Mining Mission",
+            "Rare Earth Corridor"
+          ],
+          "correct_option": 1,
+          "answer": "National Critical Mineral Mission (राष्ट्रीय महत्वपूर्ण खनिज मिशन)",
+          "explanation": "Correct answer: National Critical Mineral Mission (राष्ट्रीय महत्वपूर्ण खनिज मिशन). (सही उत्तर: National Critical Mineral Mission (राष्ट्रीय महत्वपूर्ण खनिज मिशन)।)"
+        },
+        {
+          "number": 143,
+          "type": "mcq",
+          "question": "Which project did NHAI launch for toll plaza employees' children? (टोल प्लाजा कर्मचारियों के बच्चों के लिए NHAI ने कौन सा प्रोजेक्ट शुरू किया?)",
+          "options": [
+            "Project Vidya",
+            "Project Aarohan (प्रोजेक्ट आरोहण)",
+            "Project Disha",
+            "Project Setu"
+          ],
+          "correct_option": 1,
+          "answer": "Project Aarohan (प्रोजेक्ट आरोहण)",
+          "explanation": "Correct answer: Project Aarohan (प्रोजेक्ट आरोहण). (सही उत्तर: Project Aarohan (प्रोजेक्ट आरोहण)।)"
+        },
+        {
+          "number": 144,
+          "type": "mcq",
+          "question": "Which definitions did SEBI propose adding to stockbroker regulations? (SEBI ने स्टॉक ब्रोकर नियमों में किन परिभाषाओं को जोड़ने का प्रस्ताव दिया?)",
+          "options": [
+            "Retail and HNI trading",
+            "Algorithms and proprietary trading (एल्गोरिदम और मालिकाना व्यापार)",
+            "Margin and leverage",
+            "Mutual fund SIPs"
+          ],
+          "correct_option": 1,
+          "answer": "Algorithms and proprietary trading (एल्गोरिदम और मालिकाना व्यापार)",
+          "explanation": "Correct answer: Algorithms and proprietary trading (एल्गोरिदम और मालिकाना व्यापार). (सही उत्तर: Algorithms and proprietary trading (एल्गोरिदम और मालिकाना व्यापार)।)"
+        },
+        {
+          "number": 145,
+          "type": "mcq",
+          "question": "Which department issued animal blood transfusion guidelines? (पशुओं में रक्त आधान दिशानिर्देश किस विभाग ने जारी किए?)",
+          "options": [
+            "Veterinary Council of India",
+            "Department of Animal Husbandry and Dairying (पशुपालन और डेयरी विभाग)",
+            "ICMR",
+            "Ministry of Health"
+          ],
+          "correct_option": 1,
+          "answer": "Department of Animal Husbandry and Dairying (पशुपालन और डेयरी विभाग)",
+          "explanation": "Correct answer: Department of Animal Husbandry and Dairying (पशुपालन और डेयरी विभाग). (सही उत्तर: Department of Animal Husbandry and Dairying (पशुपालन और डेयरी विभाग)।)"
+        },
+        {
+          "number": 146,
+          "type": "mcq",
+          "question": "Until which year was the Fortified Rice scheme extended? (फोर्टिफाइड राइस योजना किस वर्ष तक बढ़ाई गई?)",
+          "options": [
+            "December 2026",
+            "December 2028 (दिसंबर 2028)",
+            "March 2027",
+            "December 2030"
+          ],
+          "correct_option": 1,
+          "answer": "December 2028 (दिसंबर 2028)",
+          "explanation": "Correct answer: December 2028 (दिसंबर 2028). (सही उत्तर: December 2028 (दिसंबर 2028)।)"
+        },
+        {
+          "number": 147,
+          "type": "mcq",
+          "question": "What was India's global rank in solar power generation cited by IRENA? (IRENA के अनुसार सौर ऊर्जा उत्पादन में भारत की वैश्विक रैंक क्या थी?)",
+          "options": [
+            "Second (दूसरा)",
+            "Third (तीसरा)",
+            "Fourth (चौथा)",
+            "Fifth (पाँचवाँ)"
+          ],
+          "correct_option": 1,
+          "answer": "Third (तीसरा)",
+          "explanation": "Correct answer: Third (तीसरा). (सही उत्तर: Third (तीसरा)।)"
+        },
+        {
+          "number": 148,
+          "type": "mcq",
+          "question": "In which city did IEPFA open an Investor Service Centre? (IEPFA ने निवेशक सेवा केंद्र किस शहर में खोला?)",
+          "options": [
+            "Mumbai (मुंबई)",
+            "Hyderabad (हैदराबाद)",
+            "Chennai (चेन्नई)",
+            "Kolkata (कोलकाता)"
+          ],
+          "correct_option": 1,
+          "answer": "Hyderabad (हैदराबाद)",
+          "explanation": "Correct answer: Hyderabad (हैदराबाद). (सही उत्तर: Hyderabad (हैदराबाद)।)"
+        },
+        {
+          "number": 149,
+          "type": "mcq",
+          "question": "Which satellite communications company was mentioned with UIDAI Aadhaar authentication? (UIDAI आधार प्रमाणीकरण के संदर्भ में किस उपग्रह संचार कंपनी का उल्लेख हुआ?)",
+          "options": [
+            "OneWeb",
+            "Starlink Satellite Communications Pvt. Ltd.",
+            "Kuiper",
+            "Hughes India"
+          ],
+          "correct_option": 1,
+          "answer": "Starlink Satellite Communications Pvt. Ltd.",
+          "explanation": "Correct answer: Starlink Satellite Communications Pvt. Ltd.. (सही उत्तर: Starlink Satellite Communications Pvt. Ltd.।)"
+        },
+        {
+          "number": 150,
+          "type": "mcq",
+          "question": "What is India Post's upgraded postal technology initiative called? (इंडिया पोस्ट की उन्नत डाक प्रौद्योगिकी पहल का नाम क्या है?)",
+          "options": [
+            "DigiPost 3.0",
+            "IT 2.0 – Advanced Postal Technology",
+            "DakNet Next",
+            "BharatMail"
+          ],
+          "correct_option": 1,
+          "answer": "IT 2.0 – Advanced Postal Technology",
+          "explanation": "Correct answer: IT 2.0 – Advanced Postal Technology. (सही उत्तर: IT 2.0 – Advanced Postal Technology।)"
+        },
+        {
+          "number": 151,
+          "type": "mcq",
+          "question": "Which three countries were cited in CPEC expansion discussions? (CPEC विस्तार चर्चा में किन तीन देशों का उल्लेख हुआ?)",
+          "options": [
+            "India, China, Afghanistan",
+            "China, Pakistan, Afghanistan",
+            "Pakistan, Iran, China",
+            "China, Nepal, Pakistan"
+          ],
+          "correct_option": 1,
+          "answer": "China, Pakistan, Afghanistan",
+          "explanation": "Correct answer: China, Pakistan, Afghanistan. (सही उत्तर: China, Pakistan, Afghanistan।)"
+        },
+        {
+          "number": 152,
+          "type": "mcq",
+          "question": "Who was highlighted as India's longest-serving Union Home Minister? (भारत के सबसे लंबे समय तक सेवा देने वाले केंद्रीय गृह मंत्री के रूप में किसका उल्लेख हुआ?)",
+          "options": [
+            "Amit Shah (अमित शाह)",
+            "Rajnath Singh",
+            "P. Chidambaram",
+            "L.K. Advani"
+          ],
+          "correct_option": 0,
+          "answer": "Amit Shah (अमित शाह)",
+          "explanation": "Correct answer: Amit Shah (अमित शाह). (सही उत्तर: Amit Shah (अमित शाह)।)"
+        },
+        {
+          "number": 153,
+          "type": "mcq",
+          "question": "Which app was launched for Gram Sabha governance? (ग्राम सभा शासन के लिए कौन सा ऐप लॉन्च किया गया?)",
+          "options": [
+            "GramSetu",
+            "Sabhasaar (सभासार)",
+            "PanchayatMitra",
+            "JanSabha"
+          ],
+          "correct_option": 1,
+          "answer": "Sabhasaar (सभासार)",
+          "explanation": "Correct answer: Sabhasaar (सभासार). (सही उत्तर: Sabhasaar (सभासार)।)"
+        },
+        {
+          "number": 154,
+          "type": "mcq",
+          "question": "Which state was selected for initial rollout of Sabhasaar? (सभासार के प्रारंभिक उपयोग के लिए किस राज्य का चयन हुआ?)",
+          "options": [
+            "Kerala",
+            "Tripura (त्रिपुरा)",
+            "Telangana",
+            "Bihar"
+          ],
+          "correct_option": 1,
+          "answer": "Tripura (त्रिपुरा)",
+          "explanation": "Correct answer: Tripura (त्रिपुरा). (सही उत्तर: Tripura (त्रिपुरा)।)"
+        },
+        {
+          "number": 155,
+          "type": "mcq",
+          "question": "What is the primary objective of BharatNet? (भारतनेट का मुख्य उद्देश्य क्या है?)",
+          "options": [
+            "Railway electrification",
+            "Broadband internet connectivity to villages (गाँवों को ब्रॉडबैंड इंटरनेट)",
+            "Urban metro expansion",
+            "EV charging highways"
+          ],
+          "correct_option": 1,
+          "answer": "Broadband internet connectivity to villages (गाँवों को ब्रॉडबैंड इंटरनेट)",
+          "explanation": "Correct answer: Broadband internet connectivity to villages (गाँवों को ब्रॉडबैंड इंटरनेट). (सही उत्तर: Broadband internet connectivity to villages (गाँवों को ब्रॉडबैंड इंटरनेट)।)"
+        },
+        {
+          "number": 156,
+          "type": "mcq",
+          "question": "Nuakhai is primarily celebrated in which state? (नुआखाई मुख्य रूप से किस राज्य में मनाया जाता है?)",
+          "options": [
+            "Karnataka",
+            "Odisha (ओडिशा)",
+            "West Bengal",
+            "Assam"
+          ],
+          "correct_option": 1,
+          "answer": "Odisha (ओडिशा)",
+          "explanation": "Correct answer: Odisha (ओडिशा). (सही उत्तर: Odisha (ओडिशा)।)"
+        },
+        {
+          "number": 157,
+          "type": "mcq",
+          "question": "The historical kingdom of Kamarupa is associated with which present-day state? (ऐतिहासिक कामरूप राज्य वर्तमान के किस राज्य से जुड़ा है?)",
+          "options": [
+            "Madhya Pradesh",
+            "Assam (असम)",
+            "Rajasthan",
+            "Bihar"
+          ],
+          "correct_option": 1,
+          "answer": "Assam (असम)",
+          "explanation": "Correct answer: Assam (असम). (सही उत्तर: Assam (असम)।)"
+        },
+        {
+          "number": 158,
+          "type": "mcq",
+          "question": "Kota-Bundi greenfield airport project is in which state? (कोटा-बूंदी ग्रीनफील्ड हवाई अड्डा परियोजना किस राज्य में है?)",
+          "options": [
+            "Gujarat",
+            "Rajasthan (राजस्थान)",
+            "Madhya Pradesh",
+            "Uttar Pradesh"
+          ],
+          "correct_option": 1,
+          "answer": "Rajasthan (राजस्थान)",
+          "explanation": "Correct answer: Rajasthan (राजस्थान). (सही उत्तर: Rajasthan (राजस्थान)।)"
+        },
+        {
+          "number": 159,
+          "type": "mcq",
+          "question": "Which employment scheme was slated to take effect from 1 August 2025? (1 अगस्त 2025 से लागू होने वाली रोजगार योजना कौन सी थी?)",
+          "options": [
+            "PM-SVANidhi",
+            "PM-VBRY (Viksit Bharat Rojgar Yojana)",
+            "PM-Vishwakarma",
+            "NREGA 2.0"
+          ],
+          "correct_option": 1,
+          "answer": "PM-VBRY (Viksit Bharat Rojgar Yojana)",
+          "explanation": "Correct answer: PM-VBRY (Viksit Bharat Rojgar Yojana). (सही उत्तर: PM-VBRY (Viksit Bharat Rojgar Yojana)।)"
+        },
+        {
+          "number": 160,
+          "type": "mcq",
+          "question": "Which Delhi corridor projects were cited as worth about ₹11,000 crore? (लगभग ₹11,000 करोड़ की किन दिल्ली कॉरिडोर परियोजनाओं का उल्लेख हुआ?)",
+          "options": [
+            "Eastern Peripheral and Meerut Expressway",
+            "Dwarka Expressway and UER-II",
+            "DND Flyway and Barapullah",
+            "Signature Bridge and Ring Road"
+          ],
+          "correct_option": 1,
+          "answer": "Dwarka Expressway and UER-II",
+          "explanation": "Correct answer: Dwarka Expressway and UER-II. (सही उत्तर: Dwarka Expressway and UER-II।)"
+        }
+      ]
+    },
+    "September_2025": {
+      "month_number": 9,
+      "title": "सितंबर 2025 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 161,
+          "type": "mcq",
+          "question": "How many startups were included in the inaugural BHARATI cohort? (BHARATI के पहले समूह में कितने स्टार्टअप शामिल थे?)",
+          "options": [
+            "50",
+            "100",
+            "200",
+            "250"
+          ],
+          "correct_option": 1,
+          "answer": "100",
+          "explanation": "Correct answer: 100. (सही उत्तर: 100।)"
+        },
+        {
+          "number": 162,
+          "type": "mcq",
+          "question": "What agri-food export target by 2030 was associated with APEDA's BHARATI initiative? (APEDA की BHARATI पहल से जुड़ा 2030 तक कृषि-खाद्य निर्यात लक्ष्य क्या था?)",
+          "options": [
+            "USD 25 billion",
+            "USD 50 billion",
+            "USD 75 billion",
+            "USD 100 billion"
+          ],
+          "correct_option": 1,
+          "answer": "USD 50 billion",
+          "explanation": "Correct answer: USD 50 billion. (सही उत्तर: USD 50 billion।)"
+        },
+        {
+          "number": 163,
+          "type": "mcq",
+          "question": "Under ESIC Amnesty Scheme 2025, what portion of disputed damages is required? (ESIC एमनेस्टी योजना 2025 में विवादित हर्जाने का कितना हिस्सा देना है?)",
+          "options": [
+            "5%",
+            "10%",
+            "25%",
+            "50%"
+          ],
+          "correct_option": 1,
+          "answer": "10%",
+          "explanation": "Correct answer: 10%. (सही उत्तर: 10%।)"
+        },
+        {
+          "number": 164,
+          "type": "mcq",
+          "question": "What is the tenure of the Critical Mineral Recycling Incentive Scheme? (क्रिटिकल मिनरल रीसाइक्लिंग प्रोत्साहन योजना की अवधि कितनी है?)",
+          "options": [
+            "4 years (4 वर्ष)",
+            "6 years (6 वर्ष)",
+            "8 years (8 वर्ष)",
+            "10 years (10 वर्ष)"
+          ],
+          "correct_option": 1,
+          "answer": "6 years (6 वर्ष)",
+          "explanation": "Correct answer: 6 years (6 वर्ष). (सही उत्तर: 6 years (6 वर्ष)।)"
+        },
+        {
+          "number": 165,
+          "type": "mcq",
+          "question": "What is the maximum incentive cap per large recycler entity? (बड़े रीसायकलर के लिए प्रति इकाई अधिकतम प्रोत्साहन सीमा क्या है?)",
+          "options": [
+            "₹25 crore",
+            "₹50 crore",
+            "₹75 crore",
+            "₹100 crore"
+          ],
+          "correct_option": 1,
+          "answer": "₹50 crore",
+          "explanation": "Correct answer: ₹50 crore. (सही उत्तर: ₹50 crore।)"
+        },
+        {
+          "number": 166,
+          "type": "mcq",
+          "question": "Which agency was designated under Environment Audit Rules 2025? (पर्यावरण ऑडिट नियम 2025 के तहत किस एजेंसी को नामित किया गया?)",
+          "options": [
+            "CPCB",
+            "Environment Audit Designated Agency (EADA)",
+            "NGT",
+            "BIS"
+          ],
+          "correct_option": 1,
+          "answer": "Environment Audit Designated Agency (EADA)",
+          "explanation": "Correct answer: Environment Audit Designated Agency (EADA). (सही उत्तर: Environment Audit Designated Agency (EADA)।)"
+        },
+        {
+          "number": 167,
+          "type": "mcq",
+          "question": "What was the PMAY-U 2.0 campaign window for urban housing completion? (PMAY-U 2.0 शहरी आवास पूर्णता अभियान की अवधि क्या थी?)",
+          "options": [
+            "1–30 September 2025",
+            "4 September–31 October 2025",
+            "15 September–15 November 2025",
+            "10 September–31 December 2025"
+          ],
+          "correct_option": 1,
+          "answer": "4 September–31 October 2025",
+          "explanation": "Correct answer: 4 September–31 October 2025. (सही उत्तर: 4 September–31 October 2025।)"
+        },
+        {
+          "number": 168,
+          "type": "mcq",
+          "question": "What grant ceiling per MedTech startup was cited under INDovation? (INDovation के तहत प्रति MedTech स्टार्टअप अनुदान सीमा क्या थी?)",
+          "options": [
+            "Up to ₹30 lakh",
+            "Up to ₹60 lakh",
+            "Up to ₹1 crore",
+            "Up to ₹2 crore"
+          ],
+          "correct_option": 1,
+          "answer": "Up to ₹60 lakh",
+          "explanation": "Correct answer: Up to ₹60 lakh. (सही उत्तर: Up to ₹60 lakh।)"
+        },
+        {
+          "number": 169,
+          "type": "mcq",
+          "question": "Which portable device was cited for detecting traumatic brain injuries? (TBI की पहचान के लिए कौन सा पोर्टेबल उपकरण चर्चित रहा?)",
+          "options": [
+            "NEUROSCAN",
+            "CEREBO",
+            "CRANIO-X",
+            "MEDIPULSE"
+          ],
+          "correct_option": 1,
+          "answer": "CEREBO",
+          "explanation": "Correct answer: CEREBO. (सही उत्तर: CEREBO।)"
+        },
+        {
+          "number": 170,
+          "type": "mcq",
+          "question": "Which foundation anniversary did NCERT mark in 2025? (NCERT ने 2025 में कौन सा स्थापना दिवस मनाया?)",
+          "options": [
+            "60th",
+            "65th",
+            "70th",
+            "75th"
+          ],
+          "correct_option": 1,
+          "answer": "65th",
+          "explanation": "Correct answer: 65th. (सही उत्तर: 65th।)"
+        },
+        {
+          "number": 171,
+          "type": "mcq",
+          "question": "Which river restoration project was launched by TUDA? (TUDA ने नदी संरक्षण की कौन सी परियोजना शुरू की?)",
+          "options": [
+            "Operation Nirmal",
+            "Operation SWARNA",
+            "Mission JalDhara",
+            "Project GangaReva"
+          ],
+          "correct_option": 1,
+          "answer": "Operation SWARNA",
+          "explanation": "Correct answer: Operation SWARNA. (सही उत्तर: Operation SWARNA।)"
+        },
+        {
+          "number": 172,
+          "type": "mcq",
+          "question": "What national safety score was reported in NARI 2025? (NARI 2025 में राष्ट्रीय सुरक्षा स्कोर कितना बताया गया?)",
+          "options": [
+            "55%",
+            "65%",
+            "72%",
+            "80%"
+          ],
+          "correct_option": 1,
+          "answer": "65%",
+          "explanation": "Correct answer: 65%. (सही उत्तर: 65%।)"
+        },
+        {
+          "number": 173,
+          "type": "mcq",
+          "question": "Which amoeba was linked to fatal brain infections in Kerala reports? (केरल में घातक मस्तिष्क संक्रमण से कौन सा अमीबा जुड़ा था?)",
+          "options": [
+            "Entamoeba histolytica",
+            "Naegleria fowleri",
+            "Acanthamoeba",
+            "Giardia lamblia"
+          ],
+          "correct_option": 1,
+          "answer": "Naegleria fowleri",
+          "explanation": "Correct answer: Naegleria fowleri. (सही उत्तर: Naegleria fowleri।)"
+        },
+        {
+          "number": 174,
+          "type": "mcq",
+          "question": "Which invasive tree species was highlighted in the Nilgiri Biosphere Reserve? (नीलगिरि बायोस्फीयर रिजर्व में किस आक्रामक वृक्ष प्रजाति का उल्लेख हुआ?)",
+          "options": [
+            "Prosopis juliflora",
+            "Senna spectabilis",
+            "Lantana camara",
+            "Acacia mearnsii"
+          ],
+          "correct_option": 1,
+          "answer": "Senna spectabilis",
+          "explanation": "Correct answer: Senna spectabilis. (सही उत्तर: Senna spectabilis।)"
+        },
+        {
+          "number": 175,
+          "type": "mcq",
+          "question": "Which commission's report examined the Kaleshwaram project? (कालेश्वरम परियोजना की जांच किस आयोग ने की?)",
+          "options": [
+            "Justice Srikrishna Commission",
+            "PC Ghose Commission",
+            "Liberhan Commission",
+            "Sarkaria Commission"
+          ],
+          "correct_option": 1,
+          "answer": "PC Ghose Commission",
+          "explanation": "Correct answer: PC Ghose Commission. (सही उत्तर: PC Ghose Commission।)"
+        },
+        {
+          "number": 176,
+          "type": "mcq",
+          "question": "Which country entered a strategic defence pact with Pakistan in September 2025? (सितंबर 2025 में पाकिस्तान के साथ रणनीतिक रक्षा समझौता किस देश ने किया?)",
+          "options": [
+            "Qatar",
+            "Saudi Arabia",
+            "Egypt",
+            "Malaysia"
+          ],
+          "correct_option": 1,
+          "answer": "Saudi Arabia",
+          "explanation": "Correct answer: Saudi Arabia. (सही उत्तर: Saudi Arabia।)"
+        },
+        {
+          "number": 177,
+          "type": "mcq",
+          "question": "Which American chess player defeated D. Gukesh at FIDE Grand Swiss 2025? (FIDE ग्रैंड स्विस 2025 में डी. गुकेश को किस अमेरिकी खिलाड़ी ने हराया?)",
+          "options": [
+            "Hans Niemann",
+            "Abhimanyu Mishra",
+            "Ray Robson",
+            "Sam Sevian"
+          ],
+          "correct_option": 1,
+          "answer": "Abhimanyu Mishra",
+          "explanation": "Correct answer: Abhimanyu Mishra. (सही उत्तर: Abhimanyu Mishra।)"
+        },
+        {
+          "number": 178,
+          "type": "mcq",
+          "question": "Who won gold in senior men's 1,000m sprint in the cited skating update? (सीनियर पुरुष 1000 मीटर स्प्रिंट में स्वर्ण किसने जीता?)",
+          "options": [
+            "Vikram Ingale",
+            "Velkumar",
+            "Aarthy Kasturi Raj",
+            "Siddharth Rao"
+          ],
+          "correct_option": 1,
+          "answer": "Velkumar",
+          "explanation": "Correct answer: Velkumar. (सही उत्तर: Velkumar।)"
+        },
+        {
+          "number": 179,
+          "type": "mcq",
+          "question": "What was the reduced statutory processing time for BA/BE test licence applications? (BA/BE परीक्षण लाइसेंस आवेदनों की घटाई गई वैधानिक समय-सीमा क्या थी?)",
+          "options": [
+            "30 days",
+            "45 days",
+            "60 days",
+            "75 days"
+          ],
+          "correct_option": 1,
+          "answer": "45 days",
+          "explanation": "Correct answer: 45 days. (सही उत्तर: 45 days।)"
+        },
+        {
+          "number": 180,
+          "type": "mcq",
+          "question": "Which new category was added to NIRF 2025? (NIRF 2025 में कौन सी नई श्रेणी जोड़ी गई?)",
+          "options": [
+            "Innovation & Patents",
+            "Sustainable Development Goals (SDGs)",
+            "Digital Education",
+            "Green Campus"
+          ],
+          "correct_option": 1,
+          "answer": "Sustainable Development Goals (SDGs)",
+          "explanation": "Correct answer: Sustainable Development Goals (SDGs). (सही उत्तर: Sustainable Development Goals (SDGs)।)"
+        }
+      ]
+    },
+    "October_2025": {
+      "month_number": 10,
+      "title": "अक्टूबर 2025 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 181,
+          "type": "mcq",
+          "question": "Which Hungarian author won the 2025 Nobel Prize in Literature? (2025 साहित्य नोबेल किस हंगेरियन लेखक ने जीता?)",
+          "options": [
+            "Jon Fosse",
+            "László Krasznahorkai",
+            "Han Kang",
+            "Mircea Cărtărescu"
+          ],
+          "correct_option": 1,
+          "answer": "László Krasznahorkai",
+          "explanation": "Correct answer: László Krasznahorkai. (सही उत्तर: László Krasznahorkai।)"
+        },
+        {
+          "number": 182,
+          "type": "mcq",
+          "question": "Who won the 2025 Nobel Peace Prize? (2025 नोबेल शांति पुरस्कार किसे मिला?)",
+          "options": [
+            "Narges Mohammadi",
+            "María Corina Machado",
+            "Svetlana Tikhanovskaya",
+            "Alexei Navalny"
+          ],
+          "correct_option": 1,
+          "answer": "María Corina Machado",
+          "explanation": "Correct answer: María Corina Machado. (सही उत्तर: María Corina Machado।)"
+        },
+        {
+          "number": 183,
+          "type": "mcq",
+          "question": "Which three economists shared the 2025 economics prize? (2025 अर्थशास्त्र पुरस्कार किन तीन अर्थशास्त्रियों को मिला?)",
+          "options": [
+            "Daron Acemoglu, Simon Johnson, James Robinson",
+            "Joel Mokyr, Philippe Aghion, Peter Howitt",
+            "Claudia Goldin, Esther Duflo, Abhijit Banerjee",
+            "Paul Romer, William Nordhaus, Bengt Holmström"
+          ],
+          "correct_option": 1,
+          "answer": "Joel Mokyr, Philippe Aghion, Peter Howitt",
+          "explanation": "Correct answer: Joel Mokyr, Philippe Aghion, Peter Howitt. (सही उत्तर: Joel Mokyr, Philippe Aghion, Peter Howitt।)"
+        },
+        {
+          "number": 184,
+          "type": "mcq",
+          "question": "What discovery earned the 2025 Nobel Prize in Physics? (2025 भौतिकी नोबेल किस खोज के लिए मिला?)",
+          "options": [
+            "Exoplanet transit spectroscopy",
+            "Macroscopic quantum tunnelling and energy quantisation in an electric circuit",
+            "Gravitational wave interferometry",
+            "Topological insulators"
+          ],
+          "correct_option": 1,
+          "answer": "Macroscopic quantum tunnelling and energy quantisation in an electric circuit",
+          "explanation": "Correct answer: Macroscopic quantum tunnelling and energy quantisation in an electric circuit. (सही उत्तर: Macroscopic quantum tunnelling and energy quantisation in an electric circuit।)"
+        },
+        {
+          "number": 185,
+          "type": "mcq",
+          "question": "What breakthrough earned the 2025 Nobel Prize in Chemistry? (2025 रसायन विज्ञान नोबेल किस उपलब्धि के लिए मिला?)",
+          "options": [
+            "CRISPR-Cas9 gene editing",
+            "Development of metal–organic frameworks",
+            "Lithium-ion battery cathodes",
+            "Click chemistry"
+          ],
+          "correct_option": 1,
+          "answer": "Development of metal–organic frameworks",
+          "explanation": "Correct answer: Development of metal–organic frameworks. (सही उत्तर: Development of metal–organic frameworks।)"
+        },
+        {
+          "number": 186,
+          "type": "mcq",
+          "question": "Where was the 8th ISA Assembly held? (ISA की 8वीं सभा कहाँ आयोजित हुई?)",
+          "options": [
+            "Bengaluru",
+            "Bharat Mandapam, New Delhi",
+            "Gandhinagar",
+            "Hyderabad"
+          ],
+          "correct_option": 1,
+          "answer": "Bharat Mandapam, New Delhi",
+          "explanation": "Correct answer: Bharat Mandapam, New Delhi. (सही उत्तर: Bharat Mandapam, New Delhi।)"
+        },
+        {
+          "number": 187,
+          "type": "mcq",
+          "question": "What was the theme of the 8th ISA Assembly? (ISA की 8वीं सभा की थीम क्या थी?)",
+          "options": [
+            "Solar for Every Home",
+            "One Sun, One World, One Shared Resolve",
+            "Green Grids 2030",
+            "Clean Energy South"
+          ],
+          "correct_option": 1,
+          "answer": "One Sun, One World, One Shared Resolve",
+          "explanation": "Correct answer: One Sun, One World, One Shared Resolve. (सही उत्तर: One Sun, One World, One Shared Resolve।)"
+        },
+        {
+          "number": 188,
+          "type": "mcq",
+          "question": "Which city hosted UNCTAD's 16th session? (UNCTAD के 16वें सत्र की मेजबानी किस शहर ने की?)",
+          "options": [
+            "Vienna",
+            "Geneva",
+            "Nairobi",
+            "Paris"
+          ],
+          "correct_option": 1,
+          "answer": "Geneva",
+          "explanation": "Correct answer: Geneva. (सही उत्तर: Geneva।)"
+        },
+        {
+          "number": 189,
+          "type": "mcq",
+          "question": "Which ministry launched SOAR for AI readiness? (AI तत्परता के लिए SOAR किस मंत्रालय ने शुरू किया?)",
+          "options": [
+            "Ministry of Electronics and IT",
+            "Ministry of Skill Development and Entrepreneurship",
+            "Ministry of Education",
+            "Ministry of Science and Technology"
+          ],
+          "correct_option": 1,
+          "answer": "Ministry of Skill Development and Entrepreneurship",
+          "explanation": "Correct answer: Ministry of Skill Development and Entrepreneurship. (सही उत्तर: Ministry of Skill Development and Entrepreneurship।)"
+        },
+        {
+          "number": 190,
+          "type": "mcq",
+          "question": "Indi Lime GI-tagged cultivation is associated with which state? (GI-टैग इंडी लाइम की खेती किस राज्य से जुड़ी है?)",
+          "options": [
+            "Kerala",
+            "Karnataka",
+            "Tamil Nadu",
+            "Andhra Pradesh"
+          ],
+          "correct_option": 1,
+          "answer": "Karnataka",
+          "explanation": "Correct answer: Karnataka. (सही उत्तर: Karnataka।)"
+        },
+        {
+          "number": 191,
+          "type": "mcq",
+          "question": "Barnawapara Wildlife Sanctuary is located in which state? (बरनावापारा वन्यजीव अभयारण्य किस राज्य में है?)",
+          "options": [
+            "Madhya Pradesh",
+            "Chhattisgarh",
+            "Odisha",
+            "Jharkhand"
+          ],
+          "correct_option": 1,
+          "answer": "Chhattisgarh",
+          "explanation": "Correct answer: Chhattisgarh. (सही उत्तर: Chhattisgarh।)"
+        },
+        {
+          "number": 192,
+          "type": "mcq",
+          "question": "Which shipyard delivered Mahe ASW-SWC to the Navy? (माहे ASW-SWC पोत नौसेना को किस शिपयार्ड ने सौंपा?)",
+          "options": [
+            "Mazagon Dock Shipbuilders",
+            "Cochin Shipyard Limited",
+            "Garden Reach Shipbuilders",
+            "Goa Shipyard"
+          ],
+          "correct_option": 1,
+          "answer": "Cochin Shipyard Limited",
+          "explanation": "Correct answer: Cochin Shipyard Limited. (सही उत्तर: Cochin Shipyard Limited।)"
+        },
+        {
+          "number": 193,
+          "type": "mcq",
+          "question": "Which railway zone introduced IDS to prevent elephant-train collisions? (हाथी-ट्रेन टक्कर रोकने के लिए IDS किस रेलवे जोन ने शुरू किया?)",
+          "options": [
+            "South Eastern Railway",
+            "Northeast Frontier Railway",
+            "East Central Railway",
+            "Southern Railway"
+          ],
+          "correct_option": 1,
+          "answer": "Northeast Frontier Railway",
+          "explanation": "Correct answer: Northeast Frontier Railway. (सही उत्तर: Northeast Frontier Railway।)"
+        },
+        {
+          "number": 194,
+          "type": "mcq",
+          "question": "Under which Act was the National Biodiversity Authority established? (राष्ट्रीय जैव विविधता प्राधिकरण किस अधिनियम के तहत स्थापित हुआ?)",
+          "options": [
+            "Wildlife Protection Act 1972",
+            "Biological Diversity Act 2002",
+            "Forest Conservation Act 1980",
+            "Environment Protection Act 1986"
+          ],
+          "correct_option": 1,
+          "answer": "Biological Diversity Act 2002",
+          "explanation": "Correct answer: Biological Diversity Act 2002. (सही उत्तर: Biological Diversity Act 2002।)"
+        },
+        {
+          "number": 195,
+          "type": "mcq",
+          "question": "What is the primary focus of CAMI? (CAMI का मुख्य उद्देश्य क्या है?)",
+          "options": [
+            "Livestock vaccination",
+            "Conserving migratory mammal species",
+            "Alpine forestry",
+            "Desert irrigation"
+          ],
+          "correct_option": 1,
+          "answer": "Conserving migratory mammal species",
+          "explanation": "Correct answer: Conserving migratory mammal species. (सही उत्तर: Conserving migratory mammal species।)"
+        },
+        {
+          "number": 196,
+          "type": "mcq",
+          "question": "Which hashtag marked International Snow Leopard Day in India? (भारत में अंतर्राष्ट्रीय हिम तेंदुआ दिवस के लिए कौन सा हैशटैग इस्तेमाल हुआ?)",
+          "options": [
+            "#SaveSnowLeopard",
+            "#23for23",
+            "#HimalayaWild",
+            "#SnowGuard25"
+          ],
+          "correct_option": 1,
+          "answer": "#23for23",
+          "explanation": "Correct answer: #23for23. (सही उत्तर: #23for23।)"
+        },
+        {
+          "number": 197,
+          "type": "mcq",
+          "question": "Which parasitic wasp was released to control cassava mealybug? (कसावा मिलीबग नियंत्रण के लिए कौन सी परजीवी ततैया छोड़ी गई?)",
+          "options": [
+            "Trichogramma chilonis",
+            "Anagyrus lopezi",
+            "Encarsia formosa",
+            "Bracon hebetor"
+          ],
+          "correct_option": 1,
+          "answer": "Anagyrus lopezi",
+          "explanation": "Correct answer: Anagyrus lopezi. (सही उत्तर: Anagyrus lopezi।)"
+        },
+        {
+          "number": 198,
+          "type": "mcq",
+          "question": "Which Indian bank was highlighted as World's Best Consumer Bank 2025? (वर्ल्ड्स बेस्ट कंज्यूमर बैंक 2025 के रूप में किस भारतीय बैंक का उल्लेख हुआ?)",
+          "options": [
+            "HDFC Bank",
+            "State Bank of India (SBI)",
+            "ICICI Bank",
+            "Axis Bank"
+          ],
+          "correct_option": 1,
+          "answer": "State Bank of India (SBI)",
+          "explanation": "Correct answer: State Bank of India (SBI). (सही उत्तर: State Bank of India (SBI)।)"
+        },
+        {
+          "number": 199,
+          "type": "mcq",
+          "question": "Which district was cited as India's first child-marriage-free district? (भारत का पहला बाल विवाह-मुक्त जिला किसे बताया गया?)",
+          "options": [
+            "Kangra",
+            "Balod",
+            "Ganjam",
+            "Wayanad"
+          ],
+          "correct_option": 1,
+          "answer": "Balod",
+          "explanation": "Correct answer: Balod. (सही उत्तर: Balod।)"
+        },
+        {
+          "number": 200,
+          "type": "mcq",
+          "question": "Which rail-based strategic missile test featured in October 2025 updates? (अक्टूबर 2025 के अपडेट में किस रेल-आधारित रणनीतिक मिसाइल परीक्षण का उल्लेख हुआ?)",
+          "options": [
+            "Prithvi-II",
+            "Agni-Prime",
+            "Shaurya",
+            "K-4"
+          ],
+          "correct_option": 1,
+          "answer": "Agni-Prime",
+          "explanation": "Correct answer: Agni-Prime. (सही उत्तर: Agni-Prime।)"
+        }
+      ]
+    },
+    "November_2025": {
+      "month_number": 11,
+      "title": "नवंबर 2025 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 201,
+          "type": "mcq",
+          "question": "Who became the 53rd Chief Justice of India on 24 November 2025? (24 नवंबर 2025 को भारत के 53वें मुख्य न्यायाधीश कौन बने?)",
+          "options": [
+            "Justice B.R. Gavai",
+            "Justice Surya Kant",
+            "Justice N.V. Ramana",
+            "Justice D.Y. Chandrachud"
+          ],
+          "correct_option": 1,
+          "answer": "Justice Surya Kant",
+          "explanation": "Correct answer: Justice Surya Kant. (सही उत्तर: Justice Surya Kant।)"
+        },
+        {
+          "number": 202,
+          "type": "mcq",
+          "question": "Where was the 20th G20 Leaders' Summit held? (20वां G20 शिखर सम्मेलन कहाँ आयोजित हुआ?)",
+          "options": [
+            "New Delhi, India",
+            "Rio de Janeiro, Brazil",
+            "Johannesburg, South Africa",
+            "Cairo, Egypt"
+          ],
+          "correct_option": 2,
+          "answer": "Johannesburg, South Africa",
+          "explanation": "Correct answer: Johannesburg, South Africa. (सही उत्तर: Johannesburg, South Africa।)"
+        },
+        {
+          "number": 203,
+          "type": "mcq",
+          "question": "Which city hosted COP30 in November 2025? (नवंबर 2025 में COP30 की मेजबानी किस शहर ने की?)",
+          "options": [
+            "Dubai, UAE",
+            "Belém, Brazil",
+            "Baku, Azerbaijan",
+            "New Delhi, India"
+          ],
+          "correct_option": 1,
+          "answer": "Belém, Brazil",
+          "explanation": "Correct answer: Belém, Brazil. (सही उत्तर: Belém, Brazil।)"
+        },
+        {
+          "number": 204,
+          "type": "mcq",
+          "question": "Nitish Kumar took oath as Bihar Chief Minister for which time in November 2025? (नीतीश कुमार ने बिहार के मुख्यमंत्री के रूप में कितनीवीं बार शपथ ली?)",
+          "options": [
+            "8th",
+            "9th",
+            "10th",
+            "11th"
+          ],
+          "correct_option": 2,
+          "answer": "10th",
+          "explanation": "Correct answer: 10th. (सही उत्तर: 10th।)"
+        },
+        {
+          "number": 205,
+          "type": "mcq",
+          "question": "What was the outlay for the Rare Earth Permanent Magnet manufacturing scheme? (रेयर अर्थ परमानेंट मैग्नेट निर्माण योजना का कुल परिव्यय कितना था?)",
+          "options": [
+            "₹5,000 crore",
+            "₹7,280 crore",
+            "₹10,000 crore",
+            "₹3,500 crore"
+          ],
+          "correct_option": 1,
+          "answer": "₹7,280 crore",
+          "explanation": "Correct answer: ₹7,280 crore. (सही उत्तर: ₹7,280 crore।)"
+        },
+        {
+          "number": 206,
+          "type": "mcq",
+          "question": "Which American company was linked to the HAL Tejas Mk-1A engine deal? (HAL तेजस Mk-1A इंजन सौदे से कौन सी अमेरिकी कंपनी जुड़ी थी?)",
+          "options": [
+            "Lockheed Martin",
+            "General Electric (GE)",
+            "Pratt & Whitney",
+            "Boeing"
+          ],
+          "correct_option": 1,
+          "answer": "General Electric (GE)",
+          "explanation": "Correct answer: General Electric (GE). (सही उत्तर: General Electric (GE)।)"
+        },
+        {
+          "number": 207,
+          "type": "mcq",
+          "question": "Which Katihar district lake was designated a Ramsar site? (कटिहार जिले की किस झील को रामसर स्थल घोषित किया गया?)",
+          "options": [
+            "Kanwar Lake",
+            "Gogabeel Lake",
+            "Kusheshwar Asthan",
+            "Moti Jheel"
+          ],
+          "correct_option": 1,
+          "answer": "Gogabeel Lake",
+          "explanation": "Correct answer: Gogabeel Lake. (सही उत्तर: Gogabeel Lake।)"
+        },
+        {
+          "number": 208,
+          "type": "mcq",
+          "question": "Which state was directed to notify Saranda Forest as a wildlife sanctuary? (सरंडा वन को अभयारण्य घोषित करने का निर्देश किस राज्य को दिया गया?)",
+          "options": [
+            "Odisha",
+            "Jharkhand",
+            "Chhattisgarh",
+            "West Bengal"
+          ],
+          "correct_option": 1,
+          "answer": "Jharkhand",
+          "explanation": "Correct answer: Jharkhand. (सही उत्तर: Jharkhand।)"
+        },
+        {
+          "number": 209,
+          "type": "mcq",
+          "question": "According to FAO SOFA 2025, what is the primary driver of global deforestation? (FAO SOFA 2025 के अनुसार वैश्विक वनों की कटाई का मुख्य कारण क्या है?)",
+          "options": [
+            "Mining",
+            "Agriculture",
+            "Urbanization",
+            "Timber logging"
+          ],
+          "correct_option": 1,
+          "answer": "Agriculture",
+          "explanation": "Correct answer: Agriculture. (सही उत्तर: Agriculture।)"
+        },
+        {
+          "number": 210,
+          "type": "mcq",
+          "question": "Which organization released the Global TB Report 2025? (ग्लोबल टीबी रिपोर्ट 2025 किस संगठन ने जारी की?)",
+          "options": [
+            "UNDP",
+            "World Health Organization (WHO)",
+            "UNICEF",
+            "World Bank"
+          ],
+          "correct_option": 1,
+          "answer": "World Health Organization (WHO)",
+          "explanation": "Correct answer: World Health Organization (WHO). (सही उत्तर: World Health Organization (WHO)।)"
+        },
+        {
+          "number": 211,
+          "type": "mcq",
+          "question": "What is the AI-based freight wagon locking monitoring system called? (AI-आधारित मालगाड़ी लॉकिंग मॉनिटरिंग सिस्टम का नाम क्या है?)",
+          "options": [
+            "KAVACH",
+            "DRISHTI",
+            "RAKSHAK",
+            "SAARTHI"
+          ],
+          "correct_option": 1,
+          "answer": "DRISHTI",
+          "explanation": "Correct answer: DRISHTI. (सही उत्तर: DRISHTI।)"
+        },
+        {
+          "number": 212,
+          "type": "mcq",
+          "question": "Which state launched Khushi Shala for classes 1–5? (कक्षा 1–5 के लिए खुशी शाला किस राज्य ने शुरू की?)",
+          "options": [
+            "Gujarat",
+            "Rajasthan",
+            "Madhya Pradesh",
+            "Haryana"
+          ],
+          "correct_option": 1,
+          "answer": "Rajasthan",
+          "explanation": "Correct answer: Rajasthan. (सही उत्तर: Rajasthan।)"
+        },
+        {
+          "number": 213,
+          "type": "mcq",
+          "question": "Which South American country was cited as first to officially acknowledge Ayurveda? (आयुर्वेद को आधिकारिक मान्यता देने वाला पहला दक्षिण अमेरिकी देश कौन बताया गया?)",
+          "options": [
+            "Argentina",
+            "Brazil",
+            "Chile",
+            "Peru"
+          ],
+          "correct_option": 1,
+          "answer": "Brazil",
+          "explanation": "Correct answer: Brazil. (सही उत्तर: Brazil।)"
+        },
+        {
+          "number": 214,
+          "type": "mcq",
+          "question": "Which India-UK joint military exercise began its 8th edition in November 2025? (नवंबर 2025 में भारत-यूके संयुक्त सैन्य अभ्यास का 8वां संस्करण कौन सा शुरू हुआ?)",
+          "options": [
+            "Indradhanush",
+            "Ajeya Warrior-25",
+            "Konkan",
+            "Cobra Warrior"
+          ],
+          "correct_option": 1,
+          "answer": "Ajeya Warrior-25",
+          "explanation": "Correct answer: Ajeya Warrior-25. (सही उत्तर: Ajeya Warrior-25।)"
+        },
+        {
+          "number": 215,
+          "type": "mcq",
+          "question": "Where was the Grand Egyptian Museum inaugurated? (ग्रैंड इजिप्शियन म्यूजियम का उद्घाटन कहाँ हुआ?)",
+          "options": [
+            "Karnak Temple",
+            "Near Giza Pyramids",
+            "Luxor Valley",
+            "Alexandria Lighthouse"
+          ],
+          "correct_option": 1,
+          "answer": "Near Giza Pyramids",
+          "explanation": "Correct answer: Near Giza Pyramids. (सही उत्तर: Near Giza Pyramids।)"
+        },
+        {
+          "number": 216,
+          "type": "mcq",
+          "question": "Which Odisha beach received Blue Flag certification for the 7th consecutive time? (लगातार सातवीं बार ब्लू फ्लैग प्रमाणन पाने वाला ओडिशा का समुद्र तट कौन सा है?)",
+          "options": [
+            "Chandipur Beach",
+            "Puri Golden Beach",
+            "Gopalpur Beach",
+            "Konark Beach"
+          ],
+          "correct_option": 1,
+          "answer": "Puri Golden Beach",
+          "explanation": "Correct answer: Puri Golden Beach. (सही उत्तर: Puri Golden Beach।)"
+        },
+        {
+          "number": 217,
+          "type": "mcq",
+          "question": "Under which Article is the Finance Commission constituted? (वित्त आयोग का गठन किस अनुच्छेद के तहत होता है?)",
+          "options": [
+            "Article 275",
+            "Article 280",
+            "Article 282",
+            "Article 265"
+          ],
+          "correct_option": 1,
+          "answer": "Article 280",
+          "explanation": "Correct answer: Article 280. (सही उत्तर: Article 280।)"
+        },
+        {
+          "number": 218,
+          "type": "mcq",
+          "question": "Which ministry launched the National Action Plan on AMR 2025–29? (AMR पर राष्ट्रीय कार्य योजना 2025–29 किस मंत्रालय ने शुरू की?)",
+          "options": [
+            "Ministry of Environment",
+            "Ministry of Health and Family Welfare",
+            "Ministry of Agriculture",
+            "Ministry of Science and Technology"
+          ],
+          "correct_option": 1,
+          "answer": "Ministry of Health and Family Welfare",
+          "explanation": "Correct answer: Ministry of Health and Family Welfare. (सही उत्तर: Ministry of Health and Family Welfare।)"
+        },
+        {
+          "number": 219,
+          "type": "mcq",
+          "question": "Which country announced it would host the Global Big Cats Summit in 2026? (2026 में ग्लोबल बिग कैट्स समिट की मेजबानी किस देश ने घोषित की?)",
+          "options": [
+            "South Africa",
+            "India",
+            "Brazil",
+            "Nepal"
+          ],
+          "correct_option": 1,
+          "answer": "India",
+          "explanation": "Correct answer: India. (सही उत्तर: India।)"
+        },
+        {
+          "number": 220,
+          "type": "mcq",
+          "question": "Which state won first prize in the Best State category at National Water Awards 2025? (राष्ट्रीय जल पुरस्कार 2025 में सर्वश्रेष्ठ राज्य का प्रथम पुरस्कार किसने जीता?)",
+          "options": [
+            "Uttar Pradesh",
+            "Maharashtra",
+            "Gujarat",
+            "Tamil Nadu"
+          ],
+          "correct_option": 0,
+          "answer": "Uttar Pradesh",
+          "explanation": "Correct answer: Uttar Pradesh. (सही उत्तर: Uttar Pradesh।)"
+        }
+      ]
+    },
+    "December_2025": {
+      "month_number": 12,
+      "title": "दिसंबर 2025 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 221,
+          "type": "mcq",
+          "question": "Which initiative was launched to help citizens reclaim unclaimed financial assets? (लावारिस वित्तीय संपत्तियों पर दावा करने में नागरिकों की मदद के लिए कौन सी पहल शुरू हुई?)",
+          "options": [
+            "Jan Dhan Suraksha",
+            "Your Money, Your Right",
+            "Nidhi Setu",
+            "Bharat Claim Portal"
+          ],
+          "correct_option": 1,
+          "answer": "Your Money, Your Right",
+          "explanation": "Correct answer: Your Money, Your Right. (सही उत्तर: Your Money, Your Right।)"
+        },
+        {
+          "number": 222,
+          "type": "mcq",
+          "question": "Rakhigarhi is associated with which ancient river system? (राखीगढ़ी किस प्राचीन नदी तंत्र से जुड़ा है?)",
+          "options": [
+            "Yamuna River",
+            "Saraswati River",
+            "Ghaggar-Hakra lower basin",
+            "Sutlej River"
+          ],
+          "correct_option": 1,
+          "answer": "Saraswati River",
+          "explanation": "Correct answer: Saraswati River. (सही उत्तर: Saraswati River।)"
+        },
+        {
+          "number": 223,
+          "type": "mcq",
+          "question": "Which programme certifies coastal villages as tsunami-ready? (तटीय गांवों को सुनामी-रेडी प्रमाणित करने वाला कार्यक्रम कौन सा है?)",
+          "options": [
+            "Sendai Framework",
+            "UNESCO/IOC Tsunami Ready Programme",
+            "WMO Coastal Alert",
+            "UNEP Marine Pact"
+          ],
+          "correct_option": 1,
+          "answer": "UNESCO/IOC Tsunami Ready Programme",
+          "explanation": "Correct answer: UNESCO/IOC Tsunami Ready Programme. (सही उत्तर: UNESCO/IOC Tsunami Ready Programme।)"
+        },
+        {
+          "number": 224,
+          "type": "mcq",
+          "question": "Which country was selected to chair the Kimberley Process from 1 January 2026? (1 जनवरी 2026 से किम्बरले प्रक्रिया की अध्यक्षता के लिए कौन सा देश चुना गया?)",
+          "options": [
+            "Botswana",
+            "India",
+            "South Africa",
+            "Namibia"
+          ],
+          "correct_option": 1,
+          "answer": "India",
+          "explanation": "Correct answer: India. (सही उत्तर: India।)"
+        },
+        {
+          "number": 225,
+          "type": "mcq",
+          "question": "What is the primary objective of the Kimberley Process? (किम्बरले प्रक्रिया का मुख्य उद्देश्य क्या है?)",
+          "options": [
+            "Regulate gold reserves",
+            "Prevent trade in conflict diamonds",
+            "Certify rare earth mines",
+            "Track maritime fuel"
+          ],
+          "correct_option": 1,
+          "answer": "Prevent trade in conflict diamonds",
+          "explanation": "Correct answer: Prevent trade in conflict diamonds. (सही उत्तर: Prevent trade in conflict diamonds।)"
+        },
+        {
+          "number": 226,
+          "type": "mcq",
+          "question": "Which DRDO air-defence missile system completed User Evaluation Trials? (DRDO की किस वायु-रक्षा मिसाइल प्रणाली ने उपयोगकर्ता मूल्यांकन परीक्षण पूरे किए?)",
+          "options": [
+            "Akash-Prime",
+            "Akash-NG",
+            "QRSAM",
+            "MRSAM"
+          ],
+          "correct_option": 1,
+          "answer": "Akash-NG",
+          "explanation": "Correct answer: Akash-NG. (सही उत्तर: Akash-NG।)"
+        },
+        {
+          "number": 227,
+          "type": "mcq",
+          "question": "Under which Act is the Bureau of Port Security proposed as a statutory body? (ब्यूरो ऑफ पोर्ट सिक्योरिटी को किस अधिनियम के तहत वैधानिक संस्था बनाने का प्रस्ताव है?)",
+          "options": [
+            "Major Port Authorities Act 2021",
+            "Merchant Shipping Act 2025",
+            "Customs Act 1962",
+            "Indian Ports Act 1908"
+          ],
+          "correct_option": 1,
+          "answer": "Merchant Shipping Act 2025",
+          "explanation": "Correct answer: Merchant Shipping Act 2025. (सही उत्तर: Merchant Shipping Act 2025।)"
+        },
+        {
+          "number": 228,
+          "type": "mcq",
+          "question": "Bheja-Bakaur Bridge in Bihar is associated with which river? (बिहार का भेजा-बकौर पुल किस नदी से जुड़ा है?)",
+          "options": [
+            "Gandak River",
+            "Kosi River",
+            "Bagmati River",
+            "Kamla River"
+          ],
+          "correct_option": 1,
+          "answer": "Kosi River",
+          "explanation": "Correct answer: Kosi River. (सही उत्तर: Kosi River।)"
+        },
+        {
+          "number": 229,
+          "type": "mcq",
+          "question": "Which wildlife sanctuary in Dudhwa Tiger Reserve was cited in the Dharmapur Range report? (धर्मापुर रेंज रिपोर्ट में दुधवा टाइगर रिजर्व का कौन सा अभयारण्य चर्चित था?)",
+          "options": [
+            "Kishanpur Wildlife Sanctuary",
+            "Katarniaghat Wildlife Sanctuary",
+            "Pilibhit Tiger Reserve",
+            "Sohagibarwa"
+          ],
+          "correct_option": 1,
+          "answer": "Katarniaghat Wildlife Sanctuary",
+          "explanation": "Correct answer: Katarniaghat Wildlife Sanctuary. (सही उत्तर: Katarniaghat Wildlife Sanctuary।)"
+        },
+        {
+          "number": 230,
+          "type": "mcq",
+          "question": "Which Coast Guard Pollution Control Vessel was inducted at Goa Shipyard? (गोवा शिपयार्ड में कौन सा तटरक्षक प्रदूषण नियंत्रण पोत शामिल हुआ?)",
+          "options": [
+            "Samudra Prahari",
+            "Samudra Pratap",
+            "Samudra Pavak",
+            "Samudra Rakshak"
+          ],
+          "correct_option": 1,
+          "answer": "Samudra Pratap",
+          "explanation": "Correct answer: Samudra Pratap. (सही उत्तर: Samudra Pratap।)"
+        },
+        {
+          "number": 231,
+          "type": "mcq",
+          "question": "Who authored Economic Empowerment of Bharat in the Modi Era? (Economic Empowerment of Bharat in the Modi Era पुस्तक के लेखक कौन हैं?)",
+          "options": [
+            "Arvind Panagariya",
+            "Prof. (Dr.) Sikander Kumar",
+            "Bibek Debroy",
+            "Sanjeev Sanyal"
+          ],
+          "correct_option": 1,
+          "answer": "Prof. (Dr.) Sikander Kumar",
+          "explanation": "Correct answer: Prof. (Dr.) Sikander Kumar. (सही उत्तर: Prof. (Dr.) Sikander Kumar।)"
+        },
+        {
+          "number": 232,
+          "type": "mcq",
+          "question": "Under which ministry does the Quality Council of India function? (क्वालिटी काउंसिल ऑफ इंडिया किस मंत्रालय के अधीन कार्य करता है?)",
+          "options": [
+            "Ministry of MSME",
+            "Ministry of Commerce and Industry",
+            "Ministry of Science and Technology",
+            "Ministry of Consumer Affairs"
+          ],
+          "correct_option": 1,
+          "answer": "Ministry of Commerce and Industry",
+          "explanation": "Correct answer: Ministry of Commerce and Industry. (सही उत्तर: Ministry of Commerce and Industry।)"
+        },
+        {
+          "number": 233,
+          "type": "mcq",
+          "question": "Parvati-Arga Bird Sanctuary is located in which UP district? (पार्वती-अरगा पक्षी अभयारण्य उत्तर प्रदेश के किस जिले में है?)",
+          "options": [
+            "Bahraich",
+            "Gonda",
+            "Barabanki",
+            "Shravasti"
+          ],
+          "correct_option": 1,
+          "answer": "Gonda",
+          "explanation": "Correct answer: Gonda. (सही उत्तर: Gonda।)"
+        },
+        {
+          "number": 234,
+          "type": "mcq",
+          "question": "Lantana camara is what type of species? (लैंटाना कैमरा किस प्रकार की प्रजाति है?)",
+          "options": [
+            "Endemic medicinal herb",
+            "Invasive alien plant species",
+            "Mangrove tree",
+            "Alpine fern"
+          ],
+          "correct_option": 1,
+          "answer": "Invasive alien plant species",
+          "explanation": "Correct answer: Invasive alien plant species. (सही उत्तर: Invasive alien plant species।)"
+        },
+        {
+          "number": 235,
+          "type": "mcq",
+          "question": "Which ministry implements the Scheme for Promotion of International Cooperation for AYUSH? (AYUSH अंतर्राष्ट्रीय सहयोग संवर्धन योजना कौन सा मंत्रालय लागू करता है?)",
+          "options": [
+            "Ministry of External Affairs",
+            "Ministry of AYUSH",
+            "Ministry of Health",
+            "Ministry of Commerce"
+          ],
+          "correct_option": 1,
+          "answer": "Ministry of AYUSH",
+          "explanation": "Correct answer: Ministry of AYUSH. (सही उत्तर: Ministry of AYUSH।)"
+        },
+        {
+          "number": 236,
+          "type": "mcq",
+          "question": "When is World AIDS Day observed? (विश्व एड्स दिवस कब मनाया जाता है?)",
+          "options": [
+            "10 December",
+            "1 December",
+            "5 December",
+            "20 December"
+          ],
+          "correct_option": 1,
+          "answer": "1 December",
+          "explanation": "Correct answer: 1 December. (सही उत्तर: 1 December।)"
+        },
+        {
+          "number": 237,
+          "type": "mcq",
+          "question": "Which institute undertook grant-in-aid projects on annatto and Vitamin-E enriched annatto oil? (अन्नाटो और विटामिन-E समृद्ध अन्नाटो तेल परियोजनाओं से कौन सा संस्थान जुड़ा था?)",
+          "options": [
+            "CSIR–NCL Pune",
+            "CSIR–CFTRI Mysuru",
+            "CSIR–IICT Hyderabad",
+            "ICAR–IARI New Delhi"
+          ],
+          "correct_option": 1,
+          "answer": "CSIR–CFTRI Mysuru",
+          "explanation": "Correct answer: CSIR–CFTRI Mysuru. (सही उत्तर: CSIR–CFTRI Mysuru।)"
+        },
+        {
+          "number": 238,
+          "type": "mcq",
+          "question": "Which ministry's Malaria Elimination Technical Report 2025 warned about urban malaria risks? (मलेरिया उन्मूलन तकनीकी रिपोर्ट 2025 किस मंत्रालय से जुड़ी थी?)",
+          "options": [
+            "Ministry of Jal Shakti",
+            "Ministry of Health and Family Welfare",
+            "Ministry of Panchayati Raj",
+            "Ministry of Urban Affairs"
+          ],
+          "correct_option": 1,
+          "answer": "Ministry of Health and Family Welfare",
+          "explanation": "Correct answer: Ministry of Health and Family Welfare. (सही उत्तर: Ministry of Health and Family Welfare।)"
+        },
+        {
+          "number": 239,
+          "type": "mcq",
+          "question": "Which tolling technology featured in highway modernization updates? (राजमार्ग आधुनिकीकरण अपडेट में कौन सी टोलिंग तकनीक चर्चित थी?)",
+          "options": [
+            "RFID Gate Pass",
+            "Multi-Lane Free Flow (MLFF) Tolling System",
+            "QR Booth System",
+            "Manual Zone Toll"
+          ],
+          "correct_option": 1,
+          "answer": "Multi-Lane Free Flow (MLFF) Tolling System",
+          "explanation": "Correct answer: Multi-Lane Free Flow (MLFF) Tolling System. (सही उत्तर: Multi-Lane Free Flow (MLFF) Tolling System।)"
+        },
+        {
+          "number": 240,
+          "type": "mcq",
+          "question": "Which date is observed as World AIDS Day? (विश्व एड्स दिवस किस तारीख को मनाया जाता है?)",
+          "options": [
+            "10 December",
+            "1 December",
+            "5 December",
+            "20 December"
+          ],
+          "correct_option": 1,
+          "answer": "1 December",
+          "explanation": "Correct answer: 1 December. (सही उत्तर: 1 December।)"
+        }
+      ]
+    },
+    "January_2026": {
+      "month_number": 1,
+      "title": "January 2026 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 1,
+          "type": "mcq",
+          "question": "At which summit on 27 January 2026 was the India–EU Free Trade Agreement (FTA) concluded? (27 जनवरी 2026 को किस शिखर सम्मेलन में भारत–यूरोपीय संघ मुक्त व्यापार समझौता (FTA) संपन्न हुआ?)",
+          "options": [
+            "14th India–EU Summit",
+            "15th India–EU Summit",
+            "16th India–EU Summit (16वां भारत-ईयू शिखर सम्मेलन)",
+            "17th India–EU Summit"
+          ],
+          "correct_option": 2,
+          "answer": "16th India–EU Summit",
+          "explanation": "Correct answer: 16th India–EU Summit."
+        },
+        {
+          "number": 2,
+          "type": "mcq",
+          "question": "According to the January 2026 India–EU FTA highlights, what approximate share of global GDP do India and the EU together account for? (जनवरी 2026 के भारत–ईयू FTA विवरण के अनुसार भारत और ईयू मिलकर वैश्विक GDP का लगभग कितना हिस्सा बनाते हैं?)",
+          "options": [
+            "~10%",
+            "~18%",
+            "~25%",
+            "~35%"
+          ],
+          "correct_option": 2,
+          "answer": "~25%",
+          "explanation": "Correct answer: ~25%."
+        },
+        {
+          "number": 3,
+          "type": "mcq",
+          "question": "In the January 2026 trade-access summary for the India–EU FTA, roughly what share of Indian exports by trade value receive preferential entry into the EU? (भारत–ईयू FTA के व्यापारिक विवरण में मूल्य के आधार पर भारतीय निर्यात का लगभग कितना हिस्सा ईयू में वरीयता प्राप्त प्रवेश पाता है?)",
+          "options": [
+            "Over 75%",
+            "Over 85%",
+            "Over 99%",
+            "Exactly 100%"
+          ],
+          "correct_option": 2,
+          "answer": "Over 99%",
+          "explanation": "Correct answer: Over 99%."
+        },
+        {
+          "number": 4,
+          "type": "mcq",
+          "question": "Which climate-related border mechanism is addressed with MFN assurances and technical cooperation under the India–EU FTA framework? (भारत–ईयू FTA ढांचे में MFN आश्वासन और तकनीकी सहयोग के साथ किस जलवायु तंत्र का उल्लेख है?)",
+          "options": [
+            "ETS-2",
+            "CBAM",
+            "REDD+",
+            "CORSIA"
+          ],
+          "correct_option": 1,
+          "answer": "CBAM",
+          "explanation": "Correct answer: CBAM."
+        },
+        {
+          "number": 5,
+          "type": "mcq",
+          "question": "Which Indian database is explicitly recognized under the India–EU FTA IPR/digital provisions to prevent biopiracy? (जैव-चोरी रोकने के लिए भारत–ईयू FTA के प्रावधानों में किस भारतीय डेटाबेस का उल्लेख है?)",
+          "options": [
+            "BharatGen",
+            "Traditional Knowledge Digital Library (पारंपरिक ज्ञान डिजिटल लाइब्रेरी)",
+            "DigiYatra",
+            "IndiaStack"
+          ],
+          "correct_option": 1,
+          "answer": "Traditional Knowledge Digital Library",
+          "explanation": "Correct answer: Traditional Knowledge Digital Library."
+        },
+        {
+          "number": 6,
+          "type": "mcq",
+          "question": "Which labour-intensive Indian export sectors were highlighted for EU tariff elimination up to 10% under the FTA? (FTA के तहत 10% तक ईयू शुल्क समाप्त होने वाले प्रमुख भारतीय निर्यात क्षेत्रों में कौन शामिल हैं?)",
+          "options": [
+            "Coal and crude oil",
+            "Textiles, apparel, leather, marine products, gems and jewellery",
+            "Raw timber and ivory",
+            "Heavy locomotives only"
+          ],
+          "correct_option": 1,
+          "answer": "Textiles, apparel, leather, marine products, gems and jewellery",
+          "explanation": "Correct answer: Textiles, apparel, leather, marine products, gems and jewellery."
+        },
+        {
+          "number": 7,
+          "type": "mcq",
+          "question": "In January 2026 PIB railway-modernization summaries, solar capacity on Indian Railways expanded from 3.68 MW (2014) to what level by November 2025? (जनवरी 2026 के PIB रेलवे अपडेट के अनुसार भारतीय रेलवे की सौर क्षमता 2014 के 3.68 MW से बढ़कर नवंबर 2025 तक कितनी हो गई?)",
+          "options": [
+            "450 MW",
+            "629 MW",
+            "898 MW",
+            "1,250 MW"
+          ],
+          "correct_option": 2,
+          "answer": "898 MW",
+          "explanation": "Correct answer: 898 MW."
+        },
+        {
+          "number": 8,
+          "type": "mcq",
+          "question": "According to the January 2026 fisheries summary, India’s fish production roughly doubled from 95.79 lakh tonnes (2013–14) to what figure in FY 2024–25? (मत्स्य पालन सारांश के अनुसार भारत का मछली उत्पादन 2013–14 के 95.79 लाख टन से बढ़कर FY 2024–25 में कितना हुआ?)",
+          "options": [
+            "142.10 lakh tonnes",
+            "168.40 lakh tonnes",
+            "197.75 lakh tonnes",
+            "225.00 lakh tonnes"
+          ],
+          "correct_option": 2,
+          "answer": "197.75 lakh tonnes",
+          "explanation": "Correct answer: 197.75 lakh tonnes."
+        },
+        {
+          "number": 9,
+          "type": "mcq",
+          "question": "Approximately how many direct and indirect employment opportunities were cited since 2014– 15 in India’s fisheries sector? (2014–15 से मत्स्य पालन क्षेत्र में लगभग कितने प्रत्यक्ष व अप्रत्यक्ष रोजगार अवसरों का उल्लेख किया गया?)",
+          "options": [
+            "34.20 lakh",
+            "52.80 lakh",
+            "74.66 lakh",
+            "90.00 lakh"
+          ],
+          "correct_option": 2,
+          "answer": "74.66 lakh",
+          "explanation": "Correct answer: 74.66 lakh."
+        },
+        {
+          "number": 10,
+          "type": "mcq",
+          "question": "Which ministry oversees the Department of Fisheries highlighted in the January 2026 compilation? (जनवरी 2026 के संकलन में चर्चित मत्स्य पालन विभाग किस मंत्रालय के अंतर्गत आता है?)",
+          "options": [
+            "Ministry of Commerce",
+            "Ministry of Fisheries, Animal Husbandry and Dairying",
+            "Ministry of Earth Sciences",
+            "Ministry of Jal Shakti"
+          ],
+          "correct_option": 1,
+          "answer": "Ministry of Fisheries, Animal Husbandry and Dairying",
+          "explanation": "Correct answer: Ministry of Fisheries, Animal Husbandry and Dairying."
+        },
+        {
+          "number": 11,
+          "type": "mcq",
+          "question": "Which long-term national vision anchors the trade and infrastructure commentary in the January 2026 PIB briefs? (जनवरी 2026 के PIB संक्षेप में व्यापार और अवसंरचना का आधार किस दीर्घकालिक लक्ष्य को बताया गया है?)",
+          "options": [
+            "Digital India 2030",
+            "Viksit Bharat 2047 (विकसित भारत 2047)",
+            "Make in India 1.0",
+            "SagarMala 2035"
+          ],
+          "correct_option": 1,
+          "answer": "Viksit Bharat 2047",
+          "explanation": "Correct answer: Viksit Bharat 2047."
+        },
+        {
+          "number": 12,
+          "type": "mcq",
+          "question": "In the India–EU FTA context, which mobility category is explicitly supported alongside business visitors? (भारत–ईयू FTA के संदर्भ में व्यावसायिक आगंतुकों के साथ किस श्रेणी के लिए सुगम व्यवस्था का उल्लेख है?)",
+          "options": [
+            "Intra-corporate transferees",
+            "Seasonal agricultural conscripts",
+            "Diplomatic asylum seekers",
+            "Unregulated gig couriers"
+          ],
+          "correct_option": 0,
+          "answer": "Intra-corporate transferees",
+          "explanation": "Correct answer: Intra-corporate transferees."
+        },
+        {
+          "number": 13,
+          "type": "mcq",
+          "question": "How is automobile liberalization structured in the India–EU FTA summaries? (भारत–ईयू FTA सारांश में ऑटोमोबाइल उदारीकरण को किस प्रकार रखा गया है?)",
+          "options": [
+            "Immediate full duty removal without limits",
+            "Carefully calibrated, quota-based liberalisation",
+            "Complete ban on EU vehicles",
+            "Duty-free only for commercial trucks"
+          ],
+          "correct_option": 1,
+          "answer": "Carefully calibrated, quota-based liberalisation",
+          "explanation": "Correct answer: Carefully calibrated, quota-based liberalisation."
+        },
+        {
+          "number": 14,
+          "type": "mcq",
+          "question": "Between traction and non-traction uses in Indian Railways’ 898 MW solar figure, how much was for traction? (भारतीय रेलवे की 898 MW सौर क्षमता में ट्रैक्शन (कर्षण) के लिए कितना हिस्सा दर्ज किया गया?)",
+          "options": [
+            "269 MW",
+            "512 MW",
+            "629 MW",
+            "740 MW"
+          ],
+          "correct_option": 2,
+          "answer": "629 MW",
+          "explanation": "Correct answer: 629 MW."
+        },
+        {
+          "number": 15,
+          "type": "mcq",
+          "question": "Which of the following countries was listed behind India’s rail-electrification benchmark in the January 2026 comparison? (जनवरी 2026 की तुलना में रेल विद्युतीकरण के संदर्भ में किन देशों का उल्लेख आया?)",
+          "options": [
+            "Brazil and Mexico",
+            "China and Japan",
+            "Egypt and Kenya",
+            "Canada and Australia"
+          ],
+          "correct_option": 1,
+          "answer": "China and Japan",
+          "explanation": "Correct answer: China and Japan."
+        },
+        {
+          "number": 16,
+          "type": "mcq",
+          "question": "Which declaration is affirmed alongside TRIPS-consistent IPR protection in the India–EU FTA notes? (भारत–ईयू FTA नोट्स में TRIPS-संगत IPR संरक्षण के साथ किस घोषणा की पुष्टि की गई है?)",
+          "options": [
+            "Vienna Declaration",
+            "Doha Declaration (दोहा घोषणा)",
+            "Kyoto Protocol",
+            "Geneva Convention"
+          ],
+          "correct_option": 1,
+          "answer": "Doha Declaration",
+          "explanation": "Correct answer: Doha Declaration."
+        },
+        {
+          "number": 17,
+          "type": "mcq",
+          "question": "Which Indian export-support priority is emphasized to help MSMEs meet EU CBAM and standards norms? (MSMEs को ईयू CBAM और मानकों के अनुरूप बनाने के लिए किस प्राथमिकता पर जोर दिया गया है?)",
+          "options": [
+            "Standards infrastructure, skilling, digital compliance tools, and export finance",
+            "Removing all customs audits",
+            "Limiting exports to raw ores",
+            "Freezing credit lines"
+          ],
+          "correct_option": 0,
+          "answer": "Standards infrastructure, skilling, digital compliance tools, and export finance",
+          "explanation": "Correct answer: Standards infrastructure, skilling, digital compliance tools, and export finance."
+        },
+        {
+          "number": 18,
+          "type": "mcq",
+          "question": "Which European Union leader co-announced the India–EU FTA with PM Narendra Modi in January 2026? (जनवरी 2026 में पीएम नरेंद्र मोदी के साथ भारत–ईयू FTA की संयुक्त घोषणा किस ईयू नेता ने की?)",
+          "options": [
+            "Roberta Metsola",
+            "Ursula von der Leyen (उर्सुला वॉन डेर लेयेन)",
+            "António Costa",
+            "Christine Lagarde"
+          ],
+          "correct_option": 1,
+          "answer": "Ursula von der Leyen",
+          "explanation": "Correct answer: Ursula von der Leyen."
+        },
+        {
+          "number": 19,
+          "type": "mcq",
+          "question": "For website MCQ banks covering 2026, why is cross-checking PIB monthly compilations helpful? (2026 के MCQ प्रश्न बैंक के लिए PIB के मासिक संकलनों से मिलान क्यों उपयोगी होता है?)",
+          "options": [
+            "They replace exam syllabi",
+            "They verify official figures, dates, and policy terminology",
+            "They remove option shuffling",
+            "They cover only regional sports"
+          ],
+          "correct_option": 1,
+          "answer": "They verify official figures, dates, and policy terminology",
+          "explanation": "Correct answer: They verify official figures, dates, and policy terminology."
+        },
+        {
+          "number": 20,
+          "type": "mcq",
+          "question": "How many questions complete the January 2026 monthly slot in your 240-MCQ annual structure? (आपकी 240-MCQ वार्षिक संरचना में जनवरी 2026 का मासिक भाग कितने प्रश्नों से पूरा होता है?)",
+          "options": [
+            "10",
+            "15",
+            "20",
+            "25"
+          ],
+          "correct_option": 2,
+          "answer": "20",
+          "explanation": "Correct answer: 20."
+        }
+      ]
+    },
+    "February_2026": {
+      "month_number": 2,
+      "title": "February 2026 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 21,
+          "type": "mcq",
+          "question": "What is the theme of National Science Day 2026 observed on 28 February 2026? (28 फ़रवरी 2026 को मनाए गए राष्ट्रीय विज्ञान दिवस 2026 की थीम क्या थी?)",
+          "options": [
+            "Science for Viksit Bharat",
+            "Indigenous Technologies for Viksit Bharat (विकसित भारत के लिए स्वदेशी तकनीकें )",
+            "Global Science for Sustainability",
+            "Innovation in Space and AI"
+          ],
+          "correct_option": 1,
+          "answer": "Indigenous Technologies for Viksit Bharat",
+          "explanation": "Correct answer: Indigenous Technologies for Viksit Bharat."
+        },
+        {
+          "number": 22,
+          "type": "mcq",
+          "question": "Which country officially adopted the Euro as its national currency in February 2026 digests? (फ़रवरी 2026 के संकलनों में यूरो को अपनी राष्ट्रीय मुद्रा के रूप में अपनाने के संदर्भ में किस देश का उल्लेख आया?)",
+          "options": [
+            "Romania (रोमानिया)",
+            "Bulgaria (बुल्गारिया)",
+            "Hungary (हंगरी)",
+            "Sweden (स्वीडन)"
+          ],
+          "correct_option": 1,
+          "answer": "Bulgaria (बुल्गारिया)",
+          "explanation": "Correct answer: Bulgaria (बुल्गारिया)."
+        },
+        {
+          "number": 23,
+          "type": "mcq",
+          "question": "Which Indian musician won the Best Global Music Album award at the 68th Grammy Awards 2026? (68वें ग्रैमी अवार्ड्स 2026 में सर्वश्रेष्ठ वैश्विक संगीत एल्बम का पुरस्कार किस भारतीय संगीतकार ने जीता?)",
+          "options": [
+            "A.R. Rahman (ए.आर. रहमान)",
+            "Ricky Kej (रिकी के ज)",
+            "Zakir Hussain (ज़ाकिर हुसैन)",
+            "Anoushka Shankar"
+          ],
+          "correct_option": 1,
+          "answer": "Ricky Kej (रिकी के ज)",
+          "explanation": "Correct answer: Ricky Kej (रिकी के ज)."
+        },
+        {
+          "number": 24,
+          "type": "mcq",
+          "question": "Who is the Chairman of the 16th Finance Commission referenced in February 2026 reports? (फ़रवरी 2026 की रिपोर्ट में चर्चित 16वें वित्त आयोग के अध्यक्ष कौन हैं?)",
+          "options": [
+            "N.K. Singh (एन.के . सिंह)",
+            "Arvind Panagariya (अरविंद पनगढ़िया)",
+            "Raghuram Rajan",
+            "Subhash Chandra Garg"
+          ],
+          "correct_option": 1,
+          "answer": "Arvind Panagariya (अरविंद पनगढ़िया)",
+          "explanation": "Correct answer: Arvind Panagariya (अरविंद पनगढ़िया)."
+        },
+        {
+          "number": 25,
+          "type": "mcq",
+          "question": "Which state government launched the second phase of the ‘Van Mitra’ scheme to expand green cover? (हरित क्षेत्र बढ़ाने के लिए ‘वन मित्र’ योजना का दूसरा चरण किस राज्य सरकार ने शुरू किया?)",
+          "options": [
+            "Rajasthan (राजस्थान)",
+            "Haryana (हरियाणा)",
+            "Madhya Pradesh (मध्य प्रदेश)",
+            "Himachal Pradesh (हिमाचल प्रदेश)"
+          ],
+          "correct_option": 1,
+          "answer": "Haryana (हरियाणा)",
+          "explanation": "Correct answer: Haryana (हरियाणा)."
+        },
+        {
+          "number": 26,
+          "type": "mcq",
+          "question": "Where did the Indian Air Force (IAF) conduct the ‘Vayu Shakti-2026’ exercise in February 2026? (फ़रवरी 2026 में भारतीय वायु सेना (IAF) ने ‘वायु शक्ति-2026’ अभ्यास कहाँ आयोजित किया?)",
+          "options": [
+            "Jaisalmer (जैसलमेर)",
+            "Pokhran, Rajasthan (पोखरण, राजस्थान)",
+            "Jodhpur (जोधपुर)",
+            "Bathinda (बठिंडा)"
+          ],
+          "correct_option": 1,
+          "answer": "Pokhran, Rajasthan (पोखरण, राजस्थान)",
+          "explanation": "Correct answer: Pokhran, Rajasthan (पोखरण, राजस्थान)."
+        },
+        {
+          "number": 27,
+          "type": "mcq",
+          "question": "Which strategic initiative was launched in February 2026 as India’s first national counter- terrorism policy framework? (फ़रवरी 2026 में भारत की पहली राष्ट्रीय आतंकवाद-रोधी नीति के रूप में किसका उल्लेख हुआ?)",
+          "options": [
+            "KAVACH",
+            "PRAHAAR (प्रहार)",
+            "SURAKSHA",
+            "SANKALP"
+          ],
+          "correct_option": 1,
+          "answer": "PRAHAAR (प्रहार)",
+          "explanation": "Correct answer: PRAHAAR (प्रहार)."
+        },
+        {
+          "number": 28,
+          "type": "mcq",
+          "question": "Which pipeline framework did the Finance Minister launch in February 2026 to accelerate asset monetization? (संपत्ति मुद्रीकरण को गति देने के लिए फ़रवरी 2026 में किस पाइपलाइन का शुभारंभ हुआ?)",
+          "options": [
+            "PM GatiShakti 2.0",
+            "National Monetisation Pipeline 2.0",
+            "Bharat Asset Grid",
+            "UDAN Monetisation"
+          ],
+          "correct_option": 1,
+          "answer": "National Monetisation Pipeline 2.0",
+          "explanation": "Correct answer: National Monetisation Pipeline 2.0."
+        },
+        {
+          "number": 29,
+          "type": "mcq",
+          "question": "Which fund did the Union Cabinet approve in February 2026 with a ₹1 lakh crore allocation for urban transformation? (शहरी रूपांतरण के लिए ₹1 लाख करोड़ के आवंटन के साथ फ़रवरी 2026 में किस कोष को मंजूरी मिली?)",
+          "options": [
+            "AMRUT 3.0",
+            "Urban Challenge Fund",
+            "Smart Cities Reserve",
+            "Metro Rail Corpus"
+          ],
+          "correct_option": 1,
+          "answer": "Urban Challenge Fund",
+          "explanation": "Correct answer: Urban Challenge Fund."
+        },
+        {
+          "number": 30,
+          "type": "mcq",
+          "question": "Which startup-funding approval was cleared by the Cabinet in February 2026? (फ़रवरी 2026 में मंत्रिमंडल ने स्टार्टअप वित्तपोषण के लिए किस कोष को मंजूरी दी?)",
+          "options": [
+            "SIDBI Venture 3.0",
+            "Startup India Fund of Funds 2.0",
+            "Seed Bharat Mission",
+            "Atal Innovation Fund"
+          ],
+          "correct_option": 1,
+          "answer": "Startup India Fund of Funds 2.0",
+          "explanation": "Correct answer: Startup India Fund of Funds 2.0."
+        },
+        {
+          "number": 31,
+          "type": "mcq",
+          "question": "Which road-accident victim assistance scheme was highlighted in February 2026 policy updates? (फ़रवरी 2026 के नीतिगत अपडेट में सड़क दुर्घटना पीड़ितों से जुड़ी किस योजना का उल्लेख हुआ?)",
+          "options": [
+            "Ayushman Marg",
+            "PM RAHAT Scheme",
+            "Jeevan Raksha 2.0",
+            "Sahayata Setu"
+          ],
+          "correct_option": 1,
+          "answer": "PM RAHAT Scheme",
+          "explanation": "Correct answer: PM RAHAT Scheme."
+        },
+        {
+          "number": 32,
+          "type": "mcq",
+          "question": "Which voice-AI stack was launched by MeitY on BHASHINI in February 2026? (फ़रवरी 2026 में MeitY ने BHASHINI पर कौन सा वॉइस-AI स्टैक लॉन्च किया?)",
+          "options": [
+            "VaaniAI",
+            "VoicERA",
+            "BhashaNet",
+            "AksharVoice"
+          ],
+          "correct_option": 1,
+          "answer": "VoicERA",
+          "explanation": "Correct answer: VoicERA."
+        },
+        {
+          "number": 33,
+          "type": "mcq",
+          "question": "Which declaration did India and the US sign at the AI Impact Summit in February 2026? (फ़रवरी 2026 में AI इम्पैक्ट समिट में भारत और अमेरिका ने किस घोषणा पर हस्ताक्षर किए?)",
+          "options": [
+            "Artemis AI Pact",
+            "Pax Silica Declaration",
+            "Silicon Corridor Accord",
+            "Open Compute Charter"
+          ],
+          "correct_option": 1,
+          "answer": "Pax Silica Declaration",
+          "explanation": "Correct answer: Pax Silica Declaration."
+        },
+        {
+          "number": 34,
+          "type": "mcq",
+          "question": "Which parachute system did DRDO successfully test for Gaganyaan in February 2026? (फ़रवरी 2026 में गगनयान के लिए DRDO ने किस पैराशूट प्रणाली का सफल परीक्षण किया?)",
+          "options": [
+            "Main Canopy MK-II",
+            "Drogue Parachute",
+            "Supersonic Brake Chute",
+            "Orbital Recovery Chute"
+          ],
+          "correct_option": 1,
+          "answer": "Drogue Parachute",
+          "explanation": "Correct answer: Drogue Parachute."
+        },
+        {
+          "number": 35,
+          "type": "mcq",
+          "question": "Which film won BAFTA for Best Children’s & Family Film in February 2026 digests? (फ़रवरी 2026 के संकलनों में बेस्ट चिल्ड्रन एंड फै मिली फिल्म के लिए BAFTA किस फिल्म ने जीता?)",
+          "options": [
+            "Zootopia 2",
+            "Boong",
+            "Inside Out 2",
+            "Flow"
+          ],
+          "correct_option": 1,
+          "answer": "Boong",
+          "explanation": "Correct answer: Boong."
+        },
+        {
+          "number": 36,
+          "type": "mcq",
+          "question": "Which missile technology did DRDO successfully test in February 2026 defence updates? (फ़रवरी 2026 के रक्षा अपडेट में DRDO ने किस मिसाइल तकनीक का सफल परीक्षण किया?)",
+          "options": [
+            "BrahMos-NG",
+            "SFDR Missile Technology",
+            "Pralay-II",
+            "Astra-III"
+          ],
+          "correct_option": 1,
+          "answer": "SFDR Missile Technology",
+          "explanation": "Correct answer: SFDR Missile Technology."
+        },
+        {
+          "number": 37,
+          "type": "mcq",
+          "question": "Which Indian educator won the Global Teacher Prize in February 2026 digests? (फ़रवरी 2026 के संकलनों में ग्लोबल टीचर प्राइज जीतने के संदर्भ में किसका नाम आया?)",
+          "options": [
+            "Kiran Bir Sethi",
+            "Rouble Nagi",
+            "Anand Kumar",
+            "Babita Phogat"
+          ],
+          "correct_option": 1,
+          "answer": "Rouble Nagi",
+          "explanation": "Correct answer: Rouble Nagi."
+        },
+        {
+          "number": 38,
+          "type": "mcq",
+          "question": "Under India’s BRICS Chairship in 2026, where was the first BRICS Sherpas Meeting hosted in February 2026? (2026 में भारत की ब्रिक्स अध्यक्षता के तहत पहली ब्रिक्स शेरपा बैठक कहाँ आयोजित हुई?)",
+          "options": [
+            "Mumbai (मुंबई)",
+            "India (भारत की अध्यक्षता में आयोजित)",
+            "Goa (गोवा)",
+            "Jaipur (जयपुर)"
+          ],
+          "correct_option": 1,
+          "answer": "India (भारत की अध्यक्षता में आयोजित)",
+          "explanation": "Correct answer: India (भारत की अध्यक्षता में आयोजित)."
+        },
+        {
+          "number": 39,
+          "type": "mcq",
+          "question": "Which Delhi scheme targeting girls’ welfare was noted in February 2026 updates? (फ़रवरी 2026 के अपडेट में दिल्ली की किस योजना का उल्लेख आया?)",
+          "options": [
+            "Ladli 2.0",
+            "Lakhpati Bitiya Yojana",
+            "Kanya Suraksha",
+            "Vidya Rani"
+          ],
+          "correct_option": 1,
+          "answer": "Lakhpati Bitiya Yojana",
+          "explanation": "Correct answer: Lakhpati Bitiya Yojana."
+        },
+        {
+          "number": 40,
+          "type": "mcq",
+          "question": "Which Indian state’s wetland reserve ‘Chhari Dhand’ was highlighted in February 2026 ecology notes? (फ़रवरी 2026 के पारिस्थितिकी नोट्स में चर्चित छारी ढांढ वेटलैंड रिजर्व किस क्षेत्र से जुड़ा है?)",
+          "options": [
+            "Rajasthan (राजस्थान)",
+            "Gujarat (गुजरात — कच्छ)",
+            "Odisha (ओडिशा)",
+            "Punjab (पंजाब)"
+          ],
+          "correct_option": 1,
+          "answer": "Gujarat (गुजरात)",
+          "explanation": "Correct answer: Gujarat (गुजरात)."
+        }
+      ]
+    },
+    "March_2026": {
+      "month_number": 3,
+      "title": "March 2026 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 41,
+          "type": "mcq",
+          "question": "Where was the 11th Raisina Dialogue held in March 2026, with Finnish President Alexander Stubb as Chief Guest? (मार्च 2026 में 11वां रायसीना संवाद कहाँ आयोजित हुआ, जिसके मुख्य अतिथि फ़िनलैंड के राष्ट्रपति अलेक्ज़ेंडर स्टब थे?)",
+          "options": [
+            "Mumbai (मुंबई)",
+            "New Delhi (नई दिल्ली)",
+            "Bengaluru (बेंगलुरु)",
+            "Hyderabad (हैदराबाद)"
+          ],
+          "correct_option": 1,
+          "answer": "New Delhi (नई दिल्ली)",
+          "explanation": "Correct answer: New Delhi (नई दिल्ली)."
+        },
+        {
+          "number": 42,
+          "type": "mcq",
+          "question": "What was India’s rank in the World Happiness Report 2026 out of 147 countries? (147 देशों में वर्ल्ड हैप्पीनेस रिपोर्ट 2026 में भारत की रैंक क्या रही?)",
+          "options": [
+            "108th",
+            "116th",
+            "121st",
+            "126th"
+          ],
+          "correct_option": 1,
+          "answer": "116th",
+          "explanation": "Correct answer: 116th."
+        },
+        {
+          "number": 43,
+          "type": "mcq",
+          "question": "Who was appointed as the Prime Minister of Nepal in March 2026? (मार्च 2026 में नेपाल के प्रधानमंत्री कौन बने?)",
+          "options": [
+            "Sher Bahadur Deuba",
+            "Balendra Shah (बालेन्द्र शाह)",
+            "Pushpa Kamal Dahal",
+            "K.P. Sharma Oli"
+          ],
+          "correct_option": 1,
+          "answer": "Balendra Shah (बालेन्द्र शाह)",
+          "explanation": "Correct answer: Balendra Shah (बालेन्द्र शाह)."
+        },
+        {
+          "number": 44,
+          "type": "mcq",
+          "question": "Which city hosted the 14th WTO Ministerial Conference in March 2026? (मार्च 2026 में 14वें WTO मंत्रिस्तरीय सम्मेलन की मेजबानी किस शहर ने की?)",
+          "options": [
+            "Geneva (जिनेवा)",
+            "Yaoundé, Cameroon (याउंडे, कै मरून)",
+            "Abu Dhabi (अबू धाबी)",
+            "Nairobi (नैरोबी)"
+          ],
+          "correct_option": 1,
+          "answer": "Yaoundé, Cameroon (याउंडे, कै मरून)",
+          "explanation": "Correct answer: Yaoundé, Cameroon (याउंडे, कै मरून)."
+        },
+        {
+          "number": 45,
+          "type": "mcq",
+          "question": "Who won the Abel Prize 2026 in mathematics? (गणित का एबेल पुरस्कार 2026 किसने जीता?)",
+          "options": [
+            "Michel Talagrand",
+            "Gerd Faltings (गेर्ड फाल्टिंग्स)",
+            "Luis Caffarelli",
+            "Terence Tao"
+          ],
+          "correct_option": 1,
+          "answer": "Gerd Faltings (गेर्ड फाल्टिंग्स)",
+          "explanation": "Correct answer: Gerd Faltings (गेर्ड फाल्टिंग्स)."
+        },
+        {
+          "number": 46,
+          "type": "mcq",
+          "question": "Which architect won the Pritzker Architecture Prize 2026? (प्रित्ज़कर आर्किटेक्चर प्राइज 2026 किसने जीता?)",
+          "options": [
+            "Bimal Patel",
+            "Smiljan Radić (स्मिल्जन रादिच — चिली)",
+            "Riken Yamamoto",
+            "Marina Tabassum"
+          ],
+          "correct_option": 1,
+          "answer": "Smiljan Radić (स्मिल्जन रादिच)",
+          "explanation": "Correct answer: Smiljan Radić (स्मिल्जन रादिच)."
+        },
+        {
+          "number": 47,
+          "type": "mcq",
+          "question": "Which film won Best Picture at the 2026 Oscars? (2026 ऑस्कर में सर्वश्रेष्ठ फिल्म का पुरस्कार किसने जीता?)",
+          "options": [
+            "Anora",
+            "One Battle After Another (वन बैटल आफ्टर अनदर)",
+            "Conclave",
+            "Hamnet"
+          ],
+          "correct_option": 1,
+          "answer": "One Battle After Another",
+          "explanation": "Correct answer: One Battle After Another."
+        },
+        {
+          "number": 48,
+          "type": "mcq",
+          "question": "What was the theme of World Wildlife Day on 3 March 2026? (3 मार्च 2026 को विश्व वन्यजीव दिवस की थीम क्या थी?)",
+          "options": [
+            "Forests and Livelihoods",
+            "Medicinal and Aromatic Plants: Conserving Health, Heritage and Livelihoods",
+            "Partnerships for Wildlife Conservation",
+            "Connecting People and Planet"
+          ],
+          "correct_option": 1,
+          "answer": "Medicinal and Aromatic Plants: Conserving Health, Heritage and Livelihoods",
+          "explanation": "Correct answer: Medicinal and Aromatic Plants: Conserving Health, Heritage and Livelihoods."
+        },
+        {
+          "number": 49,
+          "type": "mcq",
+          "question": "Where was Tribes Art Fest (TAF) 2026 organised? (ट्राइब्स आर्ट फे स्ट (TAF) 2026 का आयोजन कहाँ किया गया?)",
+          "options": [
+            "Bhopal (भोपाल)",
+            "New Delhi (नई दिल्ली)",
+            "Ranchi (रांची)",
+            "Bhubaneswar (भुवनेश्वर)"
+          ],
+          "correct_option": 1,
+          "answer": "New Delhi (नई दिल्ली)",
+          "explanation": "Correct answer: New Delhi (नई दिल्ली)."
+        },
+        {
+          "number": 50,
+          "type": "mcq",
+          "question": "Tamil Nadu’s first Dark Sky Park was established at which location? (तमिलनाडु का पहला डार्क स्काई पार्क किस स्थान पर स्थापित किया गया?)",
+          "options": [
+            "Mudumalai",
+            "Ariyur Shola Reserve Forest, Kolli Hills (कोल्ली हिल्स)",
+            "Kalakkad",
+            "Point Calimere"
+          ],
+          "correct_option": 1,
+          "answer": "Ariyur Shola Reserve Forest, Kolli Hills",
+          "explanation": "Correct answer: Ariyur Shola Reserve Forest, Kolli Hills."
+        },
+        {
+          "number": 51,
+          "type": "mcq",
+          "question": "Which Indian industry leader received an honorary knighthood (KBE) from the UK in March 2026? (मार्च 2026 में ब्रिटेन से मानद नाइटहुड (KBE) किस भारतीय उद्योगपति को प्रदान किया गया?)",
+          "options": [
+            "Mukesh Ambani",
+            "N. Chandrasekaran (एन. चंद्रशेखरन)",
+            "Sunil Bharti Mittal",
+            "Kumar Mangalam Birla"
+          ],
+          "correct_option": 1,
+          "answer": "N. Chandrasekaran",
+          "explanation": "Correct answer: N. Chandrasekaran."
+        },
+        {
+          "number": 52,
+          "type": "mcq",
+          "question": "Former diplomat Jawed Ashraf, honoured with France’s “Commander de la Légion d’Honneur” in March 2026, chairs which organisation? (मार्च 2026 में फ़्रांस के सम्मान से सम्मानित पूर्व राजनयिक जावेद अशरफ किस संस्था के अध्यक्ष हैं?)",
+          "options": [
+            "FICCI",
+            "ITPO (इंडिया ट्रेड प्रमोशन ऑर्गनाइजेशन)",
+            "NAFED",
+            "EXIM Bank"
+          ],
+          "correct_option": 1,
+          "answer": "ITPO",
+          "explanation": "Correct answer: ITPO."
+        },
+        {
+          "number": 53,
+          "type": "mcq",
+          "question": "What sports goods export target by 2036 was outlined in NITI Aayog’s March 2026 report? (मार्च 2026 की नीति आयोग रिपोर्ट में 2036 तक खेल सामग्री निर्यात का क्या लक्ष्य रखा गया?)",
+          "options": [
+            "USD 5.0 billion",
+            "USD 8.1 billion",
+            "USD 10.5 billion",
+            "USD 12.0 billion"
+          ],
+          "correct_option": 1,
+          "answer": "USD 8.1 billion",
+          "explanation": "Correct answer: USD 8.1 billion."
+        },
+        {
+          "number": 54,
+          "type": "mcq",
+          "question": "Where will India host the World Indoor Athletics Championships for the first time in 2028? (2028 में भारत पहली बार वर्ल्ड इंडोर एथलेटिक्स चैंपियनशिप की मेजबानी कहाँ करेगा?)",
+          "options": [
+            "Jawaharlal Nehru Stadium, Delhi",
+            "Kalinga Stadium, Bhubaneswar (भुवनेश्वर)",
+            "SAI Centre, Bengaluru",
+            "Salt Lake Stadium, Kolkata"
+          ],
+          "correct_option": 1,
+          "answer": "Kalinga Stadium, Bhubaneswar",
+          "explanation": "Correct answer: Kalinga Stadium, Bhubaneswar."
+        },
+        {
+          "number": 55,
+          "type": "mcq",
+          "question": "Which Indian high-intensity tri-service coastal/island exercise was highlighted in March 2026 quizzes? (मार्च 2026 की क्विज़ में चर्चित तटीय व द्वीपीय रक्षा अभ्यास कौन सा है?)",
+          "options": [
+            "Exercise Varuna",
+            "Exercise Dweep Shakti (द्वीप शक्ति)",
+            "Exercise Malabar",
+            "Exercise Yudh Abhyas"
+          ],
+          "correct_option": 1,
+          "answer": "Exercise Dweep Shakti",
+          "explanation": "Correct answer: Exercise Dweep Shakti."
+        },
+        {
+          "number": 56,
+          "type": "mcq",
+          "question": "Which portal was launched to provide a digital home loan facility for government employees in March 2026 digests? (सरकारी कर्मचारियों के लिए डिजिटल होम लोन सुविधा हेतु मार्च 2026 में किस पोर्टल का उल्लेख आया?)",
+          "options": [
+            "GharSetu",
+            "Gruh Sugam Portal (गृह सुगम पोर्टल)",
+            "AwasMitra",
+            "NivasPortal"
+          ],
+          "correct_option": 1,
+          "answer": "Gruh Sugam Portal",
+          "explanation": "Correct answer: Gruh Sugam Portal."
+        },
+        {
+          "number": 57,
+          "type": "mcq",
+          "question": "Under which mountain range is Zojila Pass located, noted in March 2026 avalanche reports? (मार्च 2026 की रिपोर्ट में चर्चित जोजिला दर्रा किस पर्वत श्रृंखला में स्थित है?)",
+          "options": [
+            "Pir Panjal",
+            "Zanskar Range (जांस्कर श्रृंखला)",
+            "Karakoram",
+            "Shiwalik"
+          ],
+          "correct_option": 1,
+          "answer": "Zanskar Range",
+          "explanation": "Correct answer: Zanskar Range."
+        },
+        {
+          "number": 58,
+          "type": "mcq",
+          "question": "Which historic procession in Jalna, Maharashtra celebrated its 138th year on Dhulivandan in March 2026? (महाराष्ट्र के जालना में धुलिवंदन पर किस ऐतिहासिक जुलूस ने अपना 138वां वर्ष मनाया?)",
+          "options": [
+            "Ganesh Visarjan",
+            "Hatti Risala (हत्ती रिसाला)",
+            "Dahi Handi",
+            "Wari Yatra"
+          ],
+          "correct_option": 1,
+          "answer": "Hatti Risala",
+          "explanation": "Correct answer: Hatti Risala."
+        },
+        {
+          "number": 59,
+          "type": "mcq",
+          "question": "Which Indian rank figure appeared in the Global Terrorism Index 2026 cited in March 2026 digests? (मार्च 2026 के संकलनों में वैश्विक आतंकवाद सूचकांक 2026 में भारत की किस रैंक का उल्लेख हुआ?)",
+          "options": [
+            "10th",
+            "13th",
+            "18th",
+            "22nd"
+          ],
+          "correct_option": 1,
+          "answer": "13th",
+          "explanation": "Correct answer: 13th."
+        },
+        {
+          "number": 60,
+          "type": "mcq",
+          "question": "Which global climate report noted that 2025 was about 1.43°C warmer than 1850–1900 in March 2026 summaries? (मार्च 2026 के सारांश में 2025 के तापमान पर किस रिपोर्ट का उल्लेख आया?)",
+          "options": [
+            "IPCC AR7",
+            "State of the Global Climate (WMO)",
+            "UNEP Emissions Gap",
+            "Global Carbon Budget"
+          ],
+          "correct_option": 1,
+          "answer": "State of the Global Climate (WMO)",
+          "explanation": "Correct answer: State of the Global Climate (WMO)."
+        }
+      ]
+    },
+    "April_2026": {
+      "month_number": 4,
+      "title": "April 2026 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 61,
+          "type": "mcq",
+          "question": "Which direct-tax legislation came into force on 1 April 2026, replacing the Income-tax Act, 1961? (1 अप्रैल 2026 को आयकर अधिनियम, 1961 के स्थान पर कौन सा प्रत्यक्ष कर कानून लागू हुआ?)",
+          "options": [
+            "Direct Taxes Code, 2025",
+            "Income-tax Act, 2025 (आयकर अधिनियम, 2025)",
+            "Unified Tax Simplification Act, 2026",
+            "Revenue Rationalisation Act, 2025"
+          ],
+          "correct_option": 1,
+          "answer": "Income-tax Act, 2025",
+          "explanation": "Correct answer: Income-tax Act, 2025."
+        },
+        {
+          "number": 62,
+          "type": "mcq",
+          "question": "The Solid Waste Management Rules, 2026 were notified under which Act effective 1 April 2026? (1 अप्रैल 2026 से प्रभावी ठोस अपशिष्ट प्रबंधन नियम, 2026 किस अधिनियम के तहत अधिसूचित किए गए?)",
+          "options": [
+            "Water (Prevention and Control of Pollution) Act, 1974",
+            "Air (Prevention and Control of Pollution) Act, 1981",
+            "Environment (Protection) Act, 1986 (पर्यावरण संरक्षण अधिनियम, 1986)",
+            "Forest Conservation Act, 1980"
+          ],
+          "correct_option": 2,
+          "answer": "Environment (Protection) Act, 1986",
+          "explanation": "Correct answer: Environment (Protection) Act, 1986."
+        },
+        {
+          "number": 63,
+          "type": "mcq",
+          "question": "Which historic NASA crewed lunar flyby mission launched in April 2026 aboard the SLS rocket and Orion capsule? (अप्रैल 2026 में प्रक्षेपित नासा के ऐतिहासिक मानवयुक्त चंद्र मिशन का नाम क्या था?)",
+          "options": [
+            "Artemis I",
+            "Artemis II (आर्टेमिस II)",
+            "Artemis III",
+            "Lunar Gateway-1"
+          ],
+          "correct_option": 1,
+          "answer": "Artemis II",
+          "explanation": "Correct answer: Artemis II."
+        },
+        {
+          "number": 64,
+          "type": "mcq",
+          "question": "On 10 April 2026, ISRO successfully conducted the second Integrated Air Drop Test (IADT-02) to qualify the parachute system of which mission? (10 अप्रैल 2026 को ISRO ने किस मिशन के पैराशूट सिस्टम के लिए दूसरा इंटीग्रेटेड एयर ड्रॉप टेस्ट (IADT-02) पूरा किया?)",
+          "options": [
+            "Chandrayaan-4",
+            "Gaganyaan Crew Module (गगनयान क्रू मॉड्यूल)",
+            "Shukrayaan-1",
+            "Bharatiya Antariksh Station"
+          ],
+          "correct_option": 1,
+          "answer": "Gaganyaan Crew Module",
+          "explanation": "Correct answer: Gaganyaan Crew Module."
+        },
+        {
+          "number": 65,
+          "type": "mcq",
+          "question": "Under the India–New Zealand Free Trade Agreement signed in April 2026, what investment commitment over 15 years was highlighted? (अप्रैल 2026 में हस्ताक्षरित भारत–न्यूजीलैंड FTA के तहत 15 वर्षों में किस निवेश प्रतिबद्धता का उल्लेख हुआ?)",
+          "options": [
+            "USD 50 billion",
+            "USD 20 billion (20 अरब डॉलर)",
+            "USD 10 billion",
+            "USD 5 billion"
+          ],
+          "correct_option": 1,
+          "answer": "USD 20 billion",
+          "explanation": "Correct answer: USD 20 billion."
+        },
+        {
+          "number": 66,
+          "type": "mcq",
+          "question": "Which country announced in April 2026 that it would leave OPEC after decades of membership? (अप्रैल 2026 में किस देश ने OPEC छोड़ने की घोषणा की?)",
+          "options": [
+            "Qatar",
+            "United Arab Emirates (संयुक्त अरब अमीरात)",
+            "Indonesia",
+            "Ecuador"
+          ],
+          "correct_option": 1,
+          "answer": "United Arab Emirates",
+          "explanation": "Correct answer: United Arab Emirates."
+        },
+        {
+          "number": 67,
+          "type": "mcq",
+          "question": "What was India’s rank in the World Press Freedom Index 2026 (RSF) released in April 2026? (अप्रैल 2026 में जारी वर्ल्ड प्रेस फ्रीडम इंडेक्स 2026 में भारत की रैंक क्या रही?)",
+          "options": [
+            "151st",
+            "157th (180 देशों में)",
+            "159th",
+            "163rd"
+          ],
+          "correct_option": 1,
+          "answer": "157th",
+          "explanation": "Correct answer: 157th."
+        },
+        {
+          "number": 68,
+          "type": "mcq",
+          "question": "Which state government launched a free electricity scheme in April 2026 for handloom and power loom weavers? (अप्रैल 2026 में हथकरघा और पावरलूम बुनकरों के लिए मुफ्त बिजली योजना किस राज्य सरकार ने शुरू की?)",
+          "options": [
+            "Tamil Nadu",
+            "Andhra Pradesh (आंध्र प्रदेश)",
+            "Kerala",
+            "Karnataka"
+          ],
+          "correct_option": 1,
+          "answer": "Andhra Pradesh",
+          "explanation": "Correct answer: Andhra Pradesh."
+        },
+        {
+          "number": 69,
+          "type": "mcq",
+          "question": "Which state approved the Artificial Intelligence Policy 2026 with a planned ₹10,000 crore investment in April 2026? (अप्रैल 2026 में ₹10,000 करोड़ के निवेश वाली आर्टिफिशियल इंटेलिजेंस नीति 2026 किस राज्य ने स्वीकृ त की?)",
+          "options": [
+            "Gujarat",
+            "Maharashtra (महाराष्ट्र)",
+            "Telangana",
+            "Tamil Nadu"
+          ],
+          "correct_option": 1,
+          "answer": "Maharashtra",
+          "explanation": "Correct answer: Maharashtra."
+        },
+        {
+          "number": 70,
+          "type": "mcq",
+          "question": "Approximately what peak electricity demand did India meet on 25 April 2026? (25 अप्रैल 2026 को भारत ने लगभग कितनी अधिकतम बिजली मांग सफलतापूर्वक पूरी की?)",
+          "options": [
+            "200 GW",
+            "256 GW",
+            "275 GW",
+            "300 GW"
+          ],
+          "correct_option": 1,
+          "answer": "256 GW",
+          "explanation": "Correct answer: 256 GW."
+        },
+        {
+          "number": 71,
+          "type": "mcq",
+          "question": "Where was the first UNESCO Chair on Gender Inclusion and Skill Development in Asia launched in April 2026? (अप्रैल 2026 में एशिया की पहली यूनेस्को चेयर ऑन जेंडर इंक्लूजन एंड स्किल डेवलपमेंट कहाँ शुरू की गई?)",
+          "options": [
+            "IIT Delhi",
+            "Symbiosis Skills and Professional University, Pune",
+            "TISS Mumbai",
+            "JNU New Delhi"
+          ],
+          "correct_option": 1,
+          "answer": "Symbiosis Skills and Professional University, Pune",
+          "explanation": "Correct answer: Symbiosis Skills and Professional University, Pune."
+        },
+        {
+          "number": 72,
+          "type": "mcq",
+          "question": "Under which operation did the NCB secure the return of drug trafficker Mohammad Salim Dola from Türkiye in April 2026? (अप्रैल 2026 में किस अभियान के तहत NCB ने तुर्किये से मोहम्मद सलीम डोला की वापसी सुनिश्चित की?)",
+          "options": [
+            "Operation Blue Star",
+            "Operation Global Hunt",
+            "Operation Garuda",
+            "Operation Chakra"
+          ],
+          "correct_option": 1,
+          "answer": "Operation Global Hunt",
+          "explanation": "Correct answer: Operation Global Hunt."
+        },
+        {
+          "number": 73,
+          "type": "mcq",
+          "question": "Which railway depot in Ahmedabad became India’s first water-neutral railway depot in April 2026 updates? (अप्रैल 2026 के अपडेट में भारत का पहला वाटर-न्यूट्रल रेलवे डिपो कौन सा बना?)",
+          "options": [
+            "Sabarmati Depot",
+            "Kankaria Coaching Depot (कांकरिया कोचिंग डिपो)",
+            "Vatva Depot",
+            "Vadodara Yard"
+          ],
+          "correct_option": 1,
+          "answer": "Kankaria Coaching Depot",
+          "explanation": "Correct answer: Kankaria Coaching Depot."
+        },
+        {
+          "number": 74,
+          "type": "mcq",
+          "question": "Who took charge as the Vice-Chairman of NITI Aayog in April 2026? (अप्रैल 2026 में नीति आयोग के उपाध्यक्ष का पद किसने संभाला?)",
+          "options": [
+            "Suman Bery",
+            "Ashok Kumar Lahiri (अशोक कु मार लाहिड़ी)",
+            "Arvind Subramanian",
+            "Rajiv Kumar"
+          ],
+          "correct_option": 1,
+          "answer": "Ashok Kumar Lahiri",
+          "explanation": "Correct answer: Ashok Kumar Lahiri."
+        },
+        {
+          "number": 75,
+          "type": "mcq",
+          "question": "Which UN climate conference hosting bid did India officially withdraw in April 2026? (अप्रैल 2026 में भारत ने किस आगामी UN जलवायु सम्मेलन की मेजबानी की बोली आधिकारिक रूप से वापस ली?)",
+          "options": [
+            "COP31 (2026)",
+            "COP33 (2028)",
+            "COP32 (2027)",
+            "COP34 (2029)"
+          ],
+          "correct_option": 1,
+          "answer": "COP33 (2028)",
+          "explanation": "Correct answer: COP33 (2028)."
+        },
+        {
+          "number": 76,
+          "type": "mcq",
+          "question": "What was the target nuclear power generation capacity by 2047 highlighted in India’s April 2026 clean-energy roadmap? (अप्रैल 2026 के स्वच्छ ऊर्जा रोडमैप में 2047 तक परमाणु ऊर्जा क्षमता का क्या लक्ष्य बताया गया?)",
+          "options": [
+            "50 GW",
+            "100 GW",
+            "75 GW",
+            "150 GW"
+          ],
+          "correct_option": 1,
+          "answer": "100 GW",
+          "explanation": "Correct answer: 100 GW."
+        },
+        {
+          "number": 77,
+          "type": "mcq",
+          "question": "C.D. Gopinath, who passed away in April 2026, was India’s oldest living Test cricketer and part of the team that won India’s first Test match in 1952 against which side? (अप्रैल 2026 में निधन हुए सी.डी. गोपीनाथ 1952 में भारत की पहली टेस्ट जीत वाली टीम के सदस्य थे; वह मैच किसके विरुद्ध था?)",
+          "options": [
+            "Australia",
+            "England (इंग्लैंड)",
+            "West Indies",
+            "Pakistan"
+          ],
+          "correct_option": 1,
+          "answer": "England",
+          "explanation": "Correct answer: England."
+        },
+        {
+          "number": 78,
+          "type": "mcq",
+          "question": "Which city hosted the first conference on moving away from fossil fuels in April 2026? (अप्रैल 2026 में जीवाश्म ईंधन से दूर जाने पर पहले सम्मेलन की मेजबानी किस शहर ने की?)",
+          "options": [
+            "Bogotá",
+            "Santa Marta, Colombia (सांता मार्टा, कोलंबिया)",
+            "Oslo",
+            "Amsterdam"
+          ],
+          "correct_option": 1,
+          "answer": "Santa Marta, Colombia",
+          "explanation": "Correct answer: Santa Marta, Colombia."
+        },
+        {
+          "number": 79,
+          "type": "mcq",
+          "question": "What was the theme of World Earth Day on 22 April 2026? (22 अप्रैल 2026 को विश्व पृथ्वी दिवस की थीम क्या थी?)",
+          "options": [
+            "Planet vs. Plastics",
+            "Our Power, Our Planet",
+            "Restore Our Earth",
+            "Invest in Our Planet"
+          ],
+          "correct_option": 1,
+          "answer": "Our Power, Our Planet",
+          "explanation": "Correct answer: Our Power, Our Planet."
+        },
+        {
+          "number": 80,
+          "type": "mcq",
+          "question": "Which conservation status did the IUCN assign to the Emperor Penguin in April 2026 updates? (अप्रैल 2026 के अपडेट में IUCN ने एम्परर पेंगुइन को किस श्रेणी में रखा?)",
+          "options": [
+            "Near Threatened",
+            "Endangered (संकटग्रस्त)",
+            "Vulnerable",
+            "Least Concern"
+          ],
+          "correct_option": 1,
+          "answer": "Endangered",
+          "explanation": "Correct answer: Endangered."
+        }
+      ]
+    },
+    "May_2026": {
+      "month_number": 5,
+      "title": "May 2026 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 81,
+          "type": "mcq",
+          "question": "“Mission for Cotton Productivity” (2026–27 to 2030–31), approved by the Union Cabinet in May 2026, has what total outlay? (मई 2026 में कें द्रीय मंत्रिमंडल द्वारा स्वीकृ त ‘मिशन फॉर कॉटन प्रोडक्टिविटी’ (2026–27 से 2030–31) का कु ल परिव्यय कितना है?)",
+          "options": [
+            "₹3,500.00 crore",
+            "₹5,659.22 crore",
+            "₹7,280.00 crore",
+            "₹10,000.00 crore"
+          ],
+          "correct_option": 1,
+          "answer": "₹5,659.22 crore",
+          "explanation": "Correct answer: ₹5,659.22 crore."
+        },
+        {
+          "number": 82,
+          "type": "mcq",
+          "question": "Under the Mission for Cotton Productivity, what is the targeted lint productivity by 2031? (कॉटन प्रोडक्टिविटी मिशन के तहत 2031 तक लिंट उत्पादकता का लक्ष्य क्या रखा गया है?)",
+          "options": [
+            "550 kg/ha",
+            "755 kg/ha",
+            "900 kg/ha",
+            "620 kg/ha"
+          ],
+          "correct_option": 1,
+          "answer": "755 kg/ha",
+          "explanation": "Correct answer: 755 kg/ha."
+        },
+        {
+          "number": 83,
+          "type": "mcq",
+          "question": "Which forensic university signed a five-year MoU with UIDAI in May 2026 to strengthen cybersecurity and digital forensics? (साइबर सुरक्षा और डिजिटल फ़ोरेंसिक को मज़बूत करने के लिए मई 2026 में UIDAI ने किस विश्वविद्यालय के साथ 5 वर्षीय समझौता किया?)",
+          "options": [
+            "National Law University, Delhi",
+            "National Forensic Sciences University (NFSU)",
+            "IIT Kanpur",
+            "IIIT Hyderabad"
+          ],
+          "correct_option": 1,
+          "answer": "National Forensic Sciences University (NFSU)",
+          "explanation": "Correct answer: National Forensic Sciences University (NFSU)."
+        },
+        {
+          "number": 84,
+          "type": "mcq",
+          "question": "Which portal was launched in May 2026 to monitor district-level implementation of central schemes in aspirational/priority areas? (कें द्रीय योजनाओं के ज़िला-स्तरीय क्रियान्वयन की निगरानी के लिए मई 2026 में कौन सा पोर्टल शुरू किया गया?)",
+          "options": [
+            "Pragati Setu",
+            "Central Prabhari Officer (CPO) Portal",
+            "Vikas Darpan",
+            "Disha Live"
+          ],
+          "correct_option": 1,
+          "answer": "Central Prabhari Officer (CPO) Portal",
+          "explanation": "Correct answer: Central Prabhari Officer (CPO) Portal."
+        },
+        {
+          "number": 85,
+          "type": "mcq",
+          "question": "‘Mission Mausam’, highlighted in May 2026 weather-radar updates, is an initiative of which Ministry? (मई 2026 के मौसम रडार अपडेट में चर्चित ‘मिशन मौसम’ किस मंत्रालय की पहल है?)",
+          "options": [
+            "Ministry of Science and Technology",
+            "Ministry of Earth Sciences",
+            "Ministry of Environment",
+            "Ministry of Agriculture"
+          ],
+          "correct_option": 1,
+          "answer": "Ministry of Earth Sciences",
+          "explanation": "Correct answer: Ministry of Earth Sciences."
+        },
+        {
+          "number": 86,
+          "type": "mcq",
+          "question": "According to May 2026 summaries, India’s Doppler Weather Radar network expanded from 14 in 2014 to how many radars in 2026? (मई 2026 के सारांश के अनुसार भारत का डॉप्लर वेदर रडार नेटवर्क 2014 के 14 से बढ़कर 2026 में कितना हो गया?)",
+          "options": [
+            "36",
+            "50",
+            "64",
+            "75"
+          ],
+          "correct_option": 1,
+          "answer": "50",
+          "explanation": "Correct answer: 50."
+        },
+        {
+          "number": 87,
+          "type": "mcq",
+          "question": "The ‘Aarogya Maitri Aid Cube’ deployed in Jamaica for humanitarian assistance is associated with which initiative? (मानवीय सहायता के लिए जमैका में तैनात ‘आरोग्य मैत्री एड क्यूब’ किस पहल से जुड़ा है?)",
+          "options": [
+            "Project Sanjeevani",
+            "Project BHISHM",
+            "Operation Maitri",
+            "Ayush Setu"
+          ],
+          "correct_option": 1,
+          "answer": "Project BHISHM",
+          "explanation": "Correct answer: Project BHISHM."
+        },
+        {
+          "number": 88,
+          "type": "mcq",
+          "question": "Which organisation unveiled the ‘Vikram VT21’ armoured platform project featured in May 2026 digests? (मई 2026 के संकलनों में चर्चित ‘विक्रम VT21’ बख्तरबंद प्लेटफॉर्म किस संस्था ने विकसित किया?)",
+          "options": [
+            "HAL",
+            "DRDO",
+            "BEL",
+            "BEML"
+          ],
+          "correct_option": 1,
+          "answer": "DRDO",
+          "explanation": "Correct answer: DRDO."
+        },
+        {
+          "number": 89,
+          "type": "mcq",
+          "question": "What was the theme of India’s first Culture Working Group meeting under its BRICS Presidency 2026 in New Delhi? (ब्रिक्स अध्यक्षता 2026 के तहत नई दिल्ली में पहली कल्चर वर्किंग ग्रुप बैठक की थीम क्या थी?)",
+          "options": [
+            "Heritage for Peace",
+            "Building for Resilience, Innovation, Cooperation and Sustainability",
+            "Shared Cultures, Shared Future",
+            "Digital Heritage 2026"
+          ],
+          "correct_option": 1,
+          "answer": "Building for Resilience, Innovation, Cooperation and Sustainability",
+          "explanation": "Correct answer: Building for Resilience, Innovation, Cooperation and Sustainability."
+        },
+        {
+          "number": 90,
+          "type": "mcq",
+          "question": "In May 2026 current affairs, which historical Buddhist site in Madhya Pradesh sent sacred relics of Sariputra and Maudgalyayana to Mongolia? (मई 2026 के करंट अफे यर्स में सारिपुत्र और मौदगल्यायन के पवित्र अवशेष मंगोलिया भेजने के संदर्भ में किस स्थल का उल्लेख हुआ?)",
+          "options": [
+            "Sarnath",
+            "Sanchi Stupa",
+            "Bodh Gaya",
+            "Ajanta Caves"
+          ],
+          "correct_option": 1,
+          "answer": "Sanchi Stupa",
+          "explanation": "Correct answer: Sanchi Stupa."
+        },
+        {
+          "number": 91,
+          "type": "mcq",
+          "question": "According to May 2026 Supreme Court digests, access to trauma care was recognised as an integral part of which Fundamental Right? (मई 2026 के सर्वोच्च न्यायालय अपडेट में ट्रॉमा के यर तक पहुंच को किस मौलिक अधिकार का अभिन्न हिस्सा माना गया?)",
+          "options": [
+            "Right to Equality (Article 14)",
+            "Right to Life (Article 21)",
+            "Freedom of Speech (Article 19)",
+            "Constitutional Remedies (Article 32)"
+          ],
+          "correct_option": 1,
+          "answer": "Right to Life (Article 21)",
+          "explanation": "Correct answer: Right to Life (Article 21)."
+        },
+        {
+          "number": 92,
+          "type": "mcq",
+          "question": "Which committee was constituted by the Centre in May 2026 digests to study demographic changes from illegal immigration? (अवैध प्रवासन से उत्पन्न जनसांख्यिकीय परिवर्तनों के अध्ययन के लिए गठित उच्च-स्तरीय समिति के अध्यक्ष के रूप में किसका उल्लेख हुआ?)",
+          "options": [
+            "Justice Ritu Raj Awasthi",
+            "Justice (Retd.) Prakash Prabhakar Naolekar",
+            "Justice Ashok Bhushan",
+            "Justice U.U. Lalit"
+          ],
+          "correct_option": 1,
+          "answer": "Justice (Retd.) Prakash Prabhakar Naolekar",
+          "explanation": "Correct answer: Justice (Retd.) Prakash Prabhakar Naolekar."
+        },
+        {
+          "number": 93,
+          "type": "mcq",
+          "question": "Which regional grouping was highlighted alongside India’s 16th Defence Policy Dialogue with Singapore in May 2026? (मई 2026 में सिंगापुर के साथ 16वीं रक्षा नीति वार्ता के संदर्भ में किस क्षेत्रीय समूह का उल्लेख हुआ?)",
+          "options": [
+            "BIMSTEC",
+            "ASEAN",
+            "SCO",
+            "GCC"
+          ],
+          "correct_option": 1,
+          "answer": "ASEAN",
+          "explanation": "Correct answer: ASEAN."
+        },
+        {
+          "number": 94,
+          "type": "mcq",
+          "question": "Which plant species was highlighted in May 2026 digests after being rediscovered in Arunachal Pradesh after 188 years? (188 वर्षों बाद अरुणाचल प्रदेश में पुनः खोजी गई ‘Vaccinium piliferum’ किस फल की जंगली प्रजाति है?)",
+          "options": [
+            "Blueberry",
+            "Cranberry",
+            "Mulberry",
+            "Gooseberry"
+          ],
+          "correct_option": 1,
+          "answer": "Cranberry",
+          "explanation": "Correct answer: Cranberry."
+        },
+        {
+          "number": 95,
+          "type": "mcq",
+          "question": "Which insect group does ‘Gynacantha khasiaca’, rediscovered in Arunachal Pradesh after 110 years in May 2026 digests, belong to? (110 वर्षों बाद अरुणाचल प्रदेश में पुनः खोजी गई ‘Gynacantha khasiaca’ किस वर्ग से संबंधित है?)",
+          "options": [
+            "Butterfly",
+            "Dragonfly",
+            "Beetle",
+            "Mantis"
+          ],
+          "correct_option": 1,
+          "answer": "Dragonfly",
+          "explanation": "Correct answer: Dragonfly."
+        },
+        {
+          "number": 96,
+          "type": "mcq",
+          "question": "In May 2026 PIB summaries, an MoU for an Advanced Packaging Glass Core Substrate Manufacturing Facility was linked to which state? (मई 2026 के PIB सारांश में एडवांस्ड पैके जिंग ग्लास कोर सबस्ट्रेट सुविधा के समझौते का संबंध किस राज्य से बताया गया?)",
+          "options": [
+            "Gujarat",
+            "Odisha",
+            "Karnataka",
+            "Tamil Nadu"
+          ],
+          "correct_option": 1,
+          "answer": "Odisha",
+          "explanation": "Correct answer: Odisha."
+        },
+        {
+          "number": 97,
+          "type": "mcq",
+          "question": "What approximate rail-network expansion length was covered under the three multitracking projects approved in May 2026? (मई 2026 में स्वीकृ त तीन मल्टीट्रैकिंग रेल परियोजनाओं की लगभग कु ल लंबाई कितनी बताई गई?)",
+          "options": [
+            "~450 km",
+            "~901 km",
+            "~1,250 km",
+            "~620 km"
+          ],
+          "correct_option": 1,
+          "answer": "~901 km",
+          "explanation": "Correct answer: ~901 km."
+        },
+        {
+          "number": 98,
+          "type": "mcq",
+          "question": "Which global roadshow in Paris was linked in May 2026 PIB summaries to preparations for a flagship innovation event? (मई 2026 के PIB सारांश में पेरिस के रोडशो का संबंध किस आयोजन से बताया गया?)",
+          "options": [
+            "Startup Mahakumbh",
+            "Bharat Innovates 2026",
+            "India AI Summit",
+            "Global Tech Conclave"
+          ],
+          "correct_option": 1,
+          "answer": "Bharat Innovates 2026",
+          "explanation": "Correct answer: Bharat Innovates 2026."
+        },
+        {
+          "number": 99,
+          "type": "mcq",
+          "question": "How does the antiviral drug ‘Ensitrelvir’, noted in May 2026 digests, act against SARS-CoV-2? (मई 2026 के संकलनों में चर्चित एंटीवायरल दवा ‘एंसिट्रेल्विर’ SARS-CoV-2 के विरुद्ध कै से कार्य करती है?)",
+          "options": [
+            "Blocking spike-protein entry only",
+            "Blocking the SARS-CoV-2 protease essential for viral replication",
+            "Enhancing interferon sprays",
+            "Neutralising antibodies directly"
+          ],
+          "correct_option": 1,
+          "answer": "Blocking the SARS-CoV-2 protease essential for viral replication",
+          "explanation": "Correct answer: Blocking the SARS-CoV-2 protease essential for viral replication."
+        },
+        {
+          "number": 100,
+          "type": "mcq",
+          "question": "Which 30 May anniversary date was highlighted in May 2026 current affairs digests? (मई 2026 के करंट अफे यर्स संकलनों में 30 मई को किस राज्य के स्थापना दिवस के रूप में उल्लेख मिला?)",
+          "options": [
+            "Sikkim (सिक्किम)",
+            "Goa (गोवा)",
+            "Arunachal Pradesh",
+            "Telangana"
+          ],
+          "correct_option": 1,
+          "answer": "Goa (गोवा)",
+          "explanation": "Correct answer: Goa (गोवा)."
+        }
+      ]
+    },
+    "June_2026": {
+      "month_number": 6,
+      "title": "June 2026 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 101,
+          "type": "mcq",
+          "question": "In June 2026, where was the 23rd instalment of PM-KISAN released, transferring about ₹18,880 crore to farmers? (जून 2026 में PM-KISAN की 23वीं किस्त कहाँ से जारी की गई, जिसके तहत लगभग ₹18,880 करोड़ अंतरित किए गए?)",
+          "options": [
+            "Patna, Bihar (पटना, बिहार)",
+            "Tarakeswar, Hooghly, West Bengal (तारके श्वर, हुगली, पश्चिम बंगाल)",
+            "Varanasi, Uttar Pradesh (वाराणसी, उत्तर प्रदेश)",
+            "Ranchi, Jharkhand (रांची, झारखंड)"
+          ],
+          "correct_option": 1,
+          "answer": "Tarakeswar, Hooghly, West Bengal",
+          "explanation": "Correct answer: Tarakeswar, Hooghly, West Bengal."
+        },
+        {
+          "number": 102,
+          "type": "mcq",
+          "question": "Which city hosted the inaugural World Yogasana Championship 2026, where India finished as overall champion? (पहली विश्व योगासन चैंपियनशिप 2026 की मेजबानी किस शहर ने की, जिसमें भारत समग्र विजेता रहा?)",
+          "options": [
+            "New Delhi (नई दिल्ली)",
+            "Ahmedabad (अहमदाबाद — EKA Arena)",
+            "Pune (पुणे)",
+            "Rishikesh (ऋषिके श)"
+          ],
+          "correct_option": 1,
+          "answer": "Ahmedabad",
+          "explanation": "Correct answer: Ahmedabad."
+        },
+        {
+          "number": 103,
+          "type": "mcq",
+          "question": "Under India’s BRICS Presidency in June 2026, which city hosted the five-day BRICS Agriculture Meeting (9–13 June 2026)? (जून 2026 में भारत की ब्रिक्स अध्यक्षता के तहत 5 दिवसीय ब्रिक्स कृ षि बैठक किस शहर में आयोजित हुई?)",
+          "options": [
+            "Bhopal (भोपाल)",
+            "Indore, Madhya Pradesh (इंदौर, मध्य प्रदेश)",
+            "Jaipur (जयपुर)",
+            "Nagpur (नागपुर)"
+          ],
+          "correct_option": 1,
+          "answer": "Indore, Madhya Pradesh",
+          "explanation": "Correct answer: Indore, Madhya Pradesh."
+        },
+        {
+          "number": 104,
+          "type": "mcq",
+          "question": "Which city hosted the BRICS Heads of Space Agencies 2026 meeting from 23 to 24 June 2026? (23–24 जून 2026 को ब्रिक्स अंतरिक्ष एजेंसी प्रमुखों की बैठक किस शहर में आयोजित हुई?)",
+          "options": [
+            "Hyderabad (हैदराबाद)",
+            "Bengaluru (बेंगलुरु — ISRO)",
+            "Chennai (चेन्नई)",
+            "Thiruvananthapuram (तिरुवनंतपुरम)"
+          ],
+          "correct_option": 1,
+          "answer": "Bengaluru",
+          "explanation": "Correct answer: Bengaluru."
+        },
+        {
+          "number": 105,
+          "type": "mcq",
+          "question": "In the June 2026 RBI Monetary Policy Committee meeting, at what percentage was the policy repo rate kept unchanged? (जून 2026 की RBI मौद्रिक नीति समिति बैठक में रेपो दर को कितने प्रतिशत पर अपरिवर्तित रखा गया?)",
+          "options": [
+            "5.00%",
+            "5.25%",
+            "5.50%",
+            "6.00%"
+          ],
+          "correct_option": 1,
+          "answer": "5.25%",
+          "explanation": "Correct answer: 5.25%."
+        },
+        {
+          "number": 106,
+          "type": "mcq",
+          "question": "Approximately what was India’s June 2026 GST collection reported in the monthly fiscal highlights? (मासिक राजकोषीय विवरण में जून 2026 का GST संग्रह लगभग कितना दर्ज किया गया?)",
+          "options": [
+            "₹1.65 lakh crore",
+            "₹1.95 lakh crore (लगभग 13.9% वार्षिक वृद्धि)",
+            "₹2.10 lakh crore",
+            "₹1.78 lakh crore"
+          ],
+          "correct_option": 1,
+          "answer": "₹1.95 lakh crore",
+          "explanation": "Correct answer: ₹1.95 lakh crore."
+        },
+        {
+          "number": 107,
+          "type": "mcq",
+          "question": "At the inaugural Indian Athletics Awards in June 2026, who were honoured as Best Male and Best Female Athletes? (जून 2026 के पहले इंडियन एथलेटिक्स अवार्ड्स में सर्वश्रेष्ठ पुरुष और महिला एथलीट किसे चुना गया?)",
+          "options": [
+            "Chopra and Jyothi Yarraji",
+            "Neeraj Chopra and Parul Chaudhary (नीरज चोपड़ा और पारुल चौधरी)",
+            "Kishore Jena and Annu Rani",
+            "Murali Sreeshankar and Hima Das"
+          ],
+          "correct_option": 1,
+          "answer": "Neeraj Chopra and Parul Chaudhary",
+          "explanation": "Correct answer: Neeraj Chopra and Parul Chaudhary."
+        },
+        {
+          "number": 108,
+          "type": "mcq",
+          "question": "Which metro rail expansion project received Union Cabinet approval in June 2026 alongside parliamentary resolution highlights? (जून 2026 में कें द्रीय मंत्रिमंडल द्वारा किस मेट्रो रेल परियोजना को मंजूरी दी गई?)",
+          "options": [
+            "Surat Metro Phase 2",
+            "Ahmedabad Metro Rail Project Phase 2A",
+            "Patna Metro Priority Corridor",
+            "Nagpur Metro Phase 3"
+          ],
+          "correct_option": 1,
+          "answer": "Ahmedabad Metro Rail Project Phase 2A",
+          "explanation": "Correct answer: Ahmedabad Metro Rail Project Phase 2A."
+        },
+        {
+          "number": 109,
+          "type": "mcq",
+          "question": "Which digital portal recorded over 3 crore participants around International Day of Yoga 2026 according to PIB? (PIB के अनुसार अंतर्राष्ट्रीय योग दिवस 2026 के आसपास किस पोर्टल पर 3 करोड़ से अधिक प्रतिभागी जुड़े?)",
+          "options": [
+            "Ayush Setu",
+            "Yoga Sangam Portal (योग संगम पोर्टल)",
+            "Namaste Yoga App",
+            "Bharat Fit Portal"
+          ],
+          "correct_option": 1,
+          "answer": "Yoga Sangam Portal",
+          "explanation": "Correct answer: Yoga Sangam Portal."
+        },
+        {
+          "number": 110,
+          "type": "mcq",
+          "question": "Which consumer-affairs platform won a Silver Award in Category I in the June 2026 digital governance awards roundup? (जून 2026 के डिजिटल गवर्नेंस पुरस्कारों में श्रेणी-I के तहत सिल्वर अवार्ड किस प्लेटफॉर्म को मिला?)",
+          "options": [
+            "UMANG",
+            "e-Jagriti platform (ई-जागृति)",
+            "DigiLocker",
+            "MyGov"
+          ],
+          "correct_option": 1,
+          "answer": "e-Jagriti platform",
+          "explanation": "Correct answer: e-Jagriti platform."
+        },
+        {
+          "number": 111,
+          "type": "mcq",
+          "question": "Which initiative was launched by the Government of Odisha in June 2026 to promote industrial investment in eastern India? (पूर्वी भारत में औद्योगिक निवेश को बढ़ावा देने के लिए ओडिशा सरकार ने कौन सी पहल शुरू की?)",
+          "options": [
+            "East Rising",
+            "“Go East” initiative",
+            "Kalinga Udyog",
+            "Bay Corridor Mission"
+          ],
+          "correct_option": 1,
+          "answer": "“Go East” initiative",
+          "explanation": "Correct answer: “Go East” initiative."
+        },
+        {
+          "number": 112,
+          "type": "mcq",
+          "question": "Under the Ayushman Bharat Digital Mission (ABDM), what was ‘Aarogya Setu 2.0’ redesigned primarily as? (आयुष्मान भारत डिजिटल मिशन के तहत ‘आरोग्य सेतु 2.0’ को मुख्य रूप से किस रूप में पुनः डिज़ाइन किया गया?)",
+          "options": [
+            "Vaccination booking app",
+            "Personal Health Record application",
+            "Telemedicine billing portal",
+            "Pharmacy discount wallet"
+          ],
+          "correct_option": 1,
+          "answer": "Personal Health Record application",
+          "explanation": "Correct answer: Personal Health Record application."
+        },
+        {
+          "number": 113,
+          "type": "mcq",
+          "question": "Which maternal healthcare roadmap launched in June 2026 emphasises pre-conception, pregnancy, and delivery care? (जून 2026 में शुरू किस रोडमैप में गर्भधारण-पूर्व, गर्भावस्था और प्रसव देखभाल पर विशेष जोर दिया गया?)",
+          "options": [
+            "Janani Suraksha 2030",
+            "SUMAN Roadmap 2030",
+            "Poshaan Mission 2030",
+            "Matritva Raksha 2030"
+          ],
+          "correct_option": 1,
+          "answer": "SUMAN Roadmap 2030",
+          "explanation": "Correct answer: SUMAN Roadmap 2030."
+        },
+        {
+          "number": 114,
+          "type": "mcq",
+          "question": "Which institution partnered with the government in June 2026 to roll out the Corporate Mitra Scheme aimed at MSMEs? (MSMEs के लाभ के लिए कॉर्पोरेट मित्रा योजना लागू करने हेतु जून 2026 में किस संस्थान के साथ समझौता हुआ?)",
+          "options": [
+            "IIT Bombay",
+            "IIT Madras",
+            "IIM Ahmedabad",
+            "IISc Bengaluru"
+          ],
+          "correct_option": 1,
+          "answer": "IIT Madras",
+          "explanation": "Correct answer: IIT Madras."
+        },
+        {
+          "number": 115,
+          "type": "mcq",
+          "question": "Who was appointed as the Managing Director for India of Google in June 2026 updates? (जून 2026 के अपडेट में गूगल इंडिया के प्रबंध निदेशक के रूप में किसे नियुक्त किया गया?)",
+          "options": [
+            "Sanjay Gupta",
+            "Prabhjeet Singh (प्रभजीत सिंह)",
+            "Preeti Lobana",
+            "Vikram Bedi"
+          ],
+          "correct_option": 1,
+          "answer": "Prabhjeet Singh",
+          "explanation": "Correct answer: Prabhjeet Singh."
+        },
+        {
+          "number": 116,
+          "type": "mcq",
+          "question": "Who was appointed as the new Managing Director of Indraprastha Gas Limited (IGL) in June 2026? (जून 2026 में इंद्रप्रस्थ गैस लिमिटेड (IGL) के नए प्रबंध निदेशक कौन बने?)",
+          "options": [
+            "Sandeep Kumar Gupta",
+            "Kumar Shanker (कु मार शंकर)",
+            "Kamal Kishore Chatiwal",
+            "R.K. Jain"
+          ],
+          "correct_option": 1,
+          "answer": "Kumar Shanker",
+          "explanation": "Correct answer: Kumar Shanker."
+        },
+        {
+          "number": 117,
+          "type": "mcq",
+          "question": "Which revised strategy framework was highlighted in June 2026 for the Anaemia Mukt Bharat Abhiyaan? (जून 2026 में एनीमिया मुक्त भारत अभियान के लिए किस संशोधित रणनीति का उल्लेख हुआ?)",
+          "options": [
+            "5x5x5 strategy",
+            "7x7x7 strategy (पहले के 6x6x6 के स्थान पर)",
+            "8x8x8 strategy",
+            "4x4x4 strategy"
+          ],
+          "correct_option": 1,
+          "answer": "7x7x7 strategy",
+          "explanation": "Correct answer: 7x7x7 strategy."
+        },
+        {
+          "number": 118,
+          "type": "mcq",
+          "question": "Which snake species was recorded for the first time in India (Rann of Kutch, Gujarat) in June 2026 digests? (जून 2026 के संकलनों में भारत (कच्छ का रण, गुजरात) में पहली बार दर्ज सर्प प्रजाति कौन सी थी?)",
+          "options": [
+            "Russell’s sand boa",
+            "Sistan sand boa (Eryx sistanensis)",
+            "Red sand boa",
+            "Saharan sand boa"
+          ],
+          "correct_option": 1,
+          "answer": "Sistan sand boa",
+          "explanation": "Correct answer: Sistan sand boa."
+        },
+        {
+          "number": 119,
+          "type": "mcq",
+          "question": "Which national park in Assam received seven translocated Golden Langurs in June 2026 conservation updates? (जून 2026 के संरक्षण अपडेट में सात गोल्डन लंगूर किस राष्ट्रीय उद्यान में छोड़े गए?)",
+          "options": [
+            "Manas National Park",
+            "Sikhna Jwhwlao National Park",
+            "Orang National Park",
+            "Dibru- Saikhowa"
+          ],
+          "correct_option": 1,
+          "answer": "Sikhna Jwhwlao National Park",
+          "explanation": "Correct answer: Sikhna Jwhwlao National Park."
+        },
+        {
+          "number": 120,
+          "type": "mcq",
+          "question": "Which economic indicator highlighted in June 2026 measures services-sector output across states? (जून 2026 में चर्चित किस सूचकांक का उद्देश्य सेवा क्षेत्र के उत्पादन को मापना है?)",
+          "options": [
+            "IIP",
+            "Index of Services Production (ISP)",
+            "PMI Composite",
+            "GVA Flash"
+          ],
+          "correct_option": 1,
+          "answer": "Index of Services Production (ISP)",
+          "explanation": "Correct answer: Index of Services Production (ISP)."
+        }
+      ]
+    },
+    "July_2026": {
+      "month_number": 7,
+      "title": "July 2026 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 121,
+          "type": "mcq",
+          "question": "On 15 July 2026, which major trade agreement between India and the United Kingdom officially came into force? (15 जुलाई 2026 को भारत और ब्रिटेन के बीच कौन सा प्रमुख व्यापार समझौता आधिकारिक रूप से लागू हुआ?)",
+          "options": [
+            "India–UK Digital Economy Pact",
+            "Comprehensive Economic and Trade Agreement (CETA)",
+            "Indo-UK Services Accord",
+            "London Investment Treaty"
+          ],
+          "correct_option": 1,
+          "answer": "Comprehensive Economic and Trade Agreement (CETA)",
+          "explanation": "Correct answer: Comprehensive Economic and Trade Agreement (CETA)."
+        },
+        {
+          "number": 122,
+          "type": "mcq",
+          "question": "Which team won the 2026 FIFA World Cup final on 19 July 2026, defeating Argentina 1–0? (19 जुलाई 2026 को अर्जेंटीना को 1–0 से हराकर 2026 फीफा विश्व कप किस टीम ने जीता?)",
+          "options": [
+            "France (फ़्रांस)",
+            "Spain (स्पेन)",
+            "Brazil (ब्राज़ील)",
+            "England (इंग्लैंड)"
+          ],
+          "correct_option": 1,
+          "answer": "Spain (स्पेन)",
+          "explanation": "Correct answer: Spain (स्पेन)."
+        },
+        {
+          "number": 123,
+          "type": "mcq",
+          "question": "In July 2026, for which UN Security Council tenure did India launch its bid? (जुलाई 2026 में भारत ने संयुक्त राष्ट्र सुरक्षा परिषद (UNSC) की किस अवधि के लिए अपनी दावेदारी शुरू की?)",
+          "options": [
+            "2027–28",
+            "2028–29 (अस्थायी सदस्यता)",
+            "2029–30",
+            "2030–31"
+          ],
+          "correct_option": 1,
+          "answer": "2028–29",
+          "explanation": "Correct answer: 2028–29."
+        },
+        {
+          "number": 124,
+          "type": "mcq",
+          "question": "Which host city staged the 23rd Commonwealth Games in July 2026? (जुलाई 2026 में 23वें राष्ट्रमंडल खेलों की मेजबानी किस शहर ने की?)",
+          "options": [
+            "Birmingham (बर्मिंघम)",
+            "Glasgow (ग्लासगो)",
+            "Melbourne (मेलबर्न)",
+            "Toronto (टोरंटो)"
+          ],
+          "correct_option": 1,
+          "answer": "Glasgow (ग्लासगो)",
+          "explanation": "Correct answer: Glasgow (ग्लासगो)."
+        },
+        {
+          "number": 125,
+          "type": "mcq",
+          "question": "Which Indian heritage site was inscribed on the UNESCO World Heritage List during the July 2026 Busan session? (जुलाई 2026 के बुसान सत्र में यूनेस्को विश्व धरोहर सूची में किस भारतीय स्थल को शामिल किया गया?)",
+          "options": [
+            "Lothal (लोथल)",
+            "Sarnath (सारनाथ)",
+            "Hampi (हम्पी)",
+            "Modhera (मोढेरा)"
+          ],
+          "correct_option": 1,
+          "answer": "Sarnath (सारनाथ)",
+          "explanation": "Correct answer: Sarnath (सारनाथ)."
+        },
+        {
+          "number": 126,
+          "type": "mcq",
+          "question": "Which four mathematicians were awarded the Fields Medal 2026 in July 2026? (जुलाई 2026 में फ़ील्ड्स मेडल 2026 किन चार गणितज्ञों को प्रदान किया गया?)",
+          "options": [
+            "Terence Tao, Peter Scholze, Akshay Venkatesh, Hugo Duminil-Copin",
+            "Yu Deng, John Pardon, Jacob Tsimerman, and Hong Wang",
+            "Maryna Viazovska, June Huh, James Maynard, Caucher Birkar",
+            "Alessio Figalli, Peter Scholze, Akshay Venkatesh, Hugo Duminil-Copin"
+          ],
+          "correct_option": 1,
+          "answer": "Yu Deng, John Pardon, Jacob Tsimerman, and Hong Wang",
+          "explanation": "Correct answer: Yu Deng, John Pardon, Jacob Tsimerman, and Hong Wang."
+        },
+        {
+          "number": 127,
+          "type": "mcq",
+          "question": "Who became the interim FIDE President in July 2026 digests? (जुलाई 2026 के संकलनों में FIDE के अंतरिम अध्यक्ष के रूप में किसका नाम आया?)",
+          "options": [
+            "Magnus Carlsen",
+            "Viswanathan Anand (विश्वनाथन आनंद)",
+            "Arkady Dvorkovich",
+            "D. Gukesh"
+          ],
+          "correct_option": 1,
+          "answer": "Viswanathan Anand (विश्वनाथन आनंद)",
+          "explanation": "Correct answer: Viswanathan Anand (विश्वनाथन आनंद)."
+        },
+        {
+          "number": 128,
+          "type": "mcq",
+          "question": "Who was appointed as the new CEO of NITI Aayog in July 2026 updates? (जुलाई 2026 के अपडेट में नीति आयोग के नए CEO के रूप में किसे नियुक्त किया गया?)",
+          "options": [
+            "B.V.R. Subrahmanyam",
+            "Anurag Jain (अनुराग जैन)",
+            "Amitabh Kant",
+            "Rajiv Gauba"
+          ],
+          "correct_option": 1,
+          "answer": "Anurag Jain (अनुराग जैन)",
+          "explanation": "Correct answer: Anurag Jain (अनुराग जैन)."
+        },
+        {
+          "number": 129,
+          "type": "mcq",
+          "question": "Who was appointed as the new Chairperson of the Supreme Court Legal Services Committee (SCLSC) in July 2026? (जुलाई 2026 में सर्वोच्च न्यायालय विधिक सेवा समिति (SCLSC) के नए अध्यक्ष कौन बने?)",
+          "options": [
+            "Justice Surya Kant",
+            "Justice B.V. Nagaratna (जस्टिस बी.वी. नागरत्ना)",
+            "Justice Bela M. Trivedi",
+            "Justice Vikram Nath"
+          ],
+          "correct_option": 1,
+          "answer": "Justice B.V. Nagaratna",
+          "explanation": "Correct answer: Justice B.V. Nagaratna."
+        },
+        {
+          "number": 130,
+          "type": "mcq",
+          "question": "Which private spaceflight milestone was highlighted in July 2026 launch updates? (जुलाई 2026 के प्रक्षेपण अपडेट में किस ऐतिहासिक प्रक्षेपण का उल्लेख हुआ?)",
+          "options": [
+            "Agni-baan SOrTeD",
+            "Vikram-1 launch milestone",
+            "SSLV-D4",
+            "Gaganyaan-G1"
+          ],
+          "correct_option": 1,
+          "answer": "Vikram-1 launch milestone",
+          "explanation": "Correct answer: Vikram-1 launch milestone."
+        },
+        {
+          "number": 131,
+          "type": "mcq",
+          "question": "Which city hosted the 29th National Conference on e-Governance (NCeG) 2026? (29वें राष्ट्रीय ई-गवर्नेंस सम्मेलन (NCeG) 2026 की मेजबानी किस शहर ने की?)",
+          "options": [
+            "Bhopal (भोपाल)",
+            "Jaipur, Rajasthan (जयपुर, राजस्थान)",
+            "Chennai (चेन्नई)",
+            "Hyderabad (हैदराबाद)"
+          ],
+          "correct_option": 1,
+          "answer": "Jaipur, Rajasthan",
+          "explanation": "Correct answer: Jaipur, Rajasthan."
+        },
+        {
+          "number": 132,
+          "type": "mcq",
+          "question": "Which Reserve Bank of India (RBI) appointment took effect on 1 July 2026? (1 जुलाई 2026 से भारतीय रिज़र्व बैंक (RBI) में किसकी कार्यकारी निदेशक (ED) के रूप में नियुक्ति प्रभावी हुई?)",
+          "options": [
+            "M. Rajeshwar Rao",
+            "Ravi Shankar (रवि शंकर)",
+            "T. Rabi Sankar",
+            "Michael Patra"
+          ],
+          "correct_option": 1,
+          "answer": "Ravi Shankar",
+          "explanation": "Correct answer: Ravi Shankar."
+        },
+        {
+          "number": 133,
+          "type": "mcq",
+          "question": "Which country’s Tianwen-2 mission reached the near-Earth asteroid Kamo‘oalewa in July 2026? (जुलाई 2026 में तियानवेन-2 मिशन किस क्षुद्रग्रह के पास पहुँचा?)",
+          "options": [
+            "Ryugu",
+            "Kamo‘oalewa (चीन का मिशन)",
+            "Bennu",
+            "Apophis"
+          ],
+          "correct_option": 1,
+          "answer": "Kamo‘oalewa",
+          "explanation": "Correct answer: Kamo‘oalewa."
+        },
+        {
+          "number": 134,
+          "type": "mcq",
+          "question": "Which film/award milestone was noted in July 2026 Indian cinema digests? (जुलाई 2026 के भारतीय सिनेमा संकलनों में किस पुरस्कार की घोषणा का उल्लेख आया?)",
+          "options": [
+            "71st National Film Awards",
+            "72nd National Film Awards",
+            "70th Dadasaheb Phalke Awards",
+            "IIFA 2026"
+          ],
+          "correct_option": 1,
+          "answer": "72nd National Film Awards",
+          "explanation": "Correct answer: 72nd National Film Awards."
+        },
+        {
+          "number": 135,
+          "type": "mcq",
+          "question": "In July 2026 tennis updates, who won the Wimbledon 2026 Men’s Singles title? (जुलाई 2026 के टेनिस अपडेट में विंबलडन 2026 पुरुष एकल का खिताब किसने जीता?)",
+          "options": [
+            "Carlos Alcaraz",
+            "Jannik Sinner (जेनिक सिनर)",
+            "Novak Djokovic",
+            "Daniil Medvedev"
+          ],
+          "correct_option": 1,
+          "answer": "Jannik Sinner",
+          "explanation": "Correct answer: Jannik Sinner."
+        },
+        {
+          "number": 136,
+          "type": "mcq",
+          "question": "Which team won the 2026 Women’s T20 World Cup at Lord’s in July 2026? (जुलाई 2026 में लॉर्ड्स में आयोजित महिला T20 विश्व कप 2026 किस टीम ने जीता?)",
+          "options": [
+            "India (भारत)",
+            "Australia (ऑस्ट्रेलिया)",
+            "England (इंग्लैंड)",
+            "South Africa (दक्षिण अफ्रीका)"
+          ],
+          "correct_option": 1,
+          "answer": "Australia",
+          "explanation": "Correct answer: Australia."
+        },
+        {
+          "number": 137,
+          "type": "mcq",
+          "question": "Which bilateral investment treaty came into force on 4 July 2026? (4 जुलाई 2026 से कौन सी द्विपक्षीय निवेश संधि लागू हुई?)",
+          "options": [
+            "India–Japan BIT",
+            "India–Israel Bilateral Investment Agreement",
+            "India–Canada BIT",
+            "India–Brazil BIT"
+          ],
+          "correct_option": 1,
+          "answer": "India–Israel Bilateral Investment Agreement",
+          "explanation": "Correct answer: India–Israel Bilateral Investment Agreement."
+        },
+        {
+          "number": 138,
+          "type": "mcq",
+          "question": "Which Indian state saw the foundation stone laid for Hero’s “Hero Global Parts Center” in July 2026? (जुलाई 2026 में ‘हीरो ग्लोबल पार्ट्स सेंटर’ की आधारशिला किस राज्य में रखी गई?)",
+          "options": [
+            "Gujarat (गुजरात)",
+            "Andhra Pradesh (आंध्र प्रदेश — तिरुपति जिला)",
+            "Maharashtra (महाराष्ट्र)",
+            "Tamil Nadu (तमिलनाडु)"
+          ],
+          "correct_option": 1,
+          "answer": "Andhra Pradesh",
+          "explanation": "Correct answer: Andhra Pradesh."
+        },
+        {
+          "number": 139,
+          "type": "mcq",
+          "question": "Where did India’s first transgender clinic under ESIC start in July 2026? (जुलाई 2026 में ESIC के तहत देश का पहला ट्रांसजेंडर क्लिनिक कहाँ शुरू हुआ?)",
+          "options": [
+            "Bengaluru (बेंगलुरु)",
+            "Sanathnagar, Hyderabad (सनथनगर, हैदराबाद)",
+            "Chennai (चेन्नई)",
+            "Pune (पुणे)"
+          ],
+          "correct_option": 1,
+          "answer": "Sanathnagar, Hyderabad",
+          "explanation": "Correct answer: Sanathnagar, Hyderabad."
+        },
+        {
+          "number": 140,
+          "type": "mcq",
+          "question": "What was the theme of World Hepatitis Day observed on 28 July 2026? (28 जुलाई 2026 को मनाए गए विश्व हेपेटाइटिस दिवस की थीम क्या थी?)",
+          "options": [
+            "Eliminate Hepatitis Now",
+            "Let’s Break It Down",
+            "One Life, One Liver",
+            "Hepatitis Free Future"
+          ],
+          "correct_option": 1,
+          "answer": "Let’s Break It Down",
+          "explanation": "Correct answer: Let’s Break It Down."
+        }
+      ]
+    },
+    "August_2026": {
+      "month_number": 8,
+      "title": "August 2026 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 141,
+          "type": "mcq",
+          "question": "Who became the first woman to head the Geological Survey of India (GSI) in August 2026 as its 54th Director General? (अगस्त 2026 में भारतीय भूवैज्ञानिक सर्वेक्षण (GSI) की 54वीं महानिदेशक के रूप में नियुक्त होने वाली पहली महिला कौन बनीं?)",
+          "options": [
+            "Monisha Chakraborty",
+            "Varsha Ashok Aglawe (वर्षा अशोक आगलावे)",
+            "Deepti Gaur Mukerjee",
+            "Shabnam Sinha"
+          ],
+          "correct_option": 1,
+          "answer": "Varsha Ashok Aglawe (वर्षा अशोक आगलावे)",
+          "explanation": "Correct answer: Varsha Ashok Aglawe (वर्षा अशोक आगलावे)."
+        },
+        {
+          "number": 142,
+          "type": "mcq",
+          "question": "Which Act provides a statutory guarantee of 125 days of wage employment to eligible rural households, implemented across rural India from 1 July 2026? (1 जुलाई 2026 से लागू किस अधिनियम के तहत पात्र ग्रामीण परिवारों को 125 दिन के वेतन रोजगार की वैधानिक गारंटी दी गई है?)",
+          "options": [
+            "MGNREGA Amendment Act, 2025",
+            "VB-G RAM G Act, 2025",
+            "Gram Rozgar Mission Act, 2026",
+            "Rural Livelihood Act, 2025"
+          ],
+          "correct_option": 1,
+          "answer": "VB-G RAM G Act, 2025",
+          "explanation": "Correct answer: VB-G RAM G Act, 2025."
+        },
+        {
+          "number": 143,
+          "type": "mcq",
+          "question": "What was the total financial outlay of the Pradhan Mantri Viksit Bharat Rojgar Yojana (PM- VBRY) highlighted in August 2026 PIB summaries? (अगस्त 2026 के PIB सारांश में चर्चित प्रधानमंत्री विकसित भारत रोज़गार योजना (PM-VBRY) का वित्तीय परिव्यय कितना है?)",
+          "options": [
+            "₹75,000 crore",
+            "₹99,446 crore",
+            "₹1,20,000 crore",
+            "₹64,500 crore"
+          ],
+          "correct_option": 1,
+          "answer": "₹99,446 crore",
+          "explanation": "Correct answer: ₹99,446 crore."
+        },
+        {
+          "number": 144,
+          "type": "mcq",
+          "question": "Until which date was the lending horizon of the restructured PM SVANidhi scheme extended in August 2026 updates? (अगस्त 2026 के अपडेट में पुनर्गठित PM SVANidhi योजना के तहत ऋण अवधि किस तारीख तक बढ़ाई गई?)",
+          "options": [
+            "31 March 2028",
+            "31 March 2030",
+            "31 December 2029",
+            "31 March 2032"
+          ],
+          "correct_option": 1,
+          "answer": "31 March 2030",
+          "explanation": "Correct answer: 31 March 2030."
+        },
+        {
+          "number": 145,
+          "type": "mcq",
+          "question": "What was India’s rank in the Environmental Performance Index (EPI) 2026, where Estonia ranked first? (पर्यावरण प्रदर्शन सूचकांक (EPI) 2026 में भारत की रैंक क्या रही, जिसमें एस्टोनिया शीर्ष पर रहा?)",
+          "options": [
+            "158th",
+            "174th",
+            "166th",
+            "179th"
+          ],
+          "correct_option": 1,
+          "answer": "174th",
+          "explanation": "Correct answer: 174th."
+        },
+        {
+          "number": 146,
+          "type": "mcq",
+          "question": "Which traditional art form of Gujarat received a Geographical Indication (GI) tag in August 2026 digests? (अगस्त 2026 के संकलनों में गुजरात की किस पारंपरिक कला को GI टैग मिलने का उल्लेख आया?)",
+          "options": [
+            "Rogan painting",
+            "Pithora painting (पिथोरा चित्रकला)",
+            "Mata ni Pachedi",
+            "Lippan art"
+          ],
+          "correct_option": 1,
+          "answer": "Pithora painting (पिथोरा चित्रकला)",
+          "explanation": "Correct answer: Pithora painting (पिथोरा चित्रकला)."
+        },
+        {
+          "number": 147,
+          "type": "mcq",
+          "question": "Which Indian port entity became the first to receive ISO 50001:2018 energy management certification in August 2026? (अगस्त 2026 में ISO 50001:2018 ऊर्जा प्रबंधन प्रमाणन पाने वाला पहला भारतीय बंदरगाह कौन सा बना?)",
+          "options": [
+            "Paradip Port",
+            "V. O. Chidambaranar Port",
+            "Jawaharlal Nehru Port",
+            "Cochin Port"
+          ],
+          "correct_option": 1,
+          "answer": "V. O. Chidambaranar Port",
+          "explanation": "Correct answer: V. O. Chidambaranar Port."
+        },
+        {
+          "number": 148,
+          "type": "mcq",
+          "question": "Who was conferred the Lokmanya Tilak National Award 2026? (लोकमान्य तिलक राष्ट्रीय पुरस्कार 2026 से किसे सम्मानित किया गया?)",
+          "options": [
+            "S. Jaishankar",
+            "Ajit Doval (अजीत डोभाल)",
+            "Ratan Tata",
+            "N. Chandrasekaran"
+          ],
+          "correct_option": 1,
+          "answer": "Ajit Doval (अजीत डोभाल)",
+          "explanation": "Correct answer: Ajit Doval (अजीत डोभाल)."
+        },
+        {
+          "number": 149,
+          "type": "mcq",
+          "question": "Which astrophysicist became the first Indian woman to win the COSPAR Vikram Sarabhai Medal 2026? (COSPAR विक्रम साराभाई पदक 2026 जीतने वाली पहली भारतीय महिला खगोलभौतिकीविद् कौन बनीं?)",
+          "options": [
+            "Tessy Thomas",
+            "Prof. Annapurni Subramaniam (प्रो. अन्नपूर्णी सुब्रमण्यम)",
+            "Nigar Shaji",
+            "Mangala Mani"
+          ],
+          "correct_option": 1,
+          "answer": "Prof. Annapurni Subramaniam",
+          "explanation": "Correct answer: Prof. Annapurni Subramaniam."
+        },
+        {
+          "number": 150,
+          "type": "mcq",
+          "question": "Which highest Uzbek honour for foreign leaders was conferred upon PM Narendra Modi in August 2026? (अगस्त 2026 में पीएम नरेंद्र मोदी को उज़्बेकिस्तान का कौन सा सर्वोच्च सम्मान प्रदान किया गया?)",
+          "options": [
+            "Order of Zayed",
+            "Oliy Darajali Do'stlik Order",
+            "Grand Cross of Honour",
+            "Order of Mubarak"
+          ],
+          "correct_option": 1,
+          "answer": "Oliy Darajali Do'stlik Order",
+          "explanation": "Correct answer: Oliy Darajali Do'stlik Order."
+        },
+        {
+          "number": 151,
+          "type": "mcq",
+          "question": "Who won the 2026 Dirac Medal for contributions to statistical mechanics? (सांख्यिकीय यांत्रिकी में योगदान के लिए 2026 का डिराक पदक किसने जीता?)",
+          "options": [
+            "Ashoke Sen",
+            "Deepak Dhar (दीपक धर)",
+            "Gautam Menon",
+            "Rajesh Gopakumar"
+          ],
+          "correct_option": 1,
+          "answer": "Deepak Dhar (दीपक धर)",
+          "explanation": "Correct answer: Deepak Dhar (दीपक धर)."
+        },
+        {
+          "number": 152,
+          "type": "mcq",
+          "question": "Which Indian Army Chief was conferred the honorary rank of General of the Nepali Army in August 2026? (अगस्त 2026 में किस भारतीय सेना प्रमुख को नेपाली सेना के जनरल की मानद उपाधि दी गई?)",
+          "options": [
+            "General Upendra Dwivedi",
+            "General Dhiraj Seth (जनरल धीरज सेठ)",
+            "General Anil Chauhan",
+            "General Manoj Pande"
+          ],
+          "correct_option": 1,
+          "answer": "General Dhiraj Seth",
+          "explanation": "Correct answer: General Dhiraj Seth."
+        },
+        {
+          "number": 153,
+          "type": "mcq",
+          "question": "Who was appointed as the Deputy Chief of the Naval Staff in August 2026? (अगस्त 2026 में नौसेना के उप प्रमुख (Deputy Chief of the Naval Staff) के रूप में किसे नियुक्त किया गया?)",
+          "options": [
+            "Vice Admiral Manish Chadha",
+            "Vice Admiral A. N. Pramod",
+            "Vice Admiral Krishna Swaminathan",
+            "Vice Admiral Sanjay Jasjit Singh"
+          ],
+          "correct_option": 1,
+          "answer": "Vice Admiral A. N. Pramod",
+          "explanation": "Correct answer: Vice Admiral A. N. Pramod."
+        },
+        {
+          "number": 154,
+          "type": "mcq",
+          "question": "Who was appointed as the Acting Central Vigilance Commissioner in August 2026? (अगस्त 2026 में कार्यवाहक कें द्रीय सतर्क ता आयुक्त के रूप में किसे नियुक्त किया गया?)",
+          "options": [
+            "Praveen Kumar Srivastava",
+            "A. S. Rajeev",
+            "Arvind Kumar",
+            "Sanjay Malhotra"
+          ],
+          "correct_option": 1,
+          "answer": "A. S. Rajeev",
+          "explanation": "Correct answer: A. S. Rajeev."
+        },
+        {
+          "number": 155,
+          "type": "mcq",
+          "question": "In August 2026, whose tenure as Director of the Enforcement Directorate (ED) was extended until 13 August 2027? (अगस्त 2026 में प्रवर्तन निदेशालय (ED) के निदेशक के रूप में किसका कार्यकाल 13 अगस्त 2027 तक बढ़ाया गया?)",
+          "options": [
+            "Sanjay Kumar Mishra",
+            "Rahul Navin (राहुल नवीन)",
+            "Tapan Deka",
+            "Parag Jain"
+          ],
+          "correct_option": 1,
+          "answer": "Rahul Navin",
+          "explanation": "Correct answer: Rahul Navin."
+        },
+        {
+          "number": 156,
+          "type": "mcq",
+          "question": "Which lake was highlighted in the August 2026 current affairs digest as India’s 101st Ramsar Site? (अगस्त 2026 के करंट अफे यर्स संकलन में भारत के 101वें रामसर स्थल के रूप में किस झील का उल्लेख आया?)",
+          "options": [
+            "Gogabeel Lake",
+            "Glaw Lake",
+            "Khichan Wetland",
+            "Menar Wetland"
+          ],
+          "correct_option": 1,
+          "answer": "Glaw Lake",
+          "explanation": "Correct answer: Glaw Lake."
+        },
+        {
+          "number": 157,
+          "type": "mcq",
+          "question": "How many total Gold medals did India win in Boxing at the Glasgow 2026 Commonwealth Games, noted in August 2026 PIB releases? (अगस्त 2026 की PIB विज्ञप्ति के अनुसार ग्लासगो 2026 राष्ट्रमंडल खेलों की मुक्के बाजी में भारत ने कु ल कितने स्वर्ण पदक जीते?)",
+          "options": [
+            "5 Gold",
+            "7 Gold (7 स्वर्ण पदक)",
+            "9 Gold",
+            "4 Gold"
+          ],
+          "correct_option": 1,
+          "answer": "7 Gold",
+          "explanation": "Correct answer: 7 Gold."
+        },
+        {
+          "number": 158,
+          "type": "mcq",
+          "question": "Which NITI Aayog report released in August 2026 focused on empowering caregivers for Viksit Bharat@2047? (विकसित भारत@2047 के लिए देखभालकर्ताओं के सशक्तिकरण पर अगस्त 2026 में नीति आयोग ने कौन सी रिपोर्ट जारी की?)",
+          "options": [
+            "Future of Care Economy",
+            "Reimagining Care: Strategies for Empowering Caregivers in Viksit Bharat@2047",
+            "Bharat Social Security 2047",
+            "Elderly Care Atlas"
+          ],
+          "correct_option": 1,
+          "answer": "Reimagining Care: Strategies for Empowering Caregivers in Viksit Bharat@2047",
+          "explanation": "Correct answer: Reimagining Care: Strategies for Empowering Caregivers in Viksit Bharat@2047."
+        },
+        {
+          "number": 159,
+          "type": "mcq",
+          "question": "When is National Handloom Day observed every year? (राष्ट्रीय हथकरघा दिवस हर साल कब मनाया जाता है?)",
+          "options": [
+            "5 August (5 अगस्त)",
+            "7 August (7 अगस्त)",
+            "12 August (12 अगस्त)",
+            "20 August (20 अगस्त)"
+          ],
+          "correct_option": 1,
+          "answer": "7 August (7 अगस्त)",
+          "explanation": "Correct answer: 7 August (7 अगस्त)."
+        },
+        {
+          "number": 160,
+          "type": "mcq",
+          "question": "Which Indian company was recognised as the overall industry champion at the PMIS Industry Awards 2026? (PMIS इंडस्ट्री अवार्ड्स 2026 में समग्र उद्योग चैंपियन के रूप में किस भारतीय कं पनी को मान्यता मिली?)",
+          "options": [
+            "Tata Motors",
+            "Mahindra & Mahindra",
+            "Larsen & Toubro",
+            "Reliance Industries"
+          ],
+          "correct_option": 1,
+          "answer": "Mahindra & Mahindra",
+          "explanation": "Correct answer: Mahindra & Mahindra."
+        }
+      ]
+    },
+    "September_2026": {
+      "month_number": 9,
+      "title": "September 2026 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 161,
+          "type": "mcq",
+          "question": "Which city hosted the 18th BRICS Summit on 12–13 September 2026 under India’s fourth BRICS chairship? (12–13 सितंबर 2026 को भारत की चौथी ब्रिक्स अध्यक्षता के तहत 18वें ब्रिक्स शिखर सम्मेलन की मेजबानी किस शहर ने की?)",
+          "options": [
+            "Mumbai (मुंबई)",
+            "New Delhi (नई दिल्ली)",
+            "Bengaluru (बेंगलुरु)",
+            "Jaipur (जयपुर)"
+          ],
+          "correct_option": 1,
+          "answer": "New Delhi (नई दिल्ली)",
+          "explanation": "Correct answer: New Delhi (नई दिल्ली)."
+        },
+        {
+          "number": 162,
+          "type": "mcq",
+          "question": "Which veteran actor was announced for the Dadasaheb Phalke Award in September 2026 digests? (सितंबर 2026 के संकलनों में दादासाहेब फाल्के पुरस्कार के लिए किस वरिष्ठ अभिनेता का नाम आया?)",
+          "options": [
+            "Mithun Chakraborty",
+            "Anant Nag (अनंत नाग)",
+            "Naseeruddin Shah",
+            "Nana Patekar"
+          ],
+          "correct_option": 1,
+          "answer": "Anant Nag (अनंत नाग)",
+          "explanation": "Correct answer: Anant Nag (अनंत नाग)."
+        },
+        {
+          "number": 163,
+          "type": "mcq",
+          "question": "Who was appointed as the new Chairperson of the Central Board of Secondary Education (CBSE) in September 2026? (सितंबर 2026 में CBSE के नए अध्यक्ष के रूप में किसे नियुक्त किया गया?)",
+          "options": [
+            "Rahul Singh",
+            "Mandeep K. Bhandari (मंदीप के . भंडारी)",
+            "Nidhi Chhibber",
+            "Manoj Ahuja"
+          ],
+          "correct_option": 1,
+          "answer": "Mandeep K. Bhandari (मंदीप के . भंडारी)",
+          "explanation": "Correct answer: Mandeep K. Bhandari (मंदीप के . भंडारी)."
+        },
+        {
+          "number": 164,
+          "type": "mcq",
+          "question": "Where was India’s first LNG-powered train flagged off in September 2026? (सितंबर 2026 में भारत की पहली LNG-संचालित ट्रेन को कहाँ से हरी झंडी दिखाई गई?)",
+          "options": [
+            "Surat, Gujarat",
+            "Sabarmati, Gujarat (साबरमती, गुजरात)",
+            "Nagpur, Maharashtra",
+            "Kota, Rajasthan"
+          ],
+          "correct_option": 1,
+          "answer": "Sabarmati, Gujarat (साबरमती, गुजरात)",
+          "explanation": "Correct answer: Sabarmati, Gujarat (साबरमती, गुजरात)."
+        },
+        {
+          "number": 165,
+          "type": "mcq",
+          "question": "At which port was India’s first port-based e-methanol plant (worth around ₹2,300 crore) highlighted in September 2026? (सितंबर 2026 में भारत के पहले पोर्ट-आधारित ई-मेथेनॉल संयंत्र के लिए किस बंदरगाह का उल्लेख हुआ?)",
+          "options": [
+            "Paradip Port",
+            "Kandla, Gujarat (कांडला, गुजरात)",
+            "Visakhapatnam Port",
+            "Ennore Port"
+          ],
+          "correct_option": 1,
+          "answer": "Kandla, Gujarat (कांडला, गुजरात)",
+          "explanation": "Correct answer: Kandla, Gujarat (कांडला, गुजरात)."
+        },
+        {
+          "number": 166,
+          "type": "mcq",
+          "question": "Which Indian rank did Team India achieve at WorldSkills Shanghai 2026 in September 2026? (वर्ल्डस्किल्स शंघाई 2026 में भारत ने कौन सा स्थान हासिल किया?)",
+          "options": [
+            "7th",
+            "10th (10वां स्थान)",
+            "14th",
+            "18th"
+          ],
+          "correct_option": 1,
+          "answer": "10th (10वां स्थान)",
+          "explanation": "Correct answer: 10th (10वां स्थान)."
+        },
+        {
+          "number": 167,
+          "type": "mcq",
+          "question": "Which railway safety system was operationalized for the first time on South Central Railway in September 2026 digests? (सितंबर 2026 के संकलनों में दक्षिण मध्य रेलवे पर पहली बार किस सुरक्षा प्रणाली के संचालन का उल्लेख आया?)",
+          "options": [
+            "TCAS 2.0",
+            "Kavach 4.0 (कवच 4.0)",
+            "RakshaNet",
+            "RailGuard AI"
+          ],
+          "correct_option": 1,
+          "answer": "Kavach 4.0 (कवच 4.0)",
+          "explanation": "Correct answer: Kavach 4.0 (कवच 4.0)."
+        },
+        {
+          "number": 168,
+          "type": "mcq",
+          "question": "Which platform was launched by TRAI in September 2026 for rating digital connectivity? (डिजिटल कनेक्टिविटी की रेटिंग के लिए TRAI ने सितंबर 2026 में कौन सा प्लेटफॉर्म लॉन्च किया?)",
+          "options": [
+            "NetScore India",
+            "Digital Connectivity Rating (DCR) Platform",
+            "BharatBroadband Index",
+            "TelecomPulse"
+          ],
+          "correct_option": 1,
+          "answer": "Digital Connectivity Rating (DCR) Platform",
+          "explanation": "Correct answer: Digital Connectivity Rating (DCR) Platform."
+        },
+        {
+          "number": 169,
+          "type": "mcq",
+          "question": "Which bilateral trade target for 2030 was discussed between India and Uzbekistan in September 2026? (सितंबर 2026 में भारत और उज़्बेकिस्तान के बीच 2030 तक किस द्विपक्षीय व्यापार लक्ष्य पर चर्चा हुई?)",
+          "options": [
+            "USD 2 billion",
+            "USD 5 billion (5 अरब डॉलर)",
+            "USD 8 billion",
+            "USD 12 billion"
+          ],
+          "correct_option": 1,
+          "answer": "USD 5 billion (5 अरब डॉलर)",
+          "explanation": "Correct answer: USD 5 billion (5 अरब डॉलर)."
+        },
+        {
+          "number": 170,
+          "type": "mcq",
+          "question": "Which country became the 71st member to join the Artemis Accords in September 2026 digests? (सितंबर 2026 के संकलनों में आर्टेमिस समझौते में शामिल होने वाला 71वां देश कौन सा बताया गया?)",
+          "options": [
+            "Egypt (मिस्र)",
+            "Turkey (तुर्किये)",
+            "Vietnam (वियतनाम)",
+            "Malaysia (मलेशिया)"
+          ],
+          "correct_option": 1,
+          "answer": "Turkey (तुर्किये)",
+          "explanation": "Correct answer: Turkey (तुर्किये)."
+        },
+        {
+          "number": 171,
+          "type": "mcq",
+          "question": "Under the PRAHAAR counter-terrorism strategy in September 2026, which portal was launched? (सितंबर 2026 में प्रहार आतंकवाद-रोधी रणनीति के तहत किस पोर्टल का शुभारंभ हुआ?)",
+          "options": [
+            "CyberTrace Portal",
+            "Extradition Portal (प्रत्यर्पण पोर्टल)",
+            "BorderWatch",
+            "Sentinel Hub"
+          ],
+          "correct_option": 1,
+          "answer": "Extradition Portal (प्रत्यर्पण पोर्टल)",
+          "explanation": "Correct answer: Extradition Portal (प्रत्यर्पण पोर्टल)."
+        },
+        {
+          "number": 172,
+          "type": "mcq",
+          "question": "Where did CJI Surya Kant inaugurate India’s first Victim Rights Centre in September 2026? (सितंबर 2026 में CJI सूर्यकांत ने भारत के पहले विक्टिम राइट्स सेंटर का उद्घाटन कहाँ किया?)",
+          "options": [
+            "Ranchi (रांची)",
+            "Patna (पटना)",
+            "Bhopal (भोपाल)",
+            "Jaipur (जयपुर)"
+          ],
+          "correct_option": 1,
+          "answer": "Patna (पटना)",
+          "explanation": "Correct answer: Patna (पटना)."
+        },
+        {
+          "number": 173,
+          "type": "mcq",
+          "question": "Which institution partnered with TCS in September 2026 to launch a Centre of Excellence in AI? (AI में सेंटर ऑफ एक्सीलेंस शुरू करने के लिए सितंबर 2026 में TCS के साथ किस संस्थान ने साझेदारी की?)",
+          "options": [
+            "IIT Guwahati",
+            "IIEST Shibpur",
+            "NIT Trichy",
+            "IIT Madras"
+          ],
+          "correct_option": 1,
+          "answer": "IIEST Shibpur",
+          "explanation": "Correct answer: IIEST Shibpur."
+        },
+        {
+          "number": 174,
+          "type": "mcq",
+          "question": "Which Earth observation satellite mission appeared in September 2026 space updates? (सितंबर 2026 के अंतरिक्ष अपडेट में किस पृथ्वी अवलोकन उपग्रह का उल्लेख आया?)",
+          "options": [
+            "CARTOSAT-4",
+            "EOS-05",
+            "RISAT-3",
+            "OCEANSAT-4"
+          ],
+          "correct_option": 1,
+          "answer": "EOS-05",
+          "explanation": "Correct answer: EOS-05."
+        },
+        {
+          "number": 175,
+          "type": "mcq",
+          "question": "Which bank/brokerage received a Category 1 Merchant Banking licence from SEBI in September 2026 digests? (सितंबर 2026 के संकलनों में SEBI से श्रेणी-1 मर्चेंट बैंकिंग लाइसेंस मिलने के संदर्भ में किसका नाम आया?)",
+          "options": [
+            "Groww",
+            "Zerodha",
+            "Angel One",
+            "Upstox"
+          ],
+          "correct_option": 1,
+          "answer": "Zerodha",
+          "explanation": "Correct answer: Zerodha."
+        },
+        {
+          "number": 176,
+          "type": "mcq",
+          "question": "Which foundation day did India Post Payments Bank (IPPB) celebrate on 1 September 2026? (1 सितंबर 2026 को इंडिया पोस्ट पेमेंट्स बैंक (IPPB) ने अपना कौन सा स्थापना दिवस मनाया?)",
+          "options": [
+            "7th Foundation Day",
+            "9th Foundation Day (9वां स्थापना दिवस)",
+            "10th Foundation Day",
+            "12th Foundation Day"
+          ],
+          "correct_option": 1,
+          "answer": "9th Foundation Day (9वां स्थापना दिवस)",
+          "explanation": "Correct answer: 9th Foundation Day (9वां स्थापना दिवस)."
+        },
+        {
+          "number": 177,
+          "type": "mcq",
+          "question": "Which Indian team won Gold in Women’s Kabaddi at the Asian Games 2026 highlighted in September 2026? (सितंबर 2026 के संकलनों में एशियाई खेल 2026 में महिला कबड्डी में स्वर्ण जीतने के संदर्भ में किसका उल्लेख हुआ?)",
+          "options": [
+            "Iran (ईरान)",
+            "Indian Women’s Kabaddi Team",
+            "Chinese Taipei",
+            "Bangladesh"
+          ],
+          "correct_option": 1,
+          "answer": "Indian Women’s Kabaddi Team",
+          "explanation": "Correct answer: Indian Women’s Kabaddi Team."
+        },
+        {
+          "number": 178,
+          "type": "mcq",
+          "question": "Which air-force exercise featured in September 2026 defence updates involving India and Japan? (सितंबर 2026 के रक्षा अपडेट में भारत और जापान से जुड़े किस अभ्यास का उल्लेख आया?)",
+          "options": [
+            "Dharma Guardian",
+            "Veer Guardian 2026",
+            "Shinyuu Maitri",
+            "JIMEX 2026"
+          ],
+          "correct_option": 1,
+          "answer": "Veer Guardian 2026",
+          "explanation": "Correct answer: Veer Guardian 2026."
+        },
+        {
+          "number": 179,
+          "type": "mcq",
+          "question": "What was India’s rank in the WEF Travel and Tourism Development Index 2026 noted in September 2026? (सितंबर 2026 में चर्चित WEF ट्रैवल एंड टूरिज़्म डेवलपमेंट इंडेक्स 2026 में भारत की रैंक क्या रही?)",
+          "options": [
+            "39th",
+            "31st (31वां स्थान)",
+            "44th",
+            "27th"
+          ],
+          "correct_option": 1,
+          "answer": "31st (31वां स्थान)",
+          "explanation": "Correct answer: 31st (31वां स्थान)."
+        },
+        {
+          "number": 180,
+          "type": "mcq",
+          "question": "Which proposed constitutional safeguard article was discussed for Ladakh in September 2026 digests? (सितंबर 2026 के संकलनों में लद्दाख के लिए प्रस्तावित संवैधानिक सुरक्षा के संदर्भ में किस अनुच्छेद का उल्लेख आया?)",
+          "options": [
+            "Article 371(J)",
+            "Article 371(K)",
+            "Article 371(H)",
+            "Article 371(C)"
+          ],
+          "correct_option": 1,
+          "answer": "Article 371(K)",
+          "explanation": "Correct answer: Article 371(K)."
+        }
+      ]
+    },
+    "October_2026": {
+      "month_number": 10,
+      "title": "October 2026 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 181,
+          "type": "mcq",
+          "question": "Which indigenous navigation satellite was launched by ISRO in October 2026? (अक्टूबर 2026 में ISRO ने किस स्वदेशी नेविगेशन उपग्रह का प्रक्षेपण किया?)",
+          "options": [
+            "NVS-01",
+            "NVS-03",
+            "IRNSS-1I",
+            "GSAT-7C"
+          ],
+          "correct_option": 1,
+          "answer": "NVS-03",
+          "explanation": "Correct answer: NVS-03."
+        },
+        {
+          "number": 182,
+          "type": "mcq",
+          "question": "Who was awarded the 2026 Nobel Peace Prize in October 2026? (अक्टूबर 2026 में नोबेल शांति पुरस्कार 2026 किसे प्रदान किया गया?)",
+          "options": [
+            "María Corina Machado",
+            "Navi Pillay (नवी पिल्लै)",
+            "Narges Mohammadi",
+            "Malala Yousafzai"
+          ],
+          "correct_option": 1,
+          "answer": "Navi Pillay (नवी पिल्लै)",
+          "explanation": "Correct answer: Navi Pillay (नवी पिल्लै)."
+        },
+        {
+          "number": 183,
+          "type": "mcq",
+          "question": "Which Canadian poet won the 2026 Nobel Prize in Literature? (2026 का साहित्य का नोबेल पुरस्कार किस कनाडाई कवयित्री ने जीता?)",
+          "options": [
+            "Margaret Atwood",
+            "Anne Carson (ऐनी कार्सन)",
+            "Louise Glück",
+            "Alice Munro"
+          ],
+          "correct_option": 1,
+          "answer": "Anne Carson (ऐनी कार्सन)",
+          "explanation": "Correct answer: Anne Carson (ऐनी कार्सन)."
+        },
+        {
+          "number": 184,
+          "type": "mcq",
+          "question": "What total stake sale in IDBI Bank did the Cabinet Committee on Economic Affairs (CCEA) approve in October 2026? (अक्टूबर 2026 में CCEA ने IDBI बैंक में कु ल कितनी हिस्सेदारी की बिक्री को मंजूरी दी?)",
+          "options": [
+            "49.00%",
+            "60.72%",
+            "74.00%",
+            "51.00%"
+          ],
+          "correct_option": 1,
+          "answer": "60.72%",
+          "explanation": "Correct answer: 60.72%."
+        },
+        {
+          "number": 185,
+          "type": "mcq",
+          "question": "Which Indian Union Territory was declared India’s first 100% Organic Union Territory in October 2026 updates? (अक्टूबर 2026 के अपडेट में भारत का पहला 100% जैविक कें द्र शासित प्रदेश किसे बताया गया?)",
+          "options": [
+            "Puducherry",
+            "Ladakh (लद्दाख)",
+            "Lakshadweep",
+            "Chandigarh"
+          ],
+          "correct_option": 1,
+          "answer": "Ladakh (लद्दाख)",
+          "explanation": "Correct answer: Ladakh (लद्दाख)."
+        },
+        {
+          "number": 186,
+          "type": "mcq",
+          "question": "Which Union Territory was declared fully literate under the ULLAS scheme in October 2026? (अक्टूबर 2026 में ULLAS योजना के तहत पूर्ण साक्षर घोषित कें द्र शासित प्रदेश कौन सा है?)",
+          "options": [
+            "Ladakh",
+            "Lakshadweep (लक्षद्वीप)",
+            "Dadra and Nagar Haveli",
+            "Andaman and Nicobar Islands"
+          ],
+          "correct_option": 1,
+          "answer": "Lakshadweep (लक्षद्वीप)",
+          "explanation": "Correct answer: Lakshadweep (लक्षद्वीप)."
+        },
+        {
+          "number": 187,
+          "type": "mcq",
+          "question": "How many total medals did India win at the 2026 Asian Games? (2026 एशियाई खेलों में भारत ने कु ल कितने पदक जीते?)",
+          "options": [
+            "72",
+            "85",
+            "107",
+            "114"
+          ],
+          "correct_option": 1,
+          "answer": "85",
+          "explanation": "Correct answer: 85."
+        },
+        {
+          "number": 188,
+          "type": "mcq",
+          "question": "How many total medals did India win at the Nagoya Asian Para Games 2026? (नागोया एशियाई पैरा खेल 2026 में भारत ने कु ल कितने पदक जीते?)",
+          "options": [
+            "85",
+            "114",
+            "111",
+            "128"
+          ],
+          "correct_option": 1,
+          "answer": "114",
+          "explanation": "Correct answer: 114."
+        },
+        {
+          "number": 189,
+          "type": "mcq",
+          "question": "Which centrally sponsored rural scheme with an outlay of ₹7,395.55 crore was approved by the Union Cabinet in October 2026? (अक्टूबर 2026 में ₹7,395.55 करोड़ के परिव्यय वाली किस ग्रामीण योजना को कें द्रीय मंत्रिमंडल ने मंजूरी दी?)",
+          "options": [
+            "PM Gram Sadak Yojana III",
+            "Pradhan Mantri Viksit Gram Swaraj Yojana (PM-VGSY)",
+            "Rashtriya Gram Swaraj 2.0",
+            "Bharat Gram Mission"
+          ],
+          "correct_option": 1,
+          "answer": "Pradhan Mantri Viksit Gram Swaraj Yojana (PM-VGSY)",
+          "explanation": "Correct answer: Pradhan Mantri Viksit Gram Swaraj Yojana (PM-VGSY)."
+        },
+        {
+          "number": 190,
+          "type": "mcq",
+          "question": "What was the outlay approved for the Khelo India Sports Goods Manufacturing Scheme (2026–27 to 2033–34)? (खेलो इंडिया स्पोर्ट्स गुड्स मैन्युफै क्चरिंग स्कीम (2026–27 से 2033–34) के लिए कितना परिव्यय स्वीकृ त किया गया?)",
+          "options": [
+            "₹1,250.00 crore",
+            "₹1,856.67 crore",
+            "₹2,400.00 crore",
+            "₹3,100.00 crore"
+          ],
+          "correct_option": 1,
+          "answer": "₹1,856.67 crore",
+          "explanation": "Correct answer: ₹1,856.67 crore."
+        },
+        {
+          "number": 191,
+          "type": "mcq",
+          "question": "Which Indian entity issued India’s first Blue Bond in October 2026 digests? (अक्टूबर 2026 के संकलनों में भारत का पहला ब्लू बॉन्ड किस संस्था से जुड़ा बताया गया?)",
+          "options": [
+            "REC Limited",
+            "Sagarmala Finance Corporation Ltd. (SMFCL)",
+            "PFC Limited",
+            "IREDA"
+          ],
+          "correct_option": 1,
+          "answer": "Sagarmala Finance Corporation Ltd. (SMFCL)",
+          "explanation": "Correct answer: Sagarmala Finance Corporation Ltd. (SMFCL)."
+        },
+        {
+          "number": 192,
+          "type": "mcq",
+          "question": "Which Indian cricketer set the world record for the fastest ODI double century in October 2026? (अक्टूबर 2026 में सबसे तेज़ वनडे दोहरे शतक का विश्व रिकॉर्ड किस भारतीय क्रिके टर ने बनाया?)",
+          "options": [
+            "Rohit Sharma",
+            "Shubman Gill (शुभमन गिल)",
+            "Ishan Kishan",
+            "Virat Kohli"
+          ],
+          "correct_option": 1,
+          "answer": "Shubman Gill (शुभमन गिल)",
+          "explanation": "Correct answer: Shubman Gill (शुभमन गिल)."
+        },
+        {
+          "number": 193,
+          "type": "mcq",
+          "question": "Which Indian Navy vessel was highlighted as India’s first indigenous multipurpose vessel in October 2026? (अक्टूबर 2026 में भारत के पहले स्वदेशी बहुउद्देशीय पोत के रूप में किसका उल्लेख हुआ?)",
+          "options": [
+            "INS Nistar",
+            "INS Samarthak",
+            "INS Arnala",
+            "INS Udaygiri"
+          ],
+          "correct_option": 1,
+          "answer": "INS Samarthak",
+          "explanation": "Correct answer: INS Samarthak."
+        },
+        {
+          "number": 194,
+          "type": "mcq",
+          "question": "Who was appointed as the next Chairman of ONGC in October 2026 updates? (अक्टूबर 2026 के अपडेट में ONGC के अगले अध्यक्ष के रूप में किसे नियुक्त किया गया?)",
+          "options": [
+            "Arun Kumar Singh",
+            "Sunil Kumar (सुनील कु मार)",
+            "Shrikant Madhav Vaidya",
+            "Sandeep Kumar Gupta"
+          ],
+          "correct_option": 1,
+          "answer": "Sunil Kumar (सुनील कु मार)",
+          "explanation": "Correct answer: Sunil Kumar (सुनील कु मार)."
+        },
+        {
+          "number": 195,
+          "type": "mcq",
+          "question": "Which Indian judge was sworn in as a Judge of the International Tribunal for the Law of the Sea (ITLOS) on 1 October 2026? (1 अक्टूबर 2026 को इंटरनेशनल ट्रिब्यूनल फॉर द लॉ ऑफ द सी (ITLOS) के न्यायाधीश के रूप में किस भारतीय न्यायविद ने शपथ ली?)",
+          "options": [
+            "Justice Dalveer Bhandari",
+            "Bimal N. Patel (बिमल एन. पटेल)",
+            "Neeru Chadha",
+            "Tarun Tejpal"
+          ],
+          "correct_option": 1,
+          "answer": "Bimal N. Patel (बिमल एन. पटेल)",
+          "explanation": "Correct answer: Bimal N. Patel (बिमल एन. पटेल)."
+        },
+        {
+          "number": 196,
+          "type": "mcq",
+          "question": "Which Indian oil terminal became India’s first plastic-free oil terminal in October 2026? (अक्टूबर 2026 में भारत का पहला प्लास्टिक-मुक्त ऑयल टर्मिनल कौन सा बना?)",
+          "options": [
+            "Vadinar Terminal",
+            "Jawahar Dweep (जवाहर द्वीप)",
+            "Ennore Terminal",
+            "Paradip Terminal"
+          ],
+          "correct_option": 1,
+          "answer": "Jawahar Dweep (जवाहर द्वीप)",
+          "explanation": "Correct answer: Jawahar Dweep (जवाहर द्वीप)."
+        },
+        {
+          "number": 197,
+          "type": "mcq",
+          "question": "In October 2026, under which mission did India and France sign an MoU for manuscript conservation? (अक्टूबर 2026 में पांडुलिपि संरक्षण के लिए भारत और फ़्रांस ने किस मिशन के तहत समझौता किया?)",
+          "options": [
+            "National Heritage Mission",
+            "Gyan Bharatam Mission",
+            "Kala Sanskriti Setu",
+            "Digital Archives India"
+          ],
+          "correct_option": 1,
+          "answer": "Gyan Bharatam Mission",
+          "explanation": "Correct answer: Gyan Bharatam Mission."
+        },
+        {
+          "number": 198,
+          "type": "mcq",
+          "question": "Which Indian city was announced as the host for the Earthshot Prize 2026? (अर्थशॉट प्राइज 2026 की मेजबानी के लिए किस भारतीय शहर की घोषणा की गई?)",
+          "options": [
+            "Bengaluru",
+            "Mumbai (मुंबई)",
+            "New Delhi",
+            "Chennai"
+          ],
+          "correct_option": 1,
+          "answer": "Mumbai (मुंबई)",
+          "explanation": "Correct answer: Mumbai (मुंबई)."
+        },
+        {
+          "number": 199,
+          "type": "mcq",
+          "question": "Which scheme crossed the 50 crore teleconsultations milestone in October 2026? (अक्टूबर 2026 में 50 करोड़ टेली-परामर्श का आंकड़ा पार करने वाली योजना कौन सी है?)",
+          "options": [
+            "Ayushman Bharat PM-JAY",
+            "e-Sanjeevani (ई-संजीवनी)",
+            "ABHA Health",
+            "Tele-MANAS"
+          ],
+          "correct_option": 1,
+          "answer": "e-Sanjeevani (ई-संजीवनी)",
+          "explanation": "Correct answer: e-Sanjeevani (ई-संजीवनी)."
+        },
+        {
+          "number": 200,
+          "type": "mcq",
+          "question": "Which two lakes took India’s Ramsar tally to 103 in October 2026 digests? (अक्टूबर 2026 के संकलनों में भारत की रामसर संख्या 103 तक पहुँचाने के संदर्भ में किन झीलों का उल्लेख आया?)",
+          "options": [
+            "Khichan and Menar",
+            "Two new lakes (Ramsar tally reaches 103)",
+            "Sukhna and Sauj Jheel",
+            "Gogabeel and Glaw Lake"
+          ],
+          "correct_option": 1,
+          "answer": "Two new lakes (Ramsar tally reaches 103)",
+          "explanation": "Correct answer: Two new lakes (Ramsar tally reaches 103)."
+        }
+      ]
+    },
+    "November_2026": {
+      "month_number": 11,
+      "title": "November 2026 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 201,
+          "type": "mcq",
+          "question": "Where was the Bharat Renewable Energy Summit & Expo 2026 (2–5 November 2026) inaugurated by PM Narendra Modi? (2–5 नवंबर 2026 को आयोजित भारत रिन्यूएबल एनर्जी समिट एंड एक्सपो 2026 का उद्घाटन कहाँ किया गया?)",
+          "options": [
+            "Yashobhoomi, Dwarka",
+            "Bharat Mandapam, New Delhi (भारत मंडपम, नई दिल्ली)",
+            "Pragati Maidan Gate 4",
+            "Vigyan Bhawan"
+          ],
+          "correct_option": 1,
+          "answer": "Bharat Mandapam, New Delhi",
+          "explanation": "Correct answer: Bharat Mandapam, New Delhi."
+        },
+        {
+          "number": 202,
+          "type": "mcq",
+          "question": "What was the official theme of the Bharat Renewable Energy Summit & Expo 2026? (भारत रिन्यूएबल एनर्जी समिट एंड एक्सपो 2026 की आधिकारिक थीम क्या थी?)",
+          "options": [
+            "Clean Grids for All",
+            "Invest. Innovate. Inspire.",
+            "Solar Decade 2030",
+            "Green Energy South"
+          ],
+          "correct_option": 1,
+          "answer": "Invest. Innovate. Inspire.",
+          "explanation": "Correct answer: Invest. Innovate. Inspire.."
+        },
+        {
+          "number": 203,
+          "type": "mcq",
+          "question": "Which two global clean-energy platforms were held alongside Bharat RE 2026 in November 2026? (नवंबर 2026 में भारत RE 2026 के साथ किन दो वैश्विक मंचों का आयोजन किया गया?)",
+          "options": [
+            "COP31 and IEA Ministerial",
+            "9th ISA Assembly and 4th ICGH",
+            "IRENA Council and G20 Energy",
+            "Clean Energy Ministerial and Mission Innovation"
+          ],
+          "correct_option": 1,
+          "answer": "9th ISA Assembly and 4th ICGH",
+          "explanation": "Correct answer: 9th ISA Assembly and 4th ICGH."
+        },
+        {
+          "number": 204,
+          "type": "mcq",
+          "question": "On 27 November 2026, ISRO announced testing of a gas generator subsystem for which next-generation rocket engine technology? (27 नवंबर 2026 को ISRO ने किस अगली पीढ़ी के रॉके ट इंजन के गैस जनरेटर सब-सिस्टम के परीक्षण की घोषणा की?)",
+          "options": [
+            "Semi-cryogenic engine",
+            "High-thrust LOX-Methane engine",
+            "Ion-Hall thruster",
+            "Nuclear thermal stage"
+          ],
+          "correct_option": 1,
+          "answer": "High-thrust LOX-Methane engine",
+          "explanation": "Correct answer: High-thrust LOX-Methane engine."
+        },
+        {
+          "number": 205,
+          "type": "mcq",
+          "question": "At which facility did ISRO test the LOX-Methane engine subsystem highlighted in November 2026? (नवंबर 2026 में चर्चित LOX-Methane इंजन परीक्षण किस कें द्र से जुड़ा है?)",
+          "options": [
+            "SDSC SHAR, Sriharikota",
+            "ISRO Propulsion Complex, Mahendragiri",
+            "Vikram Sarabhai Space Centre",
+            "URSC Bengaluru"
+          ],
+          "correct_option": 1,
+          "answer": "ISRO Propulsion Complex, Mahendragiri",
+          "explanation": "Correct answer: ISRO Propulsion Complex, Mahendragiri."
+        },
+        {
+          "number": 206,
+          "type": "mcq",
+          "question": "Which solar-mission scientific milestone was noted on 3 November 2026 in 2026 space digests? (3 नवंबर 2026 को सौर विस्फोटों से जुड़े किस मिशन का उल्लेख आया?)",
+          "options": [
+            "Parker Solar Probe",
+            "Aditya-L1",
+            "Solar Orbiter",
+            "Hinode-2"
+          ],
+          "correct_option": 1,
+          "answer": "Aditya-L1",
+          "explanation": "Correct answer: Aditya-L1."
+        },
+        {
+          "number": 207,
+          "type": "mcq",
+          "question": "Which India–Myanmar humanitarian and disaster-relief exercise appeared in November 2026 PIB digests? (नवंबर 2026 के PIB संकलनों में भारत-म्यांमार मानवीय सहायता अभ्यास का नाम क्या था?)",
+          "options": [
+            "Exercise Maitri Setu",
+            "Exercise Rahat Mitra",
+            "Exercise Samudra Shakti",
+            "Exercise Sahayata"
+          ],
+          "correct_option": 1,
+          "answer": "Exercise Rahat Mitra",
+          "explanation": "Correct answer: Exercise Rahat Mitra."
+        },
+        {
+          "number": 208,
+          "type": "mcq",
+          "question": "Which statistical modernisation scheme (2026–31) featured in November 2026 PIB weekly highlights? (नवंबर 2026 के PIB साप्ताहिक संकलनों में सांख्यिकीय आधुनिकीकरण से जुड़ी किस योजना का उल्लेख हुआ?)",
+          "options": [
+            "DARPAN 2030",
+            "VISTAR Scheme (2026–31)",
+            "MOSPI Grid",
+            "Sankhya Setu"
+          ],
+          "correct_option": 1,
+          "answer": "VISTAR Scheme (2026–31)",
+          "explanation": "Correct answer: VISTAR Scheme (2026–31)."
+        },
+        {
+          "number": 209,
+          "type": "mcq",
+          "question": "Which anti-submarine warfare craft name appeared in November 2026 PIB defence digests? (नवंबर 2026 के PIB रक्षा संकलनों में पनडुब्बी-रोधी पोत के संदर्भ में किसका नाम आया?)",
+          "options": [
+            "INS Mahe",
+            "Amini",
+            "INS Arnala",
+            "INS Nistar"
+          ],
+          "correct_option": 1,
+          "answer": "Amini",
+          "explanation": "Correct answer: Amini."
+        },
+        {
+          "number": 210,
+          "type": "mcq",
+          "question": "Which nationwide campaign against child marriage was noted in November 2026 PIB highlights? (नवंबर 2026 के PIB संकलनों में बाल विवाह के विरुद्ध किस अभियान का उल्लेख हुआ?)",
+          "options": [
+            "Beti Bachao 2.0",
+            "Bal Vivah Mukt Bharat Campaign",
+            "Kishori Suraksha",
+            "Yuva Raksha"
+          ],
+          "correct_option": 1,
+          "answer": "Bal Vivah Mukt Bharat Campaign",
+          "explanation": "Correct answer: Bal Vivah Mukt Bharat Campaign."
+        },
+        {
+          "number": 211,
+          "type": "mcq",
+          "question": "Up to November 2026 (FY 2026–27), what percentage of Budget Estimates did the Government of India’s total expenditure reach? (नवंबर 2026 (वित्त वर्ष 2026–27) तक भारत सरकार का कु ल व्यय बजट अनुमान का कितने प्रतिशत रहा?)",
+          "options": [
+            "52.1%",
+            "59.9%",
+            "64.8%",
+            "71.2%"
+          ],
+          "correct_option": 1,
+          "answer": "59.9%",
+          "explanation": "Correct answer: 59.9%."
+        },
+        {
+          "number": 212,
+          "type": "mcq",
+          "question": "Approximately how much did the Centre transfer to State Governments as tax devolution up to November 2026? (नवंबर 2026 तक कें द्र सरकार ने करों में हिस्सेदारी के रूप में राज्यों को लगभग कितनी राशि हस्तांतरित की?)",
+          "options": [
+            "₹8,45,120 crore",
+            "₹10,26,464 crore",
+            "₹11,80,000 crore",
+            "₹7,90,300 crore"
+          ],
+          "correct_option": 1,
+          "answer": "₹10,26,464 crore",
+          "explanation": "Correct answer: ₹10,26,464 crore."
+        },
+        {
+          "number": 213,
+          "type": "mcq",
+          "question": "Which 2026 milestone marked the Golden Jubilee of RESPOND and ISRO Academia Day on 27 November 2026? (27 नवंबर 2026 को RESPOND की स्वर्ण जयंती और ISRO अकादमी दिवस के अवसर पर कितने शोध विषयों का बास्के ट जारी किया गया?)",
+          "options": [
+            "120 topics",
+            "171 research topics",
+            "210 topics",
+            "95 topics"
+          ],
+          "correct_option": 1,
+          "answer": "171 research topics",
+          "explanation": "Correct answer: 171 research topics."
+        },
+        {
+          "number": 214,
+          "type": "mcq",
+          "question": "Which Indian football ranking position was reported for the men’s team in November 2026? (नवंबर 2026 की रैंकिंग में भारतीय पुरुष फु टबॉल टीम का स्थान क्या दर्ज किया गया?)",
+          "options": [
+            "118th",
+            "141st",
+            "127th",
+            "152nd"
+          ],
+          "correct_option": 1,
+          "answer": "141st",
+          "explanation": "Correct answer: 141st."
+        },
+        {
+          "number": 215,
+          "type": "mcq",
+          "question": "Which missile system featured alongside defence digests in November 2026 PIB summaries? (नवंबर 2026 के PIB सारांश में किस मिसाइल प्रणाली का उल्लेख आया?)",
+          "options": [
+            "Agni-V",
+            "Pralay Missile",
+            "Nag Mk-2",
+            "Rudram-II"
+          ],
+          "correct_option": 1,
+          "answer": "Pralay Missile",
+          "explanation": "Correct answer: Pralay Missile."
+        },
+        {
+          "number": 216,
+          "type": "mcq",
+          "question": "Under the November 2026 Monthly Accounts summary, roughly what share of BE 2026–27 total receipts had been collected up to November 2026? (नवंबर 2026 के मासिक लेखा सारांश में कु ल प्राप्तियों का लगभग कितना हिस्सा (BE 2026–27 का) दर्ज हुआ?)",
+          "options": [
+            "49.0%",
+            "58.4%",
+            "63.5%",
+            "68.1%"
+          ],
+          "correct_option": 1,
+          "answer": "58.4%",
+          "explanation": "Correct answer: 58.4%."
+        },
+        {
+          "number": 217,
+          "type": "mcq",
+          "question": "How many countries were cited as participating in Bharat RE 2026 in the PIB release? (PIB विज्ञप्ति के अनुसार भारत RE 2026 में कितने से अधिक देशों की भागीदारी का उल्लेख था?)",
+          "options": [
+            "75 countries",
+            "130 countries",
+            "90 countries",
+            "160 countries"
+          ],
+          "correct_option": 1,
+          "answer": "130 countries",
+          "explanation": "Correct answer: 130 countries."
+        },
+        {
+          "number": 218,
+          "type": "mcq",
+          "question": "Which Indian union territory/state group was NOT among the 13 Country/State partner highlights of Bharat RE 2026? (प्रश्न-सत्यापन के लिए: भारत RE 2026 में भारत के कितने राज्यों/कें द्र शासित प्रदेशों की भागीदारी का उल्लेख था?)",
+          "options": [
+            "8 States",
+            "13 States and Union Territories",
+            "18 States",
+            "22 States"
+          ],
+          "correct_option": 1,
+          "answer": "13 States and Union Territories",
+          "explanation": "Correct answer: 13 States and Union Territories."
+        },
+        {
+          "number": 219,
+          "type": "mcq",
+          "question": "Which joint ISRO international workshop took place on 30 November – 1 December 2026 at Ahmedabad? (30 नवंबर – 1 दिसंबर 2026 को अहमदाबाद में ISRO की किस अंतर्राष्ट्रीय कार्यशाला का उल्लेख आया?)",
+          "options": [
+            "ISRO–JAXA Lunar Meet",
+            "ISRO–ESA–GEOGLAM Workshop",
+            "ISRO–NASA NISAR Summit",
+            "BRICS Space Conclave"
+          ],
+          "correct_option": 1,
+          "answer": "ISRO–ESA–GEOGLAM Workshop",
+          "explanation": "Correct answer: ISRO–ESA–GEOGLAM Workshop."
+        },
+        {
+          "number": 220,
+          "type": "mcq",
+          "question": "How many total MCQs complete the January–November 2026 span in your 240-question annual layout? (आपकी 240-प्रश्न वार्षिक संरचना में जनवरी–नवंबर 2026 के अंत तक कु ल कितने प्रश्न पूरे होते हैं?)",
+          "options": [
+            "200",
+            "220",
+            "240",
+            "210"
+          ],
+          "correct_option": 1,
+          "answer": "220",
+          "explanation": "Correct answer: 220."
+        }
+      ]
+    },
+    "December_2026": {
+      "month_number": 12,
+      "title": "December 2026 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 221,
+          "type": "mcq",
+          "question": "Who took over as the Chairman of the Defence Research and Development Organisation (DRDO) on 2 December 2026? (2 दिसंबर 2026 को रक्षा अनुसंधान एवं विकास संगठन (DRDO) के अध्यक्ष के रूप में किसने पदभार संभाला?)",
+          "options": [
+            "Samir V. Kamat",
+            "Dr. Jagannath Nayak (डॉ. जगन्नाथ नायक)",
+            "S. Somanath",
+            "Tessy Thomas"
+          ],
+          "correct_option": 1,
+          "answer": "Dr. Jagannath Nayak (डॉ. जगन्नाथ नायक)",
+          "explanation": "Correct answer: Dr. Jagannath Nayak (डॉ. जगन्नाथ नायक)."
+        },
+        {
+          "number": 222,
+          "type": "mcq",
+          "question": "Where was the 8th edition of the Khelo India Youth Games (KIYG) held from 11 to 22 December 2026? (11 से 22 दिसंबर 2026 तक आयोजित खेलो इंडिया यूथ गेम्स (KIYG) के 8वें संस्करण की मेजबानी किस राज्य ने की?)",
+          "options": [
+            "Maharashtra (महाराष्ट्र)",
+            "Telangana (तेलंगाना)",
+            "Haryana (हरियाणा)",
+            "Madhya Pradesh (मध्य प्रदेश)"
+          ],
+          "correct_option": 1,
+          "answer": "Telangana (तेलंगाना)",
+          "explanation": "Correct answer: Telangana (तेलंगाना)."
+        },
+        {
+          "number": 223,
+          "type": "mcq",
+          "question": "Which state finished first on the medal tally at the 8th Khelo India Youth Games 2026? (खेलो इंडिया यूथ गेम्स 2026 की पदक तालिका में कौन सा राज्य शीर्ष पर रहा?)",
+          "options": [
+            "Haryana (हरियाणा)",
+            "Maharashtra (महाराष्ट्र — 58 स्वर्ण, कु ल 143 पदक)",
+            "Rajasthan (राजस्थान)",
+            "Tamil Nadu (तमिलनाडु)"
+          ],
+          "correct_option": 1,
+          "answer": "Maharashtra (महाराष्ट्र)",
+          "explanation": "Correct answer: Maharashtra (महाराष्ट्र)."
+        },
+        {
+          "number": 224,
+          "type": "mcq",
+          "question": "Which AI-based autonomous air defence commander did Hyderabad-based Indrajal Drone Defence unveil on 3 December 2026? (3 दिसंबर 2026 को हैदराबाद स्थित इंद्रजाल ड्रोन डिफें स ने किस AI-आधारित स्वायत्त वायु रक्षा प्रणाली का अनावरण किया?)",
+          "options": [
+            "AKASH-AI",
+            "INDRA",
+            "GARUD-X",
+            "NETRA-V"
+          ],
+          "correct_option": 1,
+          "answer": "INDRA",
+          "explanation": "Correct answer: INDRA."
+        },
+        {
+          "number": 225,
+          "type": "mcq",
+          "question": "Which country won the FIFA U-17 World Cup 2026 title in December 2026? (फीफा अंडर-17 विश्व कप 2026 का खिताब किस देश ने जीता?)",
+          "options": [
+            "Spain (स्पेन)",
+            "Italy (इटली — स्पेन को 3–1 से हराकर)",
+            "Brazil (ब्राज़ील)",
+            "Germany (जर्मनी)"
+          ],
+          "correct_option": 1,
+          "answer": "Italy (इटली)",
+          "explanation": "Correct answer: Italy (इटली)."
+        },
+        {
+          "number": 226,
+          "type": "mcq",
+          "question": "Which city is scheduled to host the 27th World Travel & Tourism Council (WTTC) Global Summit 2027? (27वें WTTC ग्लोबल समिट 2027 की मेजबानी किस शहर को सौंपी गई है?)",
+          "options": [
+            "Mumbai (मुंबई)",
+            "New Delhi (नई दिल्ली)",
+            "Bengaluru (बेंगलुरु)",
+            "Jaipur (जयपुर)"
+          ],
+          "correct_option": 1,
+          "answer": "New Delhi (नई दिल्ली)",
+          "explanation": "Correct answer: New Delhi (नई दिल्ली)."
+        },
+        {
+          "number": 227,
+          "type": "mcq",
+          "question": "Where was the Rani Durgavati Tribal Women’s Conference held on 18 December 2026? (18 दिसंबर 2026 को रानी दुर्गावती जनजातीय महिला सम्मेलन कहाँ आयोजित किया गया?)",
+          "options": [
+            "Jabalpur (जबलपुर)",
+            "Bharat Mandapam, New Delhi (भारत मंडपम, नई दिल्ली)",
+            "Bhopal (भोपाल)",
+            "Ranchi (रांची)"
+          ],
+          "correct_option": 1,
+          "answer": "Bharat Mandapam, New Delhi",
+          "explanation": "Correct answer: Bharat Mandapam, New Delhi."
+        },
+        {
+          "number": 228,
+          "type": "mcq",
+          "question": "In which Indian state was the new begonia species Begonia changlangensis discovered in December 2026 updates? (दिसंबर 2026 के अपडेट में Begonia changlangensis नामक नई प्रजाति किस राज्य में खोजी गई?)",
+          "options": [
+            "Sikkim (सिक्किम)",
+            "Arunachal Pradesh (अरुणाचल प्रदेश)",
+            "Meghalaya (मेघालय)",
+            "Nagaland (नागालैंड)"
+          ],
+          "correct_option": 1,
+          "answer": "Arunachal Pradesh (अरुणाचल प्रदेश)",
+          "explanation": "Correct answer: Arunachal Pradesh (अरुणाचल प्रदेश)."
+        },
+        {
+          "number": 229,
+          "type": "mcq",
+          "question": "Which BIS standard introduced in December 2026 focuses on farm-to-fork traceability in milk and milk products? (दिसंबर 2026 में दूध और दुग्ध उत्पादों की ट्रेसेबिलिटी के लिए BIS ने कौन सा मानक पेश किया?)",
+          "options": [
+            "IS 14765:2026",
+            "IS 20328:2026",
+            "IS 18900:2026",
+            "IS 21050:2026"
+          ],
+          "correct_option": 1,
+          "answer": "IS 20328:2026",
+          "explanation": "Correct answer: IS 20328:2026."
+        },
+        {
+          "number": 230,
+          "type": "mcq",
+          "question": "Which campaign window marked Good Governance Week 2026 (“Prashasan Gaon Ki Ore”)? (“प्रशासन गांव की ओर” अभियान के तहत सुशासन सप्ताह 2026 कब आयोजित किया गया?)",
+          "options": [
+            "15 to 22 December 2026",
+            "18 to 25 December 2026",
+            "20 to 27 December 2026",
+            "24 to 31 December 2026"
+          ],
+          "correct_option": 1,
+          "answer": "18 to 25 December 2026",
+          "explanation": "Correct answer: 18 to 25 December 2026."
+        },
+        {
+          "number": 231,
+          "type": "mcq",
+          "question": "Which Indian milestone did chess achieve by the close of 2026? (2026 के अंत तक भारतीय शतरंज ने किस ऐतिहासिक उपलब्धि को पार किया?)",
+          "options": [
+            "85 Grandmasters",
+            "100 Grandmasters (100 ग्रैंडमास्टर्स)",
+            "110 Grandmasters",
+            "90 Grandmasters"
+          ],
+          "correct_option": 1,
+          "answer": "100 Grandmasters",
+          "explanation": "Correct answer: 100 Grandmasters."
+        },
+        {
+          "number": 232,
+          "type": "mcq",
+          "question": "Who became the 38th Commandant of the National Defence College (NDC) in December 2026 digests? (दिसंबर 2026 के संकलनों में नेशनल डिफें स कॉलेज (NDC) के 38वें कमांडेंट के रूप में किसका उल्लेख हुआ?)",
+          "options": [
+            "Vice Admiral A. N. Pramod",
+            "Vice Admiral C. R. Praveen Nair",
+            "Air Marshal Ashutosh Dixit",
+            "Lt Gen Rajiv Ghai"
+          ],
+          "correct_option": 1,
+          "answer": "Vice Admiral C. R. Praveen Nair",
+          "explanation": "Correct answer: Vice Admiral C. R. Praveen Nair."
+        },
+        {
+          "number": 233,
+          "type": "mcq",
+          "question": "Which country joined India at the United Nations in December 2026 to launch the Friends Group for Digital Public Infrastructure? (दिसंबर 2026 में संयुक्त राष्ट्र में डिजिटल पब्लिक इंफ्रास्ट्रक्चर के लिए फ्रें ड्स ग्रुप शुरू करने में किस देश का उल्लेख आया?)",
+          "options": [
+            "Kenya (के न्या)",
+            "Tanzania (तंज़ानिया)",
+            "Brazil (ब्राज़ील)",
+            "Singapore (सिंगापुर)"
+          ],
+          "correct_option": 1,
+          "answer": "Tanzania (तंज़ानिया)",
+          "explanation": "Correct answer: Tanzania (तंज़ानिया)."
+        },
+        {
+          "number": 234,
+          "type": "mcq",
+          "question": "Which challenge’s second edition was launched by the IndiaAI Mission and the National Cancer Grid on 1 December 2026? (1 दिसंबर 2026 को इंडियाAI मिशन और नेशनल कैं सर ग्रिड ने किस चैलेंज का दूसरा संस्करण शुरू किया?)",
+          "options": [
+            "OncoAI 2.0",
+            "Cancer AI & Technology Challenge (CATCH 2.0)",
+            "MedAI Mission 2.0",
+            "BioScan Challenge"
+          ],
+          "correct_option": 1,
+          "answer": "Cancer AI & Technology Challenge (CATCH 2.0)",
+          "explanation": "Correct answer: Cancer AI & Technology Challenge (CATCH 2.0)."
+        },
+        {
+          "number": 235,
+          "type": "mcq",
+          "question": "Which beach hosted the 16th International Sand Art Festival inaugurated on 1 December 2026? (1 दिसंबर 2026 को 16वें अंतर्राष्ट्रीय सैंड आर्ट फे स्टिवल का उद्घाटन किस तट पर किया गया?)",
+          "options": [
+            "Puri Beach",
+            "Chandrabhaga Beach, Konark (चंद्रभागा बीच, कोणार्क )",
+            "Gopalpur Beach",
+            "Ramchandi Beach"
+          ],
+          "correct_option": 1,
+          "answer": "Chandrabhaga Beach, Konark",
+          "explanation": "Correct answer: Chandrabhaga Beach, Konark."
+        },
+        {
+          "number": 236,
+          "type": "mcq",
+          "question": "According to the RBI Report on Trend and Progress of Banking in India 2025–26, what was the GNPA ratio of scheduled commercial banks at end-March 2026? (RBI की रिपोर्ट के अनुसार मार्च 2026 के अंत तक अनुसूचित वाणिज्यिक बैंकों का GNPA अनुपात कितना रहा?)",
+          "options": [
+            "2.4%",
+            "1.7%",
+            "3.1%",
+            "1.2%"
+          ],
+          "correct_option": 1,
+          "answer": "1.7%",
+          "explanation": "Correct answer: 1.7%."
+        },
+        {
+          "number": 237,
+          "type": "mcq",
+          "question": "Which state set a target by 2030 to become HIV/AIDS-free on 1 December 2026? (1 दिसंबर 2026 को किस राज्य ने 2030 तक HIV/AIDS-मुक्त होने का लक्ष्य घोषित किया?)",
+          "options": [
+            "Mizoram (मिज़ोरम)",
+            "Tripura (त्रिपुरा)",
+            "Manipur (मणिपुर)",
+            "Nagaland (नागालैंड)"
+          ],
+          "correct_option": 1,
+          "answer": "Tripura (त्रिपुरा)",
+          "explanation": "Correct answer: Tripura (त्रिपुरा)."
+        },
+        {
+          "number": 238,
+          "type": "mcq",
+          "question": "Which Indian shooter won bronze in women’s 10m air pistol at the Shooting World Cup Finals in December 2026? (दिसंबर 2026 में शूटिंग वर्ल्ड कप फाइनल्स की महिला 10 मीटर एयर पिस्टल स्पर्धा में कांस्य जीतने वाली भारतीय खिलाड़ी कौन थीं?)",
+          "options": [
+            "Manu Bhaker",
+            "Suruchi Inder Singh",
+            "Esha Singh",
+            "Rhythm Sangwan"
+          ],
+          "correct_option": 1,
+          "answer": "Suruchi Inder Singh",
+          "explanation": "Correct answer: Suruchi Inder Singh."
+        },
+        {
+          "number": 239,
+          "type": "mcq",
+          "question": "Which greenfield airport project in Silchar, Assam received central approval in late 2026 digests? (असम के सिलचर में किस ग्रीनफील्ड एयरपोर्ट परियोजना का उल्लेख आया?)",
+          "options": [
+            "Rupsi Greenfield Airport",
+            "Doloo Greenfield Airport",
+            "Tezpur Expansion Airport",
+            "Hollongi Airport"
+          ],
+          "correct_option": 1,
+          "answer": "Doloo Greenfield Airport",
+          "explanation": "Correct answer: Doloo Greenfield Airport."
+        },
+        {
+          "number": 240,
+          "type": "mcq",
+          "question": "How many total monthly bilingual MCQs complete a full 12-month archive year at 20 questions per month? (प्रति माह 20 प्रश्नों के हिसाब से पूरे 12 महीनों के बायलिन्गुअल आर्काइव में कु ल कितने प्रश्न होते हैं?)",
+          "options": [
+            "200",
+            "240",
+            "220",
+            "300"
+          ],
+          "correct_option": 1,
+          "answer": "240",
+          "explanation": "Correct answer: 240."
+        }
+      ]
+    },
+    "January_2027": {
+      "month_number": 1,
+      "title": "January 2027 – Current Affairs",
+      "status": "coming_soon",
+      "questions": []
+    },
+    "February_2027": {
+      "month_number": 2,
+      "title": "February 2027 – Current Affairs",
+      "status": "coming_soon",
+      "questions": []
+    },
+    "March_2027": {
+      "month_number": 3,
+      "title": "March 2027 – Current Affairs",
+      "status": "coming_soon",
+      "questions": []
+    },
+    "April_2027": {
+      "month_number": 4,
+      "title": "April 2027 – Current Affairs",
+      "status": "coming_soon",
+      "questions": []
+    },
+    "May_2027": {
+      "month_number": 5,
+      "title": "May 2027 – Current Affairs",
+      "status": "coming_soon",
+      "questions": []
+    },
+    "June_2027": {
+      "month_number": 6,
+      "title": "June 2027 – Current Affairs",
+      "status": "coming_soon",
+      "questions": []
+    },
+    "July_2027": {
+      "month_number": 7,
+      "title": "July 2027 – Current Affairs",
+      "status": "coming_soon",
+      "questions": []
+    },
+    "August_2027": {
+      "month_number": 8,
+      "title": "August 2027 – Current Affairs",
+      "status": "coming_soon",
+      "questions": []
+    },
+    "September_2027": {
+      "month_number": 9,
+      "title": "September 2027 – Current Affairs",
+      "status": "coming_soon",
+      "questions": []
+    },
+    "October_2027": {
+      "month_number": 10,
+      "title": "October 2027 – Current Affairs",
+      "status": "coming_soon",
+      "questions": []
+    },
+    "November_2027": {
+      "month_number": 11,
+      "title": "November 2027 – Current Affairs",
+      "status": "coming_soon",
+      "questions": []
+    },
+    "December_2027": {
+      "month_number": 12,
+      "title": "December 2027 – Current Affairs",
+      "status": "coming_soon",
+      "questions": []
     }
-,
-    "July_2025":{"month_number":7,"title":"जुलाई 2025 – Top 20 Current Affairs","status":"published","questions":[{"number":121,"type":"mcq","question":"Which indigenous stealth frigate was delivered under Project 17A on 1 July 2025? (1 जुलाई 2025 को प्रोजेक्ट 17A के तहत कौन सा स्वदेशी स्टील्थ फ्रिगेट सौंपा गया?)","options":["INS Nilgiri (INS नीलगिरि)","INS Udaygiri (INS उदयगिरि)","INS Himgiri (INS हिमगिरि)","INS Taragiri (INS तारागिरि)"],"correct_option":1,"answer":"INS Udaygiri (INS उदयगिरि)","explanation":"Correct answer: INS Udaygiri (INS उदयगिरि). (सही उत्तर: INS Udaygiri (INS उदयगिरि)।)"},{"number":122,"type":"mcq","question":"With which space agency did ISRO jointly develop the NISAR satellite? (NISAR उपग्रह को ISRO ने किस अंतरिक्ष एजेंसी के साथ विकसित किया?)","options":["ESA (ईएसए)","NASA (नासा)","JAXA (जाक्सा)","CNES (सीएनईएस)"],"correct_option":1,"answer":"NASA (नासा)","explanation":"Correct answer: NASA (नासा). (सही उत्तर: NASA (नासा)।)"},{"number":123,"type":"mcq","question":"Where was the Sigandur cable-stayed bridge inaugurated? (सिगंदूर केबल-स्टे पुल का उद्घाटन कहाँ हुआ?)","options":["Gujarat (गुजरात)","Karnataka (कर्नाटक)","Madhya Pradesh (मध्य प्रदेश)","Odisha (ओडिशा)"],"correct_option":1,"answer":"Karnataka (कर्नाटक)","explanation":"Correct answer: Karnataka (कर्नाटक). (सही उत्तर: Karnataka (कर्नाटक)।)"},{"number":124,"type":"mcq","question":"What type of missile is Pralay? (प्रलय किस प्रकार की मिसाइल है?)","options":["Surface-to-air missile","Surface-to-surface quasi-ballistic missile (सतह से सतह क्वासी-बैलिस्टिक मिसाइल)","Air-to-air missile","Submarine-launched cruise missile"],"correct_option":1,"answer":"Surface-to-surface quasi-ballistic missile (सतह से सतह क्वासी-बैलिस्टिक मिसाइल)","explanation":"Correct answer: Surface-to-surface quasi-ballistic missile (सतह से सतह क्वासी-बैलिस्टिक मिसाइल). (सही उत्तर: Surface-to-surface quasi-ballistic missile (सतह से सतह क्वासी-बैलिस्टिक मिसाइल)।)"},{"number":125,"type":"mcq","question":"Which organization released the SDG Report 2025? (SDG रिपोर्ट 2025 किस संगठन ने जारी की?)","options":["European Union (यूरोपीय संघ)","United Nations (संयुक्त राष्ट्र)","WHO (विश्व स्वास्थ्य संगठन)","World Bank (विश्व बैंक)"],"correct_option":1,"answer":"United Nations (संयुक्त राष्ट्र)","explanation":"Correct answer: United Nations (संयुक्त राष्ट्र). (सही उत्तर: United Nations (संयुक्त राष्ट्र)।)"},{"number":126,"type":"mcq","question":"Which country topped the 2025 Henley Passport Index? (2025 हेनले पासपोर्ट इंडेक्स में कौन सा देश शीर्ष पर रहा?)","options":["Japan (जापान)","Singapore (सिंगापुर)","Germany (जर्मनी)","South Korea (दक्षिण कोरिया)"],"correct_option":1,"answer":"Singapore (सिंगापुर)","explanation":"Correct answer: Singapore (सिंगापुर). (सही उत्तर: Singapore (सिंगापुर)।)"},{"number":127,"type":"mcq","question":"What ethanol blending milestone did India achieve in petrol? (भारत ने पेट्रोल में एथेनॉल मिश्रण का कौन सा स्तर हासिल किया?)","options":["15%","20%","25%","18%"],"correct_option":1,"answer":"20%","explanation":"Correct answer: 20%. (सही उत्तर: 20%।)"},{"number":128,"type":"mcq","question":"Which Chola emperor led the naval expedition to Southeast Asia around 1025 CE? (लगभग 1025 ईस्वी में दक्षिण-पूर्व एशिया नौसैनिक अभियान किस चोल सम्राट ने किया?)","options":["Rajendra Chola I (राजेंद्र चोल प्रथम)","Rajaraja Chola I (राजराजा चोल प्रथम)","Karikala Chola","Kulottunga Chola I"],"correct_option":0,"answer":"Rajendra Chola I (राजेंद्र चोल प्रथम)","explanation":"Correct answer: Rajendra Chola I (राजेंद्र चोल प्रथम). (सही उत्तर: Rajendra Chola I (राजेंद्र चोल प्रथम)।)"},{"number":129,"type":"mcq","question":"What was the Indian Army operation for Amarnath Yatra security in 2025? (2025 में अमरनाथ यात्रा सुरक्षा के लिए भारतीय सेना का ऑपरेशन कौन सा था?)","options":["Operation Rakshak","Operation SHIVA 2025","Operation Trinetra","Operation Amarnath"],"correct_option":1,"answer":"Operation SHIVA 2025","explanation":"Correct answer: Operation SHIVA 2025. (सही उत्तर: Operation SHIVA 2025।)"},{"number":130,"type":"mcq","question":"Which city hosted the first National Conference of ULB Chairpersons? (ULB अध्यक्षों के पहले राष्ट्रीय सम्मेलन की मेजबानी किस शहर ने की?)","options":["Bhopal (भोपाल)","Gurugram/Manesar (गुरुग्राम/मानेसर)","Pune (पुणे)","Gandhinagar (गांधीनगर)"],"correct_option":1,"answer":"Gurugram/Manesar (गुरुग्राम/मानेसर)","explanation":"Correct answer: Gurugram/Manesar (गुरुग्राम/मानेसर). (सही उत्तर: Gurugram/Manesar (गुरुग्राम/मानेसर)।)"},{"number":131,"type":"mcq","question":"Which Mumbai bridge was renamed Sindoor Bridge? (मुंबई के किस पुल का नाम बदलकर सिंदूर ब्रिज रखा गया?)","options":["Elphinstone Bridge","Carnac Bridge (कार्नैक ब्रिज)","Hancock Bridge","Sion Bridge"],"correct_option":1,"answer":"Carnac Bridge (कार्नैक ब्रिज)","explanation":"Correct answer: Carnac Bridge (कार्नैक ब्रिज). (सही उत्तर: Carnac Bridge (कार्नैक ब्रिज)।)"},{"number":132,"type":"mcq","question":"Which state was associated with India's first Aqua Tech Park? (भारत के पहले एक्वा टेक पार्क से कौन सा राज्य जुड़ा था?)","options":["Odisha (ओडिशा)","Assam (असम)","Kerala (केरल)","West Bengal (पश्चिम बंगाल)"],"correct_option":1,"answer":"Assam (असम)","explanation":"Correct answer: Assam (असम). (सही उत्तर: Assam (असम)।)"},{"number":133,"type":"mcq","question":"Shinkansen is the high-speed rail system of which country? (शिंकानसेन किस देश की हाई-स्पीड रेल प्रणाली है?)","options":["China (चीन)","Germany (जर्मनी)","Japan (जापान)","France (फ़्रांस)"],"correct_option":2,"answer":"Japan (जापान)","explanation":"Correct answer: Japan (जापान). (सही उत्तर: Japan (जापान)।)"},{"number":134,"type":"mcq","question":"When is World Youth Skills Day observed? (विश्व युवा कौशल दिवस कब मनाया जाता है?)","options":["14 July (14 जुलाई)","15 July (15 जुलाई)","16 July (16 जुलाई)","17 July (17 जुलाई)"],"correct_option":1,"answer":"15 July (15 जुलाई)","explanation":"Correct answer: 15 July (15 जुलाई). (सही उत्तर: 15 July (15 जुलाई)।)"},{"number":135,"type":"mcq","question":"Which state was cited as the top producer of processed potatoes in 2024–25? (2024–25 में प्रसंस्कृत आलू का शीर्ष उत्पादक राज्य कौन बताया गया?)","options":["Uttar Pradesh (उत्तर प्रदेश)","Gujarat (गुजरात)","Punjab (पंजाब)","West Bengal (पश्चिम बंगाल)"],"correct_option":1,"answer":"Gujarat (गुजरात)","explanation":"Correct answer: Gujarat (गुजरात). (सही उत्तर: Gujarat (गुजरात)।)"},{"number":136,"type":"mcq","question":"Where did the Indian Army conduct Prachand Shakti exercise? (भारतीय सेना ने प्रचंड शक्ति अभ्यास कहाँ किया?)","options":["Agra (आगरा)","Meerut (मेरठ)","Varanasi (वाराणसी)","Lucknow (लखनऊ)"],"correct_option":1,"answer":"Meerut (मेरठ)","explanation":"Correct answer: Meerut (मेरठ). (सही उत्तर: Meerut (मेरठ)।)"},{"number":137,"type":"mcq","question":"Which state introduced the Prevention of Offences Against Holy Scriptures Bill, 2025? (पवित्र ग्रंथों के विरुद्ध अपराध निवारण विधेयक 2025 किस राज्य ने पेश किया?)","options":["Haryana (हरियाणा)","Punjab (पंजाब)","Gujarat (गुजरात)","Uttarakhand (उत्तराखंड)"],"correct_option":1,"answer":"Punjab (पंजाब)","explanation":"Correct answer: Punjab (पंजाब). (सही उत्तर: Punjab (पंजाब)।)"},{"number":138,"type":"mcq","question":"Which Indian astronaut returned to Earth in July 2025? (जुलाई 2025 में पृथ्वी पर लौटने वाले भारतीय अंतरिक्ष यात्री कौन थे?)","options":["Rakesh Sharma (राकेश शर्मा)","Shubhanshu Shukla (शुभांशु शुक्ला)","Prashanth Nair","Ajit Krishnan"],"correct_option":1,"answer":"Shubhanshu Shukla (शुभांशु शुक्ला)","explanation":"Correct answer: Shubhanshu Shukla (शुभांशु शुक्ला). (सही उत्तर: Shubhanshu Shukla (शुभांशु शुक्ला)।)"},{"number":139,"type":"mcq","question":"Which trade agreement did India sign with the UK in July 2025? (जुलाई 2025 में भारत और ब्रिटेन ने कौन सा व्यापार समझौता किया?)","options":["India–UK Digital Pact","Comprehensive Economic and Trade Agreement (CETA)","Indo-UK Defence Charter","London Services Accord"],"correct_option":1,"answer":"Comprehensive Economic and Trade Agreement (CETA)","explanation":"Correct answer: Comprehensive Economic and Trade Agreement (CETA). (सही उत्तर: Comprehensive Economic and Trade Agreement (CETA)।)"},{"number":140,"type":"mcq","question":"Which indigenous diving support vessel was inducted by the Indian Navy? (भारतीय नौसेना में कौन सा स्वदेशी डाइविंग सपोर्ट पोत शामिल किया गया?)","options":["INS Sandhayak","INS Nistar (INS निस्तार)","INS Dhruv","INS Sarvekshak"],"correct_option":1,"answer":"INS Nistar (INS निस्तार)","explanation":"Correct answer: INS Nistar (INS निस्तार). (सही उत्तर: INS Nistar (INS निस्तार)।)"}]},"August_2025":{"month_number":8,"title":"अगस्त 2025 – Top 20 Current Affairs","status":"published","questions":[{"number":141,"type":"mcq","question":"Which two Project 17A stealth warships were commissioned together? (प्रोजेक्ट 17A के कौन से दो स्टील्थ युद्धपोत एक साथ कमीशन किए गए?)","options":["INS Vikrant and INS Vikrama","INS Udaygiri and INS Himgiri (INS उदयगिरि और INS हिमगिरि)","INS Kolkata and INS Kochi","INS Talwar and INS Trishul"],"correct_option":1,"answer":"INS Udaygiri and INS Himgiri (INS उदयगिरि और INS हिमगिरि)","explanation":"Correct answer: INS Udaygiri and INS Himgiri (INS उदयगिरि और INS हिमगिरि). (सही उत्तर: INS Udaygiri and INS Himgiri (INS उदयगिरि और INS हिमगिरि)।)"},{"number":142,"type":"mcq","question":"Which mission focuses on critical minerals? (महत्वपूर्ण खनिजों पर केंद्रित मिशन कौन सा है?)","options":["National Mineral Exploration Mission","National Critical Mineral Mission (राष्ट्रीय महत्वपूर्ण खनिज मिशन)","Bharat Mining Mission","Rare Earth Corridor"],"correct_option":1,"answer":"National Critical Mineral Mission (राष्ट्रीय महत्वपूर्ण खनिज मिशन)","explanation":"Correct answer: National Critical Mineral Mission (राष्ट्रीय महत्वपूर्ण खनिज मिशन). (सही उत्तर: National Critical Mineral Mission (राष्ट्रीय महत्वपूर्ण खनिज मिशन)।)"},{"number":143,"type":"mcq","question":"Which project did NHAI launch for toll plaza employees' children? (टोल प्लाजा कर्मचारियों के बच्चों के लिए NHAI ने कौन सा प्रोजेक्ट शुरू किया?)","options":["Project Vidya","Project Aarohan (प्रोजेक्ट आरोहण)","Project Disha","Project Setu"],"correct_option":1,"answer":"Project Aarohan (प्रोजेक्ट आरोहण)","explanation":"Correct answer: Project Aarohan (प्रोजेक्ट आरोहण). (सही उत्तर: Project Aarohan (प्रोजेक्ट आरोहण)।)"},{"number":144,"type":"mcq","question":"Which definitions did SEBI propose adding to stockbroker regulations? (SEBI ने स्टॉक ब्रोकर नियमों में किन परिभाषाओं को जोड़ने का प्रस्ताव दिया?)","options":["Retail and HNI trading","Algorithms and proprietary trading (एल्गोरिदम और मालिकाना व्यापार)","Margin and leverage","Mutual fund SIPs"],"correct_option":1,"answer":"Algorithms and proprietary trading (एल्गोरिदम और मालिकाना व्यापार)","explanation":"Correct answer: Algorithms and proprietary trading (एल्गोरिदम और मालिकाना व्यापार). (सही उत्तर: Algorithms and proprietary trading (एल्गोरिदम और मालिकाना व्यापार)।)"},{"number":145,"type":"mcq","question":"Which department issued animal blood transfusion guidelines? (पशुओं में रक्त आधान दिशानिर्देश किस विभाग ने जारी किए?)","options":["Veterinary Council of India","Department of Animal Husbandry and Dairying (पशुपालन और डेयरी विभाग)","ICMR","Ministry of Health"],"correct_option":1,"answer":"Department of Animal Husbandry and Dairying (पशुपालन और डेयरी विभाग)","explanation":"Correct answer: Department of Animal Husbandry and Dairying (पशुपालन और डेयरी विभाग). (सही उत्तर: Department of Animal Husbandry and Dairying (पशुपालन और डेयरी विभाग)।)"},{"number":146,"type":"mcq","question":"Until which year was the Fortified Rice scheme extended? (फोर्टिफाइड राइस योजना किस वर्ष तक बढ़ाई गई?)","options":["December 2026","December 2028 (दिसंबर 2028)","March 2027","December 2030"],"correct_option":1,"answer":"December 2028 (दिसंबर 2028)","explanation":"Correct answer: December 2028 (दिसंबर 2028). (सही उत्तर: December 2028 (दिसंबर 2028)।)"},{"number":147,"type":"mcq","question":"What was India's global rank in solar power generation cited by IRENA? (IRENA के अनुसार सौर ऊर्जा उत्पादन में भारत की वैश्विक रैंक क्या थी?)","options":["Second (दूसरा)","Third (तीसरा)","Fourth (चौथा)","Fifth (पाँचवाँ)"],"correct_option":1,"answer":"Third (तीसरा)","explanation":"Correct answer: Third (तीसरा). (सही उत्तर: Third (तीसरा)।)"},{"number":148,"type":"mcq","question":"In which city did IEPFA open an Investor Service Centre? (IEPFA ने निवेशक सेवा केंद्र किस शहर में खोला?)","options":["Mumbai (मुंबई)","Hyderabad (हैदराबाद)","Chennai (चेन्नई)","Kolkata (कोलकाता)"],"correct_option":1,"answer":"Hyderabad (हैदराबाद)","explanation":"Correct answer: Hyderabad (हैदराबाद). (सही उत्तर: Hyderabad (हैदराबाद)।)"},{"number":149,"type":"mcq","question":"Which satellite communications company was mentioned with UIDAI Aadhaar authentication? (UIDAI आधार प्रमाणीकरण के संदर्भ में किस उपग्रह संचार कंपनी का उल्लेख हुआ?)","options":["OneWeb","Starlink Satellite Communications Pvt. Ltd.","Kuiper","Hughes India"],"correct_option":1,"answer":"Starlink Satellite Communications Pvt. Ltd.","explanation":"Correct answer: Starlink Satellite Communications Pvt. Ltd.. (सही उत्तर: Starlink Satellite Communications Pvt. Ltd.।)"},{"number":150,"type":"mcq","question":"What is India Post's upgraded postal technology initiative called? (इंडिया पोस्ट की उन्नत डाक प्रौद्योगिकी पहल का नाम क्या है?)","options":["DigiPost 3.0","IT 2.0 – Advanced Postal Technology","DakNet Next","BharatMail"],"correct_option":1,"answer":"IT 2.0 – Advanced Postal Technology","explanation":"Correct answer: IT 2.0 – Advanced Postal Technology. (सही उत्तर: IT 2.0 – Advanced Postal Technology।)"},{"number":151,"type":"mcq","question":"Which three countries were cited in CPEC expansion discussions? (CPEC विस्तार चर्चा में किन तीन देशों का उल्लेख हुआ?)","options":["India, China, Afghanistan","China, Pakistan, Afghanistan","Pakistan, Iran, China","China, Nepal, Pakistan"],"correct_option":1,"answer":"China, Pakistan, Afghanistan","explanation":"Correct answer: China, Pakistan, Afghanistan. (सही उत्तर: China, Pakistan, Afghanistan।)"},{"number":152,"type":"mcq","question":"Who was highlighted as India's longest-serving Union Home Minister? (भारत के सबसे लंबे समय तक सेवा देने वाले केंद्रीय गृह मंत्री के रूप में किसका उल्लेख हुआ?)","options":["Amit Shah (अमित शाह)","Rajnath Singh","P. Chidambaram","L.K. Advani"],"correct_option":0,"answer":"Amit Shah (अमित शाह)","explanation":"Correct answer: Amit Shah (अमित शाह). (सही उत्तर: Amit Shah (अमित शाह)।)"},{"number":153,"type":"mcq","question":"Which app was launched for Gram Sabha governance? (ग्राम सभा शासन के लिए कौन सा ऐप लॉन्च किया गया?)","options":["GramSetu","Sabhasaar (सभासार)","PanchayatMitra","JanSabha"],"correct_option":1,"answer":"Sabhasaar (सभासार)","explanation":"Correct answer: Sabhasaar (सभासार). (सही उत्तर: Sabhasaar (सभासार)।)"},{"number":154,"type":"mcq","question":"Which state was selected for initial rollout of Sabhasaar? (सभासार के प्रारंभिक उपयोग के लिए किस राज्य का चयन हुआ?)","options":["Kerala","Tripura (त्रिपुरा)","Telangana","Bihar"],"correct_option":1,"answer":"Tripura (त्रिपुरा)","explanation":"Correct answer: Tripura (त्रिपुरा). (सही उत्तर: Tripura (त्रिपुरा)।)"},{"number":155,"type":"mcq","question":"What is the primary objective of BharatNet? (भारतनेट का मुख्य उद्देश्य क्या है?)","options":["Railway electrification","Broadband internet connectivity to villages (गाँवों को ब्रॉडबैंड इंटरनेट)","Urban metro expansion","EV charging highways"],"correct_option":1,"answer":"Broadband internet connectivity to villages (गाँवों को ब्रॉडबैंड इंटरनेट)","explanation":"Correct answer: Broadband internet connectivity to villages (गाँवों को ब्रॉडबैंड इंटरनेट). (सही उत्तर: Broadband internet connectivity to villages (गाँवों को ब्रॉडबैंड इंटरनेट)।)"},{"number":156,"type":"mcq","question":"Nuakhai is primarily celebrated in which state? (नुआखाई मुख्य रूप से किस राज्य में मनाया जाता है?)","options":["Karnataka","Odisha (ओडिशा)","West Bengal","Assam"],"correct_option":1,"answer":"Odisha (ओडिशा)","explanation":"Correct answer: Odisha (ओडिशा). (सही उत्तर: Odisha (ओडिशा)।)"},{"number":157,"type":"mcq","question":"The historical kingdom of Kamarupa is associated with which present-day state? (ऐतिहासिक कामरूप राज्य वर्तमान के किस राज्य से जुड़ा है?)","options":["Madhya Pradesh","Assam (असम)","Rajasthan","Bihar"],"correct_option":1,"answer":"Assam (असम)","explanation":"Correct answer: Assam (असम). (सही उत्तर: Assam (असम)।)"},{"number":158,"type":"mcq","question":"Kota-Bundi greenfield airport project is in which state? (कोटा-बूंदी ग्रीनफील्ड हवाई अड्डा परियोजना किस राज्य में है?)","options":["Gujarat","Rajasthan (राजस्थान)","Madhya Pradesh","Uttar Pradesh"],"correct_option":1,"answer":"Rajasthan (राजस्थान)","explanation":"Correct answer: Rajasthan (राजस्थान). (सही उत्तर: Rajasthan (राजस्थान)।)"},{"number":159,"type":"mcq","question":"Which employment scheme was slated to take effect from 1 August 2025? (1 अगस्त 2025 से लागू होने वाली रोजगार योजना कौन सी थी?)","options":["PM-SVANidhi","PM-VBRY (Viksit Bharat Rojgar Yojana)","PM-Vishwakarma","NREGA 2.0"],"correct_option":1,"answer":"PM-VBRY (Viksit Bharat Rojgar Yojana)","explanation":"Correct answer: PM-VBRY (Viksit Bharat Rojgar Yojana). (सही उत्तर: PM-VBRY (Viksit Bharat Rojgar Yojana)।)"},{"number":160,"type":"mcq","question":"Which Delhi corridor projects were cited as worth about ₹11,000 crore? (लगभग ₹11,000 करोड़ की किन दिल्ली कॉरिडोर परियोजनाओं का उल्लेख हुआ?)","options":["Eastern Peripheral and Meerut Expressway","Dwarka Expressway and UER-II","DND Flyway and Barapullah","Signature Bridge and Ring Road"],"correct_option":1,"answer":"Dwarka Expressway and UER-II","explanation":"Correct answer: Dwarka Expressway and UER-II. (सही उत्तर: Dwarka Expressway and UER-II।)"}]},"September_2025":{"month_number":9,"title":"सितंबर 2025 – Top 20 Current Affairs","status":"published","questions":[{"number":161,"type":"mcq","question":"How many startups were included in the inaugural BHARATI cohort? (BHARATI के पहले समूह में कितने स्टार्टअप शामिल थे?)","options":["50","100","200","250"],"correct_option":1,"answer":"100","explanation":"Correct answer: 100. (सही उत्तर: 100।)"},{"number":162,"type":"mcq","question":"What agri-food export target by 2030 was associated with APEDA's BHARATI initiative? (APEDA की BHARATI पहल से जुड़ा 2030 तक कृषि-खाद्य निर्यात लक्ष्य क्या था?)","options":["USD 25 billion","USD 50 billion","USD 75 billion","USD 100 billion"],"correct_option":1,"answer":"USD 50 billion","explanation":"Correct answer: USD 50 billion. (सही उत्तर: USD 50 billion।)"},{"number":163,"type":"mcq","question":"Under ESIC Amnesty Scheme 2025, what portion of disputed damages is required? (ESIC एमनेस्टी योजना 2025 में विवादित हर्जाने का कितना हिस्सा देना है?)","options":["5%","10%","25%","50%"],"correct_option":1,"answer":"10%","explanation":"Correct answer: 10%. (सही उत्तर: 10%।)"},{"number":164,"type":"mcq","question":"What is the tenure of the Critical Mineral Recycling Incentive Scheme? (क्रिटिकल मिनरल रीसाइक्लिंग प्रोत्साहन योजना की अवधि कितनी है?)","options":["4 years (4 वर्ष)","6 years (6 वर्ष)","8 years (8 वर्ष)","10 years (10 वर्ष)"],"correct_option":1,"answer":"6 years (6 वर्ष)","explanation":"Correct answer: 6 years (6 वर्ष). (सही उत्तर: 6 years (6 वर्ष)।)"},{"number":165,"type":"mcq","question":"What is the maximum incentive cap per large recycler entity? (बड़े रीसायकलर के लिए प्रति इकाई अधिकतम प्रोत्साहन सीमा क्या है?)","options":["₹25 crore","₹50 crore","₹75 crore","₹100 crore"],"correct_option":1,"answer":"₹50 crore","explanation":"Correct answer: ₹50 crore. (सही उत्तर: ₹50 crore।)"},{"number":166,"type":"mcq","question":"Which agency was designated under Environment Audit Rules 2025? (पर्यावरण ऑडिट नियम 2025 के तहत किस एजेंसी को नामित किया गया?)","options":["CPCB","Environment Audit Designated Agency (EADA)","NGT","BIS"],"correct_option":1,"answer":"Environment Audit Designated Agency (EADA)","explanation":"Correct answer: Environment Audit Designated Agency (EADA). (सही उत्तर: Environment Audit Designated Agency (EADA)।)"},{"number":167,"type":"mcq","question":"What was the PMAY-U 2.0 campaign window for urban housing completion? (PMAY-U 2.0 शहरी आवास पूर्णता अभियान की अवधि क्या थी?)","options":["1–30 September 2025","4 September–31 October 2025","15 September–15 November 2025","10 September–31 December 2025"],"correct_option":1,"answer":"4 September–31 October 2025","explanation":"Correct answer: 4 September–31 October 2025. (सही उत्तर: 4 September–31 October 2025।)"},{"number":168,"type":"mcq","question":"What grant ceiling per MedTech startup was cited under INDovation? (INDovation के तहत प्रति MedTech स्टार्टअप अनुदान सीमा क्या थी?)","options":["Up to ₹30 lakh","Up to ₹60 lakh","Up to ₹1 crore","Up to ₹2 crore"],"correct_option":1,"answer":"Up to ₹60 lakh","explanation":"Correct answer: Up to ₹60 lakh. (सही उत्तर: Up to ₹60 lakh।)"},{"number":169,"type":"mcq","question":"Which portable device was cited for detecting traumatic brain injuries? (TBI की पहचान के लिए कौन सा पोर्टेबल उपकरण चर्चित रहा?)","options":["NEUROSCAN","CEREBO","CRANIO-X","MEDIPULSE"],"correct_option":1,"answer":"CEREBO","explanation":"Correct answer: CEREBO. (सही उत्तर: CEREBO।)"},{"number":170,"type":"mcq","question":"Which foundation anniversary did NCERT mark in 2025? (NCERT ने 2025 में कौन सा स्थापना दिवस मनाया?)","options":["60th","65th","70th","75th"],"correct_option":1,"answer":"65th","explanation":"Correct answer: 65th. (सही उत्तर: 65th।)"},{"number":171,"type":"mcq","question":"Which river restoration project was launched by TUDA? (TUDA ने नदी संरक्षण की कौन सी परियोजना शुरू की?)","options":["Operation Nirmal","Operation SWARNA","Mission JalDhara","Project GangaReva"],"correct_option":1,"answer":"Operation SWARNA","explanation":"Correct answer: Operation SWARNA. (सही उत्तर: Operation SWARNA।)"},{"number":172,"type":"mcq","question":"What national safety score was reported in NARI 2025? (NARI 2025 में राष्ट्रीय सुरक्षा स्कोर कितना बताया गया?)","options":["55%","65%","72%","80%"],"correct_option":1,"answer":"65%","explanation":"Correct answer: 65%. (सही उत्तर: 65%।)"},{"number":173,"type":"mcq","question":"Which amoeba was linked to fatal brain infections in Kerala reports? (केरल में घातक मस्तिष्क संक्रमण से कौन सा अमीबा जुड़ा था?)","options":["Entamoeba histolytica","Naegleria fowleri","Acanthamoeba","Giardia lamblia"],"correct_option":1,"answer":"Naegleria fowleri","explanation":"Correct answer: Naegleria fowleri. (सही उत्तर: Naegleria fowleri।)"},{"number":174,"type":"mcq","question":"Which invasive tree species was highlighted in the Nilgiri Biosphere Reserve? (नीलगिरि बायोस्फीयर रिजर्व में किस आक्रामक वृक्ष प्रजाति का उल्लेख हुआ?)","options":["Prosopis juliflora","Senna spectabilis","Lantana camara","Acacia mearnsii"],"correct_option":1,"answer":"Senna spectabilis","explanation":"Correct answer: Senna spectabilis. (सही उत्तर: Senna spectabilis।)"},{"number":175,"type":"mcq","question":"Which commission's report examined the Kaleshwaram project? (कालेश्वरम परियोजना की जांच किस आयोग ने की?)","options":["Justice Srikrishna Commission","PC Ghose Commission","Liberhan Commission","Sarkaria Commission"],"correct_option":1,"answer":"PC Ghose Commission","explanation":"Correct answer: PC Ghose Commission. (सही उत्तर: PC Ghose Commission।)"},{"number":176,"type":"mcq","question":"Which country entered a strategic defence pact with Pakistan in September 2025? (सितंबर 2025 में पाकिस्तान के साथ रणनीतिक रक्षा समझौता किस देश ने किया?)","options":["Qatar","Saudi Arabia","Egypt","Malaysia"],"correct_option":1,"answer":"Saudi Arabia","explanation":"Correct answer: Saudi Arabia. (सही उत्तर: Saudi Arabia।)"},{"number":177,"type":"mcq","question":"Which American chess player defeated D. Gukesh at FIDE Grand Swiss 2025? (FIDE ग्रैंड स्विस 2025 में डी. गुकेश को किस अमेरिकी खिलाड़ी ने हराया?)","options":["Hans Niemann","Abhimanyu Mishra","Ray Robson","Sam Sevian"],"correct_option":1,"answer":"Abhimanyu Mishra","explanation":"Correct answer: Abhimanyu Mishra. (सही उत्तर: Abhimanyu Mishra।)"},{"number":178,"type":"mcq","question":"Who won gold in senior men's 1,000m sprint in the cited skating update? (सीनियर पुरुष 1000 मीटर स्प्रिंट में स्वर्ण किसने जीता?)","options":["Vikram Ingale","Velkumar","Aarthy Kasturi Raj","Siddharth Rao"],"correct_option":1,"answer":"Velkumar","explanation":"Correct answer: Velkumar. (सही उत्तर: Velkumar।)"},{"number":179,"type":"mcq","question":"What was the reduced statutory processing time for BA/BE test licence applications? (BA/BE परीक्षण लाइसेंस आवेदनों की घटाई गई वैधानिक समय-सीमा क्या थी?)","options":["30 days","45 days","60 days","75 days"],"correct_option":1,"answer":"45 days","explanation":"Correct answer: 45 days. (सही उत्तर: 45 days।)"},{"number":180,"type":"mcq","question":"Which new category was added to NIRF 2025? (NIRF 2025 में कौन सी नई श्रेणी जोड़ी गई?)","options":["Innovation & Patents","Sustainable Development Goals (SDGs)","Digital Education","Green Campus"],"correct_option":1,"answer":"Sustainable Development Goals (SDGs)","explanation":"Correct answer: Sustainable Development Goals (SDGs). (सही उत्तर: Sustainable Development Goals (SDGs)।)"}]},"October_2025":{"month_number":10,"title":"अक्टूबर 2025 – Top 20 Current Affairs","status":"published","questions":[{"number":181,"type":"mcq","question":"Which Hungarian author won the 2025 Nobel Prize in Literature? (2025 साहित्य नोबेल किस हंगेरियन लेखक ने जीता?)","options":["Jon Fosse","László Krasznahorkai","Han Kang","Mircea Cărtărescu"],"correct_option":1,"answer":"László Krasznahorkai","explanation":"Correct answer: László Krasznahorkai. (सही उत्तर: László Krasznahorkai।)"},{"number":182,"type":"mcq","question":"Who won the 2025 Nobel Peace Prize? (2025 नोबेल शांति पुरस्कार किसे मिला?)","options":["Narges Mohammadi","María Corina Machado","Svetlana Tikhanovskaya","Alexei Navalny"],"correct_option":1,"answer":"María Corina Machado","explanation":"Correct answer: María Corina Machado. (सही उत्तर: María Corina Machado।)"},{"number":183,"type":"mcq","question":"Which three economists shared the 2025 economics prize? (2025 अर्थशास्त्र पुरस्कार किन तीन अर्थशास्त्रियों को मिला?)","options":["Daron Acemoglu, Simon Johnson, James Robinson","Joel Mokyr, Philippe Aghion, Peter Howitt","Claudia Goldin, Esther Duflo, Abhijit Banerjee","Paul Romer, William Nordhaus, Bengt Holmström"],"correct_option":1,"answer":"Joel Mokyr, Philippe Aghion, Peter Howitt","explanation":"Correct answer: Joel Mokyr, Philippe Aghion, Peter Howitt. (सही उत्तर: Joel Mokyr, Philippe Aghion, Peter Howitt।)"},{"number":184,"type":"mcq","question":"What discovery earned the 2025 Nobel Prize in Physics? (2025 भौतिकी नोबेल किस खोज के लिए मिला?)","options":["Exoplanet transit spectroscopy","Macroscopic quantum tunnelling and energy quantisation in an electric circuit","Gravitational wave interferometry","Topological insulators"],"correct_option":1,"answer":"Macroscopic quantum tunnelling and energy quantisation in an electric circuit","explanation":"Correct answer: Macroscopic quantum tunnelling and energy quantisation in an electric circuit. (सही उत्तर: Macroscopic quantum tunnelling and energy quantisation in an electric circuit।)"},{"number":185,"type":"mcq","question":"What breakthrough earned the 2025 Nobel Prize in Chemistry? (2025 रसायन विज्ञान नोबेल किस उपलब्धि के लिए मिला?)","options":["CRISPR-Cas9 gene editing","Development of metal–organic frameworks","Lithium-ion battery cathodes","Click chemistry"],"correct_option":1,"answer":"Development of metal–organic frameworks","explanation":"Correct answer: Development of metal–organic frameworks. (सही उत्तर: Development of metal–organic frameworks।)"},{"number":186,"type":"mcq","question":"Where was the 8th ISA Assembly held? (ISA की 8वीं सभा कहाँ आयोजित हुई?)","options":["Bengaluru","Bharat Mandapam, New Delhi","Gandhinagar","Hyderabad"],"correct_option":1,"answer":"Bharat Mandapam, New Delhi","explanation":"Correct answer: Bharat Mandapam, New Delhi. (सही उत्तर: Bharat Mandapam, New Delhi।)"},{"number":187,"type":"mcq","question":"What was the theme of the 8th ISA Assembly? (ISA की 8वीं सभा की थीम क्या थी?)","options":["Solar for Every Home","One Sun, One World, One Shared Resolve","Green Grids 2030","Clean Energy South"],"correct_option":1,"answer":"One Sun, One World, One Shared Resolve","explanation":"Correct answer: One Sun, One World, One Shared Resolve. (सही उत्तर: One Sun, One World, One Shared Resolve।)"},{"number":188,"type":"mcq","question":"Which city hosted UNCTAD's 16th session? (UNCTAD के 16वें सत्र की मेजबानी किस शहर ने की?)","options":["Vienna","Geneva","Nairobi","Paris"],"correct_option":1,"answer":"Geneva","explanation":"Correct answer: Geneva. (सही उत्तर: Geneva।)"},{"number":189,"type":"mcq","question":"Which ministry launched SOAR for AI readiness? (AI तत्परता के लिए SOAR किस मंत्रालय ने शुरू किया?)","options":["Ministry of Electronics and IT","Ministry of Skill Development and Entrepreneurship","Ministry of Education","Ministry of Science and Technology"],"correct_option":1,"answer":"Ministry of Skill Development and Entrepreneurship","explanation":"Correct answer: Ministry of Skill Development and Entrepreneurship. (सही उत्तर: Ministry of Skill Development and Entrepreneurship।)"},{"number":190,"type":"mcq","question":"Indi Lime GI-tagged cultivation is associated with which state? (GI-टैग इंडी लाइम की खेती किस राज्य से जुड़ी है?)","options":["Kerala","Karnataka","Tamil Nadu","Andhra Pradesh"],"correct_option":1,"answer":"Karnataka","explanation":"Correct answer: Karnataka. (सही उत्तर: Karnataka।)"},{"number":191,"type":"mcq","question":"Barnawapara Wildlife Sanctuary is located in which state? (बरनावापारा वन्यजीव अभयारण्य किस राज्य में है?)","options":["Madhya Pradesh","Chhattisgarh","Odisha","Jharkhand"],"correct_option":1,"answer":"Chhattisgarh","explanation":"Correct answer: Chhattisgarh. (सही उत्तर: Chhattisgarh।)"},{"number":192,"type":"mcq","question":"Which shipyard delivered Mahe ASW-SWC to the Navy? (माहे ASW-SWC पोत नौसेना को किस शिपयार्ड ने सौंपा?)","options":["Mazagon Dock Shipbuilders","Cochin Shipyard Limited","Garden Reach Shipbuilders","Goa Shipyard"],"correct_option":1,"answer":"Cochin Shipyard Limited","explanation":"Correct answer: Cochin Shipyard Limited. (सही उत्तर: Cochin Shipyard Limited।)"},{"number":193,"type":"mcq","question":"Which railway zone introduced IDS to prevent elephant-train collisions? (हाथी-ट्रेन टक्कर रोकने के लिए IDS किस रेलवे जोन ने शुरू किया?)","options":["South Eastern Railway","Northeast Frontier Railway","East Central Railway","Southern Railway"],"correct_option":1,"answer":"Northeast Frontier Railway","explanation":"Correct answer: Northeast Frontier Railway. (सही उत्तर: Northeast Frontier Railway।)"},{"number":194,"type":"mcq","question":"Under which Act was the National Biodiversity Authority established? (राष्ट्रीय जैव विविधता प्राधिकरण किस अधिनियम के तहत स्थापित हुआ?)","options":["Wildlife Protection Act 1972","Biological Diversity Act 2002","Forest Conservation Act 1980","Environment Protection Act 1986"],"correct_option":1,"answer":"Biological Diversity Act 2002","explanation":"Correct answer: Biological Diversity Act 2002. (सही उत्तर: Biological Diversity Act 2002।)"},{"number":195,"type":"mcq","question":"What is the primary focus of CAMI? (CAMI का मुख्य उद्देश्य क्या है?)","options":["Livestock vaccination","Conserving migratory mammal species","Alpine forestry","Desert irrigation"],"correct_option":1,"answer":"Conserving migratory mammal species","explanation":"Correct answer: Conserving migratory mammal species. (सही उत्तर: Conserving migratory mammal species।)"},{"number":196,"type":"mcq","question":"Which hashtag marked International Snow Leopard Day in India? (भारत में अंतर्राष्ट्रीय हिम तेंदुआ दिवस के लिए कौन सा हैशटैग इस्तेमाल हुआ?)","options":["#SaveSnowLeopard","#23for23","#HimalayaWild","#SnowGuard25"],"correct_option":1,"answer":"#23for23","explanation":"Correct answer: #23for23. (सही उत्तर: #23for23।)"},{"number":197,"type":"mcq","question":"Which parasitic wasp was released to control cassava mealybug? (कसावा मिलीबग नियंत्रण के लिए कौन सी परजीवी ततैया छोड़ी गई?)","options":["Trichogramma chilonis","Anagyrus lopezi","Encarsia formosa","Bracon hebetor"],"correct_option":1,"answer":"Anagyrus lopezi","explanation":"Correct answer: Anagyrus lopezi. (सही उत्तर: Anagyrus lopezi।)"},{"number":198,"type":"mcq","question":"Which Indian bank was highlighted as World's Best Consumer Bank 2025? (वर्ल्ड्स बेस्ट कंज्यूमर बैंक 2025 के रूप में किस भारतीय बैंक का उल्लेख हुआ?)","options":["HDFC Bank","State Bank of India (SBI)","ICICI Bank","Axis Bank"],"correct_option":1,"answer":"State Bank of India (SBI)","explanation":"Correct answer: State Bank of India (SBI). (सही उत्तर: State Bank of India (SBI)।)"},{"number":199,"type":"mcq","question":"Which district was cited as India's first child-marriage-free district? (भारत का पहला बाल विवाह-मुक्त जिला किसे बताया गया?)","options":["Kangra","Balod","Ganjam","Wayanad"],"correct_option":1,"answer":"Balod","explanation":"Correct answer: Balod. (सही उत्तर: Balod।)"},{"number":200,"type":"mcq","question":"Which rail-based strategic missile test featured in October 2025 updates? (अक्टूबर 2025 के अपडेट में किस रेल-आधारित रणनीतिक मिसाइल परीक्षण का उल्लेख हुआ?)","options":["Prithvi-II","Agni-Prime","Shaurya","K-4"],"correct_option":1,"answer":"Agni-Prime","explanation":"Correct answer: Agni-Prime. (सही उत्तर: Agni-Prime।)"}]},"November_2025":{"month_number":11,"title":"नवंबर 2025 – Top 20 Current Affairs","status":"published","questions":[{"number":201,"type":"mcq","question":"Who became the 53rd Chief Justice of India on 24 November 2025? (24 नवंबर 2025 को भारत के 53वें मुख्य न्यायाधीश कौन बने?)","options":["Justice B.R. Gavai","Justice Surya Kant","Justice N.V. Ramana","Justice D.Y. Chandrachud"],"correct_option":1,"answer":"Justice Surya Kant","explanation":"Correct answer: Justice Surya Kant. (सही उत्तर: Justice Surya Kant।)"},{"number":202,"type":"mcq","question":"Where was the 20th G20 Leaders' Summit held? (20वां G20 शिखर सम्मेलन कहाँ आयोजित हुआ?)","options":["New Delhi, India","Rio de Janeiro, Brazil","Johannesburg, South Africa","Cairo, Egypt"],"correct_option":2,"answer":"Johannesburg, South Africa","explanation":"Correct answer: Johannesburg, South Africa. (सही उत्तर: Johannesburg, South Africa।)"},{"number":203,"type":"mcq","question":"Which city hosted COP30 in November 2025? (नवंबर 2025 में COP30 की मेजबानी किस शहर ने की?)","options":["Dubai, UAE","Belém, Brazil","Baku, Azerbaijan","New Delhi, India"],"correct_option":1,"answer":"Belém, Brazil","explanation":"Correct answer: Belém, Brazil. (सही उत्तर: Belém, Brazil।)"},{"number":204,"type":"mcq","question":"Nitish Kumar took oath as Bihar Chief Minister for which time in November 2025? (नीतीश कुमार ने बिहार के मुख्यमंत्री के रूप में कितनीवीं बार शपथ ली?)","options":["8th","9th","10th","11th"],"correct_option":2,"answer":"10th","explanation":"Correct answer: 10th. (सही उत्तर: 10th।)"},{"number":205,"type":"mcq","question":"What was the outlay for the Rare Earth Permanent Magnet manufacturing scheme? (रेयर अर्थ परमानेंट मैग्नेट निर्माण योजना का कुल परिव्यय कितना था?)","options":["₹5,000 crore","₹7,280 crore","₹10,000 crore","₹3,500 crore"],"correct_option":1,"answer":"₹7,280 crore","explanation":"Correct answer: ₹7,280 crore. (सही उत्तर: ₹7,280 crore।)"},{"number":206,"type":"mcq","question":"Which American company was linked to the HAL Tejas Mk-1A engine deal? (HAL तेजस Mk-1A इंजन सौदे से कौन सी अमेरिकी कंपनी जुड़ी थी?)","options":["Lockheed Martin","General Electric (GE)","Pratt & Whitney","Boeing"],"correct_option":1,"answer":"General Electric (GE)","explanation":"Correct answer: General Electric (GE). (सही उत्तर: General Electric (GE)।)"},{"number":207,"type":"mcq","question":"Which Katihar district lake was designated a Ramsar site? (कटिहार जिले की किस झील को रामसर स्थल घोषित किया गया?)","options":["Kanwar Lake","Gogabeel Lake","Kusheshwar Asthan","Moti Jheel"],"correct_option":1,"answer":"Gogabeel Lake","explanation":"Correct answer: Gogabeel Lake. (सही उत्तर: Gogabeel Lake।)"},{"number":208,"type":"mcq","question":"Which state was directed to notify Saranda Forest as a wildlife sanctuary? (सरंडा वन को अभयारण्य घोषित करने का निर्देश किस राज्य को दिया गया?)","options":["Odisha","Jharkhand","Chhattisgarh","West Bengal"],"correct_option":1,"answer":"Jharkhand","explanation":"Correct answer: Jharkhand. (सही उत्तर: Jharkhand।)"},{"number":209,"type":"mcq","question":"According to FAO SOFA 2025, what is the primary driver of global deforestation? (FAO SOFA 2025 के अनुसार वैश्विक वनों की कटाई का मुख्य कारण क्या है?)","options":["Mining","Agriculture","Urbanization","Timber logging"],"correct_option":1,"answer":"Agriculture","explanation":"Correct answer: Agriculture. (सही उत्तर: Agriculture।)"},{"number":210,"type":"mcq","question":"Which organization released the Global TB Report 2025? (ग्लोबल टीबी रिपोर्ट 2025 किस संगठन ने जारी की?)","options":["UNDP","World Health Organization (WHO)","UNICEF","World Bank"],"correct_option":1,"answer":"World Health Organization (WHO)","explanation":"Correct answer: World Health Organization (WHO). (सही उत्तर: World Health Organization (WHO)।)"},{"number":211,"type":"mcq","question":"What is the AI-based freight wagon locking monitoring system called? (AI-आधारित मालगाड़ी लॉकिंग मॉनिटरिंग सिस्टम का नाम क्या है?)","options":["KAVACH","DRISHTI","RAKSHAK","SAARTHI"],"correct_option":1,"answer":"DRISHTI","explanation":"Correct answer: DRISHTI. (सही उत्तर: DRISHTI।)"},{"number":212,"type":"mcq","question":"Which state launched Khushi Shala for classes 1–5? (कक्षा 1–5 के लिए खुशी शाला किस राज्य ने शुरू की?)","options":["Gujarat","Rajasthan","Madhya Pradesh","Haryana"],"correct_option":1,"answer":"Rajasthan","explanation":"Correct answer: Rajasthan. (सही उत्तर: Rajasthan।)"},{"number":213,"type":"mcq","question":"Which South American country was cited as first to officially acknowledge Ayurveda? (आयुर्वेद को आधिकारिक मान्यता देने वाला पहला दक्षिण अमेरिकी देश कौन बताया गया?)","options":["Argentina","Brazil","Chile","Peru"],"correct_option":1,"answer":"Brazil","explanation":"Correct answer: Brazil. (सही उत्तर: Brazil।)"},{"number":214,"type":"mcq","question":"Which India-UK joint military exercise began its 8th edition in November 2025? (नवंबर 2025 में भारत-यूके संयुक्त सैन्य अभ्यास का 8वां संस्करण कौन सा शुरू हुआ?)","options":["Indradhanush","Ajeya Warrior-25","Konkan","Cobra Warrior"],"correct_option":1,"answer":"Ajeya Warrior-25","explanation":"Correct answer: Ajeya Warrior-25. (सही उत्तर: Ajeya Warrior-25।)"},{"number":215,"type":"mcq","question":"Where was the Grand Egyptian Museum inaugurated? (ग्रैंड इजिप्शियन म्यूजियम का उद्घाटन कहाँ हुआ?)","options":["Karnak Temple","Near Giza Pyramids","Luxor Valley","Alexandria Lighthouse"],"correct_option":1,"answer":"Near Giza Pyramids","explanation":"Correct answer: Near Giza Pyramids. (सही उत्तर: Near Giza Pyramids।)"},{"number":216,"type":"mcq","question":"Which Odisha beach received Blue Flag certification for the 7th consecutive time? (लगातार सातवीं बार ब्लू फ्लैग प्रमाणन पाने वाला ओडिशा का समुद्र तट कौन सा है?)","options":["Chandipur Beach","Puri Golden Beach","Gopalpur Beach","Konark Beach"],"correct_option":1,"answer":"Puri Golden Beach","explanation":"Correct answer: Puri Golden Beach. (सही उत्तर: Puri Golden Beach।)"},{"number":217,"type":"mcq","question":"Under which Article is the Finance Commission constituted? (वित्त आयोग का गठन किस अनुच्छेद के तहत होता है?)","options":["Article 275","Article 280","Article 282","Article 265"],"correct_option":1,"answer":"Article 280","explanation":"Correct answer: Article 280. (सही उत्तर: Article 280।)"},{"number":218,"type":"mcq","question":"Which ministry launched the National Action Plan on AMR 2025–29? (AMR पर राष्ट्रीय कार्य योजना 2025–29 किस मंत्रालय ने शुरू की?)","options":["Ministry of Environment","Ministry of Health and Family Welfare","Ministry of Agriculture","Ministry of Science and Technology"],"correct_option":1,"answer":"Ministry of Health and Family Welfare","explanation":"Correct answer: Ministry of Health and Family Welfare. (सही उत्तर: Ministry of Health and Family Welfare।)"},{"number":219,"type":"mcq","question":"Which country announced it would host the Global Big Cats Summit in 2026? (2026 में ग्लोबल बिग कैट्स समिट की मेजबानी किस देश ने घोषित की?)","options":["South Africa","India","Brazil","Nepal"],"correct_option":1,"answer":"India","explanation":"Correct answer: India. (सही उत्तर: India।)"},{"number":220,"type":"mcq","question":"Which state won first prize in the Best State category at National Water Awards 2025? (राष्ट्रीय जल पुरस्कार 2025 में सर्वश्रेष्ठ राज्य का प्रथम पुरस्कार किसने जीता?)","options":["Uttar Pradesh","Maharashtra","Gujarat","Tamil Nadu"],"correct_option":0,"answer":"Uttar Pradesh","explanation":"Correct answer: Uttar Pradesh. (सही उत्तर: Uttar Pradesh।)"}]},"December_2025":{"month_number":12,"title":"दिसंबर 2025 – Top 20 Current Affairs","status":"published","questions":[{"number":221,"type":"mcq","question":"Which initiative was launched to help citizens reclaim unclaimed financial assets? (लावारिस वित्तीय संपत्तियों पर दावा करने में नागरिकों की मदद के लिए कौन सी पहल शुरू हुई?)","options":["Jan Dhan Suraksha","Your Money, Your Right","Nidhi Setu","Bharat Claim Portal"],"correct_option":1,"answer":"Your Money, Your Right","explanation":"Correct answer: Your Money, Your Right. (सही उत्तर: Your Money, Your Right।)"},{"number":222,"type":"mcq","question":"Rakhigarhi is associated with which ancient river system? (राखीगढ़ी किस प्राचीन नदी तंत्र से जुड़ा है?)","options":["Yamuna River","Saraswati River","Ghaggar-Hakra lower basin","Sutlej River"],"correct_option":1,"answer":"Saraswati River","explanation":"Correct answer: Saraswati River. (सही उत्तर: Saraswati River।)"},{"number":223,"type":"mcq","question":"Which programme certifies coastal villages as tsunami-ready? (तटीय गांवों को सुनामी-रेडी प्रमाणित करने वाला कार्यक्रम कौन सा है?)","options":["Sendai Framework","UNESCO/IOC Tsunami Ready Programme","WMO Coastal Alert","UNEP Marine Pact"],"correct_option":1,"answer":"UNESCO/IOC Tsunami Ready Programme","explanation":"Correct answer: UNESCO/IOC Tsunami Ready Programme. (सही उत्तर: UNESCO/IOC Tsunami Ready Programme।)"},{"number":224,"type":"mcq","question":"Which country was selected to chair the Kimberley Process from 1 January 2026? (1 जनवरी 2026 से किम्बरले प्रक्रिया की अध्यक्षता के लिए कौन सा देश चुना गया?)","options":["Botswana","India","South Africa","Namibia"],"correct_option":1,"answer":"India","explanation":"Correct answer: India. (सही उत्तर: India।)"},{"number":225,"type":"mcq","question":"What is the primary objective of the Kimberley Process? (किम्बरले प्रक्रिया का मुख्य उद्देश्य क्या है?)","options":["Regulate gold reserves","Prevent trade in conflict diamonds","Certify rare earth mines","Track maritime fuel"],"correct_option":1,"answer":"Prevent trade in conflict diamonds","explanation":"Correct answer: Prevent trade in conflict diamonds. (सही उत्तर: Prevent trade in conflict diamonds।)"},{"number":226,"type":"mcq","question":"Which DRDO air-defence missile system completed User Evaluation Trials? (DRDO की किस वायु-रक्षा मिसाइल प्रणाली ने उपयोगकर्ता मूल्यांकन परीक्षण पूरे किए?)","options":["Akash-Prime","Akash-NG","QRSAM","MRSAM"],"correct_option":1,"answer":"Akash-NG","explanation":"Correct answer: Akash-NG. (सही उत्तर: Akash-NG।)"},{"number":227,"type":"mcq","question":"Under which Act is the Bureau of Port Security proposed as a statutory body? (ब्यूरो ऑफ पोर्ट सिक्योरिटी को किस अधिनियम के तहत वैधानिक संस्था बनाने का प्रस्ताव है?)","options":["Major Port Authorities Act 2021","Merchant Shipping Act 2025","Customs Act 1962","Indian Ports Act 1908"],"correct_option":1,"answer":"Merchant Shipping Act 2025","explanation":"Correct answer: Merchant Shipping Act 2025. (सही उत्तर: Merchant Shipping Act 2025।)"},{"number":228,"type":"mcq","question":"Bheja-Bakaur Bridge in Bihar is associated with which river? (बिहार का भेजा-बकौर पुल किस नदी से जुड़ा है?)","options":["Gandak River","Kosi River","Bagmati River","Kamla River"],"correct_option":1,"answer":"Kosi River","explanation":"Correct answer: Kosi River. (सही उत्तर: Kosi River।)"},{"number":229,"type":"mcq","question":"Which wildlife sanctuary in Dudhwa Tiger Reserve was cited in the Dharmapur Range report? (धर्मापुर रेंज रिपोर्ट में दुधवा टाइगर रिजर्व का कौन सा अभयारण्य चर्चित था?)","options":["Kishanpur Wildlife Sanctuary","Katarniaghat Wildlife Sanctuary","Pilibhit Tiger Reserve","Sohagibarwa"],"correct_option":1,"answer":"Katarniaghat Wildlife Sanctuary","explanation":"Correct answer: Katarniaghat Wildlife Sanctuary. (सही उत्तर: Katarniaghat Wildlife Sanctuary।)"},{"number":230,"type":"mcq","question":"Which Coast Guard Pollution Control Vessel was inducted at Goa Shipyard? (गोवा शिपयार्ड में कौन सा तटरक्षक प्रदूषण नियंत्रण पोत शामिल हुआ?)","options":["Samudra Prahari","Samudra Pratap","Samudra Pavak","Samudra Rakshak"],"correct_option":1,"answer":"Samudra Pratap","explanation":"Correct answer: Samudra Pratap. (सही उत्तर: Samudra Pratap।)"},{"number":231,"type":"mcq","question":"Who authored Economic Empowerment of Bharat in the Modi Era? (Economic Empowerment of Bharat in the Modi Era पुस्तक के लेखक कौन हैं?)","options":["Arvind Panagariya","Prof. (Dr.) Sikander Kumar","Bibek Debroy","Sanjeev Sanyal"],"correct_option":1,"answer":"Prof. (Dr.) Sikander Kumar","explanation":"Correct answer: Prof. (Dr.) Sikander Kumar. (सही उत्तर: Prof. (Dr.) Sikander Kumar।)"},{"number":232,"type":"mcq","question":"Under which ministry does the Quality Council of India function? (क्वालिटी काउंसिल ऑफ इंडिया किस मंत्रालय के अधीन कार्य करता है?)","options":["Ministry of MSME","Ministry of Commerce and Industry","Ministry of Science and Technology","Ministry of Consumer Affairs"],"correct_option":1,"answer":"Ministry of Commerce and Industry","explanation":"Correct answer: Ministry of Commerce and Industry. (सही उत्तर: Ministry of Commerce and Industry।)"},{"number":233,"type":"mcq","question":"Parvati-Arga Bird Sanctuary is located in which UP district? (पार्वती-अरगा पक्षी अभयारण्य उत्तर प्रदेश के किस जिले में है?)","options":["Bahraich","Gonda","Barabanki","Shravasti"],"correct_option":1,"answer":"Gonda","explanation":"Correct answer: Gonda. (सही उत्तर: Gonda।)"},{"number":234,"type":"mcq","question":"Lantana camara is what type of species? (लैंटाना कैमरा किस प्रकार की प्रजाति है?)","options":["Endemic medicinal herb","Invasive alien plant species","Mangrove tree","Alpine fern"],"correct_option":1,"answer":"Invasive alien plant species","explanation":"Correct answer: Invasive alien plant species. (सही उत्तर: Invasive alien plant species।)"},{"number":235,"type":"mcq","question":"Which ministry implements the Scheme for Promotion of International Cooperation for AYUSH? (AYUSH अंतर्राष्ट्रीय सहयोग संवर्धन योजना कौन सा मंत्रालय लागू करता है?)","options":["Ministry of External Affairs","Ministry of AYUSH","Ministry of Health","Ministry of Commerce"],"correct_option":1,"answer":"Ministry of AYUSH","explanation":"Correct answer: Ministry of AYUSH. (सही उत्तर: Ministry of AYUSH।)"},{"number":236,"type":"mcq","question":"When is World AIDS Day observed? (विश्व एड्स दिवस कब मनाया जाता है?)","options":["10 December","1 December","5 December","20 December"],"correct_option":1,"answer":"1 December","explanation":"Correct answer: 1 December. (सही उत्तर: 1 December।)"},{"number":237,"type":"mcq","question":"Which institute undertook grant-in-aid projects on annatto and Vitamin-E enriched annatto oil? (अन्नाटो और विटामिन-E समृद्ध अन्नाटो तेल परियोजनाओं से कौन सा संस्थान जुड़ा था?)","options":["CSIR–NCL Pune","CSIR–CFTRI Mysuru","CSIR–IICT Hyderabad","ICAR–IARI New Delhi"],"correct_option":1,"answer":"CSIR–CFTRI Mysuru","explanation":"Correct answer: CSIR–CFTRI Mysuru. (सही उत्तर: CSIR–CFTRI Mysuru।)"},{"number":238,"type":"mcq","question":"Which ministry's Malaria Elimination Technical Report 2025 warned about urban malaria risks? (मलेरिया उन्मूलन तकनीकी रिपोर्ट 2025 किस मंत्रालय से जुड़ी थी?)","options":["Ministry of Jal Shakti","Ministry of Health and Family Welfare","Ministry of Panchayati Raj","Ministry of Urban Affairs"],"correct_option":1,"answer":"Ministry of Health and Family Welfare","explanation":"Correct answer: Ministry of Health and Family Welfare. (सही उत्तर: Ministry of Health and Family Welfare।)"},{"number":239,"type":"mcq","question":"Which tolling technology featured in highway modernization updates? (राजमार्ग आधुनिकीकरण अपडेट में कौन सी टोलिंग तकनीक चर्चित थी?)","options":["RFID Gate Pass","Multi-Lane Free Flow (MLFF) Tolling System","QR Booth System","Manual Zone Toll"],"correct_option":1,"answer":"Multi-Lane Free Flow (MLFF) Tolling System","explanation":"Correct answer: Multi-Lane Free Flow (MLFF) Tolling System. (सही उत्तर: Multi-Lane Free Flow (MLFF) Tolling System।)"},{"number":240,"type":"mcq","question":"Which date is observed as World AIDS Day? (विश्व एड्स दिवस किस तारीख को मनाया जाता है?)","options":["10 December","1 December","5 December","20 December"],"correct_option":1,"answer":"1 December","explanation":"Correct answer: 1 December. (सही उत्तर: 1 December।)"}]},
-      "January_2026": {
-        "month_number": 1,
-        "title": "January 2026 – Top 20 Current Affairs",
-        "status": "published",
-        "questions": [
-          {
-            "number": 1,
-            "type": "mcq",
-            "question": "At which summit on 27 January 2026 was the India–EU Free Trade Agreement (FTA) concluded? (27 जनवरी 2026 को किस शिखर सम्मेलन में भारत–यूरोपीय संघ मुक्त व्यापार समझौता (FTA) संपन्न हुआ?)",
-            "options": [
-              "14th India–EU Summit",
-              "15th India–EU Summit",
-              "16th India–EU Summit (16वां भारत-ईयू शिखर सम्मेलन)",
-              "17th India–EU Summit"
-            ],
-            "correct_option": 2,
-            "answer": "16th India–EU Summit",
-            "explanation": "Correct answer: 16th India–EU Summit."
-          },
-          {
-            "number": 2,
-            "type": "mcq",
-            "question": "According to the January 2026 India–EU FTA highlights, what approximate share of global GDP do India and the EU together account for? (जनवरी 2026 के भारत–ईयू FTA विवरण के अनुसार भारत और ईयू मिलकर वैश्विक GDP का लगभग कितना हिस्सा बनाते हैं?)",
-            "options": [
-              "~10%",
-              "~18%",
-              "~25%",
-              "~35%"
-            ],
-            "correct_option": 2,
-            "answer": "~25%",
-            "explanation": "Correct answer: ~25%."
-          },
-          {
-            "number": 3,
-            "type": "mcq",
-            "question": "In the January 2026 trade-access summary for the India–EU FTA, roughly what share of Indian exports by trade value receive preferential entry into the EU? (भारत–ईयू FTA के व्यापारिक विवरण में मूल्य के आधार पर भारतीय निर्यात का लगभग कितना हिस्सा ईयू में वरीयता प्राप्त प्रवेश पाता है?)",
-            "options": [
-              "Over 75%",
-              "Over 85%",
-              "Over 99%",
-              "Exactly 100%"
-            ],
-            "correct_option": 2,
-            "answer": "Over 99%",
-            "explanation": "Correct answer: Over 99%."
-          },
-          {
-            "number": 4,
-            "type": "mcq",
-            "question": "Which climate-related border mechanism is addressed with MFN assurances and technical cooperation under the India–EU FTA framework? (भारत–ईयू FTA ढांचे में MFN आश्वासन और तकनीकी सहयोग के साथ किस जलवायु तंत्र का उल्लेख है?)",
-            "options": [
-              "ETS-2",
-              "CBAM",
-              "REDD+",
-              "CORSIA"
-            ],
-            "correct_option": 1,
-            "answer": "CBAM",
-            "explanation": "Correct answer: CBAM."
-          },
-          {
-            "number": 5,
-            "type": "mcq",
-            "question": "Which Indian database is explicitly recognized under the India–EU FTA IPR/digital provisions to prevent biopiracy? (जैव-चोरी रोकने के लिए भारत–ईयू FTA के प्रावधानों में किस भारतीय डेटाबेस का उल्लेख है?)",
-            "options": [
-              "BharatGen",
-              "Traditional Knowledge Digital Library (पारंपरिक ज्ञान डिजिटल लाइब्रेरी)",
-              "DigiYatra",
-              "IndiaStack"
-            ],
-            "correct_option": 1,
-            "answer": "Traditional Knowledge Digital Library",
-            "explanation": "Correct answer: Traditional Knowledge Digital Library."
-          },
-          {
-            "number": 6,
-            "type": "mcq",
-            "question": "Which labour-intensive Indian export sectors were highlighted for EU tariff elimination up to 10% under the FTA? (FTA के तहत 10% तक ईयू शुल्क समाप्त होने वाले प्रमुख भारतीय निर्यात क्षेत्रों में कौन शामिल हैं?)",
-            "options": [
-              "Coal and crude oil",
-              "Textiles, apparel, leather, marine products, gems and jewellery",
-              "Raw timber and ivory",
-              "Heavy locomotives only"
-            ],
-            "correct_option": 1,
-            "answer": "Textiles, apparel, leather, marine products, gems and jewellery",
-            "explanation": "Correct answer: Textiles, apparel, leather, marine products, gems and jewellery."
-          },
-          {
-            "number": 7,
-            "type": "mcq",
-            "question": "In January 2026 PIB railway-modernization summaries, solar capacity on Indian Railways expanded from 3.68 MW (2014) to what level by November 2025? (जनवरी 2026 के PIB रेलवे अपडेट के अनुसार भारतीय रेलवे की सौर क्षमता 2014 के 3.68 MW से बढ़कर नवंबर 2025 तक कितनी हो गई?)",
-            "options": [
-              "450 MW",
-              "629 MW",
-              "898 MW",
-              "1,250 MW"
-            ],
-            "correct_option": 2,
-            "answer": "898 MW",
-            "explanation": "Correct answer: 898 MW."
-          },
-          {
-            "number": 8,
-            "type": "mcq",
-            "question": "According to the January 2026 fisheries summary, India’s fish production roughly doubled from 95.79 lakh tonnes (2013–14) to what figure in FY 2024–25? (मत्स्य पालन सारांश के अनुसार भारत का मछली उत्पादन 2013–14 के 95.79 लाख टन से बढ़कर FY 2024–25 में कितना हुआ?)",
-            "options": [
-              "142.10 lakh tonnes",
-              "168.40 lakh tonnes",
-              "197.75 lakh tonnes",
-              "225.00 lakh tonnes"
-            ],
-            "correct_option": 2,
-            "answer": "197.75 lakh tonnes",
-            "explanation": "Correct answer: 197.75 lakh tonnes."
-          },
-          {
-            "number": 9,
-            "type": "mcq",
-            "question": "Approximately how many direct and indirect employment opportunities were cited since 2014– 15 in India’s fisheries sector? (2014–15 से मत्स्य पालन क्षेत्र में लगभग कितने प्रत्यक्ष व अप्रत्यक्ष रोजगार अवसरों का उल्लेख किया गया?)",
-            "options": [
-              "34.20 lakh",
-              "52.80 lakh",
-              "74.66 lakh",
-              "90.00 lakh"
-            ],
-            "correct_option": 2,
-            "answer": "74.66 lakh",
-            "explanation": "Correct answer: 74.66 lakh."
-          },
-          {
-            "number": 10,
-            "type": "mcq",
-            "question": "Which ministry oversees the Department of Fisheries highlighted in the January 2026 compilation? (जनवरी 2026 के संकलन में चर्चित मत्स्य पालन विभाग किस मंत्रालय के अंतर्गत आता है?)",
-            "options": [
-              "Ministry of Commerce",
-              "Ministry of Fisheries, Animal Husbandry and Dairying",
-              "Ministry of Earth Sciences",
-              "Ministry of Jal Shakti"
-            ],
-            "correct_option": 1,
-            "answer": "Ministry of Fisheries, Animal Husbandry and Dairying",
-            "explanation": "Correct answer: Ministry of Fisheries, Animal Husbandry and Dairying."
-          },
-          {
-            "number": 11,
-            "type": "mcq",
-            "question": "Which long-term national vision anchors the trade and infrastructure commentary in the January 2026 PIB briefs? (जनवरी 2026 के PIB संक्षेप में व्यापार और अवसंरचना का आधार किस दीर्घकालिक लक्ष्य को बताया गया है?)",
-            "options": [
-              "Digital India 2030",
-              "Viksit Bharat 2047 (विकसित भारत 2047)",
-              "Make in India 1.0",
-              "SagarMala 2035"
-            ],
-            "correct_option": 1,
-            "answer": "Viksit Bharat 2047",
-            "explanation": "Correct answer: Viksit Bharat 2047."
-          },
-          {
-            "number": 12,
-            "type": "mcq",
-            "question": "In the India–EU FTA context, which mobility category is explicitly supported alongside business visitors? (भारत–ईयू FTA के संदर्भ में व्यावसायिक आगंतुकों के साथ किस श्रेणी के लिए सुगम व्यवस्था का उल्लेख है?)",
-            "options": [
-              "Intra-corporate transferees",
-              "Seasonal agricultural conscripts",
-              "Diplomatic asylum seekers",
-              "Unregulated gig couriers"
-            ],
-            "correct_option": 0,
-            "answer": "Intra-corporate transferees",
-            "explanation": "Correct answer: Intra-corporate transferees."
-          },
-          {
-            "number": 13,
-            "type": "mcq",
-            "question": "How is automobile liberalization structured in the India–EU FTA summaries? (भारत–ईयू FTA सारांश में ऑटोमोबाइल उदारीकरण को किस प्रकार रखा गया है?)",
-            "options": [
-              "Immediate full duty removal without limits",
-              "Carefully calibrated, quota-based liberalisation",
-              "Complete ban on EU vehicles",
-              "Duty-free only for commercial trucks"
-            ],
-            "correct_option": 1,
-            "answer": "Carefully calibrated, quota-based liberalisation",
-            "explanation": "Correct answer: Carefully calibrated, quota-based liberalisation."
-          },
-          {
-            "number": 14,
-            "type": "mcq",
-            "question": "Between traction and non-traction uses in Indian Railways’ 898 MW solar figure, how much was for traction? (भारतीय रेलवे की 898 MW सौर क्षमता में ट्रैक्शन (कर्षण) के लिए कितना हिस्सा दर्ज किया गया?)",
-            "options": [
-              "269 MW",
-              "512 MW",
-              "629 MW",
-              "740 MW"
-            ],
-            "correct_option": 2,
-            "answer": "629 MW",
-            "explanation": "Correct answer: 629 MW."
-          },
-          {
-            "number": 15,
-            "type": "mcq",
-            "question": "Which of the following countries was listed behind India’s rail-electrification benchmark in the January 2026 comparison? (जनवरी 2026 की तुलना में रेल विद्युतीकरण के संदर्भ में किन देशों का उल्लेख आया?)",
-            "options": [
-              "Brazil and Mexico",
-              "China and Japan",
-              "Egypt and Kenya",
-              "Canada and Australia"
-            ],
-            "correct_option": 1,
-            "answer": "China and Japan",
-            "explanation": "Correct answer: China and Japan."
-          },
-          {
-            "number": 16,
-            "type": "mcq",
-            "question": "Which declaration is affirmed alongside TRIPS-consistent IPR protection in the India–EU FTA notes? (भारत–ईयू FTA नोट्स में TRIPS-संगत IPR संरक्षण के साथ किस घोषणा की पुष्टि की गई है?)",
-            "options": [
-              "Vienna Declaration",
-              "Doha Declaration (दोहा घोषणा)",
-              "Kyoto Protocol",
-              "Geneva Convention"
-            ],
-            "correct_option": 1,
-            "answer": "Doha Declaration",
-            "explanation": "Correct answer: Doha Declaration."
-          },
-          {
-            "number": 17,
-            "type": "mcq",
-            "question": "Which Indian export-support priority is emphasized to help MSMEs meet EU CBAM and standards norms? (MSMEs को ईयू CBAM और मानकों के अनुरूप बनाने के लिए किस प्राथमिकता पर जोर दिया गया है?)",
-            "options": [
-              "Standards infrastructure, skilling, digital compliance tools, and export finance",
-              "Removing all customs audits",
-              "Limiting exports to raw ores",
-              "Freezing credit lines"
-            ],
-            "correct_option": 0,
-            "answer": "Standards infrastructure, skilling, digital compliance tools, and export finance",
-            "explanation": "Correct answer: Standards infrastructure, skilling, digital compliance tools, and export finance."
-          },
-          {
-            "number": 18,
-            "type": "mcq",
-            "question": "Which European Union leader co-announced the India–EU FTA with PM Narendra Modi in January 2026? (जनवरी 2026 में पीएम नरेंद्र मोदी के साथ भारत–ईयू FTA की संयुक्त घोषणा किस ईयू नेता ने की?)",
-            "options": [
-              "Roberta Metsola",
-              "Ursula von der Leyen (उर्सुला वॉन डेर लेयेन)",
-              "António Costa",
-              "Christine Lagarde"
-            ],
-            "correct_option": 1,
-            "answer": "Ursula von der Leyen",
-            "explanation": "Correct answer: Ursula von der Leyen."
-          },
-          {
-            "number": 19,
-            "type": "mcq",
-            "question": "For website MCQ banks covering 2026, why is cross-checking PIB monthly compilations helpful? (2026 के MCQ प्रश्न बैंक के लिए PIB के मासिक संकलनों से मिलान क्यों उपयोगी होता है?)",
-            "options": [
-              "They replace exam syllabi",
-              "They verify official figures, dates, and policy terminology",
-              "They remove option shuffling",
-              "They cover only regional sports"
-            ],
-            "correct_option": 1,
-            "answer": "They verify official figures, dates, and policy terminology",
-            "explanation": "Correct answer: They verify official figures, dates, and policy terminology."
-          },
-          {
-            "number": 20,
-            "type": "mcq",
-            "question": "How many questions complete the January 2026 monthly slot in your 240-MCQ annual structure? (आपकी 240-MCQ वार्षिक संरचना में जनवरी 2026 का मासिक भाग कितने प्रश्नों से पूरा होता है?)",
-            "options": [
-              "10",
-              "15",
-              "20",
-              "25"
-            ],
-            "correct_option": 2,
-            "answer": "20",
-            "explanation": "Correct answer: 20."
-          }
-        ]
-      },
-      "February_2026": {
-        "month_number": 2,
-        "title": "February 2026 – Top 20 Current Affairs",
-        "status": "published",
-        "questions": [
-          {
-            "number": 21,
-            "type": "mcq",
-            "question": "What is the theme of National Science Day 2026 observed on 28 February 2026? (28 फ़रवरी 2026 को मनाए गए राष्ट्रीय विज्ञान दिवस 2026 की थीम क्या थी?)",
-            "options": [
-              "Science for Viksit Bharat",
-              "Indigenous Technologies for Viksit Bharat (विकसित भारत के लिए स्वदेशी तकनीकें )",
-              "Global Science for Sustainability",
-              "Innovation in Space and AI"
-            ],
-            "correct_option": 1,
-            "answer": "Indigenous Technologies for Viksit Bharat",
-            "explanation": "Correct answer: Indigenous Technologies for Viksit Bharat."
-          },
-          {
-            "number": 22,
-            "type": "mcq",
-            "question": "Which country officially adopted the Euro as its national currency in February 2026 digests? (फ़रवरी 2026 के संकलनों में यूरो को अपनी राष्ट्रीय मुद्रा के रूप में अपनाने के संदर्भ में किस देश का उल्लेख आया?)",
-            "options": [
-              "Romania (रोमानिया)",
-              "Bulgaria (बुल्गारिया)",
-              "Hungary (हंगरी)",
-              "Sweden (स्वीडन)"
-            ],
-            "correct_option": 1,
-            "answer": "Bulgaria (बुल्गारिया)",
-            "explanation": "Correct answer: Bulgaria (बुल्गारिया)."
-          },
-          {
-            "number": 23,
-            "type": "mcq",
-            "question": "Which Indian musician won the Best Global Music Album award at the 68th Grammy Awards 2026? (68वें ग्रैमी अवार्ड्स 2026 में सर्वश्रेष्ठ वैश्विक संगीत एल्बम का पुरस्कार किस भारतीय संगीतकार ने जीता?)",
-            "options": [
-              "A.R. Rahman (ए.आर. रहमान)",
-              "Ricky Kej (रिकी के ज)",
-              "Zakir Hussain (ज़ाकिर हुसैन)",
-              "Anoushka Shankar"
-            ],
-            "correct_option": 1,
-            "answer": "Ricky Kej (रिकी के ज)",
-            "explanation": "Correct answer: Ricky Kej (रिकी के ज)."
-          },
-          {
-            "number": 24,
-            "type": "mcq",
-            "question": "Who is the Chairman of the 16th Finance Commission referenced in February 2026 reports? (फ़रवरी 2026 की रिपोर्ट में चर्चित 16वें वित्त आयोग के अध्यक्ष कौन हैं?)",
-            "options": [
-              "N.K. Singh (एन.के . सिंह)",
-              "Arvind Panagariya (अरविंद पनगढ़िया)",
-              "Raghuram Rajan",
-              "Subhash Chandra Garg"
-            ],
-            "correct_option": 1,
-            "answer": "Arvind Panagariya (अरविंद पनगढ़िया)",
-            "explanation": "Correct answer: Arvind Panagariya (अरविंद पनगढ़िया)."
-          },
-          {
-            "number": 25,
-            "type": "mcq",
-            "question": "Which state government launched the second phase of the ‘Van Mitra’ scheme to expand green cover? (हरित क्षेत्र बढ़ाने के लिए ‘वन मित्र’ योजना का दूसरा चरण किस राज्य सरकार ने शुरू किया?)",
-            "options": [
-              "Rajasthan (राजस्थान)",
-              "Haryana (हरियाणा)",
-              "Madhya Pradesh (मध्य प्रदेश)",
-              "Himachal Pradesh (हिमाचल प्रदेश)"
-            ],
-            "correct_option": 1,
-            "answer": "Haryana (हरियाणा)",
-            "explanation": "Correct answer: Haryana (हरियाणा)."
-          },
-          {
-            "number": 26,
-            "type": "mcq",
-            "question": "Where did the Indian Air Force (IAF) conduct the ‘Vayu Shakti-2026’ exercise in February 2026? (फ़रवरी 2026 में भारतीय वायु सेना (IAF) ने ‘वायु शक्ति-2026’ अभ्यास कहाँ आयोजित किया?)",
-            "options": [
-              "Jaisalmer (जैसलमेर)",
-              "Pokhran, Rajasthan (पोखरण, राजस्थान)",
-              "Jodhpur (जोधपुर)",
-              "Bathinda (बठिंडा)"
-            ],
-            "correct_option": 1,
-            "answer": "Pokhran, Rajasthan (पोखरण, राजस्थान)",
-            "explanation": "Correct answer: Pokhran, Rajasthan (पोखरण, राजस्थान)."
-          },
-          {
-            "number": 27,
-            "type": "mcq",
-            "question": "Which strategic initiative was launched in February 2026 as India’s first national counter- terrorism policy framework? (फ़रवरी 2026 में भारत की पहली राष्ट्रीय आतंकवाद-रोधी नीति के रूप में किसका उल्लेख हुआ?)",
-            "options": [
-              "KAVACH",
-              "PRAHAAR (प्रहार)",
-              "SURAKSHA",
-              "SANKALP"
-            ],
-            "correct_option": 1,
-            "answer": "PRAHAAR (प्रहार)",
-            "explanation": "Correct answer: PRAHAAR (प्रहार)."
-          },
-          {
-            "number": 28,
-            "type": "mcq",
-            "question": "Which pipeline framework did the Finance Minister launch in February 2026 to accelerate asset monetization? (संपत्ति मुद्रीकरण को गति देने के लिए फ़रवरी 2026 में किस पाइपलाइन का शुभारंभ हुआ?)",
-            "options": [
-              "PM GatiShakti 2.0",
-              "National Monetisation Pipeline 2.0",
-              "Bharat Asset Grid",
-              "UDAN Monetisation"
-            ],
-            "correct_option": 1,
-            "answer": "National Monetisation Pipeline 2.0",
-            "explanation": "Correct answer: National Monetisation Pipeline 2.0."
-          },
-          {
-            "number": 29,
-            "type": "mcq",
-            "question": "Which fund did the Union Cabinet approve in February 2026 with a ₹1 lakh crore allocation for urban transformation? (शहरी रूपांतरण के लिए ₹1 लाख करोड़ के आवंटन के साथ फ़रवरी 2026 में किस कोष को मंजूरी मिली?)",
-            "options": [
-              "AMRUT 3.0",
-              "Urban Challenge Fund",
-              "Smart Cities Reserve",
-              "Metro Rail Corpus"
-            ],
-            "correct_option": 1,
-            "answer": "Urban Challenge Fund",
-            "explanation": "Correct answer: Urban Challenge Fund."
-          },
-          {
-            "number": 30,
-            "type": "mcq",
-            "question": "Which startup-funding approval was cleared by the Cabinet in February 2026? (फ़रवरी 2026 में मंत्रिमंडल ने स्टार्टअप वित्तपोषण के लिए किस कोष को मंजूरी दी?)",
-            "options": [
-              "SIDBI Venture 3.0",
-              "Startup India Fund of Funds 2.0",
-              "Seed Bharat Mission",
-              "Atal Innovation Fund"
-            ],
-            "correct_option": 1,
-            "answer": "Startup India Fund of Funds 2.0",
-            "explanation": "Correct answer: Startup India Fund of Funds 2.0."
-          },
-          {
-            "number": 31,
-            "type": "mcq",
-            "question": "Which road-accident victim assistance scheme was highlighted in February 2026 policy updates? (फ़रवरी 2026 के नीतिगत अपडेट में सड़क दुर्घटना पीड़ितों से जुड़ी किस योजना का उल्लेख हुआ?)",
-            "options": [
-              "Ayushman Marg",
-              "PM RAHAT Scheme",
-              "Jeevan Raksha 2.0",
-              "Sahayata Setu"
-            ],
-            "correct_option": 1,
-            "answer": "PM RAHAT Scheme",
-            "explanation": "Correct answer: PM RAHAT Scheme."
-          },
-          {
-            "number": 32,
-            "type": "mcq",
-            "question": "Which voice-AI stack was launched by MeitY on BHASHINI in February 2026? (फ़रवरी 2026 में MeitY ने BHASHINI पर कौन सा वॉइस-AI स्टैक लॉन्च किया?)",
-            "options": [
-              "VaaniAI",
-              "VoicERA",
-              "BhashaNet",
-              "AksharVoice"
-            ],
-            "correct_option": 1,
-            "answer": "VoicERA",
-            "explanation": "Correct answer: VoicERA."
-          },
-          {
-            "number": 33,
-            "type": "mcq",
-            "question": "Which declaration did India and the US sign at the AI Impact Summit in February 2026? (फ़रवरी 2026 में AI इम्पैक्ट समिट में भारत और अमेरिका ने किस घोषणा पर हस्ताक्षर किए?)",
-            "options": [
-              "Artemis AI Pact",
-              "Pax Silica Declaration",
-              "Silicon Corridor Accord",
-              "Open Compute Charter"
-            ],
-            "correct_option": 1,
-            "answer": "Pax Silica Declaration",
-            "explanation": "Correct answer: Pax Silica Declaration."
-          },
-          {
-            "number": 34,
-            "type": "mcq",
-            "question": "Which parachute system did DRDO successfully test for Gaganyaan in February 2026? (फ़रवरी 2026 में गगनयान के लिए DRDO ने किस पैराशूट प्रणाली का सफल परीक्षण किया?)",
-            "options": [
-              "Main Canopy MK-II",
-              "Drogue Parachute",
-              "Supersonic Brake Chute",
-              "Orbital Recovery Chute"
-            ],
-            "correct_option": 1,
-            "answer": "Drogue Parachute",
-            "explanation": "Correct answer: Drogue Parachute."
-          },
-          {
-            "number": 35,
-            "type": "mcq",
-            "question": "Which film won BAFTA for Best Children’s & Family Film in February 2026 digests? (फ़रवरी 2026 के संकलनों में बेस्ट चिल्ड्रन एंड फै मिली फिल्म के लिए BAFTA किस फिल्म ने जीता?)",
-            "options": [
-              "Zootopia 2",
-              "Boong",
-              "Inside Out 2",
-              "Flow"
-            ],
-            "correct_option": 1,
-            "answer": "Boong",
-            "explanation": "Correct answer: Boong."
-          },
-          {
-            "number": 36,
-            "type": "mcq",
-            "question": "Which missile technology did DRDO successfully test in February 2026 defence updates? (फ़रवरी 2026 के रक्षा अपडेट में DRDO ने किस मिसाइल तकनीक का सफल परीक्षण किया?)",
-            "options": [
-              "BrahMos-NG",
-              "SFDR Missile Technology",
-              "Pralay-II",
-              "Astra-III"
-            ],
-            "correct_option": 1,
-            "answer": "SFDR Missile Technology",
-            "explanation": "Correct answer: SFDR Missile Technology."
-          },
-          {
-            "number": 37,
-            "type": "mcq",
-            "question": "Which Indian educator won the Global Teacher Prize in February 2026 digests? (फ़रवरी 2026 के संकलनों में ग्लोबल टीचर प्राइज जीतने के संदर्भ में किसका नाम आया?)",
-            "options": [
-              "Kiran Bir Sethi",
-              "Rouble Nagi",
-              "Anand Kumar",
-              "Babita Phogat"
-            ],
-            "correct_option": 1,
-            "answer": "Rouble Nagi",
-            "explanation": "Correct answer: Rouble Nagi."
-          },
-          {
-            "number": 38,
-            "type": "mcq",
-            "question": "Under India’s BRICS Chairship in 2026, where was the first BRICS Sherpas Meeting hosted in February 2026? (2026 में भारत की ब्रिक्स अध्यक्षता के तहत पहली ब्रिक्स शेरपा बैठक कहाँ आयोजित हुई?)",
-            "options": [
-              "Mumbai (मुंबई)",
-              "India (भारत की अध्यक्षता में आयोजित)",
-              "Goa (गोवा)",
-              "Jaipur (जयपुर)"
-            ],
-            "correct_option": 1,
-            "answer": "India (भारत की अध्यक्षता में आयोजित)",
-            "explanation": "Correct answer: India (भारत की अध्यक्षता में आयोजित)."
-          },
-          {
-            "number": 39,
-            "type": "mcq",
-            "question": "Which Delhi scheme targeting girls’ welfare was noted in February 2026 updates? (फ़रवरी 2026 के अपडेट में दिल्ली की किस योजना का उल्लेख आया?)",
-            "options": [
-              "Ladli 2.0",
-              "Lakhpati Bitiya Yojana",
-              "Kanya Suraksha",
-              "Vidya Rani"
-            ],
-            "correct_option": 1,
-            "answer": "Lakhpati Bitiya Yojana",
-            "explanation": "Correct answer: Lakhpati Bitiya Yojana."
-          },
-          {
-            "number": 40,
-            "type": "mcq",
-            "question": "Which Indian state’s wetland reserve ‘Chhari Dhand’ was highlighted in February 2026 ecology notes? (फ़रवरी 2026 के पारिस्थितिकी नोट्स में चर्चित छारी ढांढ वेटलैंड रिजर्व किस क्षेत्र से जुड़ा है?)",
-            "options": [
-              "Rajasthan (राजस्थान)",
-              "Gujarat (गुजरात — कच्छ)",
-              "Odisha (ओडिशा)",
-              "Punjab (पंजाब)"
-            ],
-            "correct_option": 1,
-            "answer": "Gujarat (गुजरात)",
-            "explanation": "Correct answer: Gujarat (गुजरात)."
-          }
-        ]
-      },
-      "March_2026": {
-        "month_number": 3,
-        "title": "March 2026 – Top 20 Current Affairs",
-        "status": "published",
-        "questions": [
-          {
-            "number": 41,
-            "type": "mcq",
-            "question": "Where was the 11th Raisina Dialogue held in March 2026, with Finnish President Alexander Stubb as Chief Guest? (मार्च 2026 में 11वां रायसीना संवाद कहाँ आयोजित हुआ, जिसके मुख्य अतिथि फ़िनलैंड के राष्ट्रपति अलेक्ज़ेंडर स्टब थे?)",
-            "options": [
-              "Mumbai (मुंबई)",
-              "New Delhi (नई दिल्ली)",
-              "Bengaluru (बेंगलुरु)",
-              "Hyderabad (हैदराबाद)"
-            ],
-            "correct_option": 1,
-            "answer": "New Delhi (नई दिल्ली)",
-            "explanation": "Correct answer: New Delhi (नई दिल्ली)."
-          },
-          {
-            "number": 42,
-            "type": "mcq",
-            "question": "What was India’s rank in the World Happiness Report 2026 out of 147 countries? (147 देशों में वर्ल्ड हैप्पीनेस रिपोर्ट 2026 में भारत की रैंक क्या रही?)",
-            "options": [
-              "108th",
-              "116th",
-              "121st",
-              "126th"
-            ],
-            "correct_option": 1,
-            "answer": "116th",
-            "explanation": "Correct answer: 116th."
-          },
-          {
-            "number": 43,
-            "type": "mcq",
-            "question": "Who was appointed as the Prime Minister of Nepal in March 2026? (मार्च 2026 में नेपाल के प्रधानमंत्री कौन बने?)",
-            "options": [
-              "Sher Bahadur Deuba",
-              "Balendra Shah (बालेन्द्र शाह)",
-              "Pushpa Kamal Dahal",
-              "K.P. Sharma Oli"
-            ],
-            "correct_option": 1,
-            "answer": "Balendra Shah (बालेन्द्र शाह)",
-            "explanation": "Correct answer: Balendra Shah (बालेन्द्र शाह)."
-          },
-          {
-            "number": 44,
-            "type": "mcq",
-            "question": "Which city hosted the 14th WTO Ministerial Conference in March 2026? (मार्च 2026 में 14वें WTO मंत्रिस्तरीय सम्मेलन की मेजबानी किस शहर ने की?)",
-            "options": [
-              "Geneva (जिनेवा)",
-              "Yaoundé, Cameroon (याउंडे, कै मरून)",
-              "Abu Dhabi (अबू धाबी)",
-              "Nairobi (नैरोबी)"
-            ],
-            "correct_option": 1,
-            "answer": "Yaoundé, Cameroon (याउंडे, कै मरून)",
-            "explanation": "Correct answer: Yaoundé, Cameroon (याउंडे, कै मरून)."
-          },
-          {
-            "number": 45,
-            "type": "mcq",
-            "question": "Who won the Abel Prize 2026 in mathematics? (गणित का एबेल पुरस्कार 2026 किसने जीता?)",
-            "options": [
-              "Michel Talagrand",
-              "Gerd Faltings (गेर्ड फाल्टिंग्स)",
-              "Luis Caffarelli",
-              "Terence Tao"
-            ],
-            "correct_option": 1,
-            "answer": "Gerd Faltings (गेर्ड फाल्टिंग्स)",
-            "explanation": "Correct answer: Gerd Faltings (गेर्ड फाल्टिंग्स)."
-          },
-          {
-            "number": 46,
-            "type": "mcq",
-            "question": "Which architect won the Pritzker Architecture Prize 2026? (प्रित्ज़कर आर्किटेक्चर प्राइज 2026 किसने जीता?)",
-            "options": [
-              "Bimal Patel",
-              "Smiljan Radić (स्मिल्जन रादिच — चिली)",
-              "Riken Yamamoto",
-              "Marina Tabassum"
-            ],
-            "correct_option": 1,
-            "answer": "Smiljan Radić (स्मिल्जन रादिच)",
-            "explanation": "Correct answer: Smiljan Radić (स्मिल्जन रादिच)."
-          },
-          {
-            "number": 47,
-            "type": "mcq",
-            "question": "Which film won Best Picture at the 2026 Oscars? (2026 ऑस्कर में सर्वश्रेष्ठ फिल्म का पुरस्कार किसने जीता?)",
-            "options": [
-              "Anora",
-              "One Battle After Another (वन बैटल आफ्टर अनदर)",
-              "Conclave",
-              "Hamnet"
-            ],
-            "correct_option": 1,
-            "answer": "One Battle After Another",
-            "explanation": "Correct answer: One Battle After Another."
-          },
-          {
-            "number": 48,
-            "type": "mcq",
-            "question": "What was the theme of World Wildlife Day on 3 March 2026? (3 मार्च 2026 को विश्व वन्यजीव दिवस की थीम क्या थी?)",
-            "options": [
-              "Forests and Livelihoods",
-              "Medicinal and Aromatic Plants: Conserving Health, Heritage and Livelihoods",
-              "Partnerships for Wildlife Conservation",
-              "Connecting People and Planet"
-            ],
-            "correct_option": 1,
-            "answer": "Medicinal and Aromatic Plants: Conserving Health, Heritage and Livelihoods",
-            "explanation": "Correct answer: Medicinal and Aromatic Plants: Conserving Health, Heritage and Livelihoods."
-          },
-          {
-            "number": 49,
-            "type": "mcq",
-            "question": "Where was Tribes Art Fest (TAF) 2026 organised? (ट्राइब्स आर्ट फे स्ट (TAF) 2026 का आयोजन कहाँ किया गया?)",
-            "options": [
-              "Bhopal (भोपाल)",
-              "New Delhi (नई दिल्ली)",
-              "Ranchi (रांची)",
-              "Bhubaneswar (भुवनेश्वर)"
-            ],
-            "correct_option": 1,
-            "answer": "New Delhi (नई दिल्ली)",
-            "explanation": "Correct answer: New Delhi (नई दिल्ली)."
-          },
-          {
-            "number": 50,
-            "type": "mcq",
-            "question": "Tamil Nadu’s first Dark Sky Park was established at which location? (तमिलनाडु का पहला डार्क स्काई पार्क किस स्थान पर स्थापित किया गया?)",
-            "options": [
-              "Mudumalai",
-              "Ariyur Shola Reserve Forest, Kolli Hills (कोल्ली हिल्स)",
-              "Kalakkad",
-              "Point Calimere"
-            ],
-            "correct_option": 1,
-            "answer": "Ariyur Shola Reserve Forest, Kolli Hills",
-            "explanation": "Correct answer: Ariyur Shola Reserve Forest, Kolli Hills."
-          },
-          {
-            "number": 51,
-            "type": "mcq",
-            "question": "Which Indian industry leader received an honorary knighthood (KBE) from the UK in March 2026? (मार्च 2026 में ब्रिटेन से मानद नाइटहुड (KBE) किस भारतीय उद्योगपति को प्रदान किया गया?)",
-            "options": [
-              "Mukesh Ambani",
-              "N. Chandrasekaran (एन. चंद्रशेखरन)",
-              "Sunil Bharti Mittal",
-              "Kumar Mangalam Birla"
-            ],
-            "correct_option": 1,
-            "answer": "N. Chandrasekaran",
-            "explanation": "Correct answer: N. Chandrasekaran."
-          },
-          {
-            "number": 52,
-            "type": "mcq",
-            "question": "Former diplomat Jawed Ashraf, honoured with France’s “Commander de la Légion d’Honneur” in March 2026, chairs which organisation? (मार्च 2026 में फ़्रांस के सम्मान से सम्मानित पूर्व राजनयिक जावेद अशरफ किस संस्था के अध्यक्ष हैं?)",
-            "options": [
-              "FICCI",
-              "ITPO (इंडिया ट्रेड प्रमोशन ऑर्गनाइजेशन)",
-              "NAFED",
-              "EXIM Bank"
-            ],
-            "correct_option": 1,
-            "answer": "ITPO",
-            "explanation": "Correct answer: ITPO."
-          },
-          {
-            "number": 53,
-            "type": "mcq",
-            "question": "What sports goods export target by 2036 was outlined in NITI Aayog’s March 2026 report? (मार्च 2026 की नीति आयोग रिपोर्ट में 2036 तक खेल सामग्री निर्यात का क्या लक्ष्य रखा गया?)",
-            "options": [
-              "USD 5.0 billion",
-              "USD 8.1 billion",
-              "USD 10.5 billion",
-              "USD 12.0 billion"
-            ],
-            "correct_option": 1,
-            "answer": "USD 8.1 billion",
-            "explanation": "Correct answer: USD 8.1 billion."
-          },
-          {
-            "number": 54,
-            "type": "mcq",
-            "question": "Where will India host the World Indoor Athletics Championships for the first time in 2028? (2028 में भारत पहली बार वर्ल्ड इंडोर एथलेटिक्स चैंपियनशिप की मेजबानी कहाँ करेगा?)",
-            "options": [
-              "Jawaharlal Nehru Stadium, Delhi",
-              "Kalinga Stadium, Bhubaneswar (भुवनेश्वर)",
-              "SAI Centre, Bengaluru",
-              "Salt Lake Stadium, Kolkata"
-            ],
-            "correct_option": 1,
-            "answer": "Kalinga Stadium, Bhubaneswar",
-            "explanation": "Correct answer: Kalinga Stadium, Bhubaneswar."
-          },
-          {
-            "number": 55,
-            "type": "mcq",
-            "question": "Which Indian high-intensity tri-service coastal/island exercise was highlighted in March 2026 quizzes? (मार्च 2026 की क्विज़ में चर्चित तटीय व द्वीपीय रक्षा अभ्यास कौन सा है?)",
-            "options": [
-              "Exercise Varuna",
-              "Exercise Dweep Shakti (द्वीप शक्ति)",
-              "Exercise Malabar",
-              "Exercise Yudh Abhyas"
-            ],
-            "correct_option": 1,
-            "answer": "Exercise Dweep Shakti",
-            "explanation": "Correct answer: Exercise Dweep Shakti."
-          },
-          {
-            "number": 56,
-            "type": "mcq",
-            "question": "Which portal was launched to provide a digital home loan facility for government employees in March 2026 digests? (सरकारी कर्मचारियों के लिए डिजिटल होम लोन सुविधा हेतु मार्च 2026 में किस पोर्टल का उल्लेख आया?)",
-            "options": [
-              "GharSetu",
-              "Gruh Sugam Portal (गृह सुगम पोर्टल)",
-              "AwasMitra",
-              "NivasPortal"
-            ],
-            "correct_option": 1,
-            "answer": "Gruh Sugam Portal",
-            "explanation": "Correct answer: Gruh Sugam Portal."
-          },
-          {
-            "number": 57,
-            "type": "mcq",
-            "question": "Under which mountain range is Zojila Pass located, noted in March 2026 avalanche reports? (मार्च 2026 की रिपोर्ट में चर्चित जोजिला दर्रा किस पर्वत श्रृंखला में स्थित है?)",
-            "options": [
-              "Pir Panjal",
-              "Zanskar Range (जांस्कर श्रृंखला)",
-              "Karakoram",
-              "Shiwalik"
-            ],
-            "correct_option": 1,
-            "answer": "Zanskar Range",
-            "explanation": "Correct answer: Zanskar Range."
-          },
-          {
-            "number": 58,
-            "type": "mcq",
-            "question": "Which historic procession in Jalna, Maharashtra celebrated its 138th year on Dhulivandan in March 2026? (महाराष्ट्र के जालना में धुलिवंदन पर किस ऐतिहासिक जुलूस ने अपना 138वां वर्ष मनाया?)",
-            "options": [
-              "Ganesh Visarjan",
-              "Hatti Risala (हत्ती रिसाला)",
-              "Dahi Handi",
-              "Wari Yatra"
-            ],
-            "correct_option": 1,
-            "answer": "Hatti Risala",
-            "explanation": "Correct answer: Hatti Risala."
-          },
-          {
-            "number": 59,
-            "type": "mcq",
-            "question": "Which Indian rank figure appeared in the Global Terrorism Index 2026 cited in March 2026 digests? (मार्च 2026 के संकलनों में वैश्विक आतंकवाद सूचकांक 2026 में भारत की किस रैंक का उल्लेख हुआ?)",
-            "options": [
-              "10th",
-              "13th",
-              "18th",
-              "22nd"
-            ],
-            "correct_option": 1,
-            "answer": "13th",
-            "explanation": "Correct answer: 13th."
-          },
-          {
-            "number": 60,
-            "type": "mcq",
-            "question": "Which global climate report noted that 2025 was about 1.43°C warmer than 1850–1900 in March 2026 summaries? (मार्च 2026 के सारांश में 2025 के तापमान पर किस रिपोर्ट का उल्लेख आया?)",
-            "options": [
-              "IPCC AR7",
-              "State of the Global Climate (WMO)",
-              "UNEP Emissions Gap",
-              "Global Carbon Budget"
-            ],
-            "correct_option": 1,
-            "answer": "State of the Global Climate (WMO)",
-            "explanation": "Correct answer: State of the Global Climate (WMO)."
-          }
-        ]
-      },
-      "April_2026": {
-        "month_number": 4,
-        "title": "April 2026 – Top 20 Current Affairs",
-        "status": "published",
-        "questions": [
-          {
-            "number": 61,
-            "type": "mcq",
-            "question": "Which direct-tax legislation came into force on 1 April 2026, replacing the Income-tax Act, 1961? (1 अप्रैल 2026 को आयकर अधिनियम, 1961 के स्थान पर कौन सा प्रत्यक्ष कर कानून लागू हुआ?)",
-            "options": [
-              "Direct Taxes Code, 2025",
-              "Income-tax Act, 2025 (आयकर अधिनियम, 2025)",
-              "Unified Tax Simplification Act, 2026",
-              "Revenue Rationalisation Act, 2025"
-            ],
-            "correct_option": 1,
-            "answer": "Income-tax Act, 2025",
-            "explanation": "Correct answer: Income-tax Act, 2025."
-          },
-          {
-            "number": 62,
-            "type": "mcq",
-            "question": "The Solid Waste Management Rules, 2026 were notified under which Act effective 1 April 2026? (1 अप्रैल 2026 से प्रभावी ठोस अपशिष्ट प्रबंधन नियम, 2026 किस अधिनियम के तहत अधिसूचित किए गए?)",
-            "options": [
-              "Water (Prevention and Control of Pollution) Act, 1974",
-              "Air (Prevention and Control of Pollution) Act, 1981",
-              "Environment (Protection) Act, 1986 (पर्यावरण संरक्षण अधिनियम, 1986)",
-              "Forest Conservation Act, 1980"
-            ],
-            "correct_option": 2,
-            "answer": "Environment (Protection) Act, 1986",
-            "explanation": "Correct answer: Environment (Protection) Act, 1986."
-          },
-          {
-            "number": 63,
-            "type": "mcq",
-            "question": "Which historic NASA crewed lunar flyby mission launched in April 2026 aboard the SLS rocket and Orion capsule? (अप्रैल 2026 में प्रक्षेपित नासा के ऐतिहासिक मानवयुक्त चंद्र मिशन का नाम क्या था?)",
-            "options": [
-              "Artemis I",
-              "Artemis II (आर्टेमिस II)",
-              "Artemis III",
-              "Lunar Gateway-1"
-            ],
-            "correct_option": 1,
-            "answer": "Artemis II",
-            "explanation": "Correct answer: Artemis II."
-          },
-          {
-            "number": 64,
-            "type": "mcq",
-            "question": "On 10 April 2026, ISRO successfully conducted the second Integrated Air Drop Test (IADT-02) to qualify the parachute system of which mission? (10 अप्रैल 2026 को ISRO ने किस मिशन के पैराशूट सिस्टम के लिए दूसरा इंटीग्रेटेड एयर ड्रॉप टेस्ट (IADT-02) पूरा किया?)",
-            "options": [
-              "Chandrayaan-4",
-              "Gaganyaan Crew Module (गगनयान क्रू मॉड्यूल)",
-              "Shukrayaan-1",
-              "Bharatiya Antariksh Station"
-            ],
-            "correct_option": 1,
-            "answer": "Gaganyaan Crew Module",
-            "explanation": "Correct answer: Gaganyaan Crew Module."
-          },
-          {
-            "number": 65,
-            "type": "mcq",
-            "question": "Under the India–New Zealand Free Trade Agreement signed in April 2026, what investment commitment over 15 years was highlighted? (अप्रैल 2026 में हस्ताक्षरित भारत–न्यूजीलैंड FTA के तहत 15 वर्षों में किस निवेश प्रतिबद्धता का उल्लेख हुआ?)",
-            "options": [
-              "USD 50 billion",
-              "USD 20 billion (20 अरब डॉलर)",
-              "USD 10 billion",
-              "USD 5 billion"
-            ],
-            "correct_option": 1,
-            "answer": "USD 20 billion",
-            "explanation": "Correct answer: USD 20 billion."
-          },
-          {
-            "number": 66,
-            "type": "mcq",
-            "question": "Which country announced in April 2026 that it would leave OPEC after decades of membership? (अप्रैल 2026 में किस देश ने OPEC छोड़ने की घोषणा की?)",
-            "options": [
-              "Qatar",
-              "United Arab Emirates (संयुक्त अरब अमीरात)",
-              "Indonesia",
-              "Ecuador"
-            ],
-            "correct_option": 1,
-            "answer": "United Arab Emirates",
-            "explanation": "Correct answer: United Arab Emirates."
-          },
-          {
-            "number": 67,
-            "type": "mcq",
-            "question": "What was India’s rank in the World Press Freedom Index 2026 (RSF) released in April 2026? (अप्रैल 2026 में जारी वर्ल्ड प्रेस फ्रीडम इंडेक्स 2026 में भारत की रैंक क्या रही?)",
-            "options": [
-              "151st",
-              "157th (180 देशों में)",
-              "159th",
-              "163rd"
-            ],
-            "correct_option": 1,
-            "answer": "157th",
-            "explanation": "Correct answer: 157th."
-          },
-          {
-            "number": 68,
-            "type": "mcq",
-            "question": "Which state government launched a free electricity scheme in April 2026 for handloom and power loom weavers? (अप्रैल 2026 में हथकरघा और पावरलूम बुनकरों के लिए मुफ्त बिजली योजना किस राज्य सरकार ने शुरू की?)",
-            "options": [
-              "Tamil Nadu",
-              "Andhra Pradesh (आंध्र प्रदेश)",
-              "Kerala",
-              "Karnataka"
-            ],
-            "correct_option": 1,
-            "answer": "Andhra Pradesh",
-            "explanation": "Correct answer: Andhra Pradesh."
-          },
-          {
-            "number": 69,
-            "type": "mcq",
-            "question": "Which state approved the Artificial Intelligence Policy 2026 with a planned ₹10,000 crore investment in April 2026? (अप्रैल 2026 में ₹10,000 करोड़ के निवेश वाली आर्टिफिशियल इंटेलिजेंस नीति 2026 किस राज्य ने स्वीकृ त की?)",
-            "options": [
-              "Gujarat",
-              "Maharashtra (महाराष्ट्र)",
-              "Telangana",
-              "Tamil Nadu"
-            ],
-            "correct_option": 1,
-            "answer": "Maharashtra",
-            "explanation": "Correct answer: Maharashtra."
-          },
-          {
-            "number": 70,
-            "type": "mcq",
-            "question": "Approximately what peak electricity demand did India meet on 25 April 2026? (25 अप्रैल 2026 को भारत ने लगभग कितनी अधिकतम बिजली मांग सफलतापूर्वक पूरी की?)",
-            "options": [
-              "200 GW",
-              "256 GW",
-              "275 GW",
-              "300 GW"
-            ],
-            "correct_option": 1,
-            "answer": "256 GW",
-            "explanation": "Correct answer: 256 GW."
-          },
-          {
-            "number": 71,
-            "type": "mcq",
-            "question": "Where was the first UNESCO Chair on Gender Inclusion and Skill Development in Asia launched in April 2026? (अप्रैल 2026 में एशिया की पहली यूनेस्को चेयर ऑन जेंडर इंक्लूजन एंड स्किल डेवलपमेंट कहाँ शुरू की गई?)",
-            "options": [
-              "IIT Delhi",
-              "Symbiosis Skills and Professional University, Pune",
-              "TISS Mumbai",
-              "JNU New Delhi"
-            ],
-            "correct_option": 1,
-            "answer": "Symbiosis Skills and Professional University, Pune",
-            "explanation": "Correct answer: Symbiosis Skills and Professional University, Pune."
-          },
-          {
-            "number": 72,
-            "type": "mcq",
-            "question": "Under which operation did the NCB secure the return of drug trafficker Mohammad Salim Dola from Türkiye in April 2026? (अप्रैल 2026 में किस अभियान के तहत NCB ने तुर्किये से मोहम्मद सलीम डोला की वापसी सुनिश्चित की?)",
-            "options": [
-              "Operation Blue Star",
-              "Operation Global Hunt",
-              "Operation Garuda",
-              "Operation Chakra"
-            ],
-            "correct_option": 1,
-            "answer": "Operation Global Hunt",
-            "explanation": "Correct answer: Operation Global Hunt."
-          },
-          {
-            "number": 73,
-            "type": "mcq",
-            "question": "Which railway depot in Ahmedabad became India’s first water-neutral railway depot in April 2026 updates? (अप्रैल 2026 के अपडेट में भारत का पहला वाटर-न्यूट्रल रेलवे डिपो कौन सा बना?)",
-            "options": [
-              "Sabarmati Depot",
-              "Kankaria Coaching Depot (कांकरिया कोचिंग डिपो)",
-              "Vatva Depot",
-              "Vadodara Yard"
-            ],
-            "correct_option": 1,
-            "answer": "Kankaria Coaching Depot",
-            "explanation": "Correct answer: Kankaria Coaching Depot."
-          },
-          {
-            "number": 74,
-            "type": "mcq",
-            "question": "Who took charge as the Vice-Chairman of NITI Aayog in April 2026? (अप्रैल 2026 में नीति आयोग के उपाध्यक्ष का पद किसने संभाला?)",
-            "options": [
-              "Suman Bery",
-              "Ashok Kumar Lahiri (अशोक कु मार लाहिड़ी)",
-              "Arvind Subramanian",
-              "Rajiv Kumar"
-            ],
-            "correct_option": 1,
-            "answer": "Ashok Kumar Lahiri",
-            "explanation": "Correct answer: Ashok Kumar Lahiri."
-          },
-          {
-            "number": 75,
-            "type": "mcq",
-            "question": "Which UN climate conference hosting bid did India officially withdraw in April 2026? (अप्रैल 2026 में भारत ने किस आगामी UN जलवायु सम्मेलन की मेजबानी की बोली आधिकारिक रूप से वापस ली?)",
-            "options": [
-              "COP31 (2026)",
-              "COP33 (2028)",
-              "COP32 (2027)",
-              "COP34 (2029)"
-            ],
-            "correct_option": 1,
-            "answer": "COP33 (2028)",
-            "explanation": "Correct answer: COP33 (2028)."
-          },
-          {
-            "number": 76,
-            "type": "mcq",
-            "question": "What was the target nuclear power generation capacity by 2047 highlighted in India’s April 2026 clean-energy roadmap? (अप्रैल 2026 के स्वच्छ ऊर्जा रोडमैप में 2047 तक परमाणु ऊर्जा क्षमता का क्या लक्ष्य बताया गया?)",
-            "options": [
-              "50 GW",
-              "100 GW",
-              "75 GW",
-              "150 GW"
-            ],
-            "correct_option": 1,
-            "answer": "100 GW",
-            "explanation": "Correct answer: 100 GW."
-          },
-          {
-            "number": 77,
-            "type": "mcq",
-            "question": "C.D. Gopinath, who passed away in April 2026, was India’s oldest living Test cricketer and part of the team that won India’s first Test match in 1952 against which side? (अप्रैल 2026 में निधन हुए सी.डी. गोपीनाथ 1952 में भारत की पहली टेस्ट जीत वाली टीम के सदस्य थे; वह मैच किसके विरुद्ध था?)",
-            "options": [
-              "Australia",
-              "England (इंग्लैंड)",
-              "West Indies",
-              "Pakistan"
-            ],
-            "correct_option": 1,
-            "answer": "England",
-            "explanation": "Correct answer: England."
-          },
-          {
-            "number": 78,
-            "type": "mcq",
-            "question": "Which city hosted the first conference on moving away from fossil fuels in April 2026? (अप्रैल 2026 में जीवाश्म ईंधन से दूर जाने पर पहले सम्मेलन की मेजबानी किस शहर ने की?)",
-            "options": [
-              "Bogotá",
-              "Santa Marta, Colombia (सांता मार्टा, कोलंबिया)",
-              "Oslo",
-              "Amsterdam"
-            ],
-            "correct_option": 1,
-            "answer": "Santa Marta, Colombia",
-            "explanation": "Correct answer: Santa Marta, Colombia."
-          },
-          {
-            "number": 79,
-            "type": "mcq",
-            "question": "What was the theme of World Earth Day on 22 April 2026? (22 अप्रैल 2026 को विश्व पृथ्वी दिवस की थीम क्या थी?)",
-            "options": [
-              "Planet vs. Plastics",
-              "Our Power, Our Planet",
-              "Restore Our Earth",
-              "Invest in Our Planet"
-            ],
-            "correct_option": 1,
-            "answer": "Our Power, Our Planet",
-            "explanation": "Correct answer: Our Power, Our Planet."
-          },
-          {
-            "number": 80,
-            "type": "mcq",
-            "question": "Which conservation status did the IUCN assign to the Emperor Penguin in April 2026 updates? (अप्रैल 2026 के अपडेट में IUCN ने एम्परर पेंगुइन को किस श्रेणी में रखा?)",
-            "options": [
-              "Near Threatened",
-              "Endangered (संकटग्रस्त)",
-              "Vulnerable",
-              "Least Concern"
-            ],
-            "correct_option": 1,
-            "answer": "Endangered",
-            "explanation": "Correct answer: Endangered."
-          }
-        ]
-      },
-      "May_2026": {
-        "month_number": 5,
-        "title": "May 2026 – Top 20 Current Affairs",
-        "status": "published",
-        "questions": [
-          {
-            "number": 81,
-            "type": "mcq",
-            "question": "“Mission for Cotton Productivity” (2026–27 to 2030–31), approved by the Union Cabinet in May 2026, has what total outlay? (मई 2026 में कें द्रीय मंत्रिमंडल द्वारा स्वीकृ त ‘मिशन फॉर कॉटन प्रोडक्टिविटी’ (2026–27 से 2030–31) का कु ल परिव्यय कितना है?)",
-            "options": [
-              "₹3,500.00 crore",
-              "₹5,659.22 crore",
-              "₹7,280.00 crore",
-              "₹10,000.00 crore"
-            ],
-            "correct_option": 1,
-            "answer": "₹5,659.22 crore",
-            "explanation": "Correct answer: ₹5,659.22 crore."
-          },
-          {
-            "number": 82,
-            "type": "mcq",
-            "question": "Under the Mission for Cotton Productivity, what is the targeted lint productivity by 2031? (कॉटन प्रोडक्टिविटी मिशन के तहत 2031 तक लिंट उत्पादकता का लक्ष्य क्या रखा गया है?)",
-            "options": [
-              "550 kg/ha",
-              "755 kg/ha",
-              "900 kg/ha",
-              "620 kg/ha"
-            ],
-            "correct_option": 1,
-            "answer": "755 kg/ha",
-            "explanation": "Correct answer: 755 kg/ha."
-          },
-          {
-            "number": 83,
-            "type": "mcq",
-            "question": "Which forensic university signed a five-year MoU with UIDAI in May 2026 to strengthen cybersecurity and digital forensics? (साइबर सुरक्षा और डिजिटल फ़ोरेंसिक को मज़बूत करने के लिए मई 2026 में UIDAI ने किस विश्वविद्यालय के साथ 5 वर्षीय समझौता किया?)",
-            "options": [
-              "National Law University, Delhi",
-              "National Forensic Sciences University (NFSU)",
-              "IIT Kanpur",
-              "IIIT Hyderabad"
-            ],
-            "correct_option": 1,
-            "answer": "National Forensic Sciences University (NFSU)",
-            "explanation": "Correct answer: National Forensic Sciences University (NFSU)."
-          },
-          {
-            "number": 84,
-            "type": "mcq",
-            "question": "Which portal was launched in May 2026 to monitor district-level implementation of central schemes in aspirational/priority areas? (कें द्रीय योजनाओं के ज़िला-स्तरीय क्रियान्वयन की निगरानी के लिए मई 2026 में कौन सा पोर्टल शुरू किया गया?)",
-            "options": [
-              "Pragati Setu",
-              "Central Prabhari Officer (CPO) Portal",
-              "Vikas Darpan",
-              "Disha Live"
-            ],
-            "correct_option": 1,
-            "answer": "Central Prabhari Officer (CPO) Portal",
-            "explanation": "Correct answer: Central Prabhari Officer (CPO) Portal."
-          },
-          {
-            "number": 85,
-            "type": "mcq",
-            "question": "‘Mission Mausam’, highlighted in May 2026 weather-radar updates, is an initiative of which Ministry? (मई 2026 के मौसम रडार अपडेट में चर्चित ‘मिशन मौसम’ किस मंत्रालय की पहल है?)",
-            "options": [
-              "Ministry of Science and Technology",
-              "Ministry of Earth Sciences",
-              "Ministry of Environment",
-              "Ministry of Agriculture"
-            ],
-            "correct_option": 1,
-            "answer": "Ministry of Earth Sciences",
-            "explanation": "Correct answer: Ministry of Earth Sciences."
-          },
-          {
-            "number": 86,
-            "type": "mcq",
-            "question": "According to May 2026 summaries, India’s Doppler Weather Radar network expanded from 14 in 2014 to how many radars in 2026? (मई 2026 के सारांश के अनुसार भारत का डॉप्लर वेदर रडार नेटवर्क 2014 के 14 से बढ़कर 2026 में कितना हो गया?)",
-            "options": [
-              "36",
-              "50",
-              "64",
-              "75"
-            ],
-            "correct_option": 1,
-            "answer": "50",
-            "explanation": "Correct answer: 50."
-          },
-          {
-            "number": 87,
-            "type": "mcq",
-            "question": "The ‘Aarogya Maitri Aid Cube’ deployed in Jamaica for humanitarian assistance is associated with which initiative? (मानवीय सहायता के लिए जमैका में तैनात ‘आरोग्य मैत्री एड क्यूब’ किस पहल से जुड़ा है?)",
-            "options": [
-              "Project Sanjeevani",
-              "Project BHISHM",
-              "Operation Maitri",
-              "Ayush Setu"
-            ],
-            "correct_option": 1,
-            "answer": "Project BHISHM",
-            "explanation": "Correct answer: Project BHISHM."
-          },
-          {
-            "number": 88,
-            "type": "mcq",
-            "question": "Which organisation unveiled the ‘Vikram VT21’ armoured platform project featured in May 2026 digests? (मई 2026 के संकलनों में चर्चित ‘विक्रम VT21’ बख्तरबंद प्लेटफॉर्म किस संस्था ने विकसित किया?)",
-            "options": [
-              "HAL",
-              "DRDO",
-              "BEL",
-              "BEML"
-            ],
-            "correct_option": 1,
-            "answer": "DRDO",
-            "explanation": "Correct answer: DRDO."
-          },
-          {
-            "number": 89,
-            "type": "mcq",
-            "question": "What was the theme of India’s first Culture Working Group meeting under its BRICS Presidency 2026 in New Delhi? (ब्रिक्स अध्यक्षता 2026 के तहत नई दिल्ली में पहली कल्चर वर्किंग ग्रुप बैठक की थीम क्या थी?)",
-            "options": [
-              "Heritage for Peace",
-              "Building for Resilience, Innovation, Cooperation and Sustainability",
-              "Shared Cultures, Shared Future",
-              "Digital Heritage 2026"
-            ],
-            "correct_option": 1,
-            "answer": "Building for Resilience, Innovation, Cooperation and Sustainability",
-            "explanation": "Correct answer: Building for Resilience, Innovation, Cooperation and Sustainability."
-          },
-          {
-            "number": 90,
-            "type": "mcq",
-            "question": "In May 2026 current affairs, which historical Buddhist site in Madhya Pradesh sent sacred relics of Sariputra and Maudgalyayana to Mongolia? (मई 2026 के करंट अफे यर्स में सारिपुत्र और मौदगल्यायन के पवित्र अवशेष मंगोलिया भेजने के संदर्भ में किस स्थल का उल्लेख हुआ?)",
-            "options": [
-              "Sarnath",
-              "Sanchi Stupa",
-              "Bodh Gaya",
-              "Ajanta Caves"
-            ],
-            "correct_option": 1,
-            "answer": "Sanchi Stupa",
-            "explanation": "Correct answer: Sanchi Stupa."
-          },
-          {
-            "number": 91,
-            "type": "mcq",
-            "question": "According to May 2026 Supreme Court digests, access to trauma care was recognised as an integral part of which Fundamental Right? (मई 2026 के सर्वोच्च न्यायालय अपडेट में ट्रॉमा के यर तक पहुंच को किस मौलिक अधिकार का अभिन्न हिस्सा माना गया?)",
-            "options": [
-              "Right to Equality (Article 14)",
-              "Right to Life (Article 21)",
-              "Freedom of Speech (Article 19)",
-              "Constitutional Remedies (Article 32)"
-            ],
-            "correct_option": 1,
-            "answer": "Right to Life (Article 21)",
-            "explanation": "Correct answer: Right to Life (Article 21)."
-          },
-          {
-            "number": 92,
-            "type": "mcq",
-            "question": "Which committee was constituted by the Centre in May 2026 digests to study demographic changes from illegal immigration? (अवैध प्रवासन से उत्पन्न जनसांख्यिकीय परिवर्तनों के अध्ययन के लिए गठित उच्च-स्तरीय समिति के अध्यक्ष के रूप में किसका उल्लेख हुआ?)",
-            "options": [
-              "Justice Ritu Raj Awasthi",
-              "Justice (Retd.) Prakash Prabhakar Naolekar",
-              "Justice Ashok Bhushan",
-              "Justice U.U. Lalit"
-            ],
-            "correct_option": 1,
-            "answer": "Justice (Retd.) Prakash Prabhakar Naolekar",
-            "explanation": "Correct answer: Justice (Retd.) Prakash Prabhakar Naolekar."
-          },
-          {
-            "number": 93,
-            "type": "mcq",
-            "question": "Which regional grouping was highlighted alongside India’s 16th Defence Policy Dialogue with Singapore in May 2026? (मई 2026 में सिंगापुर के साथ 16वीं रक्षा नीति वार्ता के संदर्भ में किस क्षेत्रीय समूह का उल्लेख हुआ?)",
-            "options": [
-              "BIMSTEC",
-              "ASEAN",
-              "SCO",
-              "GCC"
-            ],
-            "correct_option": 1,
-            "answer": "ASEAN",
-            "explanation": "Correct answer: ASEAN."
-          },
-          {
-            "number": 94,
-            "type": "mcq",
-            "question": "Which plant species was highlighted in May 2026 digests after being rediscovered in Arunachal Pradesh after 188 years? (188 वर्षों बाद अरुणाचल प्रदेश में पुनः खोजी गई ‘Vaccinium piliferum’ किस फल की जंगली प्रजाति है?)",
-            "options": [
-              "Blueberry",
-              "Cranberry",
-              "Mulberry",
-              "Gooseberry"
-            ],
-            "correct_option": 1,
-            "answer": "Cranberry",
-            "explanation": "Correct answer: Cranberry."
-          },
-          {
-            "number": 95,
-            "type": "mcq",
-            "question": "Which insect group does ‘Gynacantha khasiaca’, rediscovered in Arunachal Pradesh after 110 years in May 2026 digests, belong to? (110 वर्षों बाद अरुणाचल प्रदेश में पुनः खोजी गई ‘Gynacantha khasiaca’ किस वर्ग से संबंधित है?)",
-            "options": [
-              "Butterfly",
-              "Dragonfly",
-              "Beetle",
-              "Mantis"
-            ],
-            "correct_option": 1,
-            "answer": "Dragonfly",
-            "explanation": "Correct answer: Dragonfly."
-          },
-          {
-            "number": 96,
-            "type": "mcq",
-            "question": "In May 2026 PIB summaries, an MoU for an Advanced Packaging Glass Core Substrate Manufacturing Facility was linked to which state? (मई 2026 के PIB सारांश में एडवांस्ड पैके जिंग ग्लास कोर सबस्ट्रेट सुविधा के समझौते का संबंध किस राज्य से बताया गया?)",
-            "options": [
-              "Gujarat",
-              "Odisha",
-              "Karnataka",
-              "Tamil Nadu"
-            ],
-            "correct_option": 1,
-            "answer": "Odisha",
-            "explanation": "Correct answer: Odisha."
-          },
-          {
-            "number": 97,
-            "type": "mcq",
-            "question": "What approximate rail-network expansion length was covered under the three multitracking projects approved in May 2026? (मई 2026 में स्वीकृ त तीन मल्टीट्रैकिंग रेल परियोजनाओं की लगभग कु ल लंबाई कितनी बताई गई?)",
-            "options": [
-              "~450 km",
-              "~901 km",
-              "~1,250 km",
-              "~620 km"
-            ],
-            "correct_option": 1,
-            "answer": "~901 km",
-            "explanation": "Correct answer: ~901 km."
-          },
-          {
-            "number": 98,
-            "type": "mcq",
-            "question": "Which global roadshow in Paris was linked in May 2026 PIB summaries to preparations for a flagship innovation event? (मई 2026 के PIB सारांश में पेरिस के रोडशो का संबंध किस आयोजन से बताया गया?)",
-            "options": [
-              "Startup Mahakumbh",
-              "Bharat Innovates 2026",
-              "India AI Summit",
-              "Global Tech Conclave"
-            ],
-            "correct_option": 1,
-            "answer": "Bharat Innovates 2026",
-            "explanation": "Correct answer: Bharat Innovates 2026."
-          },
-          {
-            "number": 99,
-            "type": "mcq",
-            "question": "How does the antiviral drug ‘Ensitrelvir’, noted in May 2026 digests, act against SARS-CoV-2? (मई 2026 के संकलनों में चर्चित एंटीवायरल दवा ‘एंसिट्रेल्विर’ SARS-CoV-2 के विरुद्ध कै से कार्य करती है?)",
-            "options": [
-              "Blocking spike-protein entry only",
-              "Blocking the SARS-CoV-2 protease essential for viral replication",
-              "Enhancing interferon sprays",
-              "Neutralising antibodies directly"
-            ],
-            "correct_option": 1,
-            "answer": "Blocking the SARS-CoV-2 protease essential for viral replication",
-            "explanation": "Correct answer: Blocking the SARS-CoV-2 protease essential for viral replication."
-          },
-          {
-            "number": 100,
-            "type": "mcq",
-            "question": "Which 30 May anniversary date was highlighted in May 2026 current affairs digests? (मई 2026 के करंट अफे यर्स संकलनों में 30 मई को किस राज्य के स्थापना दिवस के रूप में उल्लेख मिला?)",
-            "options": [
-              "Sikkim (सिक्किम)",
-              "Goa (गोवा)",
-              "Arunachal Pradesh",
-              "Telangana"
-            ],
-            "correct_option": 1,
-            "answer": "Goa (गोवा)",
-            "explanation": "Correct answer: Goa (गोवा)."
-          }
-        ]
-      },
-      "June_2026": {
-        "month_number": 6,
-        "title": "June 2026 – Top 20 Current Affairs",
-        "status": "published",
-        "questions": [
-          {
-            "number": 101,
-            "type": "mcq",
-            "question": "In June 2026, where was the 23rd instalment of PM-KISAN released, transferring about ₹18,880 crore to farmers? (जून 2026 में PM-KISAN की 23वीं किस्त कहाँ से जारी की गई, जिसके तहत लगभग ₹18,880 करोड़ अंतरित किए गए?)",
-            "options": [
-              "Patna, Bihar (पटना, बिहार)",
-              "Tarakeswar, Hooghly, West Bengal (तारके श्वर, हुगली, पश्चिम बंगाल)",
-              "Varanasi, Uttar Pradesh (वाराणसी, उत्तर प्रदेश)",
-              "Ranchi, Jharkhand (रांची, झारखंड)"
-            ],
-            "correct_option": 1,
-            "answer": "Tarakeswar, Hooghly, West Bengal",
-            "explanation": "Correct answer: Tarakeswar, Hooghly, West Bengal."
-          },
-          {
-            "number": 102,
-            "type": "mcq",
-            "question": "Which city hosted the inaugural World Yogasana Championship 2026, where India finished as overall champion? (पहली विश्व योगासन चैंपियनशिप 2026 की मेजबानी किस शहर ने की, जिसमें भारत समग्र विजेता रहा?)",
-            "options": [
-              "New Delhi (नई दिल्ली)",
-              "Ahmedabad (अहमदाबाद — EKA Arena)",
-              "Pune (पुणे)",
-              "Rishikesh (ऋषिके श)"
-            ],
-            "correct_option": 1,
-            "answer": "Ahmedabad",
-            "explanation": "Correct answer: Ahmedabad."
-          },
-          {
-            "number": 103,
-            "type": "mcq",
-            "question": "Under India’s BRICS Presidency in June 2026, which city hosted the five-day BRICS Agriculture Meeting (9–13 June 2026)? (जून 2026 में भारत की ब्रिक्स अध्यक्षता के तहत 5 दिवसीय ब्रिक्स कृ षि बैठक किस शहर में आयोजित हुई?)",
-            "options": [
-              "Bhopal (भोपाल)",
-              "Indore, Madhya Pradesh (इंदौर, मध्य प्रदेश)",
-              "Jaipur (जयपुर)",
-              "Nagpur (नागपुर)"
-            ],
-            "correct_option": 1,
-            "answer": "Indore, Madhya Pradesh",
-            "explanation": "Correct answer: Indore, Madhya Pradesh."
-          },
-          {
-            "number": 104,
-            "type": "mcq",
-            "question": "Which city hosted the BRICS Heads of Space Agencies 2026 meeting from 23 to 24 June 2026? (23–24 जून 2026 को ब्रिक्स अंतरिक्ष एजेंसी प्रमुखों की बैठक किस शहर में आयोजित हुई?)",
-            "options": [
-              "Hyderabad (हैदराबाद)",
-              "Bengaluru (बेंगलुरु — ISRO)",
-              "Chennai (चेन्नई)",
-              "Thiruvananthapuram (तिरुवनंतपुरम)"
-            ],
-            "correct_option": 1,
-            "answer": "Bengaluru",
-            "explanation": "Correct answer: Bengaluru."
-          },
-          {
-            "number": 105,
-            "type": "mcq",
-            "question": "In the June 2026 RBI Monetary Policy Committee meeting, at what percentage was the policy repo rate kept unchanged? (जून 2026 की RBI मौद्रिक नीति समिति बैठक में रेपो दर को कितने प्रतिशत पर अपरिवर्तित रखा गया?)",
-            "options": [
-              "5.00%",
-              "5.25%",
-              "5.50%",
-              "6.00%"
-            ],
-            "correct_option": 1,
-            "answer": "5.25%",
-            "explanation": "Correct answer: 5.25%."
-          },
-          {
-            "number": 106,
-            "type": "mcq",
-            "question": "Approximately what was India’s June 2026 GST collection reported in the monthly fiscal highlights? (मासिक राजकोषीय विवरण में जून 2026 का GST संग्रह लगभग कितना दर्ज किया गया?)",
-            "options": [
-              "₹1.65 lakh crore",
-              "₹1.95 lakh crore (लगभग 13.9% वार्षिक वृद्धि)",
-              "₹2.10 lakh crore",
-              "₹1.78 lakh crore"
-            ],
-            "correct_option": 1,
-            "answer": "₹1.95 lakh crore",
-            "explanation": "Correct answer: ₹1.95 lakh crore."
-          },
-          {
-            "number": 107,
-            "type": "mcq",
-            "question": "At the inaugural Indian Athletics Awards in June 2026, who were honoured as Best Male and Best Female Athletes? (जून 2026 के पहले इंडियन एथलेटिक्स अवार्ड्स में सर्वश्रेष्ठ पुरुष और महिला एथलीट किसे चुना गया?)",
-            "options": [
-              "Chopra and Jyothi Yarraji",
-              "Neeraj Chopra and Parul Chaudhary (नीरज चोपड़ा और पारुल चौधरी)",
-              "Kishore Jena and Annu Rani",
-              "Murali Sreeshankar and Hima Das"
-            ],
-            "correct_option": 1,
-            "answer": "Neeraj Chopra and Parul Chaudhary",
-            "explanation": "Correct answer: Neeraj Chopra and Parul Chaudhary."
-          },
-          {
-            "number": 108,
-            "type": "mcq",
-            "question": "Which metro rail expansion project received Union Cabinet approval in June 2026 alongside parliamentary resolution highlights? (जून 2026 में कें द्रीय मंत्रिमंडल द्वारा किस मेट्रो रेल परियोजना को मंजूरी दी गई?)",
-            "options": [
-              "Surat Metro Phase 2",
-              "Ahmedabad Metro Rail Project Phase 2A",
-              "Patna Metro Priority Corridor",
-              "Nagpur Metro Phase 3"
-            ],
-            "correct_option": 1,
-            "answer": "Ahmedabad Metro Rail Project Phase 2A",
-            "explanation": "Correct answer: Ahmedabad Metro Rail Project Phase 2A."
-          },
-          {
-            "number": 109,
-            "type": "mcq",
-            "question": "Which digital portal recorded over 3 crore participants around International Day of Yoga 2026 according to PIB? (PIB के अनुसार अंतर्राष्ट्रीय योग दिवस 2026 के आसपास किस पोर्टल पर 3 करोड़ से अधिक प्रतिभागी जुड़े?)",
-            "options": [
-              "Ayush Setu",
-              "Yoga Sangam Portal (योग संगम पोर्टल)",
-              "Namaste Yoga App",
-              "Bharat Fit Portal"
-            ],
-            "correct_option": 1,
-            "answer": "Yoga Sangam Portal",
-            "explanation": "Correct answer: Yoga Sangam Portal."
-          },
-          {
-            "number": 110,
-            "type": "mcq",
-            "question": "Which consumer-affairs platform won a Silver Award in Category I in the June 2026 digital governance awards roundup? (जून 2026 के डिजिटल गवर्नेंस पुरस्कारों में श्रेणी-I के तहत सिल्वर अवार्ड किस प्लेटफॉर्म को मिला?)",
-            "options": [
-              "UMANG",
-              "e-Jagriti platform (ई-जागृति)",
-              "DigiLocker",
-              "MyGov"
-            ],
-            "correct_option": 1,
-            "answer": "e-Jagriti platform",
-            "explanation": "Correct answer: e-Jagriti platform."
-          },
-          {
-            "number": 111,
-            "type": "mcq",
-            "question": "Which initiative was launched by the Government of Odisha in June 2026 to promote industrial investment in eastern India? (पूर्वी भारत में औद्योगिक निवेश को बढ़ावा देने के लिए ओडिशा सरकार ने कौन सी पहल शुरू की?)",
-            "options": [
-              "East Rising",
-              "“Go East” initiative",
-              "Kalinga Udyog",
-              "Bay Corridor Mission"
-            ],
-            "correct_option": 1,
-            "answer": "“Go East” initiative",
-            "explanation": "Correct answer: “Go East” initiative."
-          },
-          {
-            "number": 112,
-            "type": "mcq",
-            "question": "Under the Ayushman Bharat Digital Mission (ABDM), what was ‘Aarogya Setu 2.0’ redesigned primarily as? (आयुष्मान भारत डिजिटल मिशन के तहत ‘आरोग्य सेतु 2.0’ को मुख्य रूप से किस रूप में पुनः डिज़ाइन किया गया?)",
-            "options": [
-              "Vaccination booking app",
-              "Personal Health Record application",
-              "Telemedicine billing portal",
-              "Pharmacy discount wallet"
-            ],
-            "correct_option": 1,
-            "answer": "Personal Health Record application",
-            "explanation": "Correct answer: Personal Health Record application."
-          },
-          {
-            "number": 113,
-            "type": "mcq",
-            "question": "Which maternal healthcare roadmap launched in June 2026 emphasises pre-conception, pregnancy, and delivery care? (जून 2026 में शुरू किस रोडमैप में गर्भधारण-पूर्व, गर्भावस्था और प्रसव देखभाल पर विशेष जोर दिया गया?)",
-            "options": [
-              "Janani Suraksha 2030",
-              "SUMAN Roadmap 2030",
-              "Poshaan Mission 2030",
-              "Matritva Raksha 2030"
-            ],
-            "correct_option": 1,
-            "answer": "SUMAN Roadmap 2030",
-            "explanation": "Correct answer: SUMAN Roadmap 2030."
-          },
-          {
-            "number": 114,
-            "type": "mcq",
-            "question": "Which institution partnered with the government in June 2026 to roll out the Corporate Mitra Scheme aimed at MSMEs? (MSMEs के लाभ के लिए कॉर्पोरेट मित्रा योजना लागू करने हेतु जून 2026 में किस संस्थान के साथ समझौता हुआ?)",
-            "options": [
-              "IIT Bombay",
-              "IIT Madras",
-              "IIM Ahmedabad",
-              "IISc Bengaluru"
-            ],
-            "correct_option": 1,
-            "answer": "IIT Madras",
-            "explanation": "Correct answer: IIT Madras."
-          },
-          {
-            "number": 115,
-            "type": "mcq",
-            "question": "Who was appointed as the Managing Director for India of Google in June 2026 updates? (जून 2026 के अपडेट में गूगल इंडिया के प्रबंध निदेशक के रूप में किसे नियुक्त किया गया?)",
-            "options": [
-              "Sanjay Gupta",
-              "Prabhjeet Singh (प्रभजीत सिंह)",
-              "Preeti Lobana",
-              "Vikram Bedi"
-            ],
-            "correct_option": 1,
-            "answer": "Prabhjeet Singh",
-            "explanation": "Correct answer: Prabhjeet Singh."
-          },
-          {
-            "number": 116,
-            "type": "mcq",
-            "question": "Who was appointed as the new Managing Director of Indraprastha Gas Limited (IGL) in June 2026? (जून 2026 में इंद्रप्रस्थ गैस लिमिटेड (IGL) के नए प्रबंध निदेशक कौन बने?)",
-            "options": [
-              "Sandeep Kumar Gupta",
-              "Kumar Shanker (कु मार शंकर)",
-              "Kamal Kishore Chatiwal",
-              "R.K. Jain"
-            ],
-            "correct_option": 1,
-            "answer": "Kumar Shanker",
-            "explanation": "Correct answer: Kumar Shanker."
-          },
-          {
-            "number": 117,
-            "type": "mcq",
-            "question": "Which revised strategy framework was highlighted in June 2026 for the Anaemia Mukt Bharat Abhiyaan? (जून 2026 में एनीमिया मुक्त भारत अभियान के लिए किस संशोधित रणनीति का उल्लेख हुआ?)",
-            "options": [
-              "5x5x5 strategy",
-              "7x7x7 strategy (पहले के 6x6x6 के स्थान पर)",
-              "8x8x8 strategy",
-              "4x4x4 strategy"
-            ],
-            "correct_option": 1,
-            "answer": "7x7x7 strategy",
-            "explanation": "Correct answer: 7x7x7 strategy."
-          },
-          {
-            "number": 118,
-            "type": "mcq",
-            "question": "Which snake species was recorded for the first time in India (Rann of Kutch, Gujarat) in June 2026 digests? (जून 2026 के संकलनों में भारत (कच्छ का रण, गुजरात) में पहली बार दर्ज सर्प प्रजाति कौन सी थी?)",
-            "options": [
-              "Russell’s sand boa",
-              "Sistan sand boa (Eryx sistanensis)",
-              "Red sand boa",
-              "Saharan sand boa"
-            ],
-            "correct_option": 1,
-            "answer": "Sistan sand boa",
-            "explanation": "Correct answer: Sistan sand boa."
-          },
-          {
-            "number": 119,
-            "type": "mcq",
-            "question": "Which national park in Assam received seven translocated Golden Langurs in June 2026 conservation updates? (जून 2026 के संरक्षण अपडेट में सात गोल्डन लंगूर किस राष्ट्रीय उद्यान में छोड़े गए?)",
-            "options": [
-              "Manas National Park",
-              "Sikhna Jwhwlao National Park",
-              "Orang National Park",
-              "Dibru- Saikhowa"
-            ],
-            "correct_option": 1,
-            "answer": "Sikhna Jwhwlao National Park",
-            "explanation": "Correct answer: Sikhna Jwhwlao National Park."
-          },
-          {
-            "number": 120,
-            "type": "mcq",
-            "question": "Which economic indicator highlighted in June 2026 measures services-sector output across states? (जून 2026 में चर्चित किस सूचकांक का उद्देश्य सेवा क्षेत्र के उत्पादन को मापना है?)",
-            "options": [
-              "IIP",
-              "Index of Services Production (ISP)",
-              "PMI Composite",
-              "GVA Flash"
-            ],
-            "correct_option": 1,
-            "answer": "Index of Services Production (ISP)",
-            "explanation": "Correct answer: Index of Services Production (ISP)."
-          }
-        ]
-      },
-      "July_2026": {
-        "month_number": 7,
-        "title": "July 2026 – Top 20 Current Affairs",
-        "status": "published",
-        "questions": [
-          {
-            "number": 121,
-            "type": "mcq",
-            "question": "On 15 July 2026, which major trade agreement between India and the United Kingdom officially came into force? (15 जुलाई 2026 को भारत और ब्रिटेन के बीच कौन सा प्रमुख व्यापार समझौता आधिकारिक रूप से लागू हुआ?)",
-            "options": [
-              "India–UK Digital Economy Pact",
-              "Comprehensive Economic and Trade Agreement (CETA)",
-              "Indo-UK Services Accord",
-              "London Investment Treaty"
-            ],
-            "correct_option": 1,
-            "answer": "Comprehensive Economic and Trade Agreement (CETA)",
-            "explanation": "Correct answer: Comprehensive Economic and Trade Agreement (CETA)."
-          },
-          {
-            "number": 122,
-            "type": "mcq",
-            "question": "Which team won the 2026 FIFA World Cup final on 19 July 2026, defeating Argentina 1–0? (19 जुलाई 2026 को अर्जेंटीना को 1–0 से हराकर 2026 फीफा विश्व कप किस टीम ने जीता?)",
-            "options": [
-              "France (फ़्रांस)",
-              "Spain (स्पेन)",
-              "Brazil (ब्राज़ील)",
-              "England (इंग्लैंड)"
-            ],
-            "correct_option": 1,
-            "answer": "Spain (स्पेन)",
-            "explanation": "Correct answer: Spain (स्पेन)."
-          },
-          {
-            "number": 123,
-            "type": "mcq",
-            "question": "In July 2026, for which UN Security Council tenure did India launch its bid? (जुलाई 2026 में भारत ने संयुक्त राष्ट्र सुरक्षा परिषद (UNSC) की किस अवधि के लिए अपनी दावेदारी शुरू की?)",
-            "options": [
-              "2027–28",
-              "2028–29 (अस्थायी सदस्यता)",
-              "2029–30",
-              "2030–31"
-            ],
-            "correct_option": 1,
-            "answer": "2028–29",
-            "explanation": "Correct answer: 2028–29."
-          },
-          {
-            "number": 124,
-            "type": "mcq",
-            "question": "Which host city staged the 23rd Commonwealth Games in July 2026? (जुलाई 2026 में 23वें राष्ट्रमंडल खेलों की मेजबानी किस शहर ने की?)",
-            "options": [
-              "Birmingham (बर्मिंघम)",
-              "Glasgow (ग्लासगो)",
-              "Melbourne (मेलबर्न)",
-              "Toronto (टोरंटो)"
-            ],
-            "correct_option": 1,
-            "answer": "Glasgow (ग्लासगो)",
-            "explanation": "Correct answer: Glasgow (ग्लासगो)."
-          },
-          {
-            "number": 125,
-            "type": "mcq",
-            "question": "Which Indian heritage site was inscribed on the UNESCO World Heritage List during the July 2026 Busan session? (जुलाई 2026 के बुसान सत्र में यूनेस्को विश्व धरोहर सूची में किस भारतीय स्थल को शामिल किया गया?)",
-            "options": [
-              "Lothal (लोथल)",
-              "Sarnath (सारनाथ)",
-              "Hampi (हम्पी)",
-              "Modhera (मोढेरा)"
-            ],
-            "correct_option": 1,
-            "answer": "Sarnath (सारनाथ)",
-            "explanation": "Correct answer: Sarnath (सारनाथ)."
-          },
-          {
-            "number": 126,
-            "type": "mcq",
-            "question": "Which four mathematicians were awarded the Fields Medal 2026 in July 2026? (जुलाई 2026 में फ़ील्ड्स मेडल 2026 किन चार गणितज्ञों को प्रदान किया गया?)",
-            "options": [
-              "Terence Tao, Peter Scholze, Akshay Venkatesh, Hugo Duminil-Copin",
-              "Yu Deng, John Pardon, Jacob Tsimerman, and Hong Wang",
-              "Maryna Viazovska, June Huh, James Maynard, Caucher Birkar",
-              "Alessio Figalli, Peter Scholze, Akshay Venkatesh, Hugo Duminil-Copin"
-            ],
-            "correct_option": 1,
-            "answer": "Yu Deng, John Pardon, Jacob Tsimerman, and Hong Wang",
-            "explanation": "Correct answer: Yu Deng, John Pardon, Jacob Tsimerman, and Hong Wang."
-          },
-          {
-            "number": 127,
-            "type": "mcq",
-            "question": "Who became the interim FIDE President in July 2026 digests? (जुलाई 2026 के संकलनों में FIDE के अंतरिम अध्यक्ष के रूप में किसका नाम आया?)",
-            "options": [
-              "Magnus Carlsen",
-              "Viswanathan Anand (विश्वनाथन आनंद)",
-              "Arkady Dvorkovich",
-              "D. Gukesh"
-            ],
-            "correct_option": 1,
-            "answer": "Viswanathan Anand (विश्वनाथन आनंद)",
-            "explanation": "Correct answer: Viswanathan Anand (विश्वनाथन आनंद)."
-          },
-          {
-            "number": 128,
-            "type": "mcq",
-            "question": "Who was appointed as the new CEO of NITI Aayog in July 2026 updates? (जुलाई 2026 के अपडेट में नीति आयोग के नए CEO के रूप में किसे नियुक्त किया गया?)",
-            "options": [
-              "B.V.R. Subrahmanyam",
-              "Anurag Jain (अनुराग जैन)",
-              "Amitabh Kant",
-              "Rajiv Gauba"
-            ],
-            "correct_option": 1,
-            "answer": "Anurag Jain (अनुराग जैन)",
-            "explanation": "Correct answer: Anurag Jain (अनुराग जैन)."
-          },
-          {
-            "number": 129,
-            "type": "mcq",
-            "question": "Who was appointed as the new Chairperson of the Supreme Court Legal Services Committee (SCLSC) in July 2026? (जुलाई 2026 में सर्वोच्च न्यायालय विधिक सेवा समिति (SCLSC) के नए अध्यक्ष कौन बने?)",
-            "options": [
-              "Justice Surya Kant",
-              "Justice B.V. Nagaratna (जस्टिस बी.वी. नागरत्ना)",
-              "Justice Bela M. Trivedi",
-              "Justice Vikram Nath"
-            ],
-            "correct_option": 1,
-            "answer": "Justice B.V. Nagaratna",
-            "explanation": "Correct answer: Justice B.V. Nagaratna."
-          },
-          {
-            "number": 130,
-            "type": "mcq",
-            "question": "Which private spaceflight milestone was highlighted in July 2026 launch updates? (जुलाई 2026 के प्रक्षेपण अपडेट में किस ऐतिहासिक प्रक्षेपण का उल्लेख हुआ?)",
-            "options": [
-              "Agni-baan SOrTeD",
-              "Vikram-1 launch milestone",
-              "SSLV-D4",
-              "Gaganyaan-G1"
-            ],
-            "correct_option": 1,
-            "answer": "Vikram-1 launch milestone",
-            "explanation": "Correct answer: Vikram-1 launch milestone."
-          },
-          {
-            "number": 131,
-            "type": "mcq",
-            "question": "Which city hosted the 29th National Conference on e-Governance (NCeG) 2026? (29वें राष्ट्रीय ई-गवर्नेंस सम्मेलन (NCeG) 2026 की मेजबानी किस शहर ने की?)",
-            "options": [
-              "Bhopal (भोपाल)",
-              "Jaipur, Rajasthan (जयपुर, राजस्थान)",
-              "Chennai (चेन्नई)",
-              "Hyderabad (हैदराबाद)"
-            ],
-            "correct_option": 1,
-            "answer": "Jaipur, Rajasthan",
-            "explanation": "Correct answer: Jaipur, Rajasthan."
-          },
-          {
-            "number": 132,
-            "type": "mcq",
-            "question": "Which Reserve Bank of India (RBI) appointment took effect on 1 July 2026? (1 जुलाई 2026 से भारतीय रिज़र्व बैंक (RBI) में किसकी कार्यकारी निदेशक (ED) के रूप में नियुक्ति प्रभावी हुई?)",
-            "options": [
-              "M. Rajeshwar Rao",
-              "Ravi Shankar (रवि शंकर)",
-              "T. Rabi Sankar",
-              "Michael Patra"
-            ],
-            "correct_option": 1,
-            "answer": "Ravi Shankar",
-            "explanation": "Correct answer: Ravi Shankar."
-          },
-          {
-            "number": 133,
-            "type": "mcq",
-            "question": "Which country’s Tianwen-2 mission reached the near-Earth asteroid Kamo‘oalewa in July 2026? (जुलाई 2026 में तियानवेन-2 मिशन किस क्षुद्रग्रह के पास पहुँचा?)",
-            "options": [
-              "Ryugu",
-              "Kamo‘oalewa (चीन का मिशन)",
-              "Bennu",
-              "Apophis"
-            ],
-            "correct_option": 1,
-            "answer": "Kamo‘oalewa",
-            "explanation": "Correct answer: Kamo‘oalewa."
-          },
-          {
-            "number": 134,
-            "type": "mcq",
-            "question": "Which film/award milestone was noted in July 2026 Indian cinema digests? (जुलाई 2026 के भारतीय सिनेमा संकलनों में किस पुरस्कार की घोषणा का उल्लेख आया?)",
-            "options": [
-              "71st National Film Awards",
-              "72nd National Film Awards",
-              "70th Dadasaheb Phalke Awards",
-              "IIFA 2026"
-            ],
-            "correct_option": 1,
-            "answer": "72nd National Film Awards",
-            "explanation": "Correct answer: 72nd National Film Awards."
-          },
-          {
-            "number": 135,
-            "type": "mcq",
-            "question": "In July 2026 tennis updates, who won the Wimbledon 2026 Men’s Singles title? (जुलाई 2026 के टेनिस अपडेट में विंबलडन 2026 पुरुष एकल का खिताब किसने जीता?)",
-            "options": [
-              "Carlos Alcaraz",
-              "Jannik Sinner (जेनिक सिनर)",
-              "Novak Djokovic",
-              "Daniil Medvedev"
-            ],
-            "correct_option": 1,
-            "answer": "Jannik Sinner",
-            "explanation": "Correct answer: Jannik Sinner."
-          },
-          {
-            "number": 136,
-            "type": "mcq",
-            "question": "Which team won the 2026 Women’s T20 World Cup at Lord’s in July 2026? (जुलाई 2026 में लॉर्ड्स में आयोजित महिला T20 विश्व कप 2026 किस टीम ने जीता?)",
-            "options": [
-              "India (भारत)",
-              "Australia (ऑस्ट्रेलिया)",
-              "England (इंग्लैंड)",
-              "South Africa (दक्षिण अफ्रीका)"
-            ],
-            "correct_option": 1,
-            "answer": "Australia",
-            "explanation": "Correct answer: Australia."
-          },
-          {
-            "number": 137,
-            "type": "mcq",
-            "question": "Which bilateral investment treaty came into force on 4 July 2026? (4 जुलाई 2026 से कौन सी द्विपक्षीय निवेश संधि लागू हुई?)",
-            "options": [
-              "India–Japan BIT",
-              "India–Israel Bilateral Investment Agreement",
-              "India–Canada BIT",
-              "India–Brazil BIT"
-            ],
-            "correct_option": 1,
-            "answer": "India–Israel Bilateral Investment Agreement",
-            "explanation": "Correct answer: India–Israel Bilateral Investment Agreement."
-          },
-          {
-            "number": 138,
-            "type": "mcq",
-            "question": "Which Indian state saw the foundation stone laid for Hero’s “Hero Global Parts Center” in July 2026? (जुलाई 2026 में ‘हीरो ग्लोबल पार्ट्स सेंटर’ की आधारशिला किस राज्य में रखी गई?)",
-            "options": [
-              "Gujarat (गुजरात)",
-              "Andhra Pradesh (आंध्र प्रदेश — तिरुपति जिला)",
-              "Maharashtra (महाराष्ट्र)",
-              "Tamil Nadu (तमिलनाडु)"
-            ],
-            "correct_option": 1,
-            "answer": "Andhra Pradesh",
-            "explanation": "Correct answer: Andhra Pradesh."
-          },
-          {
-            "number": 139,
-            "type": "mcq",
-            "question": "Where did India’s first transgender clinic under ESIC start in July 2026? (जुलाई 2026 में ESIC के तहत देश का पहला ट्रांसजेंडर क्लिनिक कहाँ शुरू हुआ?)",
-            "options": [
-              "Bengaluru (बेंगलुरु)",
-              "Sanathnagar, Hyderabad (सनथनगर, हैदराबाद)",
-              "Chennai (चेन्नई)",
-              "Pune (पुणे)"
-            ],
-            "correct_option": 1,
-            "answer": "Sanathnagar, Hyderabad",
-            "explanation": "Correct answer: Sanathnagar, Hyderabad."
-          },
-          {
-            "number": 140,
-            "type": "mcq",
-            "question": "What was the theme of World Hepatitis Day observed on 28 July 2026? (28 जुलाई 2026 को मनाए गए विश्व हेपेटाइटिस दिवस की थीम क्या थी?)",
-            "options": [
-              "Eliminate Hepatitis Now",
-              "Let’s Break It Down",
-              "One Life, One Liver",
-              "Hepatitis Free Future"
-            ],
-            "correct_option": 1,
-            "answer": "Let’s Break It Down",
-            "explanation": "Correct answer: Let’s Break It Down."
-          }
-        ]
-      },
-      "August_2026": {
-        "month_number": 8,
-        "title": "August 2026 – Top 20 Current Affairs",
-        "status": "published",
-        "questions": [
-          {
-            "number": 141,
-            "type": "mcq",
-            "question": "Who became the first woman to head the Geological Survey of India (GSI) in August 2026 as its 54th Director General? (अगस्त 2026 में भारतीय भूवैज्ञानिक सर्वेक्षण (GSI) की 54वीं महानिदेशक के रूप में नियुक्त होने वाली पहली महिला कौन बनीं?)",
-            "options": [
-              "Monisha Chakraborty",
-              "Varsha Ashok Aglawe (वर्षा अशोक आगलावे)",
-              "Deepti Gaur Mukerjee",
-              "Shabnam Sinha"
-            ],
-            "correct_option": 1,
-            "answer": "Varsha Ashok Aglawe (वर्षा अशोक आगलावे)",
-            "explanation": "Correct answer: Varsha Ashok Aglawe (वर्षा अशोक आगलावे)."
-          },
-          {
-            "number": 142,
-            "type": "mcq",
-            "question": "Which Act provides a statutory guarantee of 125 days of wage employment to eligible rural households, implemented across rural India from 1 July 2026? (1 जुलाई 2026 से लागू किस अधिनियम के तहत पात्र ग्रामीण परिवारों को 125 दिन के वेतन रोजगार की वैधानिक गारंटी दी गई है?)",
-            "options": [
-              "MGNREGA Amendment Act, 2025",
-              "VB-G RAM G Act, 2025",
-              "Gram Rozgar Mission Act, 2026",
-              "Rural Livelihood Act, 2025"
-            ],
-            "correct_option": 1,
-            "answer": "VB-G RAM G Act, 2025",
-            "explanation": "Correct answer: VB-G RAM G Act, 2025."
-          },
-          {
-            "number": 143,
-            "type": "mcq",
-            "question": "What was the total financial outlay of the Pradhan Mantri Viksit Bharat Rojgar Yojana (PM- VBRY) highlighted in August 2026 PIB summaries? (अगस्त 2026 के PIB सारांश में चर्चित प्रधानमंत्री विकसित भारत रोज़गार योजना (PM-VBRY) का वित्तीय परिव्यय कितना है?)",
-            "options": [
-              "₹75,000 crore",
-              "₹99,446 crore",
-              "₹1,20,000 crore",
-              "₹64,500 crore"
-            ],
-            "correct_option": 1,
-            "answer": "₹99,446 crore",
-            "explanation": "Correct answer: ₹99,446 crore."
-          },
-          {
-            "number": 144,
-            "type": "mcq",
-            "question": "Until which date was the lending horizon of the restructured PM SVANidhi scheme extended in August 2026 updates? (अगस्त 2026 के अपडेट में पुनर्गठित PM SVANidhi योजना के तहत ऋण अवधि किस तारीख तक बढ़ाई गई?)",
-            "options": [
-              "31 March 2028",
-              "31 March 2030",
-              "31 December 2029",
-              "31 March 2032"
-            ],
-            "correct_option": 1,
-            "answer": "31 March 2030",
-            "explanation": "Correct answer: 31 March 2030."
-          },
-          {
-            "number": 145,
-            "type": "mcq",
-            "question": "What was India’s rank in the Environmental Performance Index (EPI) 2026, where Estonia ranked first? (पर्यावरण प्रदर्शन सूचकांक (EPI) 2026 में भारत की रैंक क्या रही, जिसमें एस्टोनिया शीर्ष पर रहा?)",
-            "options": [
-              "158th",
-              "174th",
-              "166th",
-              "179th"
-            ],
-            "correct_option": 1,
-            "answer": "174th",
-            "explanation": "Correct answer: 174th."
-          },
-          {
-            "number": 146,
-            "type": "mcq",
-            "question": "Which traditional art form of Gujarat received a Geographical Indication (GI) tag in August 2026 digests? (अगस्त 2026 के संकलनों में गुजरात की किस पारंपरिक कला को GI टैग मिलने का उल्लेख आया?)",
-            "options": [
-              "Rogan painting",
-              "Pithora painting (पिथोरा चित्रकला)",
-              "Mata ni Pachedi",
-              "Lippan art"
-            ],
-            "correct_option": 1,
-            "answer": "Pithora painting (पिथोरा चित्रकला)",
-            "explanation": "Correct answer: Pithora painting (पिथोरा चित्रकला)."
-          },
-          {
-            "number": 147,
-            "type": "mcq",
-            "question": "Which Indian port entity became the first to receive ISO 50001:2018 energy management certification in August 2026? (अगस्त 2026 में ISO 50001:2018 ऊर्जा प्रबंधन प्रमाणन पाने वाला पहला भारतीय बंदरगाह कौन सा बना?)",
-            "options": [
-              "Paradip Port",
-              "V. O. Chidambaranar Port",
-              "Jawaharlal Nehru Port",
-              "Cochin Port"
-            ],
-            "correct_option": 1,
-            "answer": "V. O. Chidambaranar Port",
-            "explanation": "Correct answer: V. O. Chidambaranar Port."
-          },
-          {
-            "number": 148,
-            "type": "mcq",
-            "question": "Who was conferred the Lokmanya Tilak National Award 2026? (लोकमान्य तिलक राष्ट्रीय पुरस्कार 2026 से किसे सम्मानित किया गया?)",
-            "options": [
-              "S. Jaishankar",
-              "Ajit Doval (अजीत डोभाल)",
-              "Ratan Tata",
-              "N. Chandrasekaran"
-            ],
-            "correct_option": 1,
-            "answer": "Ajit Doval (अजीत डोभाल)",
-            "explanation": "Correct answer: Ajit Doval (अजीत डोभाल)."
-          },
-          {
-            "number": 149,
-            "type": "mcq",
-            "question": "Which astrophysicist became the first Indian woman to win the COSPAR Vikram Sarabhai Medal 2026? (COSPAR विक्रम साराभाई पदक 2026 जीतने वाली पहली भारतीय महिला खगोलभौतिकीविद् कौन बनीं?)",
-            "options": [
-              "Tessy Thomas",
-              "Prof. Annapurni Subramaniam (प्रो. अन्नपूर्णी सुब्रमण्यम)",
-              "Nigar Shaji",
-              "Mangala Mani"
-            ],
-            "correct_option": 1,
-            "answer": "Prof. Annapurni Subramaniam",
-            "explanation": "Correct answer: Prof. Annapurni Subramaniam."
-          },
-          {
-            "number": 150,
-            "type": "mcq",
-            "question": "Which highest Uzbek honour for foreign leaders was conferred upon PM Narendra Modi in August 2026? (अगस्त 2026 में पीएम नरेंद्र मोदी को उज़्बेकिस्तान का कौन सा सर्वोच्च सम्मान प्रदान किया गया?)",
-            "options": [
-              "Order of Zayed",
-              "Oliy Darajali Do'stlik Order",
-              "Grand Cross of Honour",
-              "Order of Mubarak"
-            ],
-            "correct_option": 1,
-            "answer": "Oliy Darajali Do'stlik Order",
-            "explanation": "Correct answer: Oliy Darajali Do'stlik Order."
-          },
-          {
-            "number": 151,
-            "type": "mcq",
-            "question": "Who won the 2026 Dirac Medal for contributions to statistical mechanics? (सांख्यिकीय यांत्रिकी में योगदान के लिए 2026 का डिराक पदक किसने जीता?)",
-            "options": [
-              "Ashoke Sen",
-              "Deepak Dhar (दीपक धर)",
-              "Gautam Menon",
-              "Rajesh Gopakumar"
-            ],
-            "correct_option": 1,
-            "answer": "Deepak Dhar (दीपक धर)",
-            "explanation": "Correct answer: Deepak Dhar (दीपक धर)."
-          },
-          {
-            "number": 152,
-            "type": "mcq",
-            "question": "Which Indian Army Chief was conferred the honorary rank of General of the Nepali Army in August 2026? (अगस्त 2026 में किस भारतीय सेना प्रमुख को नेपाली सेना के जनरल की मानद उपाधि दी गई?)",
-            "options": [
-              "General Upendra Dwivedi",
-              "General Dhiraj Seth (जनरल धीरज सेठ)",
-              "General Anil Chauhan",
-              "General Manoj Pande"
-            ],
-            "correct_option": 1,
-            "answer": "General Dhiraj Seth",
-            "explanation": "Correct answer: General Dhiraj Seth."
-          },
-          {
-            "number": 153,
-            "type": "mcq",
-            "question": "Who was appointed as the Deputy Chief of the Naval Staff in August 2026? (अगस्त 2026 में नौसेना के उप प्रमुख (Deputy Chief of the Naval Staff) के रूप में किसे नियुक्त किया गया?)",
-            "options": [
-              "Vice Admiral Manish Chadha",
-              "Vice Admiral A. N. Pramod",
-              "Vice Admiral Krishna Swaminathan",
-              "Vice Admiral Sanjay Jasjit Singh"
-            ],
-            "correct_option": 1,
-            "answer": "Vice Admiral A. N. Pramod",
-            "explanation": "Correct answer: Vice Admiral A. N. Pramod."
-          },
-          {
-            "number": 154,
-            "type": "mcq",
-            "question": "Who was appointed as the Acting Central Vigilance Commissioner in August 2026? (अगस्त 2026 में कार्यवाहक कें द्रीय सतर्क ता आयुक्त के रूप में किसे नियुक्त किया गया?)",
-            "options": [
-              "Praveen Kumar Srivastava",
-              "A. S. Rajeev",
-              "Arvind Kumar",
-              "Sanjay Malhotra"
-            ],
-            "correct_option": 1,
-            "answer": "A. S. Rajeev",
-            "explanation": "Correct answer: A. S. Rajeev."
-          },
-          {
-            "number": 155,
-            "type": "mcq",
-            "question": "In August 2026, whose tenure as Director of the Enforcement Directorate (ED) was extended until 13 August 2027? (अगस्त 2026 में प्रवर्तन निदेशालय (ED) के निदेशक के रूप में किसका कार्यकाल 13 अगस्त 2027 तक बढ़ाया गया?)",
-            "options": [
-              "Sanjay Kumar Mishra",
-              "Rahul Navin (राहुल नवीन)",
-              "Tapan Deka",
-              "Parag Jain"
-            ],
-            "correct_option": 1,
-            "answer": "Rahul Navin",
-            "explanation": "Correct answer: Rahul Navin."
-          },
-          {
-            "number": 156,
-            "type": "mcq",
-            "question": "Which lake was highlighted in the August 2026 current affairs digest as India’s 101st Ramsar Site? (अगस्त 2026 के करंट अफे यर्स संकलन में भारत के 101वें रामसर स्थल के रूप में किस झील का उल्लेख आया?)",
-            "options": [
-              "Gogabeel Lake",
-              "Glaw Lake",
-              "Khichan Wetland",
-              "Menar Wetland"
-            ],
-            "correct_option": 1,
-            "answer": "Glaw Lake",
-            "explanation": "Correct answer: Glaw Lake."
-          },
-          {
-            "number": 157,
-            "type": "mcq",
-            "question": "How many total Gold medals did India win in Boxing at the Glasgow 2026 Commonwealth Games, noted in August 2026 PIB releases? (अगस्त 2026 की PIB विज्ञप्ति के अनुसार ग्लासगो 2026 राष्ट्रमंडल खेलों की मुक्के बाजी में भारत ने कु ल कितने स्वर्ण पदक जीते?)",
-            "options": [
-              "5 Gold",
-              "7 Gold (7 स्वर्ण पदक)",
-              "9 Gold",
-              "4 Gold"
-            ],
-            "correct_option": 1,
-            "answer": "7 Gold",
-            "explanation": "Correct answer: 7 Gold."
-          },
-          {
-            "number": 158,
-            "type": "mcq",
-            "question": "Which NITI Aayog report released in August 2026 focused on empowering caregivers for Viksit Bharat@2047? (विकसित भारत@2047 के लिए देखभालकर्ताओं के सशक्तिकरण पर अगस्त 2026 में नीति आयोग ने कौन सी रिपोर्ट जारी की?)",
-            "options": [
-              "Future of Care Economy",
-              "Reimagining Care: Strategies for Empowering Caregivers in Viksit Bharat@2047",
-              "Bharat Social Security 2047",
-              "Elderly Care Atlas"
-            ],
-            "correct_option": 1,
-            "answer": "Reimagining Care: Strategies for Empowering Caregivers in Viksit Bharat@2047",
-            "explanation": "Correct answer: Reimagining Care: Strategies for Empowering Caregivers in Viksit Bharat@2047."
-          },
-          {
-            "number": 159,
-            "type": "mcq",
-            "question": "When is National Handloom Day observed every year? (राष्ट्रीय हथकरघा दिवस हर साल कब मनाया जाता है?)",
-            "options": [
-              "5 August (5 अगस्त)",
-              "7 August (7 अगस्त)",
-              "12 August (12 अगस्त)",
-              "20 August (20 अगस्त)"
-            ],
-            "correct_option": 1,
-            "answer": "7 August (7 अगस्त)",
-            "explanation": "Correct answer: 7 August (7 अगस्त)."
-          },
-          {
-            "number": 160,
-            "type": "mcq",
-            "question": "Which Indian company was recognised as the overall industry champion at the PMIS Industry Awards 2026? (PMIS इंडस्ट्री अवार्ड्स 2026 में समग्र उद्योग चैंपियन के रूप में किस भारतीय कं पनी को मान्यता मिली?)",
-            "options": [
-              "Tata Motors",
-              "Mahindra & Mahindra",
-              "Larsen & Toubro",
-              "Reliance Industries"
-            ],
-            "correct_option": 1,
-            "answer": "Mahindra & Mahindra",
-            "explanation": "Correct answer: Mahindra & Mahindra."
-          }
-        ]
-      },
-      "September_2026": {
-        "month_number": 9,
-        "title": "September 2026 – Top 20 Current Affairs",
-        "status": "published",
-        "questions": [
-          {
-            "number": 161,
-            "type": "mcq",
-            "question": "Which city hosted the 18th BRICS Summit on 12–13 September 2026 under India’s fourth BRICS chairship? (12–13 सितंबर 2026 को भारत की चौथी ब्रिक्स अध्यक्षता के तहत 18वें ब्रिक्स शिखर सम्मेलन की मेजबानी किस शहर ने की?)",
-            "options": [
-              "Mumbai (मुंबई)",
-              "New Delhi (नई दिल्ली)",
-              "Bengaluru (बेंगलुरु)",
-              "Jaipur (जयपुर)"
-            ],
-            "correct_option": 1,
-            "answer": "New Delhi (नई दिल्ली)",
-            "explanation": "Correct answer: New Delhi (नई दिल्ली)."
-          },
-          {
-            "number": 162,
-            "type": "mcq",
-            "question": "Which veteran actor was announced for the Dadasaheb Phalke Award in September 2026 digests? (सितंबर 2026 के संकलनों में दादासाहेब फाल्के पुरस्कार के लिए किस वरिष्ठ अभिनेता का नाम आया?)",
-            "options": [
-              "Mithun Chakraborty",
-              "Anant Nag (अनंत नाग)",
-              "Naseeruddin Shah",
-              "Nana Patekar"
-            ],
-            "correct_option": 1,
-            "answer": "Anant Nag (अनंत नाग)",
-            "explanation": "Correct answer: Anant Nag (अनंत नाग)."
-          },
-          {
-            "number": 163,
-            "type": "mcq",
-            "question": "Who was appointed as the new Chairperson of the Central Board of Secondary Education (CBSE) in September 2026? (सितंबर 2026 में CBSE के नए अध्यक्ष के रूप में किसे नियुक्त किया गया?)",
-            "options": [
-              "Rahul Singh",
-              "Mandeep K. Bhandari (मंदीप के . भंडारी)",
-              "Nidhi Chhibber",
-              "Manoj Ahuja"
-            ],
-            "correct_option": 1,
-            "answer": "Mandeep K. Bhandari (मंदीप के . भंडारी)",
-            "explanation": "Correct answer: Mandeep K. Bhandari (मंदीप के . भंडारी)."
-          },
-          {
-            "number": 164,
-            "type": "mcq",
-            "question": "Where was India’s first LNG-powered train flagged off in September 2026? (सितंबर 2026 में भारत की पहली LNG-संचालित ट्रेन को कहाँ से हरी झंडी दिखाई गई?)",
-            "options": [
-              "Surat, Gujarat",
-              "Sabarmati, Gujarat (साबरमती, गुजरात)",
-              "Nagpur, Maharashtra",
-              "Kota, Rajasthan"
-            ],
-            "correct_option": 1,
-            "answer": "Sabarmati, Gujarat (साबरमती, गुजरात)",
-            "explanation": "Correct answer: Sabarmati, Gujarat (साबरमती, गुजरात)."
-          },
-          {
-            "number": 165,
-            "type": "mcq",
-            "question": "At which port was India’s first port-based e-methanol plant (worth around ₹2,300 crore) highlighted in September 2026? (सितंबर 2026 में भारत के पहले पोर्ट-आधारित ई-मेथेनॉल संयंत्र के लिए किस बंदरगाह का उल्लेख हुआ?)",
-            "options": [
-              "Paradip Port",
-              "Kandla, Gujarat (कांडला, गुजरात)",
-              "Visakhapatnam Port",
-              "Ennore Port"
-            ],
-            "correct_option": 1,
-            "answer": "Kandla, Gujarat (कांडला, गुजरात)",
-            "explanation": "Correct answer: Kandla, Gujarat (कांडला, गुजरात)."
-          },
-          {
-            "number": 166,
-            "type": "mcq",
-            "question": "Which Indian rank did Team India achieve at WorldSkills Shanghai 2026 in September 2026? (वर्ल्डस्किल्स शंघाई 2026 में भारत ने कौन सा स्थान हासिल किया?)",
-            "options": [
-              "7th",
-              "10th (10वां स्थान)",
-              "14th",
-              "18th"
-            ],
-            "correct_option": 1,
-            "answer": "10th (10वां स्थान)",
-            "explanation": "Correct answer: 10th (10वां स्थान)."
-          },
-          {
-            "number": 167,
-            "type": "mcq",
-            "question": "Which railway safety system was operationalized for the first time on South Central Railway in September 2026 digests? (सितंबर 2026 के संकलनों में दक्षिण मध्य रेलवे पर पहली बार किस सुरक्षा प्रणाली के संचालन का उल्लेख आया?)",
-            "options": [
-              "TCAS 2.0",
-              "Kavach 4.0 (कवच 4.0)",
-              "RakshaNet",
-              "RailGuard AI"
-            ],
-            "correct_option": 1,
-            "answer": "Kavach 4.0 (कवच 4.0)",
-            "explanation": "Correct answer: Kavach 4.0 (कवच 4.0)."
-          },
-          {
-            "number": 168,
-            "type": "mcq",
-            "question": "Which platform was launched by TRAI in September 2026 for rating digital connectivity? (डिजिटल कनेक्टिविटी की रेटिंग के लिए TRAI ने सितंबर 2026 में कौन सा प्लेटफॉर्म लॉन्च किया?)",
-            "options": [
-              "NetScore India",
-              "Digital Connectivity Rating (DCR) Platform",
-              "BharatBroadband Index",
-              "TelecomPulse"
-            ],
-            "correct_option": 1,
-            "answer": "Digital Connectivity Rating (DCR) Platform",
-            "explanation": "Correct answer: Digital Connectivity Rating (DCR) Platform."
-          },
-          {
-            "number": 169,
-            "type": "mcq",
-            "question": "Which bilateral trade target for 2030 was discussed between India and Uzbekistan in September 2026? (सितंबर 2026 में भारत और उज़्बेकिस्तान के बीच 2030 तक किस द्विपक्षीय व्यापार लक्ष्य पर चर्चा हुई?)",
-            "options": [
-              "USD 2 billion",
-              "USD 5 billion (5 अरब डॉलर)",
-              "USD 8 billion",
-              "USD 12 billion"
-            ],
-            "correct_option": 1,
-            "answer": "USD 5 billion (5 अरब डॉलर)",
-            "explanation": "Correct answer: USD 5 billion (5 अरब डॉलर)."
-          },
-          {
-            "number": 170,
-            "type": "mcq",
-            "question": "Which country became the 71st member to join the Artemis Accords in September 2026 digests? (सितंबर 2026 के संकलनों में आर्टेमिस समझौते में शामिल होने वाला 71वां देश कौन सा बताया गया?)",
-            "options": [
-              "Egypt (मिस्र)",
-              "Turkey (तुर्किये)",
-              "Vietnam (वियतनाम)",
-              "Malaysia (मलेशिया)"
-            ],
-            "correct_option": 1,
-            "answer": "Turkey (तुर्किये)",
-            "explanation": "Correct answer: Turkey (तुर्किये)."
-          },
-          {
-            "number": 171,
-            "type": "mcq",
-            "question": "Under the PRAHAAR counter-terrorism strategy in September 2026, which portal was launched? (सितंबर 2026 में प्रहार आतंकवाद-रोधी रणनीति के तहत किस पोर्टल का शुभारंभ हुआ?)",
-            "options": [
-              "CyberTrace Portal",
-              "Extradition Portal (प्रत्यर्पण पोर्टल)",
-              "BorderWatch",
-              "Sentinel Hub"
-            ],
-            "correct_option": 1,
-            "answer": "Extradition Portal (प्रत्यर्पण पोर्टल)",
-            "explanation": "Correct answer: Extradition Portal (प्रत्यर्पण पोर्टल)."
-          },
-          {
-            "number": 172,
-            "type": "mcq",
-            "question": "Where did CJI Surya Kant inaugurate India’s first Victim Rights Centre in September 2026? (सितंबर 2026 में CJI सूर्यकांत ने भारत के पहले विक्टिम राइट्स सेंटर का उद्घाटन कहाँ किया?)",
-            "options": [
-              "Ranchi (रांची)",
-              "Patna (पटना)",
-              "Bhopal (भोपाल)",
-              "Jaipur (जयपुर)"
-            ],
-            "correct_option": 1,
-            "answer": "Patna (पटना)",
-            "explanation": "Correct answer: Patna (पटना)."
-          },
-          {
-            "number": 173,
-            "type": "mcq",
-            "question": "Which institution partnered with TCS in September 2026 to launch a Centre of Excellence in AI? (AI में सेंटर ऑफ एक्सीलेंस शुरू करने के लिए सितंबर 2026 में TCS के साथ किस संस्थान ने साझेदारी की?)",
-            "options": [
-              "IIT Guwahati",
-              "IIEST Shibpur",
-              "NIT Trichy",
-              "IIT Madras"
-            ],
-            "correct_option": 1,
-            "answer": "IIEST Shibpur",
-            "explanation": "Correct answer: IIEST Shibpur."
-          },
-          {
-            "number": 174,
-            "type": "mcq",
-            "question": "Which Earth observation satellite mission appeared in September 2026 space updates? (सितंबर 2026 के अंतरिक्ष अपडेट में किस पृथ्वी अवलोकन उपग्रह का उल्लेख आया?)",
-            "options": [
-              "CARTOSAT-4",
-              "EOS-05",
-              "RISAT-3",
-              "OCEANSAT-4"
-            ],
-            "correct_option": 1,
-            "answer": "EOS-05",
-            "explanation": "Correct answer: EOS-05."
-          },
-          {
-            "number": 175,
-            "type": "mcq",
-            "question": "Which bank/brokerage received a Category 1 Merchant Banking licence from SEBI in September 2026 digests? (सितंबर 2026 के संकलनों में SEBI से श्रेणी-1 मर्चेंट बैंकिंग लाइसेंस मिलने के संदर्भ में किसका नाम आया?)",
-            "options": [
-              "Groww",
-              "Zerodha",
-              "Angel One",
-              "Upstox"
-            ],
-            "correct_option": 1,
-            "answer": "Zerodha",
-            "explanation": "Correct answer: Zerodha."
-          },
-          {
-            "number": 176,
-            "type": "mcq",
-            "question": "Which foundation day did India Post Payments Bank (IPPB) celebrate on 1 September 2026? (1 सितंबर 2026 को इंडिया पोस्ट पेमेंट्स बैंक (IPPB) ने अपना कौन सा स्थापना दिवस मनाया?)",
-            "options": [
-              "7th Foundation Day",
-              "9th Foundation Day (9वां स्थापना दिवस)",
-              "10th Foundation Day",
-              "12th Foundation Day"
-            ],
-            "correct_option": 1,
-            "answer": "9th Foundation Day (9वां स्थापना दिवस)",
-            "explanation": "Correct answer: 9th Foundation Day (9वां स्थापना दिवस)."
-          },
-          {
-            "number": 177,
-            "type": "mcq",
-            "question": "Which Indian team won Gold in Women’s Kabaddi at the Asian Games 2026 highlighted in September 2026? (सितंबर 2026 के संकलनों में एशियाई खेल 2026 में महिला कबड्डी में स्वर्ण जीतने के संदर्भ में किसका उल्लेख हुआ?)",
-            "options": [
-              "Iran (ईरान)",
-              "Indian Women’s Kabaddi Team",
-              "Chinese Taipei",
-              "Bangladesh"
-            ],
-            "correct_option": 1,
-            "answer": "Indian Women’s Kabaddi Team",
-            "explanation": "Correct answer: Indian Women’s Kabaddi Team."
-          },
-          {
-            "number": 178,
-            "type": "mcq",
-            "question": "Which air-force exercise featured in September 2026 defence updates involving India and Japan? (सितंबर 2026 के रक्षा अपडेट में भारत और जापान से जुड़े किस अभ्यास का उल्लेख आया?)",
-            "options": [
-              "Dharma Guardian",
-              "Veer Guardian 2026",
-              "Shinyuu Maitri",
-              "JIMEX 2026"
-            ],
-            "correct_option": 1,
-            "answer": "Veer Guardian 2026",
-            "explanation": "Correct answer: Veer Guardian 2026."
-          },
-          {
-            "number": 179,
-            "type": "mcq",
-            "question": "What was India’s rank in the WEF Travel and Tourism Development Index 2026 noted in September 2026? (सितंबर 2026 में चर्चित WEF ट्रैवल एंड टूरिज़्म डेवलपमेंट इंडेक्स 2026 में भारत की रैंक क्या रही?)",
-            "options": [
-              "39th",
-              "31st (31वां स्थान)",
-              "44th",
-              "27th"
-            ],
-            "correct_option": 1,
-            "answer": "31st (31वां स्थान)",
-            "explanation": "Correct answer: 31st (31वां स्थान)."
-          },
-          {
-            "number": 180,
-            "type": "mcq",
-            "question": "Which proposed constitutional safeguard article was discussed for Ladakh in September 2026 digests? (सितंबर 2026 के संकलनों में लद्दाख के लिए प्रस्तावित संवैधानिक सुरक्षा के संदर्भ में किस अनुच्छेद का उल्लेख आया?)",
-            "options": [
-              "Article 371(J)",
-              "Article 371(K)",
-              "Article 371(H)",
-              "Article 371(C)"
-            ],
-            "correct_option": 1,
-            "answer": "Article 371(K)",
-            "explanation": "Correct answer: Article 371(K)."
-          }
-        ]
-      },
-      "October_2026": {
-        "month_number": 10,
-        "title": "October 2026 – Top 20 Current Affairs",
-        "status": "published",
-        "questions": [
-          {
-            "number": 181,
-            "type": "mcq",
-            "question": "Which indigenous navigation satellite was launched by ISRO in October 2026? (अक्टूबर 2026 में ISRO ने किस स्वदेशी नेविगेशन उपग्रह का प्रक्षेपण किया?)",
-            "options": [
-              "NVS-01",
-              "NVS-03",
-              "IRNSS-1I",
-              "GSAT-7C"
-            ],
-            "correct_option": 1,
-            "answer": "NVS-03",
-            "explanation": "Correct answer: NVS-03."
-          },
-          {
-            "number": 182,
-            "type": "mcq",
-            "question": "Who was awarded the 2026 Nobel Peace Prize in October 2026? (अक्टूबर 2026 में नोबेल शांति पुरस्कार 2026 किसे प्रदान किया गया?)",
-            "options": [
-              "María Corina Machado",
-              "Navi Pillay (नवी पिल्लै)",
-              "Narges Mohammadi",
-              "Malala Yousafzai"
-            ],
-            "correct_option": 1,
-            "answer": "Navi Pillay (नवी पिल्लै)",
-            "explanation": "Correct answer: Navi Pillay (नवी पिल्लै)."
-          },
-          {
-            "number": 183,
-            "type": "mcq",
-            "question": "Which Canadian poet won the 2026 Nobel Prize in Literature? (2026 का साहित्य का नोबेल पुरस्कार किस कनाडाई कवयित्री ने जीता?)",
-            "options": [
-              "Margaret Atwood",
-              "Anne Carson (ऐनी कार्सन)",
-              "Louise Glück",
-              "Alice Munro"
-            ],
-            "correct_option": 1,
-            "answer": "Anne Carson (ऐनी कार्सन)",
-            "explanation": "Correct answer: Anne Carson (ऐनी कार्सन)."
-          },
-          {
-            "number": 184,
-            "type": "mcq",
-            "question": "What total stake sale in IDBI Bank did the Cabinet Committee on Economic Affairs (CCEA) approve in October 2026? (अक्टूबर 2026 में CCEA ने IDBI बैंक में कु ल कितनी हिस्सेदारी की बिक्री को मंजूरी दी?)",
-            "options": [
-              "49.00%",
-              "60.72%",
-              "74.00%",
-              "51.00%"
-            ],
-            "correct_option": 1,
-            "answer": "60.72%",
-            "explanation": "Correct answer: 60.72%."
-          },
-          {
-            "number": 185,
-            "type": "mcq",
-            "question": "Which Indian Union Territory was declared India’s first 100% Organic Union Territory in October 2026 updates? (अक्टूबर 2026 के अपडेट में भारत का पहला 100% जैविक कें द्र शासित प्रदेश किसे बताया गया?)",
-            "options": [
-              "Puducherry",
-              "Ladakh (लद्दाख)",
-              "Lakshadweep",
-              "Chandigarh"
-            ],
-            "correct_option": 1,
-            "answer": "Ladakh (लद्दाख)",
-            "explanation": "Correct answer: Ladakh (लद्दाख)."
-          },
-          {
-            "number": 186,
-            "type": "mcq",
-            "question": "Which Union Territory was declared fully literate under the ULLAS scheme in October 2026? (अक्टूबर 2026 में ULLAS योजना के तहत पूर्ण साक्षर घोषित कें द्र शासित प्रदेश कौन सा है?)",
-            "options": [
-              "Ladakh",
-              "Lakshadweep (लक्षद्वीप)",
-              "Dadra and Nagar Haveli",
-              "Andaman and Nicobar Islands"
-            ],
-            "correct_option": 1,
-            "answer": "Lakshadweep (लक्षद्वीप)",
-            "explanation": "Correct answer: Lakshadweep (लक्षद्वीप)."
-          },
-          {
-            "number": 187,
-            "type": "mcq",
-            "question": "How many total medals did India win at the 2026 Asian Games? (2026 एशियाई खेलों में भारत ने कु ल कितने पदक जीते?)",
-            "options": [
-              "72",
-              "85",
-              "107",
-              "114"
-            ],
-            "correct_option": 1,
-            "answer": "85",
-            "explanation": "Correct answer: 85."
-          },
-          {
-            "number": 188,
-            "type": "mcq",
-            "question": "How many total medals did India win at the Nagoya Asian Para Games 2026? (नागोया एशियाई पैरा खेल 2026 में भारत ने कु ल कितने पदक जीते?)",
-            "options": [
-              "85",
-              "114",
-              "111",
-              "128"
-            ],
-            "correct_option": 1,
-            "answer": "114",
-            "explanation": "Correct answer: 114."
-          },
-          {
-            "number": 189,
-            "type": "mcq",
-            "question": "Which centrally sponsored rural scheme with an outlay of ₹7,395.55 crore was approved by the Union Cabinet in October 2026? (अक्टूबर 2026 में ₹7,395.55 करोड़ के परिव्यय वाली किस ग्रामीण योजना को कें द्रीय मंत्रिमंडल ने मंजूरी दी?)",
-            "options": [
-              "PM Gram Sadak Yojana III",
-              "Pradhan Mantri Viksit Gram Swaraj Yojana (PM-VGSY)",
-              "Rashtriya Gram Swaraj 2.0",
-              "Bharat Gram Mission"
-            ],
-            "correct_option": 1,
-            "answer": "Pradhan Mantri Viksit Gram Swaraj Yojana (PM-VGSY)",
-            "explanation": "Correct answer: Pradhan Mantri Viksit Gram Swaraj Yojana (PM-VGSY)."
-          },
-          {
-            "number": 190,
-            "type": "mcq",
-            "question": "What was the outlay approved for the Khelo India Sports Goods Manufacturing Scheme (2026–27 to 2033–34)? (खेलो इंडिया स्पोर्ट्स गुड्स मैन्युफै क्चरिंग स्कीम (2026–27 से 2033–34) के लिए कितना परिव्यय स्वीकृ त किया गया?)",
-            "options": [
-              "₹1,250.00 crore",
-              "₹1,856.67 crore",
-              "₹2,400.00 crore",
-              "₹3,100.00 crore"
-            ],
-            "correct_option": 1,
-            "answer": "₹1,856.67 crore",
-            "explanation": "Correct answer: ₹1,856.67 crore."
-          },
-          {
-            "number": 191,
-            "type": "mcq",
-            "question": "Which Indian entity issued India’s first Blue Bond in October 2026 digests? (अक्टूबर 2026 के संकलनों में भारत का पहला ब्लू बॉन्ड किस संस्था से जुड़ा बताया गया?)",
-            "options": [
-              "REC Limited",
-              "Sagarmala Finance Corporation Ltd. (SMFCL)",
-              "PFC Limited",
-              "IREDA"
-            ],
-            "correct_option": 1,
-            "answer": "Sagarmala Finance Corporation Ltd. (SMFCL)",
-            "explanation": "Correct answer: Sagarmala Finance Corporation Ltd. (SMFCL)."
-          },
-          {
-            "number": 192,
-            "type": "mcq",
-            "question": "Which Indian cricketer set the world record for the fastest ODI double century in October 2026? (अक्टूबर 2026 में सबसे तेज़ वनडे दोहरे शतक का विश्व रिकॉर्ड किस भारतीय क्रिके टर ने बनाया?)",
-            "options": [
-              "Rohit Sharma",
-              "Shubman Gill (शुभमन गिल)",
-              "Ishan Kishan",
-              "Virat Kohli"
-            ],
-            "correct_option": 1,
-            "answer": "Shubman Gill (शुभमन गिल)",
-            "explanation": "Correct answer: Shubman Gill (शुभमन गिल)."
-          },
-          {
-            "number": 193,
-            "type": "mcq",
-            "question": "Which Indian Navy vessel was highlighted as India’s first indigenous multipurpose vessel in October 2026? (अक्टूबर 2026 में भारत के पहले स्वदेशी बहुउद्देशीय पोत के रूप में किसका उल्लेख हुआ?)",
-            "options": [
-              "INS Nistar",
-              "INS Samarthak",
-              "INS Arnala",
-              "INS Udaygiri"
-            ],
-            "correct_option": 1,
-            "answer": "INS Samarthak",
-            "explanation": "Correct answer: INS Samarthak."
-          },
-          {
-            "number": 194,
-            "type": "mcq",
-            "question": "Who was appointed as the next Chairman of ONGC in October 2026 updates? (अक्टूबर 2026 के अपडेट में ONGC के अगले अध्यक्ष के रूप में किसे नियुक्त किया गया?)",
-            "options": [
-              "Arun Kumar Singh",
-              "Sunil Kumar (सुनील कु मार)",
-              "Shrikant Madhav Vaidya",
-              "Sandeep Kumar Gupta"
-            ],
-            "correct_option": 1,
-            "answer": "Sunil Kumar (सुनील कु मार)",
-            "explanation": "Correct answer: Sunil Kumar (सुनील कु मार)."
-          },
-          {
-            "number": 195,
-            "type": "mcq",
-            "question": "Which Indian judge was sworn in as a Judge of the International Tribunal for the Law of the Sea (ITLOS) on 1 October 2026? (1 अक्टूबर 2026 को इंटरनेशनल ट्रिब्यूनल फॉर द लॉ ऑफ द सी (ITLOS) के न्यायाधीश के रूप में किस भारतीय न्यायविद ने शपथ ली?)",
-            "options": [
-              "Justice Dalveer Bhandari",
-              "Bimal N. Patel (बिमल एन. पटेल)",
-              "Neeru Chadha",
-              "Tarun Tejpal"
-            ],
-            "correct_option": 1,
-            "answer": "Bimal N. Patel (बिमल एन. पटेल)",
-            "explanation": "Correct answer: Bimal N. Patel (बिमल एन. पटेल)."
-          },
-          {
-            "number": 196,
-            "type": "mcq",
-            "question": "Which Indian oil terminal became India’s first plastic-free oil terminal in October 2026? (अक्टूबर 2026 में भारत का पहला प्लास्टिक-मुक्त ऑयल टर्मिनल कौन सा बना?)",
-            "options": [
-              "Vadinar Terminal",
-              "Jawahar Dweep (जवाहर द्वीप)",
-              "Ennore Terminal",
-              "Paradip Terminal"
-            ],
-            "correct_option": 1,
-            "answer": "Jawahar Dweep (जवाहर द्वीप)",
-            "explanation": "Correct answer: Jawahar Dweep (जवाहर द्वीप)."
-          },
-          {
-            "number": 197,
-            "type": "mcq",
-            "question": "In October 2026, under which mission did India and France sign an MoU for manuscript conservation? (अक्टूबर 2026 में पांडुलिपि संरक्षण के लिए भारत और फ़्रांस ने किस मिशन के तहत समझौता किया?)",
-            "options": [
-              "National Heritage Mission",
-              "Gyan Bharatam Mission",
-              "Kala Sanskriti Setu",
-              "Digital Archives India"
-            ],
-            "correct_option": 1,
-            "answer": "Gyan Bharatam Mission",
-            "explanation": "Correct answer: Gyan Bharatam Mission."
-          },
-          {
-            "number": 198,
-            "type": "mcq",
-            "question": "Which Indian city was announced as the host for the Earthshot Prize 2026? (अर्थशॉट प्राइज 2026 की मेजबानी के लिए किस भारतीय शहर की घोषणा की गई?)",
-            "options": [
-              "Bengaluru",
-              "Mumbai (मुंबई)",
-              "New Delhi",
-              "Chennai"
-            ],
-            "correct_option": 1,
-            "answer": "Mumbai (मुंबई)",
-            "explanation": "Correct answer: Mumbai (मुंबई)."
-          },
-          {
-            "number": 199,
-            "type": "mcq",
-            "question": "Which scheme crossed the 50 crore teleconsultations milestone in October 2026? (अक्टूबर 2026 में 50 करोड़ टेली-परामर्श का आंकड़ा पार करने वाली योजना कौन सी है?)",
-            "options": [
-              "Ayushman Bharat PM-JAY",
-              "e-Sanjeevani (ई-संजीवनी)",
-              "ABHA Health",
-              "Tele-MANAS"
-            ],
-            "correct_option": 1,
-            "answer": "e-Sanjeevani (ई-संजीवनी)",
-            "explanation": "Correct answer: e-Sanjeevani (ई-संजीवनी)."
-          },
-          {
-            "number": 200,
-            "type": "mcq",
-            "question": "Which two lakes took India’s Ramsar tally to 103 in October 2026 digests? (अक्टूबर 2026 के संकलनों में भारत की रामसर संख्या 103 तक पहुँचाने के संदर्भ में किन झीलों का उल्लेख आया?)",
-            "options": [
-              "Khichan and Menar",
-              "Two new lakes (Ramsar tally reaches 103)",
-              "Sukhna and Sauj Jheel",
-              "Gogabeel and Glaw Lake"
-            ],
-            "correct_option": 1,
-            "answer": "Two new lakes (Ramsar tally reaches 103)",
-            "explanation": "Correct answer: Two new lakes (Ramsar tally reaches 103)."
-          }
-        ]
-      },
-      "November_2026": {
-        "month_number": 11,
-        "title": "November 2026 – Top 20 Current Affairs",
-        "status": "published",
-        "questions": [
-          {
-            "number": 201,
-            "type": "mcq",
-            "question": "Where was the Bharat Renewable Energy Summit & Expo 2026 (2–5 November 2026) inaugurated by PM Narendra Modi? (2–5 नवंबर 2026 को आयोजित भारत रिन्यूएबल एनर्जी समिट एंड एक्सपो 2026 का उद्घाटन कहाँ किया गया?)",
-            "options": [
-              "Yashobhoomi, Dwarka",
-              "Bharat Mandapam, New Delhi (भारत मंडपम, नई दिल्ली)",
-              "Pragati Maidan Gate 4",
-              "Vigyan Bhawan"
-            ],
-            "correct_option": 1,
-            "answer": "Bharat Mandapam, New Delhi",
-            "explanation": "Correct answer: Bharat Mandapam, New Delhi."
-          },
-          {
-            "number": 202,
-            "type": "mcq",
-            "question": "What was the official theme of the Bharat Renewable Energy Summit & Expo 2026? (भारत रिन्यूएबल एनर्जी समिट एंड एक्सपो 2026 की आधिकारिक थीम क्या थी?)",
-            "options": [
-              "Clean Grids for All",
-              "Invest. Innovate. Inspire.",
-              "Solar Decade 2030",
-              "Green Energy South"
-            ],
-            "correct_option": 1,
-            "answer": "Invest. Innovate. Inspire.",
-            "explanation": "Correct answer: Invest. Innovate. Inspire.."
-          },
-          {
-            "number": 203,
-            "type": "mcq",
-            "question": "Which two global clean-energy platforms were held alongside Bharat RE 2026 in November 2026? (नवंबर 2026 में भारत RE 2026 के साथ किन दो वैश्विक मंचों का आयोजन किया गया?)",
-            "options": [
-              "COP31 and IEA Ministerial",
-              "9th ISA Assembly and 4th ICGH",
-              "IRENA Council and G20 Energy",
-              "Clean Energy Ministerial and Mission Innovation"
-            ],
-            "correct_option": 1,
-            "answer": "9th ISA Assembly and 4th ICGH",
-            "explanation": "Correct answer: 9th ISA Assembly and 4th ICGH."
-          },
-          {
-            "number": 204,
-            "type": "mcq",
-            "question": "On 27 November 2026, ISRO announced testing of a gas generator subsystem for which next-generation rocket engine technology? (27 नवंबर 2026 को ISRO ने किस अगली पीढ़ी के रॉके ट इंजन के गैस जनरेटर सब-सिस्टम के परीक्षण की घोषणा की?)",
-            "options": [
-              "Semi-cryogenic engine",
-              "High-thrust LOX-Methane engine",
-              "Ion-Hall thruster",
-              "Nuclear thermal stage"
-            ],
-            "correct_option": 1,
-            "answer": "High-thrust LOX-Methane engine",
-            "explanation": "Correct answer: High-thrust LOX-Methane engine."
-          },
-          {
-            "number": 205,
-            "type": "mcq",
-            "question": "At which facility did ISRO test the LOX-Methane engine subsystem highlighted in November 2026? (नवंबर 2026 में चर्चित LOX-Methane इंजन परीक्षण किस कें द्र से जुड़ा है?)",
-            "options": [
-              "SDSC SHAR, Sriharikota",
-              "ISRO Propulsion Complex, Mahendragiri",
-              "Vikram Sarabhai Space Centre",
-              "URSC Bengaluru"
-            ],
-            "correct_option": 1,
-            "answer": "ISRO Propulsion Complex, Mahendragiri",
-            "explanation": "Correct answer: ISRO Propulsion Complex, Mahendragiri."
-          },
-          {
-            "number": 206,
-            "type": "mcq",
-            "question": "Which solar-mission scientific milestone was noted on 3 November 2026 in 2026 space digests? (3 नवंबर 2026 को सौर विस्फोटों से जुड़े किस मिशन का उल्लेख आया?)",
-            "options": [
-              "Parker Solar Probe",
-              "Aditya-L1",
-              "Solar Orbiter",
-              "Hinode-2"
-            ],
-            "correct_option": 1,
-            "answer": "Aditya-L1",
-            "explanation": "Correct answer: Aditya-L1."
-          },
-          {
-            "number": 207,
-            "type": "mcq",
-            "question": "Which India–Myanmar humanitarian and disaster-relief exercise appeared in November 2026 PIB digests? (नवंबर 2026 के PIB संकलनों में भारत-म्यांमार मानवीय सहायता अभ्यास का नाम क्या था?)",
-            "options": [
-              "Exercise Maitri Setu",
-              "Exercise Rahat Mitra",
-              "Exercise Samudra Shakti",
-              "Exercise Sahayata"
-            ],
-            "correct_option": 1,
-            "answer": "Exercise Rahat Mitra",
-            "explanation": "Correct answer: Exercise Rahat Mitra."
-          },
-          {
-            "number": 208,
-            "type": "mcq",
-            "question": "Which statistical modernisation scheme (2026–31) featured in November 2026 PIB weekly highlights? (नवंबर 2026 के PIB साप्ताहिक संकलनों में सांख्यिकीय आधुनिकीकरण से जुड़ी किस योजना का उल्लेख हुआ?)",
-            "options": [
-              "DARPAN 2030",
-              "VISTAR Scheme (2026–31)",
-              "MOSPI Grid",
-              "Sankhya Setu"
-            ],
-            "correct_option": 1,
-            "answer": "VISTAR Scheme (2026–31)",
-            "explanation": "Correct answer: VISTAR Scheme (2026–31)."
-          },
-          {
-            "number": 209,
-            "type": "mcq",
-            "question": "Which anti-submarine warfare craft name appeared in November 2026 PIB defence digests? (नवंबर 2026 के PIB रक्षा संकलनों में पनडुब्बी-रोधी पोत के संदर्भ में किसका नाम आया?)",
-            "options": [
-              "INS Mahe",
-              "Amini",
-              "INS Arnala",
-              "INS Nistar"
-            ],
-            "correct_option": 1,
-            "answer": "Amini",
-            "explanation": "Correct answer: Amini."
-          },
-          {
-            "number": 210,
-            "type": "mcq",
-            "question": "Which nationwide campaign against child marriage was noted in November 2026 PIB highlights? (नवंबर 2026 के PIB संकलनों में बाल विवाह के विरुद्ध किस अभियान का उल्लेख हुआ?)",
-            "options": [
-              "Beti Bachao 2.0",
-              "Bal Vivah Mukt Bharat Campaign",
-              "Kishori Suraksha",
-              "Yuva Raksha"
-            ],
-            "correct_option": 1,
-            "answer": "Bal Vivah Mukt Bharat Campaign",
-            "explanation": "Correct answer: Bal Vivah Mukt Bharat Campaign."
-          },
-          {
-            "number": 211,
-            "type": "mcq",
-            "question": "Up to November 2026 (FY 2026–27), what percentage of Budget Estimates did the Government of India’s total expenditure reach? (नवंबर 2026 (वित्त वर्ष 2026–27) तक भारत सरकार का कु ल व्यय बजट अनुमान का कितने प्रतिशत रहा?)",
-            "options": [
-              "52.1%",
-              "59.9%",
-              "64.8%",
-              "71.2%"
-            ],
-            "correct_option": 1,
-            "answer": "59.9%",
-            "explanation": "Correct answer: 59.9%."
-          },
-          {
-            "number": 212,
-            "type": "mcq",
-            "question": "Approximately how much did the Centre transfer to State Governments as tax devolution up to November 2026? (नवंबर 2026 तक कें द्र सरकार ने करों में हिस्सेदारी के रूप में राज्यों को लगभग कितनी राशि हस्तांतरित की?)",
-            "options": [
-              "₹8,45,120 crore",
-              "₹10,26,464 crore",
-              "₹11,80,000 crore",
-              "₹7,90,300 crore"
-            ],
-            "correct_option": 1,
-            "answer": "₹10,26,464 crore",
-            "explanation": "Correct answer: ₹10,26,464 crore."
-          },
-          {
-            "number": 213,
-            "type": "mcq",
-            "question": "Which 2026 milestone marked the Golden Jubilee of RESPOND and ISRO Academia Day on 27 November 2026? (27 नवंबर 2026 को RESPOND की स्वर्ण जयंती और ISRO अकादमी दिवस के अवसर पर कितने शोध विषयों का बास्के ट जारी किया गया?)",
-            "options": [
-              "120 topics",
-              "171 research topics",
-              "210 topics",
-              "95 topics"
-            ],
-            "correct_option": 1,
-            "answer": "171 research topics",
-            "explanation": "Correct answer: 171 research topics."
-          },
-          {
-            "number": 214,
-            "type": "mcq",
-            "question": "Which Indian football ranking position was reported for the men’s team in November 2026? (नवंबर 2026 की रैंकिंग में भारतीय पुरुष फु टबॉल टीम का स्थान क्या दर्ज किया गया?)",
-            "options": [
-              "118th",
-              "141st",
-              "127th",
-              "152nd"
-            ],
-            "correct_option": 1,
-            "answer": "141st",
-            "explanation": "Correct answer: 141st."
-          },
-          {
-            "number": 215,
-            "type": "mcq",
-            "question": "Which missile system featured alongside defence digests in November 2026 PIB summaries? (नवंबर 2026 के PIB सारांश में किस मिसाइल प्रणाली का उल्लेख आया?)",
-            "options": [
-              "Agni-V",
-              "Pralay Missile",
-              "Nag Mk-2",
-              "Rudram-II"
-            ],
-            "correct_option": 1,
-            "answer": "Pralay Missile",
-            "explanation": "Correct answer: Pralay Missile."
-          },
-          {
-            "number": 216,
-            "type": "mcq",
-            "question": "Under the November 2026 Monthly Accounts summary, roughly what share of BE 2026–27 total receipts had been collected up to November 2026? (नवंबर 2026 के मासिक लेखा सारांश में कु ल प्राप्तियों का लगभग कितना हिस्सा (BE 2026–27 का) दर्ज हुआ?)",
-            "options": [
-              "49.0%",
-              "58.4%",
-              "63.5%",
-              "68.1%"
-            ],
-            "correct_option": 1,
-            "answer": "58.4%",
-            "explanation": "Correct answer: 58.4%."
-          },
-          {
-            "number": 217,
-            "type": "mcq",
-            "question": "How many countries were cited as participating in Bharat RE 2026 in the PIB release? (PIB विज्ञप्ति के अनुसार भारत RE 2026 में कितने से अधिक देशों की भागीदारी का उल्लेख था?)",
-            "options": [
-              "75 countries",
-              "130 countries",
-              "90 countries",
-              "160 countries"
-            ],
-            "correct_option": 1,
-            "answer": "130 countries",
-            "explanation": "Correct answer: 130 countries."
-          },
-          {
-            "number": 218,
-            "type": "mcq",
-            "question": "Which Indian union territory/state group was NOT among the 13 Country/State partner highlights of Bharat RE 2026? (प्रश्न-सत्यापन के लिए: भारत RE 2026 में भारत के कितने राज्यों/कें द्र शासित प्रदेशों की भागीदारी का उल्लेख था?)",
-            "options": [
-              "8 States",
-              "13 States and Union Territories",
-              "18 States",
-              "22 States"
-            ],
-            "correct_option": 1,
-            "answer": "13 States and Union Territories",
-            "explanation": "Correct answer: 13 States and Union Territories."
-          },
-          {
-            "number": 219,
-            "type": "mcq",
-            "question": "Which joint ISRO international workshop took place on 30 November – 1 December 2026 at Ahmedabad? (30 नवंबर – 1 दिसंबर 2026 को अहमदाबाद में ISRO की किस अंतर्राष्ट्रीय कार्यशाला का उल्लेख आया?)",
-            "options": [
-              "ISRO–JAXA Lunar Meet",
-              "ISRO–ESA–GEOGLAM Workshop",
-              "ISRO–NASA NISAR Summit",
-              "BRICS Space Conclave"
-            ],
-            "correct_option": 1,
-            "answer": "ISRO–ESA–GEOGLAM Workshop",
-            "explanation": "Correct answer: ISRO–ESA–GEOGLAM Workshop."
-          },
-          {
-            "number": 220,
-            "type": "mcq",
-            "question": "How many total MCQs complete the January–November 2026 span in your 240-question annual layout? (आपकी 240-प्रश्न वार्षिक संरचना में जनवरी–नवंबर 2026 के अंत तक कु ल कितने प्रश्न पूरे होते हैं?)",
-            "options": [
-              "200",
-              "220",
-              "240",
-              "210"
-            ],
-            "correct_option": 1,
-            "answer": "220",
-            "explanation": "Correct answer: 220."
-          }
-        ]
-      },
-      "December_2026": {
-        "month_number": 12,
-        "title": "December 2026 – Top 20 Current Affairs",
-        "status": "published",
-        "questions": [
-          {
-            "number": 221,
-            "type": "mcq",
-            "question": "Who took over as the Chairman of the Defence Research and Development Organisation (DRDO) on 2 December 2026? (2 दिसंबर 2026 को रक्षा अनुसंधान एवं विकास संगठन (DRDO) के अध्यक्ष के रूप में किसने पदभार संभाला?)",
-            "options": [
-              "Samir V. Kamat",
-              "Dr. Jagannath Nayak (डॉ. जगन्नाथ नायक)",
-              "S. Somanath",
-              "Tessy Thomas"
-            ],
-            "correct_option": 1,
-            "answer": "Dr. Jagannath Nayak (डॉ. जगन्नाथ नायक)",
-            "explanation": "Correct answer: Dr. Jagannath Nayak (डॉ. जगन्नाथ नायक)."
-          },
-          {
-            "number": 222,
-            "type": "mcq",
-            "question": "Where was the 8th edition of the Khelo India Youth Games (KIYG) held from 11 to 22 December 2026? (11 से 22 दिसंबर 2026 तक आयोजित खेलो इंडिया यूथ गेम्स (KIYG) के 8वें संस्करण की मेजबानी किस राज्य ने की?)",
-            "options": [
-              "Maharashtra (महाराष्ट्र)",
-              "Telangana (तेलंगाना)",
-              "Haryana (हरियाणा)",
-              "Madhya Pradesh (मध्य प्रदेश)"
-            ],
-            "correct_option": 1,
-            "answer": "Telangana (तेलंगाना)",
-            "explanation": "Correct answer: Telangana (तेलंगाना)."
-          },
-          {
-            "number": 223,
-            "type": "mcq",
-            "question": "Which state finished first on the medal tally at the 8th Khelo India Youth Games 2026? (खेलो इंडिया यूथ गेम्स 2026 की पदक तालिका में कौन सा राज्य शीर्ष पर रहा?)",
-            "options": [
-              "Haryana (हरियाणा)",
-              "Maharashtra (महाराष्ट्र — 58 स्वर्ण, कु ल 143 पदक)",
-              "Rajasthan (राजस्थान)",
-              "Tamil Nadu (तमिलनाडु)"
-            ],
-            "correct_option": 1,
-            "answer": "Maharashtra (महाराष्ट्र)",
-            "explanation": "Correct answer: Maharashtra (महाराष्ट्र)."
-          },
-          {
-            "number": 224,
-            "type": "mcq",
-            "question": "Which AI-based autonomous air defence commander did Hyderabad-based Indrajal Drone Defence unveil on 3 December 2026? (3 दिसंबर 2026 को हैदराबाद स्थित इंद्रजाल ड्रोन डिफें स ने किस AI-आधारित स्वायत्त वायु रक्षा प्रणाली का अनावरण किया?)",
-            "options": [
-              "AKASH-AI",
-              "INDRA",
-              "GARUD-X",
-              "NETRA-V"
-            ],
-            "correct_option": 1,
-            "answer": "INDRA",
-            "explanation": "Correct answer: INDRA."
-          },
-          {
-            "number": 225,
-            "type": "mcq",
-            "question": "Which country won the FIFA U-17 World Cup 2026 title in December 2026? (फीफा अंडर-17 विश्व कप 2026 का खिताब किस देश ने जीता?)",
-            "options": [
-              "Spain (स्पेन)",
-              "Italy (इटली — स्पेन को 3–1 से हराकर)",
-              "Brazil (ब्राज़ील)",
-              "Germany (जर्मनी)"
-            ],
-            "correct_option": 1,
-            "answer": "Italy (इटली)",
-            "explanation": "Correct answer: Italy (इटली)."
-          },
-          {
-            "number": 226,
-            "type": "mcq",
-            "question": "Which city is scheduled to host the 27th World Travel & Tourism Council (WTTC) Global Summit 2027? (27वें WTTC ग्लोबल समिट 2027 की मेजबानी किस शहर को सौंपी गई है?)",
-            "options": [
-              "Mumbai (मुंबई)",
-              "New Delhi (नई दिल्ली)",
-              "Bengaluru (बेंगलुरु)",
-              "Jaipur (जयपुर)"
-            ],
-            "correct_option": 1,
-            "answer": "New Delhi (नई दिल्ली)",
-            "explanation": "Correct answer: New Delhi (नई दिल्ली)."
-          },
-          {
-            "number": 227,
-            "type": "mcq",
-            "question": "Where was the Rani Durgavati Tribal Women’s Conference held on 18 December 2026? (18 दिसंबर 2026 को रानी दुर्गावती जनजातीय महिला सम्मेलन कहाँ आयोजित किया गया?)",
-            "options": [
-              "Jabalpur (जबलपुर)",
-              "Bharat Mandapam, New Delhi (भारत मंडपम, नई दिल्ली)",
-              "Bhopal (भोपाल)",
-              "Ranchi (रांची)"
-            ],
-            "correct_option": 1,
-            "answer": "Bharat Mandapam, New Delhi",
-            "explanation": "Correct answer: Bharat Mandapam, New Delhi."
-          },
-          {
-            "number": 228,
-            "type": "mcq",
-            "question": "In which Indian state was the new begonia species Begonia changlangensis discovered in December 2026 updates? (दिसंबर 2026 के अपडेट में Begonia changlangensis नामक नई प्रजाति किस राज्य में खोजी गई?)",
-            "options": [
-              "Sikkim (सिक्किम)",
-              "Arunachal Pradesh (अरुणाचल प्रदेश)",
-              "Meghalaya (मेघालय)",
-              "Nagaland (नागालैंड)"
-            ],
-            "correct_option": 1,
-            "answer": "Arunachal Pradesh (अरुणाचल प्रदेश)",
-            "explanation": "Correct answer: Arunachal Pradesh (अरुणाचल प्रदेश)."
-          },
-          {
-            "number": 229,
-            "type": "mcq",
-            "question": "Which BIS standard introduced in December 2026 focuses on farm-to-fork traceability in milk and milk products? (दिसंबर 2026 में दूध और दुग्ध उत्पादों की ट्रेसेबिलिटी के लिए BIS ने कौन सा मानक पेश किया?)",
-            "options": [
-              "IS 14765:2026",
-              "IS 20328:2026",
-              "IS 18900:2026",
-              "IS 21050:2026"
-            ],
-            "correct_option": 1,
-            "answer": "IS 20328:2026",
-            "explanation": "Correct answer: IS 20328:2026."
-          },
-          {
-            "number": 230,
-            "type": "mcq",
-            "question": "Which campaign window marked Good Governance Week 2026 (“Prashasan Gaon Ki Ore”)? (“प्रशासन गांव की ओर” अभियान के तहत सुशासन सप्ताह 2026 कब आयोजित किया गया?)",
-            "options": [
-              "15 to 22 December 2026",
-              "18 to 25 December 2026",
-              "20 to 27 December 2026",
-              "24 to 31 December 2026"
-            ],
-            "correct_option": 1,
-            "answer": "18 to 25 December 2026",
-            "explanation": "Correct answer: 18 to 25 December 2026."
-          },
-          {
-            "number": 231,
-            "type": "mcq",
-            "question": "Which Indian milestone did chess achieve by the close of 2026? (2026 के अंत तक भारतीय शतरंज ने किस ऐतिहासिक उपलब्धि को पार किया?)",
-            "options": [
-              "85 Grandmasters",
-              "100 Grandmasters (100 ग्रैंडमास्टर्स)",
-              "110 Grandmasters",
-              "90 Grandmasters"
-            ],
-            "correct_option": 1,
-            "answer": "100 Grandmasters",
-            "explanation": "Correct answer: 100 Grandmasters."
-          },
-          {
-            "number": 232,
-            "type": "mcq",
-            "question": "Who became the 38th Commandant of the National Defence College (NDC) in December 2026 digests? (दिसंबर 2026 के संकलनों में नेशनल डिफें स कॉलेज (NDC) के 38वें कमांडेंट के रूप में किसका उल्लेख हुआ?)",
-            "options": [
-              "Vice Admiral A. N. Pramod",
-              "Vice Admiral C. R. Praveen Nair",
-              "Air Marshal Ashutosh Dixit",
-              "Lt Gen Rajiv Ghai"
-            ],
-            "correct_option": 1,
-            "answer": "Vice Admiral C. R. Praveen Nair",
-            "explanation": "Correct answer: Vice Admiral C. R. Praveen Nair."
-          },
-          {
-            "number": 233,
-            "type": "mcq",
-            "question": "Which country joined India at the United Nations in December 2026 to launch the Friends Group for Digital Public Infrastructure? (दिसंबर 2026 में संयुक्त राष्ट्र में डिजिटल पब्लिक इंफ्रास्ट्रक्चर के लिए फ्रें ड्स ग्रुप शुरू करने में किस देश का उल्लेख आया?)",
-            "options": [
-              "Kenya (के न्या)",
-              "Tanzania (तंज़ानिया)",
-              "Brazil (ब्राज़ील)",
-              "Singapore (सिंगापुर)"
-            ],
-            "correct_option": 1,
-            "answer": "Tanzania (तंज़ानिया)",
-            "explanation": "Correct answer: Tanzania (तंज़ानिया)."
-          },
-          {
-            "number": 234,
-            "type": "mcq",
-            "question": "Which challenge’s second edition was launched by the IndiaAI Mission and the National Cancer Grid on 1 December 2026? (1 दिसंबर 2026 को इंडियाAI मिशन और नेशनल कैं सर ग्रिड ने किस चैलेंज का दूसरा संस्करण शुरू किया?)",
-            "options": [
-              "OncoAI 2.0",
-              "Cancer AI & Technology Challenge (CATCH 2.0)",
-              "MedAI Mission 2.0",
-              "BioScan Challenge"
-            ],
-            "correct_option": 1,
-            "answer": "Cancer AI & Technology Challenge (CATCH 2.0)",
-            "explanation": "Correct answer: Cancer AI & Technology Challenge (CATCH 2.0)."
-          },
-          {
-            "number": 235,
-            "type": "mcq",
-            "question": "Which beach hosted the 16th International Sand Art Festival inaugurated on 1 December 2026? (1 दिसंबर 2026 को 16वें अंतर्राष्ट्रीय सैंड आर्ट फे स्टिवल का उद्घाटन किस तट पर किया गया?)",
-            "options": [
-              "Puri Beach",
-              "Chandrabhaga Beach, Konark (चंद्रभागा बीच, कोणार्क )",
-              "Gopalpur Beach",
-              "Ramchandi Beach"
-            ],
-            "correct_option": 1,
-            "answer": "Chandrabhaga Beach, Konark",
-            "explanation": "Correct answer: Chandrabhaga Beach, Konark."
-          },
-          {
-            "number": 236,
-            "type": "mcq",
-            "question": "According to the RBI Report on Trend and Progress of Banking in India 2025–26, what was the GNPA ratio of scheduled commercial banks at end-March 2026? (RBI की रिपोर्ट के अनुसार मार्च 2026 के अंत तक अनुसूचित वाणिज्यिक बैंकों का GNPA अनुपात कितना रहा?)",
-            "options": [
-              "2.4%",
-              "1.7%",
-              "3.1%",
-              "1.2%"
-            ],
-            "correct_option": 1,
-            "answer": "1.7%",
-            "explanation": "Correct answer: 1.7%."
-          },
-          {
-            "number": 237,
-            "type": "mcq",
-            "question": "Which state set a target by 2030 to become HIV/AIDS-free on 1 December 2026? (1 दिसंबर 2026 को किस राज्य ने 2030 तक HIV/AIDS-मुक्त होने का लक्ष्य घोषित किया?)",
-            "options": [
-              "Mizoram (मिज़ोरम)",
-              "Tripura (त्रिपुरा)",
-              "Manipur (मणिपुर)",
-              "Nagaland (नागालैंड)"
-            ],
-            "correct_option": 1,
-            "answer": "Tripura (त्रिपुरा)",
-            "explanation": "Correct answer: Tripura (त्रिपुरा)."
-          },
-          {
-            "number": 238,
-            "type": "mcq",
-            "question": "Which Indian shooter won bronze in women’s 10m air pistol at the Shooting World Cup Finals in December 2026? (दिसंबर 2026 में शूटिंग वर्ल्ड कप फाइनल्स की महिला 10 मीटर एयर पिस्टल स्पर्धा में कांस्य जीतने वाली भारतीय खिलाड़ी कौन थीं?)",
-            "options": [
-              "Manu Bhaker",
-              "Suruchi Inder Singh",
-              "Esha Singh",
-              "Rhythm Sangwan"
-            ],
-            "correct_option": 1,
-            "answer": "Suruchi Inder Singh",
-            "explanation": "Correct answer: Suruchi Inder Singh."
-          },
-          {
-            "number": 239,
-            "type": "mcq",
-            "question": "Which greenfield airport project in Silchar, Assam received central approval in late 2026 digests? (असम के सिलचर में किस ग्रीनफील्ड एयरपोर्ट परियोजना का उल्लेख आया?)",
-            "options": [
-              "Rupsi Greenfield Airport",
-              "Doloo Greenfield Airport",
-              "Tezpur Expansion Airport",
-              "Hollongi Airport"
-            ],
-            "correct_option": 1,
-            "answer": "Doloo Greenfield Airport",
-            "explanation": "Correct answer: Doloo Greenfield Airport."
-          },
-          {
-            "number": 240,
-            "type": "mcq",
-            "question": "How many total monthly bilingual MCQs complete a full 12-month archive year at 20 questions per month? (प्रति माह 20 प्रश्नों के हिसाब से पूरे 12 महीनों के बायलिन्गुअल आर्काइव में कु ल कितने प्रश्न होते हैं?)",
-            "options": [
-              "200",
-              "240",
-              "220",
-              "300"
-            ],
-            "correct_option": 1,
-            "answer": "240",
-            "explanation": "Correct answer: 240."
-          }
-        ]
-      }
-    }
+  }
 };
