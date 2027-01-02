@@ -2733,7 +2733,7 @@ function nhCaReveal(button){
  window.nhCaShowMonths=function(year){if(year)selectedYear=Number(year);renderMonthCards();setView('months');};
  window.nhCaOpenMonth=function(month,year){
   var archive=window.NH_CURRENT_AFFAIRS_2022,select=byId('nhCaMonth');
-  var monthKey=(Number(year)===2023&&month==='January')?'January_2023':month;
+  var monthKey=(Number(year)===2023)?month+'_2023':month;
   if(![2022,2023].includes(Number(year))||!archive||!archive.months||!archive.months[monthKey]||!select)return;
   select.value=monthKey;byId('nhCaSelectedMonth').textContent=month+' '+year;setView('questions');
   if(typeof window.renderCurrentAffairs==='function')window.renderCurrentAffairs();
@@ -2750,7 +2750,7 @@ function nhCaReveal(button){
   byId('nhCaSelectedYear').textContent='Current Affairs '+selectedYear;
   host.innerHTML=months.map(function(month){
    var data=selectedYear===2022&&archive&&archive.months?archive.months[month]:null;
-   if(selectedYear===2023&&month==='January'&&archive&&archive.months)data=archive.months.January_2023;
+   if(selectedYear===2023&&archive&&archive.months)data=archive.months[month+'_2023']||null;
    var available=!!(data&&Array.isArray(data.questions)&&data.questions.length);
    if(!available)return '<button class="nh-ca-month-card" type="button" disabled aria-disabled="true"><strong>'+month+' '+selectedYear+'</strong><span>Monthly practice questions</span><em>Coming Soon</em></button>';
    return '<button class="nh-ca-month-card" type="button" onclick="nhCaOpenMonth(\''+month+'\','+selectedYear+')"><strong>'+month+' '+selectedYear+'</strong><span>'+data.questions.length+' questions</span><em>Open Month →</em></button>';
