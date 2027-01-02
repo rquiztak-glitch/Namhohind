@@ -16489,6 +16489,573 @@ window.NH_CURRENT_AFFAIRS_2022 = {
           "explanation": "₹1.61 lakh crore is the correct answer. (यही सही उत्तर है।)"
         }
       ]
+    },
+    "December_2024": {
+      "month_number": 12,
+      "title": "December 2024 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 221,
+          "type": "mcq",
+          "question": "Who won the FIDE World Chess Championship in December 2024 to become the youngest undisputed world champion? (दिसंबर 2024 में FIDE विश्व शतरंज चैंपियनशिप जीतकर सबसे कम उम्र के विश्व चैंपियन कौन बने?)",
+          "question_en": "Who won the FIDE World Chess Championship in December 2024 to become the youngest undisputed world champion?",
+          "question_hi": "दिसंबर 2024 में FIDE विश्व शतरंज चैंपियनशिप जीतकर सबसे कम उम्र के विश्व चैंपियन कौन बने?",
+          "options": [
+            "A) Praggnanandhaa R (आर. प्रज्ञानानंद)",
+            "B) D. Gukesh (डी. गुकेश — डिंग लिरेन को हराकर)",
+            "C) Vidit Gujrathi (विदित गुजराती)",
+            "D) Viswanathan Anand (विश्वनाथन आनंद)"
+          ],
+          "options_en": [
+            "Praggnanandhaa R",
+            "D. Gukesh",
+            "Vidit Gujrathi",
+            "Viswanathan Anand"
+          ],
+          "options_hi": [
+            "आर. प्रज्ञानानंद",
+            "डी. गुकेश — डिंग लिरेन को हराकर",
+            "विदित गुजराती",
+            "विश्वनाथन आनंद"
+          ],
+          "correct_option": 1,
+          "answer": "D. Gukesh (डी. गुकेश — डिंग लिरेन को हराकर)",
+          "explanation": "D. Gukesh (डी. गुकेश — डिंग लिरेन को हराकर) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 222,
+          "type": "mcq",
+          "question": "Which Constitution Amendment Bill for One Nation, One Election was introduced in the Lok Sabha in December 2024? (दिसंबर 2024 में वन नेशन, वन इलेक्शन के लिए लोकसभा में कौन सा संविधान संशोधन विधेयक पेश किया गया?)",
+          "question_en": "Which Constitution Amendment Bill for One Nation, One Election was introduced in the Lok Sabha in December 2024?",
+          "question_hi": "दिसंबर 2024 में वन नेशन, वन इलेक्शन के लिए लोकसभा में कौन सा संविधान संशोधन विधेयक पेश किया गया?",
+          "options": [
+            "A) 126th Amendment Bill",
+            "B) 129th Amendment Bill, 2024 (129वां संशोधन विधेयक)",
+            "C) 128th Amendment Bill",
+            "D) 130th Amendment Bill"
+          ],
+          "options_en": [
+            "126th Amendment Bill",
+            "129th Amendment Bill, 2024",
+            "128th Amendment Bill",
+            "130th Amendment Bill"
+          ],
+          "options_hi": [
+            "126th Amendment Bill",
+            "129वां संशोधन विधेयक",
+            "128th Amendment Bill",
+            "130th Amendment Bill"
+          ],
+          "correct_option": 1,
+          "answer": "129th Amendment Bill, 2024 (129वां संशोधन विधेयक)",
+          "explanation": "129th Amendment Bill, 2024 (129वां संशोधन विधेयक) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 223,
+          "type": "mcq",
+          "question": "Which Indian player won the Men’s Singles title at the 2024 Syed Modi International badminton tournament? (2024 सैयद मोदी इंटरनेशनल बैडमिंटन टूर्नामेंट में पुरुष एकल का खिताब किस भारतीय खिलाड़ी ने जीता?)",
+          "question_en": "Which Indian player won the Men’s Singles title at the 2024 Syed Modi International badminton tournament?",
+          "question_hi": "2024 सैयद मोदी इंटरनेशनल बैडमिंटन टूर्नामेंट में पुरुष एकल का खिताब किस भारतीय खिलाड़ी ने जीता?",
+          "options": [
+            "A) Kidambi Srikanth (किदांबी श्रीकांत)",
+            "B) Lakshya Sen (लक्ष्य सेन)",
+            "C) H.S. Prannoy (एच.एस. प्रणॉय)",
+            "D) Priyanshu Rajawat (प्रियांशु राजावत)"
+          ],
+          "options_en": [
+            "Kidambi Srikanth",
+            "Lakshya Sen",
+            "H.S. Prannoy",
+            "Priyanshu Rajawat"
+          ],
+          "options_hi": [
+            "किदांबी श्रीकांत",
+            "लक्ष्य सेन",
+            "एच.एस. प्रणॉय",
+            "प्रियांशु राजावत"
+          ],
+          "correct_option": 1,
+          "answer": "Lakshya Sen (लक्ष्य सेन)",
+          "explanation": "Lakshya Sen (लक्ष्य सेन) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 224,
+          "type": "mcq",
+          "question": "Who won the Women’s Singles title at the 2024 Syed Modi International in Lucknow? (लखनऊ में 2024 सैयद मोदी इंटरनेशनल में महिला एकल का खिताब किसने जीता?)",
+          "question_en": "Who won the Women’s Singles title at the 2024 Syed Modi International in Lucknow?",
+          "question_hi": "लखनऊ में 2024 सैयद मोदी इंटरनेशनल में महिला एकल का खिताब किसने जीता?",
+          "options": [
+            "A) Malvika Bansod (मालविका बंसोड़)",
+            "B) P.V. Sindhu (पी.वी. सिंधु)",
+            "C) Unnati Hooda (उन्नति हुड्डा)",
+            "D) Saina Nehwal (साइना नेहवाल)"
+          ],
+          "options_en": [
+            "Malvika Bansod",
+            "P.V. Sindhu",
+            "Unnati Hooda",
+            "Saina Nehwal"
+          ],
+          "options_hi": [
+            "मालविका बंसोड़",
+            "पी.वी. सिंधु",
+            "उन्नति हुड्डा",
+            "साइना नेहवाल"
+          ],
+          "correct_option": 1,
+          "answer": "P.V. Sindhu (पी.वी. सिंधु)",
+          "explanation": "P.V. Sindhu (पी.वी. सिंधु) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 225,
+          "type": "mcq",
+          "question": "Which Indian women’s doubles pair won the 2024 Syed Modi International title? (2024 सैयद मोदी इंटरनेशनल में किस भारतीय महिला युगल जोड़ी ने खिताब जीता?)",
+          "question_en": "Which Indian women’s doubles pair won the 2024 Syed Modi International title?",
+          "question_hi": "2024 सैयद मोदी इंटरनेशनल में किस भारतीय महिला युगल जोड़ी ने खिताब जीता?",
+          "options": [
+            "A) Ashwini Ponnappa and Tanisha Crasto",
+            "B) Treesa Jolly and Gayatri Gopichand (ट्रीसा जॉली और गायत्री गोपीचंद)",
+            "C) Shikha Gautam and Ashwini Bhat",
+            "D) Rutaparna and Swetaparna Panda"
+          ],
+          "options_en": [
+            "Ashwini Ponnappa and Tanisha Crasto",
+            "Treesa Jolly and Gayatri Gopichand",
+            "Shikha Gautam and Ashwini Bhat",
+            "Rutaparna and Swetaparna Panda"
+          ],
+          "options_hi": [
+            "Ashwini Ponnappa and Tanisha Crasto",
+            "ट्रीसा जॉली और गायत्री गोपीचंद",
+            "Shikha Gautam and Ashwini Bhat",
+            "Rutaparna and Swetaparna Panda"
+          ],
+          "correct_option": 1,
+          "answer": "Treesa Jolly and Gayatri Gopichand (ट्रीसा जॉली और गायत्री गोपीचंद)",
+          "explanation": "Treesa Jolly and Gayatri Gopichand (ट्रीसा जॉली और गायत्री गोपीचंद) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 226,
+          "type": "mcq",
+          "question": "Which theme was associated with the UNCCD Conference of the Parties (COP16) in December 2024? (दिसंबर 2024 में UNCCD COP16 की थीम क्या थी?)",
+          "question_en": "Which theme was associated with the UNCCD Conference of the Parties (COP16) in December 2024?",
+          "question_hi": "दिसंबर 2024 में UNCCD COP16 की थीम क्या थी?",
+          "options": [
+            "A) Land for Peace",
+            "B) Our Land. Our Future. (हमारी भूमि। हमारा भविष्य।)",
+            "C) Restore Together",
+            "D) Zero Desertification"
+          ],
+          "options_en": [
+            "Land for Peace",
+            "Our Land. Our Future.",
+            "Restore Together",
+            "Zero Desertification"
+          ],
+          "options_hi": [
+            "Land for Peace",
+            "हमारी भूमि। हमारा भविष्य।",
+            "Restore Together",
+            "Zero Desertification"
+          ],
+          "correct_option": 1,
+          "answer": "Our Land. Our Future. (हमारी भूमि। हमारा भविष्य।)",
+          "explanation": "Our Land. Our Future. (हमारी भूमि। हमारा भविष्य।) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 227,
+          "type": "mcq",
+          "question": "Which articles of the Indian Constitution were proposed to be amended in the High-Level Committee report on Simultaneous Elections? (एक साथ चुनावों पर उच्च-स्तरीय समिति की रिपोर्ट में किन अनुच्छेदों में संशोधन का प्रस्ताव दिया गया?)",
+          "question_en": "Which articles of the Indian Constitution were proposed to be amended in the High-Level Committee report on Simultaneous Elections?",
+          "question_hi": "एक साथ चुनावों पर उच्च-स्तरीय समिति की रिपोर्ट में किन अनुच्छेदों में संशोधन का प्रस्ताव दिया गया?",
+          "options": [
+            "A) Articles 75 and 164",
+            "B) Articles 82A and 324A",
+            "C) Articles 352 and 356",
+            "D) Articles 280 and 300A"
+          ],
+          "options_en": [
+            "Articles 75 and 164",
+            "Articles 82A and 324A",
+            "Articles 352 and 356",
+            "Articles 280 and 300A"
+          ],
+          "options_hi": [
+            "Articles 75 and 164",
+            "Articles 82A and 324A",
+            "Articles 352 and 356",
+            "Articles 280 and 300A"
+          ],
+          "correct_option": 1,
+          "answer": "Articles 82A and 324A",
+          "explanation": "Articles 82A and 324A is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 228,
+          "type": "mcq",
+          "question": "Within how many days of general elections are local body polls proposed in the High-Level Committee’s phased approach? (एक साथ चुनावों के चरणबद्ध दृष्टिकोण में आम चुनाव के कितने दिनों के भीतर स्थानीय निकाय चुनाव प्रस्तावित हैं?)",
+          "question_en": "Within how many days of general elections are local body polls proposed in the High-Level Committee’s phased approach?",
+          "question_hi": "एक साथ चुनावों के चरणबद्ध दृष्टिकोण में आम चुनाव के कितने दिनों के भीतर स्थानीय निकाय चुनाव प्रस्तावित हैं?",
+          "options": [
+            "A) 30 days",
+            "B) 100 days (100 दिन)",
+            "C) 180 days",
+            "D) 60 days"
+          ],
+          "options_en": [
+            "30 days",
+            "100 days",
+            "180 days",
+            "60 days"
+          ],
+          "options_hi": [
+            "30 days",
+            "100 दिन",
+            "180 days",
+            "60 days"
+          ],
+          "correct_option": 1,
+          "answer": "100 days (100 दिन)",
+          "explanation": "100 days (100 दिन) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 229,
+          "type": "mcq",
+          "question": "Who was appointed as the new Chairman of the National Accreditation Board for Testing and Calibration Laboratories in December 2024? (दिसंबर 2024 में NABL के नए अध्यक्ष के रूप में किसे नियुक्त किया गया?)",
+          "question_en": "Who was appointed as the new Chairman of the National Accreditation Board for Testing and Calibration Laboratories in December 2024?",
+          "question_hi": "दिसंबर 2024 में NABL के नए अध्यक्ष के रूप में किसे नियुक्त किया गया?",
+          "options": [
+            "A) Dr. Arvind Kumar",
+            "B) Dr. Sandeep Shah (डॉ. संदीप शाह)",
+            "C) Prof. Subbanna Ayyappan",
+            "D) Dr. Vijay Kumar"
+          ],
+          "options_en": [
+            "Dr. Arvind Kumar",
+            "Dr. Sandeep Shah",
+            "Prof. Subbanna Ayyappan",
+            "Dr. Vijay Kumar"
+          ],
+          "options_hi": [
+            "Dr. Arvind Kumar",
+            "डॉ. संदीप शाह",
+            "Prof. Subbanna Ayyappan",
+            "Dr. Vijay Kumar"
+          ],
+          "correct_option": 1,
+          "answer": "Dr. Sandeep Shah (डॉ. संदीप शाह)",
+          "explanation": "Dr. Sandeep Shah (डॉ. संदीप शाह) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 230,
+          "type": "mcq",
+          "question": "Which Assamese filmmaker and screenwriter passed away on 26 December 2024? (26 दिसंबर 2024 को किस असमिया फिल्म निर्माता और पटकथा लेखक का निधन हुआ?)",
+          "question_en": "Which Assamese filmmaker and screenwriter passed away on 26 December 2024?",
+          "question_hi": "26 दिसंबर 2024 को किस असमिया फिल्म निर्माता और पटकथा लेखक का निधन हुआ?",
+          "options": [
+            "A) Jahnu Barua (जाह्नु बरुआ)",
+            "B) Bhaskar Jyoti Das (भास्कर ज्योति दास)",
+            "C) Rituparna Ghosh",
+            "D) Utpal Borpujari"
+          ],
+          "options_en": [
+            "Jahnu Barua",
+            "Bhaskar Jyoti Das",
+            "Rituparna Ghosh",
+            "Utpal Borpujari"
+          ],
+          "options_hi": [
+            "जाह्नु बरुआ",
+            "भास्कर ज्योति दास",
+            "Rituparna Ghosh",
+            "Utpal Borpujari"
+          ],
+          "correct_option": 1,
+          "answer": "Bhaskar Jyoti Das (भास्कर ज्योति दास)",
+          "explanation": "Bhaskar Jyoti Das (भास्कर ज्योति दास) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 231,
+          "type": "mcq",
+          "question": "Which bank was announced as the Special Partner for the Dadasaheb Phalke International Film Festival Awards 2025? (दादासाहेब फाल्के इंटरनेशनल फिल्म फेस्टिवल अवार्ड्स 2025 के लिए स्पेशल पार्टनर किस बैंक को घोषित किया गया?)",
+          "question_en": "Which bank was announced as the Special Partner for the Dadasaheb Phalke International Film Festival Awards 2025?",
+          "question_hi": "दादासाहेब फाल्के इंटरनेशनल फिल्म फेस्टिवल अवार्ड्स 2025 के लिए स्पेशल पार्टनर किस बैंक को घोषित किया गया?",
+          "options": [
+            "A) State Bank of India (SBI)",
+            "B) Punjab National Bank (PNB)",
+            "C) Bank of Baroda",
+            "D) HDFC Bank"
+          ],
+          "options_en": [
+            "State Bank of India",
+            "Punjab National Bank",
+            "Bank of Baroda",
+            "HDFC Bank"
+          ],
+          "options_hi": [
+            "SBI",
+            "PNB",
+            "Bank of Baroda",
+            "HDFC Bank"
+          ],
+          "correct_option": 1,
+          "answer": "Punjab National Bank (PNB)",
+          "explanation": "Punjab National Bank (PNB) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 232,
+          "type": "mcq",
+          "question": "What was the landmark engineering feature of the New Pamban Bridge highlighted in December 2024? (दिसंबर 2024 में चर्चित नए पंबन ब्रिज की प्रमुख विशेषता क्या है?)",
+          "question_en": "What was the landmark engineering feature of the New Pamban Bridge highlighted in December 2024?",
+          "question_hi": "दिसंबर 2024 में चर्चित नए पंबन ब्रिज की प्रमुख विशेषता क्या है?",
+          "options": [
+            "A) Cable-stayed road bridge",
+            "B) India’s First Vertical-Lift Railway Sea Bridge (भारत का पहला वर्टिकल-लिफ्ट रेलवे समुद्री पुल)",
+            "C) Underwater metro tunnel",
+            "D) Double-decker expressway"
+          ],
+          "options_en": [
+            "Cable-stayed road bridge",
+            "India’s First Vertical-Lift Railway Sea Bridge",
+            "Underwater metro tunnel",
+            "Double-decker expressway"
+          ],
+          "options_hi": [
+            "Cable-stayed road bridge",
+            "भारत का पहला वर्टिकल-लिफ्ट रेलवे समुद्री पुल",
+            "Underwater metro tunnel",
+            "Double-decker expressway"
+          ],
+          "correct_option": 1,
+          "answer": "India’s First Vertical-Lift Railway Sea Bridge (भारत का पहला वर्टिकल-लिफ्ट रेलवे समुद्री पुल)",
+          "explanation": "India’s First Vertical-Lift Railway Sea Bridge (भारत का पहला वर्टिकल-लिफ्ट रेलवे समुद्री पुल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 233,
+          "type": "mcq",
+          "question": "Which country’s President was mentioned in December 2024 reports about a senior judicial appointment in Sri Lanka? (दिसंबर 2024 के अपडेट में श्रीलंका के राष्ट्रपति के रूप में किसका उल्लेख आया?)",
+          "question_en": "Which country’s President was mentioned in December 2024 reports about a senior judicial appointment in Sri Lanka?",
+          "question_hi": "दिसंबर 2024 के अपडेट में श्रीलंका के राष्ट्रपति के रूप में किसका उल्लेख आया?",
+          "options": [
+            "A) Ranil Wickremesinghe",
+            "B) Anura Dissanayake (अनुरा दिसानायके)",
+            "C) Gotabaya Rajapaksa",
+            "D) Mahinda Rajapaksa"
+          ],
+          "options_en": [
+            "Ranil Wickremesinghe",
+            "Anura Dissanayake",
+            "Gotabaya Rajapaksa",
+            "Mahinda Rajapaksa"
+          ],
+          "options_hi": [
+            "Ranil Wickremesinghe",
+            "अनुरा दिसानायके",
+            "Gotabaya Rajapaksa",
+            "Mahinda Rajapaksa"
+          ],
+          "correct_option": 1,
+          "answer": "Anura Dissanayake (अनुरा दिसानायके)",
+          "explanation": "Anura Dissanayake (अनुरा दिसानायके) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 234,
+          "type": "mcq",
+          "question": "To which parliamentary panel was the Constitution (129th Amendment) Bill, 2024 referred in December 2024? (दिसंबर 2024 में संविधान (129वां संशोधन) विधेयक, 2024 किस संसदीय समिति को भेजा गया?)",
+          "question_en": "To which parliamentary panel was the Constitution (129th Amendment) Bill, 2024 referred in December 2024?",
+          "question_hi": "दिसंबर 2024 में संविधान (129वां संशोधन) विधेयक, 2024 किस संसदीय समिति को भेजा गया?",
+          "options": [
+            "A) Public Accounts Committee",
+            "B) Joint Parliamentary Committee (संयुक्त संसदीय समिति)",
+            "C) Estimates Committee",
+            "D) Ethics Committee"
+          ],
+          "options_en": [
+            "Public Accounts Committee",
+            "Joint Parliamentary Committee",
+            "Estimates Committee",
+            "Ethics Committee"
+          ],
+          "options_hi": [
+            "Public Accounts Committee",
+            "संयुक्त संसदीय समिति",
+            "Estimates Committee",
+            "Ethics Committee"
+          ],
+          "correct_option": 1,
+          "answer": "Joint Parliamentary Committee (संयुक्त संसदीय समिति)",
+          "explanation": "Joint Parliamentary Committee (संयुक्त संसदीय समिति) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 235,
+          "type": "mcq",
+          "question": "Which Middle Eastern city fell from Syrian government control in early December 2024? (दिसंबर 2024 की शुरुआत में सीरियाई सरकार के नियंत्रण से बाहर हुआ प्रमुख शहर कौन सा था?)",
+          "question_en": "Which Middle Eastern city fell from Syrian government control in early December 2024?",
+          "question_hi": "दिसंबर 2024 की शुरुआत में सीरियाई सरकार के नियंत्रण से बाहर हुआ प्रमुख शहर कौन सा था?",
+          "options": [
+            "A) Damascus (दमिश्क)",
+            "B) Aleppo (अलेप्पो)",
+            "C) Homs (होम्स)",
+            "D) Latakia"
+          ],
+          "options_en": [
+            "Damascus",
+            "Aleppo",
+            "Homs",
+            "Latakia"
+          ],
+          "options_hi": [
+            "दमिश्क",
+            "अलेप्पो",
+            "होम्स",
+            "Latakia"
+          ],
+          "correct_option": 1,
+          "answer": "Aleppo (अलेप्पो)",
+          "explanation": "Aleppo (अलेप्पो) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 236,
+          "type": "mcq",
+          "question": "Which Indian paramilitary force’s Raising Day was greeted by the Prime Minister on 2 December 2024? (2 दिसंबर 2024 को प्रधानमंत्री ने किस अर्धसैनिक बल के स्थापना दिवस पर बधाई दी?)",
+          "question_en": "Which Indian paramilitary force’s Raising Day was greeted by the Prime Minister on 2 December 2024?",
+          "question_hi": "2 दिसंबर 2024 को प्रधानमंत्री ने किस अर्धसैनिक बल के स्थापना दिवस पर बधाई दी?",
+          "options": [
+            "A) CRPF",
+            "B) Border Security Force (BSF / सीमा सुरक्षा बल)",
+            "C) CISF",
+            "D) SSB"
+          ],
+          "options_en": [
+            "CRPF",
+            "Border Security Force",
+            "CISF",
+            "SSB"
+          ],
+          "options_hi": [
+            "CRPF",
+            "BSF / सीमा सुरक्षा बल",
+            "CISF",
+            "SSB"
+          ],
+          "correct_option": 1,
+          "answer": "Border Security Force (BSF / सीमा सुरक्षा बल)",
+          "explanation": "Border Security Force (BSF / सीमा सुरक्षा बल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 237,
+          "type": "mcq",
+          "question": "Which joint military exercise involving India and Malaysia commenced in early December 2024? (दिसंबर 2024 की शुरुआत में भारत और मलेशिया के बीच कौन सा संयुक्त सैन्य अभ्यास शुरू हुआ?)",
+          "question_en": "Which joint military exercise involving India and Malaysia commenced in early December 2024?",
+          "question_hi": "दिसंबर 2024 की शुरुआत में भारत और मलेशिया के बीच कौन सा संयुक्त सैन्य अभ्यास शुरू हुआ?",
+          "options": [
+            "A) Hand-in-Hand",
+            "B) HARIMAU SHAKTI",
+            "C) Vajra Prahar",
+            "D) Yudh Abhyas"
+          ],
+          "options_en": [
+            "Hand-in-Hand",
+            "HARIMAU SHAKTI",
+            "Vajra Prahar",
+            "Yudh Abhyas"
+          ],
+          "options_hi": [
+            "Hand-in-Hand",
+            "HARIMAU SHAKTI",
+            "Vajra Prahar",
+            "Yudh Abhyas"
+          ],
+          "correct_option": 1,
+          "answer": "HARIMAU SHAKTI",
+          "explanation": "HARIMAU SHAKTI is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 238,
+          "type": "mcq",
+          "question": "Which joint table-top exercise did India and Cambodia launch in December 2024? (दिसंबर 2024 में भारत और कंबोडिया ने कौन सा संयुक्त टेबल-टॉप अभ्यास शुरू किया?)",
+          "question_en": "Which joint table-top exercise did India and Cambodia launch in December 2024?",
+          "question_hi": "दिसंबर 2024 में भारत और कंबोडिया ने कौन सा संयुक्त टेबल-टॉप अभ्यास शुरू किया?",
+          "options": [
+            "A) SIMBEX",
+            "B) CINBAX",
+            "C) SAMPRITI",
+            "D) MITRA SHAKTI"
+          ],
+          "options_en": [
+            "SIMBEX",
+            "CINBAX",
+            "SAMPRITI",
+            "MITRA SHAKTI"
+          ],
+          "options_hi": [
+            "SIMBEX",
+            "CINBAX",
+            "SAMPRITI",
+            "MITRA SHAKTI"
+          ],
+          "correct_option": 1,
+          "answer": "CINBAX",
+          "explanation": "CINBAX is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 239,
+          "type": "mcq",
+          "question": "Which Indian state launched Mission Arun Himveer in early December 2024? (दिसंबर 2024 की शुरुआत में मिशन अरुण हिमवीर किस राज्य ने शुरू किया?)",
+          "question_en": "Which Indian state launched Mission Arun Himveer in early December 2024?",
+          "question_hi": "दिसंबर 2024 की शुरुआत में मिशन अरुण हिमवीर किस राज्य ने शुरू किया?",
+          "options": [
+            "A) Himachal Pradesh (हिमाचल प्रदेश)",
+            "B) Arunachal Pradesh (अरुणाचल प्रदेश)",
+            "C) Sikkim (सिक्किम)",
+            "D) Uttarakhand (उत्तराखंड)"
+          ],
+          "options_en": [
+            "Himachal Pradesh",
+            "Arunachal Pradesh",
+            "Sikkim",
+            "Uttarakhand"
+          ],
+          "options_hi": [
+            "हिमाचल प्रदेश",
+            "अरुणाचल प्रदेश",
+            "सिक्किम",
+            "उत्तराखंड"
+          ],
+          "correct_option": 1,
+          "answer": "Arunachal Pradesh (अरुणाचल प्रदेश)",
+          "explanation": "Arunachal Pradesh (अरुणाचल प्रदेश) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 240,
+          "type": "mcq",
+          "question": "Which Indian sports federation partnered with Shrachi Sports and Sony for the I-League in December 2024? (दिसंबर 2024 में I-League के लिए श्राची स्पोर्ट्स और सोनी के साथ किस संस्था ने साझेदारी की?)",
+          "question_en": "Which Indian sports federation partnered with Shrachi Sports and Sony for the I-League in December 2024?",
+          "question_hi": "दिसंबर 2024 में I-League के लिए श्राची स्पोर्ट्स और सोनी के साथ किस संस्था ने साझेदारी की?",
+          "options": [
+            "A) BCCI",
+            "B) AIFF (अखिल भारतीय फुटबॉल महासंघ)",
+            "C) Hockey India",
+            "D) Athletics Federation of India"
+          ],
+          "options_en": [
+            "BCCI",
+            "AIFF",
+            "Hockey India",
+            "Athletics Federation of India"
+          ],
+          "options_hi": [
+            "BCCI",
+            "अखिल भारतीय फुटबॉल महासंघ",
+            "Hockey India",
+            "Athletics Federation of India"
+          ],
+          "correct_option": 1,
+          "answer": "AIFF (अखिल भारतीय फुटबॉल महासंघ)",
+          "explanation": "AIFF (अखिल भारतीय फुटबॉल महासंघ) is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
     }
   }
 };
