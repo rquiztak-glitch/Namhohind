@@ -302,6 +302,7 @@ function render(){
  }else if(navGroup==='subject_wise')selectedRows=eligible.filter(t=>t.type==='Subject-Wise');
  else if(navGroup==='pyq')selectedRows=eligible.filter(t=>t.type==='PYQ Papers');
  else if(navGroup==='full_mock')selectedRows=eligible.filter(t=>t.type==='Full Mock');
+ else if(navGroup==='current_affairs')selectedRows=eligible.filter(t=>nhIsCurrentAffairs(t));
  count.textContent='Showing '+selectedRows.length+' tests';
  const title=topTypes.find(x=>x.key===navGroup)?.name||'Available Tests';
  if(heading)heading.querySelector('h2').textContent=title+(navSection?' — '+navSection:'');
