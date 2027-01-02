@@ -12520,6 +12520,573 @@ window.NH_CURRENT_AFFAIRS_2022 = {
           "explanation": "IIT Kanpur (आईआईटी कानपुर) is the correct answer. (यही सही उत्तर है।)"
         }
       ]
+    },
+    "May_2024": {
+      "month_number": 5,
+      "title": "May 2024 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 81,
+          "type": "mcq",
+          "question": "Which team won the IPL 2024 title by defeating Sunrisers Hyderabad? (सनराइजर्स हैदराबाद को हराकर IPL 2024 का खिताब किस टीम ने जीता?)",
+          "question_en": "Which team won the IPL 2024 title by defeating Sunrisers Hyderabad?",
+          "question_hi": "सनराइजर्स हैदराबाद को हराकर IPL 2024 का खिताब किस टीम ने जीता?",
+          "options": [
+            "A) Chennai Super Kings (चेन्नई सुपर किंग्स)",
+            "B) Kolkata Knight Riders (कोलकाता नाइट राइडर्स)",
+            "C) Mumbai Indians (मुंबई इंडियंस)",
+            "D) Rajasthan Royals (राजस्थान रॉयल्स)"
+          ],
+          "options_en": [
+            "Chennai Super Kings",
+            "Kolkata Knight Riders",
+            "Mumbai Indians",
+            "Rajasthan Royals"
+          ],
+          "options_hi": [
+            "चेन्नई सुपर किंग्स",
+            "कोलकाता नाइट राइडर्स",
+            "मुंबई इंडियंस",
+            "राजस्थान रॉयल्स"
+          ],
+          "correct_option": 1,
+          "answer": "Kolkata Knight Riders (कोलकाता नाइट राइडर्स)",
+          "explanation": "Kolkata Knight Riders (कोलकाता नाइट राइडर्स) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 82,
+          "type": "mcq",
+          "question": "Who won the Orange Cap (most runs) in IPL 2024? (IPL 2024 में ऑरेंज कैप (सर्वाधिक रन) किसने जीती?)",
+          "question_en": "Who won the Orange Cap (most runs) in IPL 2024?",
+          "question_hi": "IPL 2024 में ऑरेंज कैप (सर्वाधिक रन) किसने जीती?",
+          "options": [
+            "A) Abhishek Sharma (अभिषेक शर्मा)",
+            "B) Virat Kohli (विराट कोहली — 741 रन)",
+            "C) Travis Head (ट्रैविस हेड)",
+            "D) Ruturaj Gaikwad (ऋतुराज गायकवाड़)"
+          ],
+          "options_en": [
+            "Abhishek Sharma",
+            "Virat Kohli",
+            "Travis Head",
+            "Ruturaj Gaikwad"
+          ],
+          "options_hi": [
+            "अभिषेक शर्मा",
+            "विराट कोहली — 741 रन",
+            "ट्रैविस हेड",
+            "ऋतुराज गायकवाड़"
+          ],
+          "correct_option": 1,
+          "answer": "Virat Kohli (विराट कोहली — 741 रन)",
+          "explanation": "Virat Kohli (विराट कोहली — 741 रन) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 83,
+          "type": "mcq",
+          "question": "Which Indian peacekeeper won the 2023 UN Military Gender Advocate of the Year Award in May 2024? (मई 2024 में 2023 के UN मिलिट्री जेंडर एडवोकेट ऑफ द ईयर अवार्ड से किस भारतीय शांतिरक्षक को सम्मानित किया गया?)",
+          "question_en": "Which Indian peacekeeper won the 2023 UN Military Gender Advocate of the Year Award in May 2024?",
+          "question_hi": "मई 2024 में 2023 के UN मिलिट्री जेंडर एडवोकेट ऑफ द ईयर अवार्ड से किस भारतीय शांतिरक्षक को सम्मानित किया गया?",
+          "options": [
+            "A) Major Suman Gawani (मेजर सुमन गवानी)",
+            "B) Major Radhika Sen (मेजर राधिका सेन)",
+            "C) Captain Shiva Chouhan (कैप्टन शिवा चौहान)",
+            "D) Colonel Geeta Rana (कर्नल गीता राणा)"
+          ],
+          "options_en": [
+            "Major Suman Gawani",
+            "Major Radhika Sen",
+            "Captain Shiva Chouhan",
+            "Colonel Geeta Rana"
+          ],
+          "options_hi": [
+            "मेजर सुमन गवानी",
+            "मेजर राधिका सेन",
+            "कैप्टन शिवा चौहान",
+            "कर्नल गीता राणा"
+          ],
+          "correct_option": 1,
+          "answer": "Major Radhika Sen (मेजर राधिका सेन)",
+          "explanation": "Major Radhika Sen (मेजर राधिका सेन) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 84,
+          "type": "mcq",
+          "question": "Who became the oldest Indian woman to climb Mount Everest on 19 May 2024? (19 मई 2024 को माउंट एवरेस्ट फतह करने वाली सबसे उम्रदराज भारतीय महिला कौन बनीं?)",
+          "question_en": "Who became the oldest Indian woman to climb Mount Everest on 19 May 2024?",
+          "question_hi": "19 मई 2024 को माउंट एवरेस्ट फतह करने वाली सबसे उम्रदराज भारतीय महिला कौन बनीं?",
+          "options": [
+            "A) Premlata Agarwal (प्रेमलता अग्रवाल)",
+            "B) Jyoti Ratre (ज्योति रात्रे — 55 वर्ष)",
+            "C) Santosh Yadav (संतोष यादव)",
+            "D) Malavath Purna (मालावत पूर्णा)"
+          ],
+          "options_en": [
+            "Premlata Agarwal",
+            "Jyoti Ratre",
+            "Santosh Yadav",
+            "Malavath Purna"
+          ],
+          "options_hi": [
+            "प्रेमलता अग्रवाल",
+            "ज्योति रात्रे — 55 वर्ष",
+            "संतोष यादव",
+            "मालावत पूर्णा"
+          ],
+          "correct_option": 1,
+          "answer": "Jyoti Ratre (ज्योति रात्रे — 55 वर्ष)",
+          "explanation": "Jyoti Ratre (ज्योति रात्रे — 55 वर्ष) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 85,
+          "type": "mcq",
+          "question": "Which Bengaluru-based institution won the WHO Nelson Mandela Award for Health Promotion for 2024? (2024 के WHO नेल्सन मंडेला अवार्ड फॉर हेल्थ प्रमोशन से बेंगलुरु के किस संस्थान को सम्मानित किया गया?)",
+          "question_en": "Which Bengaluru-based institution won the WHO Nelson Mandela Award for Health Promotion for 2024?",
+          "question_hi": "2024 के WHO नेल्सन मंडेला अवार्ड फॉर हेल्थ प्रमोशन से बेंगलुरु के किस संस्थान को सम्मानित किया गया?",
+          "options": [
+            "A) IISc Bengaluru",
+            "B) NIMHANS (निमहांस)",
+            "C) NCBS",
+            "D) St. John’s Medical College"
+          ],
+          "options_en": [
+            "IISc Bengaluru",
+            "NIMHANS",
+            "NCBS",
+            "St. John’s Medical College"
+          ],
+          "options_hi": [
+            "IISc Bengaluru",
+            "निमहांस",
+            "NCBS",
+            "St. John’s Medical College"
+          ],
+          "correct_option": 1,
+          "answer": "NIMHANS (निमहांस)",
+          "explanation": "NIMHANS (निमहांस) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 86,
+          "type": "mcq",
+          "question": "Which novel by Jenny Erpenbeck won the International Booker Prize 2024? (जेनी एर्पेनबेक के किस उपन्यास ने 2024 का इंटरनेशनल बुकर प्राइज जीता?)",
+          "question_en": "Which novel by Jenny Erpenbeck won the International Booker Prize 2024?",
+          "question_hi": "जेनी एर्पेनबेक के किस उपन्यास ने 2024 का इंटरनेशनल बुकर प्राइज जीता?",
+          "options": [
+            "A) Time Shelter",
+            "B) Kairos (काइरोस)",
+            "C) Tomb of Sand",
+            "D) The Whale"
+          ],
+          "options_en": [
+            "Time Shelter",
+            "Kairos",
+            "Tomb of Sand",
+            "The Whale"
+          ],
+          "options_hi": [
+            "Time Shelter",
+            "काइरोस",
+            "Tomb of Sand",
+            "The Whale"
+          ],
+          "correct_option": 1,
+          "answer": "Kairos (काइरोस)",
+          "explanation": "Kairos (काइरोस) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 87,
+          "type": "mcq",
+          "question": "What was the name of the tropical cyclone that made landfall in Bangladesh and affected eastern India in May 2024? (मई 2024 में बंगाल की खाड़ी में बने किस चक्रवात ने बांग्लादेश और भारत के तटीय क्षेत्रों को प्रभावित किया?)",
+          "question_en": "What was the name of the tropical cyclone that made landfall in Bangladesh and affected eastern India in May 2024?",
+          "question_hi": "मई 2024 में बंगाल की खाड़ी में बने किस चक्रवात ने बांग्लादेश और भारत के तटीय क्षेत्रों को प्रभावित किया?",
+          "options": [
+            "A) Cyclone Michaung",
+            "B) Cyclone Remal (चक्रवात रेमल)",
+            "C) Cyclone Tej",
+            "D) Cyclone Hamoon"
+          ],
+          "options_en": [
+            "Cyclone Michaung",
+            "Cyclone Remal",
+            "Cyclone Tej",
+            "Cyclone Hamoon"
+          ],
+          "options_hi": [
+            "Cyclone Michaung",
+            "चक्रवात रेमल",
+            "Cyclone Tej",
+            "Cyclone Hamoon"
+          ],
+          "correct_option": 1,
+          "answer": "Cyclone Remal (चक्रवात रेमल)",
+          "explanation": "Cyclone Remal (चक्रवात रेमल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 88,
+          "type": "mcq",
+          "question": "What is the name of South Korea’s first space agency launched on 30 May 2024? (30 मई 2024 को शुरू की गई दक्षिण कोरिया की पहली अंतरिक्ष एजेंसी का नाम क्या है?)",
+          "question_en": "What is the name of South Korea’s first space agency launched on 30 May 2024?",
+          "question_hi": "30 मई 2024 को शुरू की गई दक्षिण कोरिया की पहली अंतरिक्ष एजेंसी का नाम क्या है?",
+          "options": [
+            "A) Korea Aerospace Agency",
+            "B) Korea Aerospace Administration (KASA)",
+            "C) Seoul Space Command",
+            "D) Korean Orbital Agency"
+          ],
+          "options_en": [
+            "Korea Aerospace Agency",
+            "Korea Aerospace Administration",
+            "Seoul Space Command",
+            "Korean Orbital Agency"
+          ],
+          "options_hi": [
+            "Korea Aerospace Agency",
+            "KASA",
+            "Seoul Space Command",
+            "Korean Orbital Agency"
+          ],
+          "correct_option": 1,
+          "answer": "Korea Aerospace Administration (KASA)",
+          "explanation": "Korea Aerospace Administration (KASA) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 89,
+          "type": "mcq",
+          "question": "What was the name of the world’s first rocket with a single-piece 3D-printed engine launched by Agnikul Cosmos on 30 May 2024? (30 मई 2024 को अग्निकुल कॉसमॉस द्वारा लॉन्च किए गए सिंगल-पीस 3D-प्रिंटेड इंजन वाले रॉकेट का नाम क्या था?)",
+          "question_en": "What was the name of the world’s first rocket with a single-piece 3D-printed engine launched by Agnikul Cosmos on 30 May 2024?",
+          "question_hi": "30 मई 2024 को अग्निकुल कॉसमॉस द्वारा लॉन्च किए गए सिंगल-पीस 3D-प्रिंटेड इंजन वाले रॉकेट का नाम क्या था?",
+          "options": [
+            "A) Vikram-S",
+            "B) Agnibaan SOrTeD (अग्निबाण SOrTeD)",
+            "C) Dhruv-1",
+            "D) Sky-1"
+          ],
+          "options_en": [
+            "Vikram-S",
+            "Agnibaan SOrTeD",
+            "Dhruv-1",
+            "Sky-1"
+          ],
+          "options_hi": [
+            "Vikram-S",
+            "अग्निबाण SOrTeD",
+            "Dhruv-1",
+            "Sky-1"
+          ],
+          "correct_option": 1,
+          "answer": "Agnibaan SOrTeD (अग्निबाण SOrTeD)",
+          "explanation": "Agnibaan SOrTeD (अग्निबाण SOrTeD) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 90,
+          "type": "mcq",
+          "question": "What was India’s rank in the World Press Freedom Index 2024? (वर्ल्ड प्रेस फ्रीडम इंडेक्स 2024 में भारत की रैंक क्या थी?)",
+          "question_en": "What was India’s rank in the World Press Freedom Index 2024?",
+          "question_hi": "वर्ल्ड प्रेस फ्रीडम इंडेक्स 2024 में भारत की रैंक क्या थी?",
+          "options": [
+            "A) 150th",
+            "B) 159th (180 देशों में)",
+            "C) 161st",
+            "D) 142nd"
+          ],
+          "options_en": [
+            "150th",
+            "159th",
+            "161st",
+            "142nd"
+          ],
+          "options_hi": [
+            "150th",
+            "180 देशों में",
+            "161st",
+            "142nd"
+          ],
+          "correct_option": 1,
+          "answer": "159th (180 देशों में)",
+          "explanation": "159th (180 देशों में) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 91,
+          "type": "mcq",
+          "question": "What was India’s ranking in the WEF Travel & Tourism Development Index 2024? (WEF ट्रैवल एंड टूरिज्म डेवलपमेंट इंडेक्स 2024 में भारत का स्थान क्या था?)",
+          "question_en": "What was India’s ranking in the WEF Travel & Tourism Development Index 2024?",
+          "question_hi": "WEF ट्रैवल एंड टूरिज्म डेवलपमेंट इंडेक्स 2024 में भारत का स्थान क्या था?",
+          "options": [
+            "A) 29th",
+            "B) 39th",
+            "C) 46th",
+            "D) 54th"
+          ],
+          "options_en": [
+            "29th",
+            "39th",
+            "46th",
+            "54th"
+          ],
+          "options_hi": [
+            "29th",
+            "39th",
+            "46th",
+            "54th"
+          ],
+          "correct_option": 1,
+          "answer": "39th",
+          "explanation": "39th is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 92,
+          "type": "mcq",
+          "question": "Which Indian film won the Grand Prix at the 2024 Cannes Film Festival? (2024 के कान फिल्म महोत्सव में ग्रां प्री जीतने वाली पहली भारतीय पूर्ण-लंबाई फिल्म कौन सी बनी?)",
+          "question_en": "Which Indian film won the Grand Prix at the 2024 Cannes Film Festival?",
+          "question_hi": "2024 के कान फिल्म महोत्सव में ग्रां प्री जीतने वाली पहली भारतीय पूर्ण-लंबाई फिल्म कौन सी बनी?",
+          "options": [
+            "A) Laapataa Ladies",
+            "B) All We Imagine As Light (निर्देशक: पायल कपाड़िया)",
+            "C) Sister Midnight",
+            "D) Santosh"
+          ],
+          "options_en": [
+            "Laapataa Ladies",
+            "All We Imagine As Light",
+            "Sister Midnight",
+            "Santosh"
+          ],
+          "options_hi": [
+            "Laapataa Ladies",
+            "निर्देशक: पायल कपाड़िया",
+            "Sister Midnight",
+            "Santosh"
+          ],
+          "correct_option": 1,
+          "answer": "All We Imagine As Light (निर्देशक: पायल कपाड़िया)",
+          "explanation": "All We Imagine As Light (निर्देशक: पायल कपाड़िया) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 93,
+          "type": "mcq",
+          "question": "Which tunnel in Arunachal Pradesh was recognized as India’s highest tunnel in May 2024 highlights? (अरुणाचल प्रदेश की किस सुरंग को भारत की सबसे ऊंची सुरंग के रूप में मान्यता मिली?)",
+          "question_en": "Which tunnel in Arunachal Pradesh was recognized as India’s highest tunnel in May 2024 highlights?",
+          "question_hi": "अरुणाचल प्रदेश की किस सुरंग को भारत की सबसे ऊंची सुरंग के रूप में मान्यता मिली?",
+          "options": [
+            "A) Atal Tunnel",
+            "B) Sela Tunnel (सेला सुरंग)",
+            "C) Zojila Tunnel",
+            "D) Banihal Tunnel"
+          ],
+          "options_en": [
+            "Atal Tunnel",
+            "Sela Tunnel",
+            "Zojila Tunnel",
+            "Banihal Tunnel"
+          ],
+          "options_hi": [
+            "Atal Tunnel",
+            "सेला सुरंग",
+            "Zojila Tunnel",
+            "Banihal Tunnel"
+          ],
+          "correct_option": 1,
+          "answer": "Sela Tunnel (सेला सुरंग)",
+          "explanation": "Sela Tunnel (सेला सुरंग) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 94,
+          "type": "mcq",
+          "question": "Which indigenously developed anti-radiation missile completed a flight test in May 2024? (मई 2024 में सफल उड़ान परीक्षण करने वाली स्वदेशी एंटी-रेडिएशन मिसाइल कौन सी थी?)",
+          "question_en": "Which indigenously developed anti-radiation missile completed a flight test in May 2024?",
+          "question_hi": "मई 2024 में सफल उड़ान परीक्षण करने वाली स्वदेशी एंटी-रेडिएशन मिसाइल कौन सी थी?",
+          "options": [
+            "A) Astra Mk-2",
+            "B) Rudram-II (रुद्रम-II)",
+            "C) Prahar",
+            "D) Nag Mk-2"
+          ],
+          "options_en": [
+            "Astra Mk-2",
+            "Rudram-II",
+            "Prahar",
+            "Nag Mk-2"
+          ],
+          "options_hi": [
+            "Astra Mk-2",
+            "रुद्रम-II",
+            "Prahar",
+            "Nag Mk-2"
+          ],
+          "correct_option": 1,
+          "answer": "Rudram-II (रुद्रम-II)",
+          "explanation": "Rudram-II (रुद्रम-II) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 95,
+          "type": "mcq",
+          "question": "Which project did India initiate at Nagpur with the vision of “One Nation, One Airspace”? (‘वन नेशन, वन एयरस्पेस’ के उद्देश्य से भारत ने नागपुर में किस परियोजना की शुरुआत की?)",
+          "question_en": "Which project did India initiate at Nagpur with the vision of “One Nation, One Airspace”?",
+          "question_hi": "‘वन नेशन, वन एयरस्पेस’ के उद्देश्य से भारत ने नागपुर में किस परियोजना की शुरुआत की?",
+          "options": [
+            "A) Project Gaganyaan",
+            "B) Project ISHAN",
+            "C) Project Netra",
+            "D) Project UDAN"
+          ],
+          "options_en": [
+            "Project Gaganyaan",
+            "Project ISHAN",
+            "Project Netra",
+            "Project UDAN"
+          ],
+          "options_hi": [
+            "Project Gaganyaan",
+            "Project ISHAN",
+            "Project Netra",
+            "Project UDAN"
+          ],
+          "correct_option": 1,
+          "answer": "Project ISHAN",
+          "explanation": "Project ISHAN is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 96,
+          "type": "mcq",
+          "question": "Which city hosted the 46th Antarctic Treaty Consultative Meeting (ATCM 46) from 20 to 30 May 2024? (20 से 30 मई 2024 तक 46वीं अंटार्कटिक संधि परामर्श बैठक (ATCM 46) की मेजबानी किस शहर ने की?)",
+          "question_en": "Which city hosted the 46th Antarctic Treaty Consultative Meeting (ATCM 46) from 20 to 30 May 2024?",
+          "question_hi": "20 से 30 मई 2024 तक 46वीं अंटार्कटिक संधि परामर्श बैठक (ATCM 46) की मेजबानी किस शहर ने की?",
+          "options": [
+            "A) Chennai (चेन्नई)",
+            "B) Kochi, Kerala (कोच्चि, केरल)",
+            "C) Goa (गोवा)",
+            "D) Visakhapatnam (विशाखापत्तनम)"
+          ],
+          "options_en": [
+            "Chennai",
+            "Kochi, Kerala",
+            "Goa",
+            "Visakhapatnam"
+          ],
+          "options_hi": [
+            "चेन्नई",
+            "कोच्चि, केरल",
+            "गोवा",
+            "विशाखापत्तनम"
+          ],
+          "correct_option": 1,
+          "answer": "Kochi, Kerala (कोच्चि, केरल)",
+          "explanation": "Kochi, Kerala (कोच्चि, केरल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 97,
+          "type": "mcq",
+          "question": "Who was appointed as the Presiding Officer of the Securities Appellate Tribunal (SAT) in May 2024? (मई 2024 में प्रतिभूति अपीलीय न्यायाधिकरण (SAT) के पीठासीन अधिकारी के रूप में किसे नियुक्त किया गया?)",
+          "question_en": "Who was appointed as the Presiding Officer of the Securities Appellate Tribunal (SAT) in May 2024?",
+          "question_hi": "मई 2024 में प्रतिभूति अपीलीय न्यायाधिकरण (SAT) के पीठासीन अधिकारी के रूप में किसे नियुक्त किया गया?",
+          "options": [
+            "A) Justice Tarun Aggarwal",
+            "B) Justice (retd.) Dinesh Kumar",
+            "C) Justice Ritu Raj Awasthi",
+            "D) Justice Sanjay Kishan Kaul"
+          ],
+          "options_en": [
+            "Justice Tarun Aggarwal",
+            "Justice (retd.) Dinesh Kumar",
+            "Justice Ritu Raj Awasthi",
+            "Justice Sanjay Kishan Kaul"
+          ],
+          "options_hi": [
+            "Justice Tarun Aggarwal",
+            "Justice (retd.) Dinesh Kumar",
+            "Justice Ritu Raj Awasthi",
+            "Justice Sanjay Kishan Kaul"
+          ],
+          "correct_option": 1,
+          "answer": "Justice (retd.) Dinesh Kumar",
+          "explanation": "Justice (retd.) Dinesh Kumar is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 98,
+          "type": "mcq",
+          "question": "Which Indian bowler became the first Indian cricketer to take 350 wickets in T20 matches (International + IPL)? (T20 मैचों में 350 विकेट लेने वाले पहले भारतीय क्रिकेटर कौन बने?)",
+          "question_en": "Which Indian bowler became the first Indian cricketer to take 350 wickets in T20 matches (International + IPL)?",
+          "question_hi": "T20 मैचों में 350 विकेट लेने वाले पहले भारतीय क्रिकेटर कौन बने?",
+          "options": [
+            "A) Jasprit Bumrah (जसप्रीत बुमराह)",
+            "B) Yuzvendra Chahal (युजवेंद्र चहल)",
+            "C) Bhuvneshwar Kumar (भुवनेश्वर कुमार)",
+            "D) Ravichandran Ashwin (आर. अश्विन)"
+          ],
+          "options_en": [
+            "Jasprit Bumrah",
+            "Yuzvendra Chahal",
+            "Bhuvneshwar Kumar",
+            "Ravichandran Ashwin"
+          ],
+          "options_hi": [
+            "जसप्रीत बुमराह",
+            "युजवेंद्र चहल",
+            "भुवनेश्वर कुमार",
+            "आर. अश्विन"
+          ],
+          "correct_option": 1,
+          "answer": "Yuzvendra Chahal (युजवेंद्र चहल)",
+          "explanation": "Yuzvendra Chahal (युजवेंद्र चहल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 99,
+          "type": "mcq",
+          "question": "Who was awarded the Sahitya Akademi Fellowship in May 2024? (मई 2024 में साहित्य अकादमी फेलोशिप से किसे सम्मानित किया गया?)",
+          "question_en": "Who was awarded the Sahitya Akademi Fellowship in May 2024?",
+          "question_hi": "मई 2024 में साहित्य अकादमी फेलोशिप से किसे सम्मानित किया गया?",
+          "options": [
+            "A) Amitav Ghosh (अमिताव घोष)",
+            "B) Ruskin Bond (रस्किन बॉन्ड)",
+            "C) Vikram Seth (विक्रम सेठ)",
+            "D) Kiran Desai (किरण देसाई)"
+          ],
+          "options_en": [
+            "Amitav Ghosh",
+            "Ruskin Bond",
+            "Vikram Seth",
+            "Kiran Desai"
+          ],
+          "options_hi": [
+            "अमिताव घोष",
+            "रस्किन बॉन्ड",
+            "विक्रम सेठ",
+            "किरण देसाई"
+          ],
+          "correct_option": 1,
+          "answer": "Ruskin Bond (रस्किन बॉन्ड)",
+          "explanation": "Ruskin Bond (रस्किन बॉन्ड) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 100,
+          "type": "mcq",
+          "question": "Which country won the 2024 Sultan Azlan Shah hockey tournament in May 2024? (मई 2024 में सुल्तान अजलन शाह हॉकी टूर्नामेंट 2024 किस देश ने जीता?)",
+          "question_en": "Which country won the 2024 Sultan Azlan Shah hockey tournament in May 2024?",
+          "question_hi": "मई 2024 में सुल्तान अजलन शाह हॉकी टूर्नामेंट 2024 किस देश ने जीता?",
+          "options": [
+            "A) India (भारत)",
+            "B) Japan (जापान)",
+            "C) Pakistan (पाकिस्तान)",
+            "D) Malaysia (मलेशिया)"
+          ],
+          "options_en": [
+            "India",
+            "Japan",
+            "Pakistan",
+            "Malaysia"
+          ],
+          "options_hi": [
+            "भारत",
+            "जापान",
+            "पाकिस्तान",
+            "मलेशिया"
+          ],
+          "correct_option": 1,
+          "answer": "Japan (जापान)",
+          "explanation": "Japan (जापान) is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
     }
   }
 };
