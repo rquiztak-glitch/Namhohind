@@ -325,7 +325,7 @@ function render(){
    empty.style.display='none';return;
   }
   selectedRows=groups.get(navSection)||[];
- else if(navGroup==='pyq')selectedRows=eligible.filter(t=>t.type==='PYQ Papers');
+ }else if(navGroup==='pyq')selectedRows=eligible.filter(t=>t.type==='PYQ Papers');
  else if(navGroup==='full_mock')selectedRows=eligible.filter(t=>t.type==='Full Mock');
  else if(navGroup==='current_affairs')selectedRows=eligible.filter(t=>nhIsCurrentAffairs(t));
  count.textContent='Showing '+selectedRows.length+' tests';
