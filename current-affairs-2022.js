@@ -15922,6 +15922,573 @@ window.NH_CURRENT_AFFAIRS_2022 = {
           "explanation": "240 is the correct answer. (यही सही उत्तर है।)"
         }
       ]
+    },
+    "November_2024": {
+      "month_number": 11,
+      "title": "November 2024 – Top 20 Current Affairs",
+      "status": "published",
+      "questions": [
+        {
+          "number": 201,
+          "type": "mcq",
+          "question": "Which city hosted COP29 in November 2024? (नवंबर 2024 में COP29 की मेजबानी किस शहर ने की?)",
+          "question_en": "Which city hosted COP29 in November 2024?",
+          "question_hi": "नवंबर 2024 में COP29 की मेजबानी किस शहर ने की?",
+          "options": [
+            "A) Dubai (दुबई)",
+            "B) Baku, Azerbaijan (बाकू, अज़रबैजान)",
+            "C) Belém, Brazil (बेलेम, ब्राज़ील)",
+            "D) Sharm El-Sheikh (शर्म अल-शेख)"
+          ],
+          "options_en": [
+            "Dubai",
+            "Baku, Azerbaijan",
+            "Belém, Brazil",
+            "Sharm El-Sheikh"
+          ],
+          "options_hi": [
+            "दुबई",
+            "बाकू, अज़रबैजान",
+            "बेलेम, ब्राज़ील",
+            "शर्म अल-शेख"
+          ],
+          "correct_option": 1,
+          "answer": "Baku, Azerbaijan (बाकू, अज़रबैजान)",
+          "explanation": "Baku, Azerbaijan (बाकू, अज़रबैजान) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 202,
+          "type": "mcq",
+          "question": "At COP29, India called for knowledge and technology transfer free from barriers related to which domain? (COP29 में भारत ने किस क्षेत्र से जुड़ी बाधाओं के बिना ज्ञान और प्रौद्योगिकी हस्तांतरण का आह्वान किया?)",
+          "question_en": "At COP29, India called for knowledge and technology transfer free from barriers related to which domain?",
+          "question_hi": "COP29 में भारत ने किस क्षेत्र से जुड़ी बाधाओं के बिना ज्ञान और प्रौद्योगिकी हस्तांतरण का आह्वान किया?",
+          "options": [
+            "A) Currency exchange rates (मुद्रा विनिमय दरें)",
+            "B) Intellectual Property Rights (बौद्धिक संपदा अधिकार)",
+            "C) Immigration policies (आव्रजन नीतियां)",
+            "D) Maritime tariffs (समुद्री शुल्क)"
+          ],
+          "options_en": [
+            "Currency exchange rates",
+            "Intellectual Property Rights",
+            "Immigration policies",
+            "Maritime tariffs"
+          ],
+          "options_hi": [
+            "मुद्रा विनिमय दरें",
+            "बौद्धिक संपदा अधिकार",
+            "आव्रजन नीतियां",
+            "समुद्री शुल्क"
+          ],
+          "correct_option": 1,
+          "answer": "Intellectual Property Rights (बौद्धिक संपदा अधिकार)",
+          "explanation": "Intellectual Property Rights (बौद्धिक संपदा अधिकार) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 203,
+          "type": "mcq",
+          "question": "Which alliance was highlighted at COP29 for fostering knowledge transfer and public-private partnerships? (COP29 में ज्ञान हस्तांतरण और सार्वजनिक-निजी भागीदारी को बढ़ावा देने के लिए किस गठबंधन का उल्लेख हुआ?)",
+          "question_en": "Which alliance was highlighted at COP29 for fostering knowledge transfer and public-private partnerships?",
+          "question_hi": "COP29 में ज्ञान हस्तांतरण और सार्वजनिक-निजी भागीदारी को बढ़ावा देने के लिए किस गठबंधन का उल्लेख हुआ?",
+          "options": [
+            "A) Global Energy Efficiency Alliance (GEEA)",
+            "B) International Solar Grid",
+            "C) Clean Ocean Pact",
+            "D) Green Hydrogen Forum"
+          ],
+          "options_en": [
+            "Global Energy Efficiency Alliance",
+            "International Solar Grid",
+            "Clean Ocean Pact",
+            "Green Hydrogen Forum"
+          ],
+          "options_hi": [
+            "GEEA",
+            "International Solar Grid",
+            "Clean Ocean Pact",
+            "Green Hydrogen Forum"
+          ],
+          "correct_option": 0,
+          "answer": "Global Energy Efficiency Alliance (GEEA)",
+          "explanation": "Global Energy Efficiency Alliance (GEEA) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 204,
+          "type": "mcq",
+          "question": "What was the theme of Vigilance Awareness Week 2024? (सतर्कता जागरूकता सप्ताह 2024 की थीम क्या थी?)",
+          "question_en": "What was the theme of Vigilance Awareness Week 2024?",
+          "question_hi": "सतर्कता जागरूकता सप्ताह 2024 की थीम क्या थी?",
+          "options": [
+            "A) Promoting Transparency for a Better Future",
+            "B) Culture of Integrity for Nation’s Prosperity",
+            "C) Eradicating Corruption for a Clean India",
+            "D) Digital Accountability for All"
+          ],
+          "options_en": [
+            "Promoting Transparency for a Better Future",
+            "Culture of Integrity for Nation’s Prosperity",
+            "Eradicating Corruption for a Clean India",
+            "Digital Accountability for All"
+          ],
+          "options_hi": [
+            "Promoting Transparency for a Better Future",
+            "Culture of Integrity for Nation’s Prosperity",
+            "Eradicating Corruption for a Clean India",
+            "Digital Accountability for All"
+          ],
+          "correct_option": 1,
+          "answer": "Culture of Integrity for Nation’s Prosperity",
+          "explanation": "Culture of Integrity for Nation’s Prosperity is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 205,
+          "type": "mcq",
+          "question": "Vigilance Awareness Week is observed to mark the birth anniversary of which leader? (सतर्कता जागरूकता सप्ताह किस नेता की जयंती के उपलक्ष्य में मनाया जाता है?)",
+          "question_en": "Vigilance Awareness Week is observed to mark the birth anniversary of which leader?",
+          "question_hi": "सतर्कता जागरूकता सप्ताह किस नेता की जयंती के उपलक्ष्य में मनाया जाता है?",
+          "options": [
+            "A) Jawaharlal Nehru (जवाहरलाल नेहरू)",
+            "B) Sardar Vallabhbhai Patel (सरदार वल्लभभाई पटेल)",
+            "C) Lal Bahadur Shastri (लाल बहादुर शास्त्री)",
+            "D) Dr. B.R. Ambedkar (डॉ. बी.आर. आंबेडकर)"
+          ],
+          "options_en": [
+            "Jawaharlal Nehru",
+            "Sardar Vallabhbhai Patel",
+            "Lal Bahadur Shastri",
+            "Dr. B.R. Ambedkar"
+          ],
+          "options_hi": [
+            "जवाहरलाल नेहरू",
+            "सरदार वल्लभभाई पटेल",
+            "लाल बहादुर शास्त्री",
+            "डॉ. बी.आर. आंबेडकर"
+          ],
+          "correct_option": 1,
+          "answer": "Sardar Vallabhbhai Patel (सरदार वल्लभभाई पटेल)",
+          "explanation": "Sardar Vallabhbhai Patel (सरदार वल्लभभाई पटेल) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 206,
+          "type": "mcq",
+          "question": "Which Formula 1 driver secured his fourth World Championship during the 2024 season? (2024 सीज़न में किस ड्राइवर ने अपनी चौथी फॉर्मूला 1 विश्व चैंपियनशिप जीती?)",
+          "question_en": "Which Formula 1 driver secured his fourth World Championship during the 2024 season?",
+          "question_hi": "2024 सीज़न में किस ड्राइवर ने अपनी चौथी फॉर्मूला 1 विश्व चैंपियनशिप जीती?",
+          "options": [
+            "A) Lewis Hamilton (लुईस हैमिल्टन)",
+            "B) Max Verstappen (मैक्स वर्स्टैपेन)",
+            "C) Charles Leclerc (चार्ल्स लेक्लर)",
+            "D) Lando Norris (लैंडो नॉरिस)"
+          ],
+          "options_en": [
+            "Lewis Hamilton",
+            "Max Verstappen",
+            "Charles Leclerc",
+            "Lando Norris"
+          ],
+          "options_hi": [
+            "लुईस हैमिल्टन",
+            "मैक्स वर्स्टैपेन",
+            "चार्ल्स लेक्लर",
+            "लैंडो नॉरिस"
+          ],
+          "correct_option": 1,
+          "answer": "Max Verstappen (मैक्स वर्स्टैपेन)",
+          "explanation": "Max Verstappen (मैक्स वर्स्टैपेन) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 207,
+          "type": "mcq",
+          "question": "Who was re-elected President of the International Hockey Federation on 9 November 2024? (9 नवंबर 2024 को अंतर्राष्ट्रीय हॉकी महासंघ के अध्यक्ष के रूप में किसे पुनः चुना गया?)",
+          "question_en": "Who was re-elected President of the International Hockey Federation on 9 November 2024?",
+          "question_hi": "9 नवंबर 2024 को अंतर्राष्ट्रीय हॉकी महासंघ के अध्यक्ष के रूप में किसे पुनः चुना गया?",
+          "options": [
+            "A) Narinder Batra (नरिंदर बत्रा)",
+            "B) Tayyab Ikram (तैयब इकराम)",
+            "C) Alejandro Blanco",
+            "D) Jacques Rogge"
+          ],
+          "options_en": [
+            "Narinder Batra",
+            "Tayyab Ikram",
+            "Alejandro Blanco",
+            "Jacques Rogge"
+          ],
+          "options_hi": [
+            "नरिंदर बत्रा",
+            "तैयब इकराम",
+            "Alejandro Blanco",
+            "Jacques Rogge"
+          ],
+          "correct_option": 1,
+          "answer": "Tayyab Ikram (तैयब इकराम)",
+          "explanation": "Tayyab Ikram (तैयब इकराम) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 208,
+          "type": "mcq",
+          "question": "Which Indian cueist won his 28th world title at the IBSF World Billiards Championship in Doha? (दोहा में IBSF विश्व बिलियर्ड्स चैंपियनशिप में अपना 28वां विश्व खिताब किस भारतीय खिलाड़ी ने जीता?)",
+          "question_en": "Which Indian cueist won his 28th world title at the IBSF World Billiards Championship in Doha?",
+          "question_hi": "दोहा में IBSF विश्व बिलियर्ड्स चैंपियनशिप में अपना 28वां विश्व खिताब किस भारतीय खिलाड़ी ने जीता?",
+          "options": [
+            "A) Geet Sethi (गीत सेठी)",
+            "B) Pankaj Advani (पंकज आडवाणी)",
+            "C) Aditya Mehta (आदित्य मेहता)",
+            "D) Sourav Kothari (सौरव कोठारी)"
+          ],
+          "options_en": [
+            "Geet Sethi",
+            "Pankaj Advani",
+            "Aditya Mehta",
+            "Sourav Kothari"
+          ],
+          "options_hi": [
+            "गीत सेठी",
+            "पंकज आडवाणी",
+            "आदित्य मेहता",
+            "सौरव कोठारी"
+          ],
+          "correct_option": 1,
+          "answer": "Pankaj Advani (पंकज आडवाणी)",
+          "explanation": "Pankaj Advani (पंकज आडवाणी) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 209,
+          "type": "mcq",
+          "question": "Which team defeated China 1–0 in the final at Rajgir to win the Women’s Asian Champions Trophy 2024? (राजगीर में फाइनल में चीन को 1–0 से हराकर महिला एशियाई चैंपियंस ट्रॉफी 2024 किस टीम ने जीती?)",
+          "question_en": "Which team defeated China 1–0 in the final at Rajgir to win the Women’s Asian Champions Trophy 2024?",
+          "question_hi": "राजगीर में फाइनल में चीन को 1–0 से हराकर महिला एशियाई चैंपियंस ट्रॉफी 2024 किस टीम ने जीती?",
+          "options": [
+            "A) Japan (जापान)",
+            "B) India (भारत)",
+            "C) South Korea (दक्षिण कोरिया)",
+            "D) Malaysia (मलेशिया)"
+          ],
+          "options_en": [
+            "Japan",
+            "India",
+            "South Korea",
+            "Malaysia"
+          ],
+          "options_hi": [
+            "जापान",
+            "भारत",
+            "दक्षिण कोरिया",
+            "मलेशिया"
+          ],
+          "correct_option": 1,
+          "answer": "India (भारत)",
+          "explanation": "India (भारत) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 210,
+          "type": "mcq",
+          "question": "Which football club won the 40th All India Governor’s Gold Cup 2024 in Gangtok? (गंगटोक में 40वें ऑल इंडिया गवर्नर्स गोल्ड कप 2024 का विजेता कौन सा क्लब बना?)",
+          "question_en": "Which football club won the 40th All India Governor’s Gold Cup 2024 in Gangtok?",
+          "question_hi": "गंगटोक में 40वें ऑल इंडिया गवर्नर्स गोल्ड कप 2024 का विजेता कौन सा क्लब बना?",
+          "options": [
+            "A) Mohun Bagan",
+            "B) NorthEast United FC",
+            "C) Mumbai City FC",
+            "D) Kerala Blasters"
+          ],
+          "options_en": [
+            "Mohun Bagan",
+            "NorthEast United FC",
+            "Mumbai City FC",
+            "Kerala Blasters"
+          ],
+          "options_hi": [
+            "Mohun Bagan",
+            "NorthEast United FC",
+            "Mumbai City FC",
+            "Kerala Blasters"
+          ],
+          "correct_option": 1,
+          "answer": "NorthEast United FC",
+          "explanation": "NorthEast United FC is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 211,
+          "type": "mcq",
+          "question": "Where was the inaugural Kho Kho World Cup 2025 announced to be hosted? (पहले खो-खो विश्व कप 2025 की मेजबानी किस शहर को सौंपी गई?)",
+          "question_en": "Where was the inaugural Kho Kho World Cup 2025 announced to be hosted?",
+          "question_hi": "पहले खो-खो विश्व कप 2025 की मेजबानी किस शहर को सौंपी गई?",
+          "options": [
+            "A) Pune (पुणे)",
+            "B) New Delhi, India (नई दिल्ली, भारत)",
+            "C) Bengaluru (बेंगलुरु)",
+            "D) Bhubaneswar (भुवनेश्वर)"
+          ],
+          "options_en": [
+            "Pune",
+            "New Delhi, India",
+            "Bengaluru",
+            "Bhubaneswar"
+          ],
+          "options_hi": [
+            "पुणे",
+            "नई दिल्ली, भारत",
+            "बेंगलुरु",
+            "भुवनेश्वर"
+          ],
+          "correct_option": 1,
+          "answer": "New Delhi, India (नई दिल्ली, भारत)",
+          "explanation": "New Delhi, India (नई दिल्ली, भारत) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 212,
+          "type": "mcq",
+          "question": "Which Indian pair won the men’s doubles title at the 2024 ATP Challenger event highlighted in November? (नवंबर 2024 में चर्चित ATP चैलेंजर पुरुष युगल खिताब किस भारतीय जोड़ी ने जीता?)",
+          "question_en": "Which Indian pair won the men’s doubles title at the 2024 ATP Challenger event highlighted in November?",
+          "question_hi": "नवंबर 2024 में चर्चित ATP चैलेंजर पुरुष युगल खिताब किस भारतीय जोड़ी ने जीता?",
+          "options": [
+            "A) Rohan Bopanna and Matthew Ebden",
+            "B) N. Sriram Balaji and Rithvik Bollipalli",
+            "C) Yuki Bhambri and Saketh Myneni",
+            "D) Divij Sharan and Purav Raja"
+          ],
+          "options_en": [
+            "Rohan Bopanna and Matthew Ebden",
+            "N. Sriram Balaji and Rithvik Bollipalli",
+            "Yuki Bhambri and Saketh Myneni",
+            "Divij Sharan and Purav Raja"
+          ],
+          "options_hi": [
+            "Rohan Bopanna and Matthew Ebden",
+            "N. Sriram Balaji and Rithvik Bollipalli",
+            "Yuki Bhambri and Saketh Myneni",
+            "Divij Sharan and Purav Raja"
+          ],
+          "correct_option": 1,
+          "answer": "N. Sriram Balaji and Rithvik Bollipalli",
+          "explanation": "N. Sriram Balaji and Rithvik Bollipalli is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 213,
+          "type": "mcq",
+          "question": "Who was appointed Chairperson of the NPS Trust Board by PFRDA in November 2024? (नवंबर 2024 में PFRDA द्वारा NPS ट्रस्ट बोर्ड के अध्यक्ष के रूप में किसे नियुक्त किया गया?)",
+          "question_en": "Who was appointed Chairperson of the NPS Trust Board by PFRDA in November 2024?",
+          "question_hi": "नवंबर 2024 में PFRDA द्वारा NPS ट्रस्ट बोर्ड के अध्यक्ष के रूप में किसे नियुक्त किया गया?",
+          "options": [
+            "A) Deepak Mohanty",
+            "B) Venkata Rao Yadagini",
+            "C) Supratim Bandyopadhyay",
+            "D) S. Ramann"
+          ],
+          "options_en": [
+            "Deepak Mohanty",
+            "Venkata Rao Yadagini",
+            "Supratim Bandyopadhyay",
+            "S. Ramann"
+          ],
+          "options_hi": [
+            "Deepak Mohanty",
+            "Venkata Rao Yadagini",
+            "Supratim Bandyopadhyay",
+            "S. Ramann"
+          ],
+          "correct_option": 1,
+          "answer": "Venkata Rao Yadagini",
+          "explanation": "Venkata Rao Yadagini is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 214,
+          "type": "mcq",
+          "question": "What was the theme of World Cities Day 2024? (विश्व शहरी दिवस 2024 की थीम क्या थी?)",
+          "question_en": "What was the theme of World Cities Day 2024?",
+          "question_hi": "विश्व शहरी दिवस 2024 की थीम क्या थी?",
+          "options": [
+            "A) Urban Resilience and Growth",
+            "B) Youth Leading Climate and Local Action for Cities",
+            "C) Climate Change and Green Cities",
+            "D) Smart Cities for Future"
+          ],
+          "options_en": [
+            "Urban Resilience and Growth",
+            "Youth Leading Climate and Local Action for Cities",
+            "Climate Change and Green Cities",
+            "Smart Cities for Future"
+          ],
+          "options_hi": [
+            "Urban Resilience and Growth",
+            "Youth Leading Climate and Local Action for Cities",
+            "Climate Change and Green Cities",
+            "Smart Cities for Future"
+          ],
+          "correct_option": 1,
+          "answer": "Youth Leading Climate and Local Action for Cities",
+          "explanation": "Youth Leading Climate and Local Action for Cities is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 215,
+          "type": "mcq",
+          "question": "What does UNRWA stand for? (UNRWA का पूरा रूप क्या है?)",
+          "question_en": "What does UNRWA stand for?",
+          "question_hi": "UNRWA का पूरा रूप क्या है?",
+          "options": [
+            "A) United Nations Refugee Welfare Agency",
+            "B) United Nations Relief and Works Agency for Palestine Refugees",
+            "C) United Nations Regional Water Authority",
+            "D) United Nations Relief Wing for Asia"
+          ],
+          "options_en": [
+            "United Nations Refugee Welfare Agency",
+            "United Nations Relief and Works Agency for Palestine Refugees",
+            "United Nations Regional Water Authority",
+            "United Nations Relief Wing for Asia"
+          ],
+          "options_hi": [
+            "United Nations Refugee Welfare Agency",
+            "United Nations Relief and Works Agency for Palestine Refugees",
+            "United Nations Regional Water Authority",
+            "United Nations Relief Wing for Asia"
+          ],
+          "correct_option": 1,
+          "answer": "United Nations Relief and Works Agency for Palestine Refugees",
+          "explanation": "United Nations Relief and Works Agency for Palestine Refugees is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 216,
+          "type": "mcq",
+          "question": "What is the primary goal of the Comprehensive Nuclear-Test-Ban Treaty Organization (CTBTO)? (CTBTO का मुख्य उद्देश्य क्या है?)",
+          "question_en": "What is the primary goal of the Comprehensive Nuclear-Test-Ban Treaty Organization (CTBTO)?",
+          "question_hi": "CTBTO का मुख्य उद्देश्य क्या है?",
+          "options": [
+            "A) Promote nuclear power plants",
+            "B) Ban all nuclear explosions worldwide",
+            "C) Regulate uranium enrichment only",
+            "D) Monitor deep-sea cables"
+          ],
+          "options_en": [
+            "Promote nuclear power plants",
+            "Ban all nuclear explosions worldwide",
+            "Regulate uranium enrichment only",
+            "Monitor deep-sea cables"
+          ],
+          "options_hi": [
+            "Promote nuclear power plants",
+            "Ban all nuclear explosions worldwide",
+            "Regulate uranium enrichment only",
+            "Monitor deep-sea cables"
+          ],
+          "correct_option": 1,
+          "answer": "Ban all nuclear explosions worldwide",
+          "explanation": "Ban all nuclear explosions worldwide is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 217,
+          "type": "mcq",
+          "question": "What was the stated objective of the First in the World Challenge initiative? (‘फर्स्ट इन द वर्ल्ड चैलेंज’ पहल का मुख्य उद्देश्य क्या है?)",
+          "question_en": "What was the stated objective of the First in the World Challenge initiative?",
+          "question_hi": "‘फर्स्ट इन द वर्ल्ड चैलेंज’ पहल का मुख्य उद्देश्य क्या है?",
+          "options": [
+            "A) Agricultural export subsidies",
+            "B) Encourage Indian scientists to develop groundbreaking health technologies",
+            "C) Lunar rover construction",
+            "D) Railway electrification"
+          ],
+          "options_en": [
+            "Agricultural export subsidies",
+            "Encourage Indian scientists to develop groundbreaking health technologies",
+            "Lunar rover construction",
+            "Railway electrification"
+          ],
+          "options_hi": [
+            "Agricultural export subsidies",
+            "Encourage Indian scientists to develop groundbreaking health technologies",
+            "Lunar rover construction",
+            "Railway electrification"
+          ],
+          "correct_option": 1,
+          "answer": "Encourage Indian scientists to develop groundbreaking health technologies",
+          "explanation": "Encourage Indian scientists to develop groundbreaking health technologies is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 218,
+          "type": "mcq",
+          "question": "Which Indian state’s Durgesh Aranya Zoological Park was highlighted in 2024 conservation notes? (दुर्गेश अरण्य जूलॉजिकल पार्क किस राज्य से संबंधित है?)",
+          "question_en": "Which Indian state’s Durgesh Aranya Zoological Park was highlighted in 2024 conservation notes?",
+          "question_hi": "दुर्गेश अरण्य जूलॉजिकल पार्क किस राज्य से संबंधित है?",
+          "options": [
+            "A) Uttarakhand (उत्तराखंड)",
+            "B) Himachal Pradesh (हिमाचल प्रदेश)",
+            "C) Madhya Pradesh (मध्य प्रदेश)",
+            "D) Rajasthan (राजस्थान)"
+          ],
+          "options_en": [
+            "Uttarakhand",
+            "Himachal Pradesh",
+            "Madhya Pradesh",
+            "Rajasthan"
+          ],
+          "options_hi": [
+            "उत्तराखंड",
+            "हिमाचल प्रदेश",
+            "मध्य प्रदेश",
+            "राजस्थान"
+          ],
+          "correct_option": 1,
+          "answer": "Himachal Pradesh (हिमाचल प्रदेश)",
+          "explanation": "Himachal Pradesh (हिमाचल प्रदेश) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 219,
+          "type": "mcq",
+          "question": "Which young cricketer was signed by Rajasthan Royals at age 13 ahead of the IPL 2025 auction? (IPL 2025 नीलामी से पहले 13 वर्ष की उम्र में राजस्थान रॉयल्स द्वारा अनुबंधित युवा खिलाड़ी कौन थे?)",
+          "question_en": "Which young cricketer was signed by Rajasthan Royals at age 13 ahead of the IPL 2025 auction?",
+          "question_hi": "IPL 2025 नीलामी से पहले 13 वर्ष की उम्र में राजस्थान रॉयल्स द्वारा अनुबंधित युवा खिलाड़ी कौन थे?",
+          "options": [
+            "A) Ishan Kishan (ईशान किशन)",
+            "B) Vaibhav Suryavanshi (वैभव सूर्यवंशी)",
+            "C) Sarfaraz Khan (सरफ़राज़ खान)",
+            "D) Ayush Mhatre"
+          ],
+          "options_en": [
+            "Ishan Kishan",
+            "Vaibhav Suryavanshi",
+            "Sarfaraz Khan",
+            "Ayush Mhatre"
+          ],
+          "options_hi": [
+            "ईशान किशन",
+            "वैभव सूर्यवंशी",
+            "सरफ़राज़ खान",
+            "Ayush Mhatre"
+          ],
+          "correct_option": 1,
+          "answer": "Vaibhav Suryavanshi (वैभव सूर्यवंशी)",
+          "explanation": "Vaibhav Suryavanshi (वैभव सूर्यवंशी) is the correct answer. (यही सही उत्तर है।)"
+        },
+        {
+          "number": 220,
+          "type": "mcq",
+          "question": "By November 2024, what approximate committed investment milestone was cited by PIB for the PLI scheme? (नवंबर 2024 तक PIB द्वारा PLI योजना के लिए लगभग कितनी प्रतिबद्ध निवेश राशि का उल्लेख किया गया?)",
+          "question_en": "By November 2024, what approximate committed investment milestone was cited by PIB for the PLI scheme?",
+          "question_hi": "नवंबर 2024 तक PIB द्वारा PLI योजना के लिए लगभग कितनी प्रतिबद्ध निवेश राशि का उल्लेख किया गया?",
+          "options": [
+            "A) ₹50,000 crore",
+            "B) ₹1.61 lakh crore",
+            "C) ₹80,000 crore",
+            "D) ₹2.50 lakh crore"
+          ],
+          "options_en": [
+            "₹50,000 crore",
+            "₹1.61 lakh crore",
+            "₹80,000 crore",
+            "₹2.50 lakh crore"
+          ],
+          "options_hi": [
+            "₹50,000 crore",
+            "₹1.61 lakh crore",
+            "₹80,000 crore",
+            "₹2.50 lakh crore"
+          ],
+          "correct_option": 1,
+          "answer": "₹1.61 lakh crore",
+          "explanation": "₹1.61 lakh crore is the correct answer. (यही सही उत्तर है।)"
+        }
+      ]
     }
   }
 };
