@@ -1164,7 +1164,7 @@ footer.site-footer .footer-brand .footer-owner{margin:0!important}
 
     <section class="nh-progress-panel">
       <div class="nh-progress-intro"><div><h2>📊 My Learning Progress</h2><p>Track your study streak and tests.</p></div><a href="/tests.html" onclick="openLearningExam();return false">View Dashboard →</a></div>
-      <div class="nh-progress-box"><div class="nh-progress-main"><b>Overall Progress</b><strong id="nhHomeProgress">—</strong><div><i></i></div><small>Your overall CBT test progress.</small></div><div class="nh-progress-stat"><span>🧪</span><b>Active Tests</b><small>Published tests</small></div><div class="nh-progress-stat"><span>🎯</span><b>Average Accuracy</b><small>Your correct answers</small></div><div class="nh-progress-stat"><span>🏆</span><b>Tests Completed</b><small>Submitted tests</small></div></div>
+      <div class="nh-progress-box"><div class="nh-progress-main"><b>Overall Progress</b><strong id="nhHomeProgress">0%</strong><div><i id="nhHomeProgressBar" style="width:0%"></i></div><small>Progress on this device, based on tests you submit.</small></div><div class="nh-progress-stat"><span aria-hidden="true">📝</span><b>Active Tests</b><strong id="nhHomeActiveTests">—</strong><small>Published and active tests</small></div><div class="nh-progress-stat"><span aria-hidden="true">🎯</span><b>Average Accuracy</b><strong id="nhHomeAccuracy">—</strong><small>Correct answers ÷ attempted questions</small></div><div class="nh-progress-stat"><span aria-hidden="true">🏆</span><b>Tests Completed</b><strong id="nhHomeCompleted">0</strong><small>Tests submitted on this device</small></div></div>
     </section>
 
     <section class="nh-feature-section" id="dashboard-features"><h2>Explore Features</h2><div class="nh-feature-grid">
@@ -2785,4 +2785,35 @@ function nhCaReveal(button){
 })();
 </script>
 
+
+<script id="nh-home-learning-progress">
+(function(){
+ 'use strict';
+ const HISTORY_KEY='nh-cbt-attempt-history-v1';
+ const byId=id=>document.getElementById(id);
+ function localAttempts(){try{const rows=JSON.parse(localStorage.getItem(HISTORY_KEY)||'[]');return Array.isArray(rows)?rows.filter(x=>x&&x.status!=='in_progress'):[]}catch(_){return []}}
+ function renderLocalProgress(activeCount){
+  const rows=localAttempts(),completed=rows.length,measurable=rows.filter(x=>Number(x.attempted)>0);
+  const correct=measurable.reduce((n,x)=>n+Math.max(0,Number(x.correct)||0),0);
+  const attempted=measurable.reduce((n,x)=>n+Math.max(0,Number(x.attempted)||0),0);
+  const accuracy=attempted?Math.round(correct/attempted*100):null;
+  const progress=activeCount>0?Math.min(100,Math.round(completed/activeCount*100)):0;
+  if(byId('nhHomeCompleted'))byId('nhHomeCompleted').textContent=String(completed);
+  if(byId('nhHomeAccuracy'))byId('nhHomeAccuracy').textContent=accuracy===null?'—':accuracy+'%';
+  if(byId('nhHomeProgress'))byId('nhHomeProgress').textContent=progress+'%';
+  if(byId('nhHomeProgressBar'))byId('nhHomeProgressBar').style.width=progress+'%';
+ }
+ async function init(){
+  let activeCount=0;
+  try{
+   const rows=await api('learning_assessments?select=id,examinations!inner(content_status)&is_published=eq.true&examinations.content_status=eq.published');
+   activeCount=Array.isArray(rows)?rows.length:0;
+   if(byId('nhHomeActiveTests'))byId('nhHomeActiveTests').textContent=String(activeCount);
+  }catch(error){if(byId('nhHomeActiveTests'))byId('nhHomeActiveTests').textContent='—';console.warn('Namhohind active test count unavailable:',error)}
+  renderLocalProgress(activeCount);
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+ window.addEventListener('pageshow',init);
+})();
+</script>
 </body></html>
